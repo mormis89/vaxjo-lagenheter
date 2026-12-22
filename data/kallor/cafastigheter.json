@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-22T13:49:40+00:00",
+ "hamtad": "2026-12-22T15:01:15+00:00",
  "annonser": [
   {
    "id": "cafastigheter:43702-15211",
@@ -17,7 +17,8 @@
    "sista_ansokan": null,
    "url": "https://minasidor.cafastigheter.se/ledigt/detalj/id/43702-15211",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "cafastigheter:43501-20111",
@@ -35,7 +36,8 @@
    "sista_ansokan": null,
    "url": "https://minasidor.cafastigheter.se/ledigt/detalj/id/43501-20111",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "cafastigheter:43701-13905",
@@ -53,7 +55,8 @@
    "sista_ansokan": null,
    "url": "https://minasidor.cafastigheter.se/ledigt/detalj/id/43701-13905",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "cafastigheter:43702-15607",
@@ -71,7 +74,8 @@
    "sista_ansokan": null,
    "url": "https://minasidor.cafastigheter.se/ledigt/detalj/id/43702-15607",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "cafastigheter:43501-20218",
@@ -89,7 +93,8 @@
    "sista_ansokan": null,
    "url": "https://minasidor.cafastigheter.se/ledigt/detalj/id/43501-20218",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "cafastigheter:43701-11810",
@@ -107,7 +112,8 @@
    "sista_ansokan": null,
    "url": "https://minasidor.cafastigheter.se/ledigt/detalj/id/43701-11810",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "cafastigheter:43701-13106",
@@ -125,7 +131,8 @@
    "sista_ansokan": null,
    "url": "https://minasidor.cafastigheter.se/ledigt/detalj/id/43701-13106",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "cafastigheter:43501-20121",
@@ -143,7 +150,8 @@
    "sista_ansokan": null,
    "url": "https://minasidor.cafastigheter.se/ledigt/detalj/id/43501-20121",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "cafastigheter:43501-20213",
@@ -161,7 +169,8 @@
    "sista_ansokan": null,
    "url": "https://minasidor.cafastigheter.se/ledigt/detalj/id/43501-20213",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "cafastigheter:43701-12933",
@@ -179,7 +188,8 @@
    "sista_ansokan": null,
    "url": "https://minasidor.cafastigheter.se/ledigt/detalj/id/43701-12933",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   }
  ]
 }

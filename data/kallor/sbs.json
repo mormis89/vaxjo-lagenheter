@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-22T13:51:44+00:00",
+ "hamtad": "2026-12-22T15:01:57+00:00",
  "annonser": [
   {
    "id": "sbs:gamla-teleborgsvagen-11a-lgh-1001",
@@ -17,7 +17,8 @@
    "sista_ansokan": null,
    "url": "https://sbsstudent.se/lediga-bostader/gamla-teleborgsvagen-11a-lgh-1001/",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "sbs:gamla-teleborgsvagen-1k-lgh-1001",
@@ -35,7 +36,8 @@
    "sista_ansokan": null,
    "url": "https://sbsstudent.se/lediga-bostader/gamla-teleborgsvagen-1k-lgh-1001/",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "sbs:gamla-teleborgsvagen-3i-lgh-1001",
@@ -53,7 +55,8 @@
    "sista_ansokan": null,
    "url": "https://sbsstudent.se/lediga-bostader/gamla-teleborgsvagen-3i-lgh-1001/",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "sbs:gamla-teleborgsvagen-9f-lgh-1001",
@@ -71,7 +74,8 @@
    "sista_ansokan": null,
    "url": "https://sbsstudent.se/lediga-bostader/gamla-teleborgsvagen-9f-lgh-1001/",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "sbs:gamla-teleborgsvagen-7e-lgh-1001",
@@ -89,7 +93,8 @@
    "sista_ansokan": null,
    "url": "https://sbsstudent.se/lediga-bostader/gamla-teleborgsvagen-7e-lgh-1001/",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "sbs:gamla-teleborgsvagen-3g-lgh-1001",
@@ -107,7 +112,8 @@
    "sista_ansokan": null,
    "url": "https://sbsstudent.se/lediga-bostader/gamla-teleborgsvagen-3g-lgh-1001/",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   }
  ]
 }

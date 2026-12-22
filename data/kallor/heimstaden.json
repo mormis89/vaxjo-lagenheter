@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-22T13:49:27+00:00",
+ "hamtad": "2026-12-22T15:01:03+00:00",
  "annonser": [
   {
    "id": "heimstaden:1036100-1004",
@@ -17,7 +17,8 @@
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-69m²-1036100-1004/",
    "lat": 56.843174,
-   "lon": 14.798155
+   "lon": 14.798155,
+   "privat": null
   },
   {
    "id": "heimstaden:1037100-1403",
@@ -35,7 +36,8 @@
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-68m²-1037100-1403/",
    "lat": 56.843235,
-   "lon": 14.797247
+   "lon": 14.797247,
+   "privat": null
   },
   {
    "id": "heimstaden:1033250-1302",
@@ -53,7 +55,8 @@
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-62m²-1033250-1302/",
    "lat": 56.846176,
-   "lon": 14.814883
+   "lon": 14.814883,
+   "privat": null
   },
   {
    "id": "heimstaden:1040120-1203",
@@ -71,7 +74,8 @@
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-62m²-1040120-1203/",
    "lat": 56.846424,
-   "lon": 14.81776
+   "lon": 14.81776,
+   "privat": null
   },
   {
    "id": "heimstaden:1032570-1203",
@@ -89,7 +93,8 @@
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-68m²-1032570-1203/",
    "lat": 56.84595,
-   "lon": 14.821821
+   "lon": 14.821821,
+   "privat": null
   },
   {
    "id": "heimstaden:1032690-1001",
@@ -107,7 +112,8 @@
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-52m²-1032690-1001/",
    "lat": 56.84528,
-   "lon": 14.822904
+   "lon": 14.822904,
+   "privat": null
   },
   {
    "id": "heimstaden:1038170-1303",
@@ -125,7 +131,8 @@
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-80m²-1038170-1303/",
    "lat": 56.8472424,
-   "lon": 14.8192773
+   "lon": 14.8192773,
+   "privat": null
   },
   {
    "id": "heimstaden:1039130-1202",
@@ -143,7 +150,8 @@
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-62m²-1039130-1202/",
    "lat": 56.8459,
-   "lon": 14.817887
+   "lon": 14.817887,
+   "privat": null
   },
   {
    "id": "heimstaden:1287452-1001",
@@ -161,7 +169,8 @@
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-42m²-1287452-1001/",
    "lat": 56.841297,
-   "lon": 14.799608
+   "lon": 14.799608,
+   "privat": null
   },
   {
    "id": "heimstaden:1042230-1103",
@@ -179,7 +188,8 @@
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-34m²-1042230-1103/",
    "lat": 56.8520887,
-   "lon": 14.8268534
+   "lon": 14.8268534,
+   "privat": null
   },
   {
    "id": "heimstaden:1042240-1101",
@@ -197,7 +207,8 @@
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-34m²-1042240-1101/",
    "lat": 56.85206,
-   "lon": 14.826316
+   "lon": 14.826316,
+   "privat": null
   },
   {
    "id": "heimstaden:1042240-1106",
@@ -215,7 +226,8 @@
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-33m²-1042240-1106/",
    "lat": 56.8520575,
-   "lon": 14.8263133
+   "lon": 14.8263133,
+   "privat": null
   },
   {
    "id": "heimstaden:1042210-1001",
@@ -233,7 +245,8 @@
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-42m²-1042210-1001/",
    "lat": 56.851807,
-   "lon": 14.827486
+   "lon": 14.827486,
+   "privat": null
   },
   {
    "id": "heimstaden:1042180-1006",
@@ -251,7 +264,8 @@
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-26m²-1042180-1006/",
    "lat": 56.8512,
-   "lon": 14.825731
+   "lon": 14.825731,
+   "privat": null
   },
   {
    "id": "heimstaden:1042200-1001",
@@ -269,7 +283,8 @@
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-41m²-1042200-1001/",
    "lat": 56.851402,
-   "lon": 14.827398
+   "lon": 14.827398,
+   "privat": null
   },
   {
    "id": "heimstaden:1042200-1004",
@@ -287,7 +302,8 @@
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-54m²-1042200-1004/",
    "lat": 56.851402,
-   "lon": 14.827398
+   "lon": 14.827398,
+   "privat": null
   },
   {
    "id": "heimstaden:1042200-1010",
@@ -305,7 +321,8 @@
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-54m²-1042200-1010/",
    "lat": 56.851402,
-   "lon": 14.827398
+   "lon": 14.827398,
+   "privat": null
   },
   {
    "id": "heimstaden:1042210-1107",
@@ -323,7 +340,8 @@
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-54m²-1042210-1107/",
    "lat": 56.851807,
-   "lon": 14.827486
+   "lon": 14.827486,
+   "privat": null
   },
   {
    "id": "heimstaden:1042250-1206",
@@ -341,7 +359,8 @@
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-33m²-1042250-1206/",
    "lat": 56.85184,
-   "lon": 14.82601
+   "lon": 14.82601,
+   "privat": null
   },
   {
    "id": "heimstaden:1042190-1212",
@@ -359,7 +378,8 @@
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-23m²-1042190-1212/",
    "lat": 56.8512961,
-   "lon": 14.8265627
+   "lon": 14.8265627,
+   "privat": null
   },
   {
    "id": "heimstaden:1042220-1109",
@@ -377,7 +397,8 @@
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-26m²-1042220-1109/",
    "lat": 56.8521241,
-   "lon": 14.8279343
+   "lon": 14.8279343,
+   "privat": null
   },
   {
    "id": "heimstaden:1042130-1203",
@@ -395,7 +416,8 @@
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-26m²-1042130-1203/",
    "lat": 56.8522,
-   "lon": 14.823739
+   "lon": 14.823739,
+   "privat": null
   }
  ]
 }

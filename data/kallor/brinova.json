@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-22T13:49:32+00:00",
+ "hamtad": "2026-12-22T15:01:08+00:00",
  "annonser": [
   {
    "id": "brinova:35110040",
@@ -17,7 +17,8 @@
    "sista_ansokan": "2027-01-07",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35110040",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "brinova:35010032",
@@ -35,7 +36,8 @@
    "sista_ansokan": "2027-01-07",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35010032",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "brinova:35810004",
@@ -53,7 +55,8 @@
    "sista_ansokan": "2027-01-07",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35810004",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "brinova:35810040",
@@ -71,7 +74,8 @@
    "sista_ansokan": "2027-01-07",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35810040",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "brinova:35310015",
@@ -89,7 +93,8 @@
    "sista_ansokan": "2027-01-07",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35310015",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "brinova:35510069",
@@ -107,7 +112,8 @@
    "sista_ansokan": "2027-01-04",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35510069",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "brinova:35410115",
@@ -125,7 +131,8 @@
    "sista_ansokan": "2027-01-04",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35410115",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "brinova:35610054",
@@ -143,7 +150,8 @@
    "sista_ansokan": "2027-01-07",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35610054",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "brinova:35210021",
@@ -161,7 +169,8 @@
    "sista_ansokan": "2027-01-07",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35210021",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "brinova:35210039",
@@ -179,7 +188,8 @@
    "sista_ansokan": "2026-12-29",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35210039",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "brinova:35010012",
@@ -197,7 +207,8 @@
    "sista_ansokan": "2026-12-29",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35010012",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "brinova:35320016",
@@ -215,7 +226,8 @@
    "sista_ansokan": "2027-01-04",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35320016",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "brinova:35510073",
@@ -233,7 +245,8 @@
    "sista_ansokan": "2026-12-30",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35510073",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "brinova:35510089",
@@ -251,7 +264,8 @@
    "sista_ansokan": "2026-12-30",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35510089",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "brinova:35310024",
@@ -269,7 +283,8 @@
    "sista_ansokan": "2026-12-30",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35310024",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "brinova:35610061",
@@ -287,7 +302,8 @@
    "sista_ansokan": "2026-12-30",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35610061",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "brinova:35320008",
@@ -305,7 +321,8 @@
    "sista_ansokan": "2026-12-30",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35320008",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "brinova:35410143",
@@ -323,7 +340,8 @@
    "sista_ansokan": "2026-12-30",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35410143",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "brinova:35110010",
@@ -341,7 +359,8 @@
    "sista_ansokan": "2026-12-29",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35110010",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "brinova:35610068",
@@ -359,7 +378,8 @@
    "sista_ansokan": "2026-12-29",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35610068",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "brinova:35320013",
@@ -377,7 +397,8 @@
    "sista_ansokan": "2026-12-28",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35320013",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "brinova:35610055",
@@ -395,7 +416,8 @@
    "sista_ansokan": "2026-12-28",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35610055",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "brinova:35810002",
@@ -413,7 +435,8 @@
    "sista_ansokan": "2026-12-23",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35810002",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "brinova:35410137",
@@ -431,7 +454,8 @@
    "sista_ansokan": "2026-12-23",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35410137",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   }
  ]
 }

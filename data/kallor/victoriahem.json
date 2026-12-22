@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-22T13:49:45+00:00",
+ "hamtad": "2026-12-22T15:01:21+00:00",
  "annonser": [
   {
    "id": "victoriahem:6402-002-00961",
@@ -17,7 +17,8 @@
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6402-002-00961",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "victoriahem:6401-022-80644",
@@ -35,7 +36,8 @@
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-022-80644",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "victoriahem:6401-024-10003",
@@ -53,7 +55,27 @@
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-024-10003",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
+  },
+  {
+   "id": "victoriahem:6401-014-00803",
+   "kalla": "victoriahem",
+   "hyresvard": "Victoriahem",
+   "typ": "bostad",
+   "adress": "Sommarvägen 9 G",
+   "omrade": "Dalbo",
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 3.0,
+   "yta": 77.0,
+   "hyra": 8504,
+   "inflytt": "2027-04-01",
+   "sista_ansokan": null,
+   "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-014-00803",
+   "lat": null,
+   "lon": null,
+   "privat": null
   },
   {
    "id": "victoriahem:6401-022-80589",
@@ -71,25 +93,8 @@
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-022-80589",
    "lat": null,
-   "lon": null
-  },
-  {
-   "id": "victoriahem:6401-011-10375",
-   "kalla": "victoriahem",
-   "hyresvard": "Victoriahem",
-   "typ": "bostad",
-   "adress": "Sommarvägen 5 H",
-   "omrade": "Dalbo",
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 4.0,
-   "yta": 100.0,
-   "hyra": 12484,
-   "inflytt": "2027-04-01",
-   "sista_ansokan": null,
-   "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-011-10375",
-   "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "victoriahem:6401-011-10438",
@@ -107,7 +112,8 @@
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-011-10438",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "victoriahem:6401-014-00778",
@@ -125,43 +131,8 @@
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-014-00778",
    "lat": null,
-   "lon": null
-  },
-  {
-   "id": "victoriahem:6402-003-60051",
-   "kalla": "victoriahem",
-   "hyresvard": "Victoriahem",
-   "typ": "bostad",
-   "adress": "Håkan Sjögrens väg 5 B",
-   "omrade": "Norr",
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 3.0,
-   "yta": 79.0,
-   "hyra": 10653,
-   "inflytt": "2027-04-01",
-   "sista_ansokan": null,
-   "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6402-003-60051",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "victoriahem:6401-011-10368",
-   "kalla": "victoriahem",
-   "hyresvard": "Victoriahem",
-   "typ": "bostad",
-   "adress": "Sommarvägen 5 G",
-   "omrade": "Dalbo",
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 2.0,
-   "yta": 63.0,
-   "hyra": 8047,
-   "inflytt": "2027-04-01",
-   "sista_ansokan": null,
-   "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-011-10368",
-   "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "victoriahem:6401-016-90688",
@@ -179,7 +150,8 @@
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-016-90688",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "victoriahem:6401-021-70560",
@@ -197,7 +169,8 @@
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-021-70560",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "victoriahem:6401-016-91739",
@@ -215,7 +188,8 @@
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-016-91739",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "victoriahem:6401-020-70510",
@@ -233,7 +207,8 @@
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-020-70510",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "victoriahem:6401-021-70539",
@@ -251,7 +226,8 @@
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-021-70539",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   },
   {
    "id": "victoriahem:6401-023-80591",
@@ -269,7 +245,8 @@
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-023-80591",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null
   }
  ]
 }

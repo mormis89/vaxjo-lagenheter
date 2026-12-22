@@ -1856,5 +1856,355 @@
   "precision": "hus",
   "datum": "2026-12-22",
   "v": 2
+ },
+ "sommarvägen 9 g|växjö": {
+  "lat": 56.893265,
+  "lon": 14.797537,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "växjövägen|lammhult": {
+  "lat": 57.081848,
+  "lon": 14.640104,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "vintervägen|braås": {
+  "lat": null,
+  "lon": null,
+  "precision": null,
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "kulladalsgatan|växjö": {
+  "lat": 56.884581,
+  "lon": 14.786838,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "västra esplanaden|växjö": {
+  "lat": 56.879963,
+  "lon": 14.801572,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "tingsrydsvägen|växjö": {
+  "lat": 56.851833,
+  "lon": 14.851366,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "storängsgatan|växjö": {
+  "lat": 56.87773,
+  "lon": 14.794367,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "björksätravägen|växjö": {
+  "lat": 56.908695,
+  "lon": 14.805008,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "blåbärsvägen|växjö": {
+  "lat": 56.89544,
+  "lon": 14.81949,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "centrumgatan|lammhult": {
+  "lat": 57.169073,
+  "lon": 14.582581,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "pär lagerkvists väg|växjö": {
+  "lat": 56.884511,
+  "lon": 14.814479,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "axel quidings gata|växjö": {
+  "lat": 56.834638,
+  "lon": 14.816553,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "stallvägen|växjö": {
+  "lat": 56.851915,
+  "lon": 14.834389,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "södergatan|växjö": {
+  "lat": 56.869718,
+  "lon": 14.79571,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "sjölyckan|växjö": {
+  "lat": null,
+  "lon": null,
+  "precision": null,
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "ekelundsgatan|växjö": {
+  "lat": 56.883409,
+  "lon": 14.795996,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "paradisgatan|lammhult": {
+  "lat": 57.166435,
+  "lon": 14.573908,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "biskopsvägen|växjö": {
+  "lat": 56.880893,
+  "lon": 14.823102,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "kvarnhagsgatan|växjö": {
+  "lat": 56.874992,
+  "lon": 14.821768,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "ulriksbergspromenaden|växjö": {
+  "lat": 56.89246,
+  "lon": 14.788057,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "storgatan|växjö": {
+  "lat": 56.878955,
+  "lon": 14.797322,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "lidhemsgatan|växjö": {
+  "lat": 56.877934,
+  "lon": 14.788054,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "birkagatan|växjö": {
+  "lat": 56.878194,
+  "lon": 14.831007,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "askeberga|ingelstad": {
+  "lat": null,
+  "lon": null,
+  "precision": null,
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "pilgatan|lammhult": {
+  "lat": 57.171394,
+  "lon": 14.580809,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "liedbergsgatan|växjö": {
+  "lat": 56.887934,
+  "lon": 14.79994,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "stojby nygård|växjö": {
+  "lat": null,
+  "lon": null,
+  "precision": null,
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "kärvevägen|växjö": {
+  "lat": 56.875039,
+  "lon": 14.745427,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "gamla teleborgsvägen|växjö": {
+  "lat": 56.842536,
+  "lon": 14.824785,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "tunnbindarevägen|växjö": {
+  "lat": 56.883225,
+  "lon": 14.753156,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "södra järnvägsgatan|växjö": {
+  "lat": 56.87609,
+  "lon": 14.798381,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "gransholmsvägen|gemla": {
+  "lat": null,
+  "lon": null,
+  "precision": null,
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "växjö - workers accommodation|växjö": {
+  "lat": null,
+  "lon": null,
+  "precision": null,
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "skyttegatan|växjö": {
+  "lat": 56.876573,
+  "lon": 14.830211,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "norra doktorsgatan|växjö": {
+  "lat": 56.882253,
+  "lon": 14.793897,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "linnégatan|växjö": {
+  "lat": 56.879761,
+  "lon": 14.81163,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "kungsgatan|växjö": {
+  "lat": 56.882499,
+  "lon": 14.809227,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "nygatan|växjö": {
+  "lat": 56.880099,
+  "lon": 14.812541,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "segerstadsvägen|växjö": {
+  "lat": 56.909017,
+  "lon": 14.800068,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "axel ohlssons gata|växjö": {
+  "lat": 56.83704,
+  "lon": 14.815323,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "rydet torpet|vederslöv": {
+  "lat": null,
+  "lon": null,
+  "precision": null,
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "påvelsgård|braås": {
+  "lat": null,
+  "lon": null,
+  "precision": null,
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "apotekare reinholdsväg|växjö": {
+  "lat": null,
+  "lon": null,
+  "precision": null,
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "ingelstadsvägen|växjö": {
+  "lat": null,
+  "lon": null,
+  "precision": null,
+  "datum": "2026-12-22",
+  "v": 2
+ },
+ "bäckgatan|växjö": {
+  "lat": 56.880684,
+  "lon": 14.805441,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
  }
 }
