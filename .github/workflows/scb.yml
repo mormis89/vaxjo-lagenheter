@@ -46,7 +46,9 @@ jobs:
           [ -s data/nya_vardar.md ] || exit 0
           gh label create nya-vardar --color 0E8A16 --force
           { echo "Nya hyresbolag i SCB:s register. Leta upp webbplats och var lediga lägenheter publiceras, och för in dem i config/vardar.yaml."; echo; cat data/nya_vardar.md; } > nya.md
-          gh issue create --title "Nya hyresvärdar att granska $(date -u +%Y-%m)" --label nya-vardar --body-file nya.md
+          nr=$(gh issue list --label nya-vardar --state open --json number --jq '.[0].number')
+          if [ -n "$nr" ]; then gh issue edit "$nr" --body-file nya.md
+          else gh issue create --title "Nya hyresvärdar att granska" --label nya-vardar --body-file nya.md; fi
 
   publicera:
     needs: scb
