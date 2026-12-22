@@ -8,3 +8,30 @@
 #   webbplats: https://example.se
 #   annonskalla: null
 #   anteckning: ingen annonslista hittad 2026-12
+
+# Värdar vars annonser redan hämtas (kontrollerat 2026-12-22).
+"556935-3534":
+  webbplats: https://www.vidingehem.se
+  annonskalla: vidingehem
+  anteckning: Växjö kommuns bostadsbolag
+"556615-4497":
+  webbplats: https://heimstaden.com/se/
+  annonskalla: heimstaden
+"559075-9535":
+  webbplats: https://www.victoriahem.se
+  annonskalla: victoriahem
+"556735-3809":
+  webbplats: https://www.nivika.se
+  annonskalla: nivika
+"556712-4432":
+  webbplats: https://rappefastigheter.se
+  annonskalla: rappe
+"556793-5761":
+  webbplats: https://rappefastigheter.se
+  annonskalla: rappe
+"556738-5652":
+  webbplats: https://famera.se
+  annonskalla: famera
+"559153-5793":
+  annonskalla: homeq
+  anteckning: annonserar via HomeQ

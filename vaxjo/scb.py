@@ -88,12 +88,18 @@ def bygg_vardar(ae: list[dict], je_per_nr: dict[str, dict], jurformer: dict[str,
                 v["reklamsparr"] = text
     for v in vardar.values():
         v["adresser"].sort()
-        extra = (handrattat or {}).get(v["orgnr"]) or {}
-        v["webbplats"] = extra.get("webbplats")
-        v["annonskalla"] = extra.get("annonskalla")
-        v["anteckning"] = extra.get("anteckning")
-        v["granskad"] = v["orgnr"] in (handrattat or {})
+        tillampa_handrattning(v, handrattat)
     return sorted(vardar.values(), key=lambda v: (v["namn"] or "").casefold())
+
+
+def tillampa_handrattning(v: dict, handrattat: dict | None) -> dict:
+    """Lägger in webbplats, annonskälla och anteckning från config/vardar.yaml."""
+    extra = (handrattat or {}).get(v["orgnr"]) or {}
+    v["webbplats"] = extra.get("webbplats")
+    v["annonskalla"] = extra.get("annonskalla")
+    v["anteckning"] = extra.get("anteckning")
+    v["granskad"] = v["orgnr"] in (handrattat or {})
+    return v
 
 
 class Scb:

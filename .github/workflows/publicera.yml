@@ -4,7 +4,7 @@ name: Publicera sajten
 on:
   push:
     branches: [main]
-    paths: ["site/**", "vaxjo/bygg.py", "tests/roktest.mjs", "package*.json"]
+    paths: ["site/**", "config/vardar.yaml", "vaxjo/bygg.py", "tests/roktest.mjs", "package*.json"]
   workflow_call:
   workflow_dispatch:
 
