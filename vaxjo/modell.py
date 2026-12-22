@@ -11,6 +11,7 @@ from datetime import date, datetime, timezone
 FALT = (
     "id", "kalla", "hyresvard", "typ", "adress", "omrade", "ort", "lgh_nr",
     "rum", "yta", "hyra", "inflytt", "sista_ansokan", "url", "lat", "lon",
+    "privat",   # True = uthyraren är inte registrerad som bolag i portalen (Qasa); annars None
 )
 TYPER = ("bostad", "student", "ungdom", "senior", "poangfritt", "trygghet")
 

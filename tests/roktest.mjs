@@ -21,7 +21,10 @@ const server = createServer(async (req, res) => {
 });
 await new Promise((ok) => server.listen(0, "127.0.0.1", ok));
 const url = `http://127.0.0.1:${server.address().port}/`;
-const data = JSON.parse(await readFile(join(ROT, "data", "annonser.json"), "utf8"));
+const allaData = JSON.parse(await readFile(join(ROT, "data", "annonser.json"), "utf8"));
+// Privata uthyrare (Qasa) visas bara när man kryssar i dem; testerna räknar med standardvyn.
+const data = { ...allaData, annonser: allaData.annonser.filter((a) => !a.privat) };
+const antalPrivata = allaData.annonser.length - data.annonser.length;
 
 const fel = [];
 const kontroll = (villkor, text) => { if (!villkor) fel.push(text); };
@@ -46,6 +49,13 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
   const antal = await sida.locator(".annons").count();
   kontroll(antal === data.annonser.length, `${namn}: visar ${antal} annonser, datafilen har ${data.annonser.length}`);
   kontroll(/\d+ av \d+/.test(await sida.textContent("#antal")), `${namn}: antalstexten saknas`);
+  if (antalPrivata) {
+    await sida.check("input[name=privat]");
+    kontroll((await sida.locator(".annons").count()) === allaData.annonser.length, `${namn}: privata uthyrare visas inte när de kryssas i`);
+    kontroll((await sida.locator(".etikett.privat").count()) === antalPrivata, `${namn}: privata saknar etikett`);
+    await sida.uncheck("input[name=privat]");
+    kontroll((await sida.locator(".annons").count()) === data.annonser.length, `${namn}: privata uthyrare döljs inte igen`);
+  }
 
   if (data.annonser.length) {
     await sida.selectOption("select[name=var]", "tatort");
@@ -137,4 +147,4 @@ if (fel.length) {
   console.error("Röktestet misslyckades:\n- " + fel.join("\n- "));
   process.exit(1);
 }
-console.log(`Röktest OK (dator och mobil, ${data.annonser.length} annonser).`);
+console.log(`Röktest OK (dator och mobil, ${data.annonser.length} annonser + ${antalPrivata} privata).`);

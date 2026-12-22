@@ -177,3 +177,18 @@ def test_homeq_projekt():
     assert len(ut) == 2
     assert ut[0]["adress"] == "Mörners väg 64E" and ut[0]["ort"] == "Växjö" and ut[0]["hyra"] == 8728
     assert ut[0]["hyresvard"] == "P&E Fastighetspartner AB" and ut[1]["adress"] is None
+
+
+def test_qasa():
+    import json
+    from pathlib import Path
+    from vaxjo.kallor import qasa
+    hem = json.loads((Path(__file__).parent / "fixtures" / "qasa.json").read_text())["data"]["homeSearch"]["filterHomesOffset"]["nodes"]
+    ut = {a["id"]: a for a in qasa.tolka(hem, {"id": "qasa"})}
+    assert set(ut) == {"qasa:1488762", "qasa:1496240"}   # bolagens förstahand finns via HomeQ; delade rum tas inte med
+    priv = ut["qasa:1488762"]
+    assert priv["privat"] is True and priv["hyresvard"] is None    # inget namn för privatkonton
+    assert (priv["adress"], priv["ort"], priv["hyra"], priv["rum"], priv["yta"]) == ("Nygatan", "Växjö", 10191, 3.0, 64.0)
+    assert priv["inflytt"] == "2027-02-01" and priv["url"] == "https://qasa.com/se/sv/home/1488762"
+    assert priv["lat"] is None                                     # Qasas avrundade koordinater används inte
+    assert ut["qasa:1496240"]["privat"] is False and ut["qasa:1496240"]["hyresvard"] == "JD Fast AB"

@@ -84,6 +84,7 @@ kallor:
     aktiv: true
     bas: https://minasidor.sveafastigheter.se
     max_sidor: 100
+    min_timmar: 24   # ingen ortväljare: ~50 sidor med hela Sverige per hämtning, så bara en gång per dygn
 
   # Bevakas: listorna var tomma vid kartläggningen 2026-12-22.
   - id: nivika
@@ -128,6 +129,16 @@ kallor:
       Lansa: https://www.lansa.se
       NeoBo: https://www.neobo.se
     omrade: {min_lat: 56.55, min_lng: 14.25, max_lat: 57.25, max_lng: 15.35}
+
+  # Qasa: bara annonser som inte redan finns via HomeQ (bolagens förstahandsannonser hoppas över).
+  # Privatkonton märks privat – där finns både privatpersoner och bolag (t.ex. Beckers Fastigheter).
+  - id: qasa
+    namn: Qasa
+    webbplats: https://qasa.com
+    hyresvard: null   # bolagsnamn per annons; privatkonton utan namn
+    plattform: qasa
+    aktiv: true
+    omrade: ["se/växjö"]
 
   - id: sbs
     namn: SBS Student

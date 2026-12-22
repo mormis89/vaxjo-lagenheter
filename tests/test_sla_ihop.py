@@ -78,7 +78,8 @@ def test_gatulage():
     from vaxjo.sla_ihop import fyll_position
     omrade = {"min_lat": 56.5, "max_lat": 57.3, "min_lng": 14.2, "max_lng": 15.4}
     assert gatunamn("Nydalavägen 24 B") == "Nydalavägen" and gatunamn("Sven Baelters Väg 3") == "Sven Baelters Väg"
-    assert gatunamn("Lyan 61") == "Lyan" and gatunamn("Storgatan") is None   # utan nummer: ingen gata
+    assert gatunamn("Lyan 61") == "Lyan" and gatunamn("Storgatan") == "Storgatan"   # bara gata (Qasa): gatuläge
+    assert gatunamn("Mörkaskog, hus på landet") is None and gatunamn("") is None
     svar = {"lat": "56.88", "lon": "14.80", "address": {"road": "Nydalavägen"}}
     assert godkand_gata(svar, "nydalavägen", omrade)
     assert not godkand_gata({**svar, "address": {"road": "Nydalagatan"}}, "Nydalavägen", omrade)
@@ -113,3 +114,23 @@ def test_kommunens_adresspunkter():
     assert valj_kommunpunkt(tva, "Storgatan 1", "Gemla") is None
     isar = [{"bokstav": None, "ort": "Växjö", "lat": 56.90, "lon": 14.80}, {"bokstav": None, "ort": "Växjö", "lat": 56.95, "lon": 14.80}]
     assert valj_kommunpunkt(isar, "Långgatan 1", "Växjö") is None                       # för långt isär
+
+
+def test_min_timmar():
+    from datetime import datetime, timezone
+    from vaxjo.hamta import nyligen_hamtad
+    nu = datetime(2026, 12, 23, 12, 0, tzinfo=timezone.utc)
+    k = {"min_timmar": 24}
+    assert nyligen_hamtad(k, {"senast_lyckad": "2026-12-23T06:00:00+00:00"}, nu)
+    assert not nyligen_hamtad(k, {"senast_lyckad": "2026-12-22T12:10:00+00:00"}, nu)   # ~24 h: kör
+    assert not nyligen_hamtad(k, {"senast_lyckad": "2026-12-23T06:00:00+00:00", "fel": "x"}, nu)  # fel: försök igen
+    assert not nyligen_hamtad({}, {"senast_lyckad": "2026-12-23T11:00:00+00:00"}, nu)
+
+
+def test_tackning():
+    from collections import Counter
+    from vaxjo.tackning import rapport
+    text, kanda = rapport(Counter({"NeoBo": 6, "Beckers AB": 2, "Lansa": 1}), {"NeoBo"}, {"lansa"})
+    assert "Beckers AB | 2" in text and "NeoBo" not in text and "Lansa |" not in text
+    assert kanda == {"NeoBo", "Beckers AB", "Lansa"}
+    assert rapport(Counter({"NeoBo": 1}), kanda, set())[0] == ""

@@ -3,8 +3,10 @@
 Svenska i gränssnitt, kod och svar. Privat bruk.
 
 ## Status (2026-12-22)
-- 17 källor i `config/kallor.yaml`, varav 14 med annonser (~495 annonser i hela kommunen). Qasa är samma bolag som HomeQ: alla förstahandsannonser där finns redan via HomeQ. HomeQ-nyproduktion (typ `project`) hämtas per projekt. GBJ Bostad har egen lista bakom robotspärr: kringgås inte, länkas från värdfliken.
-- Daglig hämtning och publicering på GitHub Pages via Actions. Månadsvis hyresvärdslista från SCB (provkörd: 170 bolag, näringsgren 68201).
+- 18 källor i `config/kallor.yaml` (~520 förstahandsannonser + ~60 från privatkonton på Qasa). Qasa: bolagens förstahandsannonser finns redan via HomeQ och hoppas över; övriga Qasa-annonser tas med och märks `privat` när kontot inte är ett bolagskonto (där finns både privatpersoner och bolag som Beckers Fastigheter). De visas bara när man kryssar i "Visa även privata uthyrare" (ägarens beslut 2026-12-22). Inga namn sparas för privatkonton.
+- Jämfört 2026-12-22 med Kvalsters 100 senaste annonser: alla bolagskällor där fanns redan hos oss; enda luckan var Qasas privatkonton (nu med). HomeQ-nyproduktion (typ `project`) hämtas per projekt. GBJ Bostad har egen lista bakom robotspärr: kringgås inte, länkas från värdfliken.
+- Hämtning var tredje timme dagtid (06:17–21:17 vintertid, ägarens beslut 2026-12-22) och publicering på GitHub Pages via Actions. Tunga källor kan ha `min_timmar` i `kallor.yaml` (Sveafastigheter: 24 h, ~50 sidor per hämtning) så att de inte belastas oftare. ~55 anrop per körning utöver det.
+- Täckningskoll i varje hämtning (`vaxjo/tackning.py`, inga nätanrop): bolag som syns för första gången på HomeQ/Qasa ger en GitHub-issue (etikett `tackning`). Kända bolag i `data/tackning.json`. Månadsvis hyresvärdslista från SCB (provkörd: 170 bolag, näringsgren 68201).
 - Karta: positioner från källan, annars Växjö kommuns adresspunkter (öppen ArcGIS-tjänst `gis1.vaxjo.se/.../Grundkarta/MapServer/100`, 32 520 punkter, samma källa som OpenAddresses; hittad 2026-12-22), annars OpenStreetMap (exakt husnummer), sist gatans läge märkt ungefärligt (`lage: "gata"`, streckad markör – ägarens beslut). Licens för kommunens lager är inte angiven (ingen villkorssida hittad 2026-12-22); ägaren beslutade att använda det eftersom OpenAddresses gör det sedan länge. Vi frågar bara efter annonsernas adresser, laddar aldrig ner hela registret och visar källa "Växjö kommun". Säger kommunen nej: ta bort steg 1 i `geokod.py`. Lantmäteriet behövs inte längre.
 - Sajten: karta (vänster) och lista samtidigt på dator, kartan överst och hopfällbar på mobil. Ålder = dagar sedan `forst_sedd` (källorna anger inget publiceringsdatum); annonser från första spårningsdagen 2026-12-22 märks "Fanns redan".
 - Hyresvärdsfliken visar bara nåbara värdar (annonser eller webbplats); orgnr och adresser publiceras inte.
@@ -15,14 +17,14 @@ Svenska i gränssnitt, kod och svar. Privat bruk.
 - `vaxjo/geokod.py` – steg 1b, kartposition: Växjö kommuns adresspunkter → OpenStreetMap exakt husnummer → gatans läge (`precision: gata`). Cache `data/cache/geokod.json` (`v` = cacheversion).
 - `vaxjo/sla_ihop.py` – steg 2, slår ihop → `data/annonser.json` (sajtens enda datafil för annonser)
 - `vaxjo/bygg.py` – steg 3, kopierar `site/` + datafiler till `_site/` och lägger in `config/vardar.yaml` i värdlistan
-- `vaxjo/kallor/` – en tolkare per plattform: `momentum` (Vidingehem, K2A), `ledigt` (CA, Brinova, Victoriahem, Sveafastigheter, Nivika, M2, K-Fastigheter), `heimstaden`, `homeq`, `smasidor` (SBS, Famera, Rappe, Nordic Care, Batten, Värendshem)
-- `vaxjo/modell.py` – annonsformatet (`FALT`) och tolkhjälp. `vaxjo/natverk.py` – snäll HTTP-klient.
+- `vaxjo/kallor/` – en tolkare per plattform: `momentum` (Vidingehem, K2A), `ledigt` (CA, Brinova, Victoriahem, Sveafastigheter, Nivika, M2, K-Fastigheter), `heimstaden`, `homeq`, `qasa` (öppet GraphQL-API), `smasidor` (SBS, Famera, Rappe, Nordic Care, Batten, Värendshem)
+- `vaxjo/modell.py` – annonsformatet (`FALT`, inkl. `privat`) och tolkhjälp. `vaxjo/natverk.py` – snäll HTTP-klient.
 - `vaxjo/scb.py` – hyresvärdar ur SCB:s företagsregister → `data/vardar.json`, `data/nya_vardar.md`
 - `vaxjo/larm.py`, `vaxjo/lankkoll.py` – larmtexter till GitHub-issues
 - `config/kallor.yaml` (källregler, stäng av med `aktiv: false`), `config/rattelser.yaml` (handrättningar per annons), `config/vardar.yaml` (handrättningar per hyresvärd), `config/scb.yaml`
 - `site/` – statisk HTML/CSS/JS som läser `data/annonser.json` och `data/vardar.json`. Karta med Leaflet + markercluster i `site/lib/` (låsta versioner, se `VERSIONER.md`), kartbilder från OpenStreetMap.
 - `tests/` – pytest-tester mot `tests/fixtures/` (små sparade svar), `tests/roktest.mjs` (Playwright, dator + mobil)
-- `.github/workflows/` – `hamta` (dagligen), `publicera` (vid sajtändring + efter hämtning), `tester`, `veckokoll`, `scb` (månadsvis)
+- `.github/workflows/` – `hamta` (var tredje timme dagtid), `publicera` (vid sajtändring + efter hämtning), `tester`, `veckokoll`, `scb` (månadsvis)
 
 ## Kommandon
 ```

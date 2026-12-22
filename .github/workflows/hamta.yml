@@ -2,7 +2,7 @@ name: Hämta annonser
 
 on:
   schedule:
-    - cron: "17 5 * * *"   # dagligen 06:17 (vintertid) / 07:17 (sommartid) svensk tid
+    - cron: "17 5-20/3 * * *"   # var tredje timme 06:17–21:17 vintertid (07:17–22:17 sommartid), inte på natten
   workflow_dispatch:
 
 permissions: {}
@@ -31,6 +31,8 @@ jobs:
         run: python -m vaxjo.geokod || true
       - name: Slå ihop
         run: python -m vaxjo.sla_ihop
+      - name: Täckningskoll (nya hyresvärdar på HomeQ/Qasa, inga nätanrop)
+        run: python -m vaxjo.tackning > tackning.md
       - name: Spara data i repot
         run: |
           git config user.name "github-actions[bot]"
@@ -53,6 +55,14 @@ jobs:
           elif [ -n "$nr" ]; then
             gh issue close "$nr" --comment "Alla källor fungerar igen."
           fi
+      - name: Meddela nya hyresvärdar (GitHub-issue)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -s tackning.md ] || exit 0
+          gh label create tackning --color 0E8A16 --description "Ny hyresvärd hittad" --force
+          gh issue create --title "Ny hyresvärd i Växjö $(date -u +%Y-%m-%d)" --label tackning --body-file tackning.md
 
   publicera:
     needs: hamta

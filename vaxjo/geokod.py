@@ -53,9 +53,12 @@ def godkand(svar: dict, adress: str, omrade: dict) -> bool:
 
 
 def gatunamn(adress: str) -> str | None:
-    """'Nydalavägen 24 B' -> 'Nydalavägen'. Bara om adressen har gata + husnummer."""
+    """'Nydalavägen 24 B' -> 'Nydalavägen'. 'Nygatan' (bara gata, som i privata Qasa-annonser) -> 'Nygatan'."""
     m = re.match(r"\s*(\D+?)\s+\d", adress or "")
-    return m.group(1).strip() if m else None
+    if m:
+        return m.group(1).strip()
+    s = " ".join((adress or "").split())
+    return s if re.fullmatch(r"[A-Za-zÅÄÖåäöÉéÜü .'-]{3,}", s) else None
 
 
 def godkand_gata(svar: dict, gata: str, omrade: dict) -> bool:
@@ -112,6 +115,8 @@ def sla_upp_kommun(klient: Klient, adress: str, ort: str) -> dict | None:
 
 def sla_upp(klient: Klient, adress: str, ort: str, omrade: dict, kommun: Klient | None = None) -> dict | None:
     """Kommunens adresspunkter, sedan exakt husnummer i OpenStreetMap, sist gatans läge (precision 'gata')."""
+    if husnummer(adress) is None:
+        kommun = None  # bara gatan är känd: hoppa direkt till gatuläget
     if kommun is not None:
         try:
             pos = sla_upp_kommun(kommun, adress, ort)
@@ -119,7 +124,7 @@ def sla_upp(klient: Klient, adress: str, ort: str, omrade: dict, kommun: Klient 
                 return pos
         except Exception as e:  # noqa: BLE001 – kommunens tjänst nere: fortsätt med OpenStreetMap
             print(f"{adress}, {ort}: kommunen: {e}", file=sys.stderr)
-    pos = sla_upp_hus(klient, adress, ort, omrade)
+    pos = sla_upp_hus(klient, adress, ort, omrade) if husnummer(adress) else None
     if pos:
         return pos
     gata = gatunamn(adress)

@@ -1,0 +1,14 @@
+{"data": {"homeSearch": {"filterHomesOffset": {"totalCount": 4, "nodes": [
+  {"id": "1488762", "rent": 10191, "firsthand": false, "shared": false, "roomCount": 3.0, "squareMeters": 64, "studentHome": false, "seniorHome": false,
+   "duration": {"startAsap": false, "startOptimal": "2027-02-01T00:00:00Z"}, "location": {"route": "Nygatan", "streetNumber": null, "locality": "Växjö"},
+   "landlord": {"professional": false, "companyName": null}},
+  {"id": "1447728", "rent": 8551, "firsthand": true, "shared": false, "roomCount": 4.0, "squareMeters": 87, "studentHome": false, "seniorHome": false,
+   "duration": {"startAsap": true, "startOptimal": null}, "location": {"route": "Läkarvägen", "streetNumber": "2D", "locality": "Braås"},
+   "landlord": {"professional": true, "companyName": "JOT Fastigheter"}},
+  {"id": "1496240", "rent": 5500, "firsthand": false, "shared": false, "roomCount": 3.0, "squareMeters": 70, "studentHome": false, "seniorHome": false,
+   "duration": {"startAsap": true, "startOptimal": null}, "location": {"route": "Vintervägen", "streetNumber": null, "locality": "Braås"},
+   "landlord": {"professional": true, "companyName": "JD Fast AB"}},
+  {"id": "1500001", "rent": 4000, "firsthand": false, "shared": true, "roomCount": 1.0, "squareMeters": 12, "studentHome": true, "seniorHome": false,
+   "duration": {"startAsap": true, "startOptimal": null}, "location": {"route": "Storgatan", "streetNumber": null, "locality": "Växjö"},
+   "landlord": {"professional": false, "companyName": null}}
+]}}}}

@@ -26,6 +26,7 @@ function filtrera() {
   const f = Object.fromEntries(new FormData($("#filter")));
   const sok = f.sok.trim().toLowerCase();
   let lista = data.annonser.filter((a) => {
+    if (a.privat && !f.privat) return false;
     if (f.var === "tatort" && !a.tatort) return false;
     if (f.var === "ovriga" && a.tatort) return false;
     if (f.typ && a.typ !== f.typ) return false;
@@ -67,11 +68,12 @@ function annonsHtml(a) {
   const url = safeUrl(a.url);
   const titel = esc(a.adress || "Adress saknas");
   const plats = [a.omrade, a.ort].filter(Boolean).map(esc).join(", ") || "Ort saknas";
-  const vard = a.hyresvard ? esc(a.hyresvard) : "Hyresvärd saknas";
+  const vard = a.hyresvard ? esc(a.hyresvard) : a.privat ? "Privat uthyrare" : "Hyresvärd saknas";
   const etiketter = [];
   if (a.forst_sedd && a.forst_sedd > SPARNING_START && dagarSedan(a.forst_sedd) <= 2) etiketter.push('<span class="etikett ny">Ny</span>');
   if (a.forst_sedd) etiketter.push(`<span class="etikett alder" title="Första gången annonsen hittades här: ${esc(datum(a.forst_sedd))}">${esc(alder(a.forst_sedd))}</span>`);
   etiketter.push(`<span class="etikett">${esc(TYPNAMN[a.typ] || a.typ)}</span>`);
+  if (a.privat) etiketter.push('<span class="etikett privat" title="Uthyraren är inte registrerad som bolag hos Qasa. Kan vara en privatperson (ofta andrahand eller tidsbegränsat) eller ett mindre bolag.">Privat uthyrare</span>');
   etiketter.push(`<span class="etikett">via ${esc(a.kallor[0].namn)}</span>`);
   if (harPos(a)) etiketter.push(`<button type="button" class="visapakarta" data-id="${esc(a.id)}">${a.lage === "gata" ? "Visa gatan på kartan" : "Visa på kartan"}</button>`);
   const fler = a.kallor.slice(1).map((k) => {
@@ -113,13 +115,13 @@ function visaLista() {
   if (utsnitt) lista = lista.filter(iUtsnitt);
   $("#antal").innerHTML = utsnitt
     ? `<b>${lista.length}</b> i kartans utsnitt (av ${senastFiltrerad.length} som matchar)`
-    : `<b>${lista.length}</b> av ${data.annonser.length} lediga lägenheter`;
+    : `<b>${lista.length}</b> av ${data.annonser.filter((a) => !a.privat || $("#filter [name=privat]").checked).length} lediga lägenheter`;
   $("#annonser").innerHTML = lista.map(annonsHtml).join("");
 }
 
 function visaAnnonser() {
   const f = Object.fromEntries(new FormData($("#filter")));
-  const aktiva = ["typ", "rum", "hyra", "yta_min", "yta_max"].filter((k) => f[k]).length + (f.var !== "kommun" ? 1 : 0);
+  const aktiva = ["typ", "rum", "hyra", "yta_min", "yta_max", "privat"].filter((k) => f[k]).length + (f.var !== "kommun" ? 1 : 0);
   $("#fler-filter").textContent = aktiva ? `Filter (${aktiva})` : "Filter";
   senastFiltrerad = filtrera();
   ritaKarta(senastFiltrerad);
@@ -163,7 +165,7 @@ function kartRad(a) {
   const titel = esc(a.adress || "Adress saknas");
   const fakta = [eller(a.hyra, (v) => tal(v) + " kr"), eller(a.rum, (v) => tal(v) + " rum"), eller(a.yta, (v) => tal(v) + " m²")].join(" · ");
   return `<li>${url ? `<a href="${esc(url)}" rel="noopener" target="_blank">${titel}</a>` : titel}<br>
-    <small>${fakta}<br>${esc(a.hyresvard || "Hyresvärd saknas")} · ${esc(TYPNAMN[a.typ] || a.typ)}</small><br>
+    <small>${fakta}<br>${esc(a.hyresvard || (a.privat ? "Privat uthyrare" : "Hyresvärd saknas"))} · ${esc(TYPNAMN[a.typ] || a.typ)}</small><br>
     ${a.lage === "gata" ? '<small class="ungefar-text">Ungefärligt läge – bara gatan är känd</small><br>' : ""}
     <button type="button" data-visa="${esc(a.id)}">Visa i listan</button></li>`;
 }

@@ -50,6 +50,10 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
   font: 400 1rem var(--sans); letter-spacing: 0; text-transform: none; color: var(--black); background: var(--kort);
   border: 1px solid var(--linje); border-radius: 4px; padding: 7px 9px; min-height: 40px; width: 100%;
 }
+.filter .kryss { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 8px;
+  font-size: .9rem; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--black); cursor: pointer; }
+.filter .kryss input { width: auto; min-height: 0; accent-color: var(--gran); }
+.etikett.privat { background: #f3e7c9; color: #5c4510; }
 .filter input:focus, .filter select:focus { outline: 2px solid var(--lingon); outline-offset: -1px; border-color: transparent; }
 
 /* Lista + karta */

@@ -14,7 +14,7 @@ from pathlib import Path
 
 import yaml
 
-from .kallor import heimstaden, homeq, ledigt, momentum, smasidor
+from .kallor import heimstaden, homeq, qasa, ledigt, momentum, smasidor
 from .natverk import Klient
 
 ROT = Path(__file__).resolve().parent.parent
@@ -25,6 +25,7 @@ PLATTFORMAR = {
     "ledigt": ledigt.hamta,
     "heimstaden": heimstaden.hamta,
     "homeq": homeq.hamta,
+    "qasa": qasa.hamta,
     "sbs": smasidor.hamta_sbs,
     "famera": smasidor.hamta_famera,
     "rappe": smasidor.hamta_rappe,
@@ -90,6 +91,15 @@ def kommunfilter(cfg: dict, kalla: dict):
     return i_kommunen
 
 
+def nyligen_hamtad(kalla: dict, st: dict, nu_tid: datetime | None = None) -> bool:
+    """Källor med `min_timmar` (tunga att hämta) körs mer sällan än schemat. Förra resultatet ligger kvar."""
+    timmar = kalla.get("min_timmar")
+    if not timmar or not st.get("senast_lyckad") or st.get("fel"):
+        return False
+    senast = datetime.fromisoformat(st["senast_lyckad"])
+    return ((nu_tid or datetime.now(timezone.utc)) - senast).total_seconds() < timmar * 3600 - 1800
+
+
 def kor_kalla(cfg: dict, kalla: dict, status: dict) -> None:
     kid = kalla["id"]
     st = status.setdefault(kid, {})
@@ -130,6 +140,9 @@ def main(valda: list[str]) -> int:
             continue
         if not kalla.get("aktiv", True):
             print(f"{kalla['id']}: avstängd")
+            continue
+        if not valda and nyligen_hamtad(kalla, status.get(kalla["id"], {})):
+            print(f"{kalla['id']}: hämtad för mindre än {kalla['min_timmar']} h sedan, hoppar över (snällt mot källan)")
             continue
         kor_kalla(cfg, kalla, status)
         # Läs om filen och uppdatera bara den här källan, så att parallella körningar inte skriver över varandra.
