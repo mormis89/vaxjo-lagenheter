@@ -1,11 +1,11 @@
 {
- "uppdaterad": "2026-12-22T13:20:40+00:00",
+ "uppdaterad": "2026-12-22T13:47:19+00:00",
  "kallor": [
   {
    "id": "vidingehem",
    "namn": "Vidingehem (Boplats Växjö)",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T13:18:20+00:00",
+   "senast_lyckad": "2026-12-22T13:34:07+00:00",
    "antal": 306,
    "fel": false
   },
@@ -13,7 +13,7 @@
    "id": "k2a",
    "namn": "K2A",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T13:18:25+00:00",
+   "senast_lyckad": "2026-12-22T13:34:12+00:00",
    "antal": 24,
    "fel": false
   },
@@ -21,7 +21,7 @@
    "id": "heimstaden",
    "namn": "Heimstaden",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T13:18:26+00:00",
+   "senast_lyckad": "2026-12-22T13:34:14+00:00",
    "antal": 22,
    "fel": false
   },
@@ -29,7 +29,7 @@
    "id": "brinova",
    "namn": "Brinova",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T13:18:30+00:00",
+   "senast_lyckad": "2026-12-22T13:34:18+00:00",
    "antal": 24,
    "fel": false
   },
@@ -37,7 +37,7 @@
    "id": "cafastigheter",
    "namn": "CA Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T13:18:37+00:00",
+   "senast_lyckad": "2026-12-22T13:34:24+00:00",
    "antal": 10,
    "fel": false
   },
@@ -45,7 +45,7 @@
    "id": "victoriahem",
    "namn": "Victoriahem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T13:18:41+00:00",
+   "senast_lyckad": "2026-12-22T13:34:29+00:00",
    "antal": 16,
    "fel": false
   },
@@ -53,7 +53,7 @@
    "id": "sveafastigheter",
    "namn": "Sveafastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T13:20:01+00:00",
+   "senast_lyckad": "2026-12-22T13:35:42+00:00",
    "antal": 13,
    "fel": false
   },
@@ -61,7 +61,7 @@
    "id": "nivika",
    "namn": "Nivika",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T13:20:04+00:00",
+   "senast_lyckad": "2026-12-22T13:35:44+00:00",
    "antal": 0,
    "fel": false
   },
@@ -69,7 +69,7 @@
    "id": "m2gruppen",
    "namn": "M2 Gruppen",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T13:20:06+00:00",
+   "senast_lyckad": "2026-12-22T13:35:46+00:00",
    "antal": 0,
    "fel": false
   },
@@ -77,7 +77,7 @@
    "id": "kfastigheter",
    "namn": "K-Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T13:20:13+00:00",
+   "senast_lyckad": "2026-12-22T13:35:54+00:00",
    "antal": 0,
    "fel": false
   },
@@ -85,7 +85,7 @@
    "id": "homeq",
    "namn": "HomeQ",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T13:20:18+00:00",
+   "senast_lyckad": "2026-12-22T13:35:59+00:00",
    "antal": 66,
    "fel": false
   },
@@ -93,7 +93,7 @@
    "id": "sbs",
    "namn": "SBS Student",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T13:20:28+00:00",
+   "senast_lyckad": "2026-12-22T13:36:09+00:00",
    "antal": 6,
    "fel": false
   },
@@ -101,7 +101,7 @@
    "id": "famera",
    "namn": "Famera",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T13:20:29+00:00",
+   "senast_lyckad": "2026-12-22T13:36:09+00:00",
    "antal": 7,
    "fel": false
   },
@@ -109,7 +109,7 @@
    "id": "nordiccare",
    "namn": "Nordic Care",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T13:20:32+00:00",
+   "senast_lyckad": "2026-12-22T13:36:13+00:00",
    "antal": 2,
    "fel": false
   },
@@ -117,7 +117,7 @@
    "id": "batten",
    "namn": "Batten Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T13:20:34+00:00",
+   "senast_lyckad": "2026-12-22T13:36:15+00:00",
    "antal": 11,
    "fel": false
   },
@@ -125,7 +125,7 @@
    "id": "varendshem",
    "namn": "Värendshem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T13:20:34+00:00",
+   "senast_lyckad": "2026-12-22T13:36:16+00:00",
    "antal": 5,
    "fel": false
   },
@@ -133,7 +133,7 @@
    "id": "rappe",
    "namn": "Rappe Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T13:20:39+00:00",
+   "senast_lyckad": "2026-12-22T13:36:20+00:00",
    "antal": 5,
    "fel": false
   }
@@ -154,8 +154,9 @@
    "inflytt": "2026-12-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/ywdk9vxfDPHHtTkxgbPGVKMY",
-   "lat": null,
-   "lon": null,
+   "lat": 57.173401,
+   "lon": 14.591926,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -182,8 +183,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/yvCDWdy6D9rHqrxRt6kB686T",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -212,6 +214,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/yrkhhkJCT6WQ7PBqQB8bjhmQ",
    "lat": 56.857515,
    "lon": 14.822378,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -238,8 +241,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/yqPhhVKb6DbBhHrRR9cMrgvk",
-   "lat": null,
-   "lon": null,
+   "lat": 56.855206,
+   "lon": 14.827943,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -266,8 +270,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/residential/yfBW76khTP4GHx7cmY68KXph",
-   "lat": null,
-   "lon": null,
+   "lat": 57.017172,
+   "lon": 14.894042,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -294,8 +299,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/ydKQyYkTH4VrRVY9j4K7RVQ6",
-   "lat": null,
-   "lon": null,
+   "lat": 56.873795,
+   "lon": 14.743931,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -322,8 +328,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/residential/yJryQctrgGQRVPMgwp9DDC9X",
-   "lat": null,
-   "lon": null,
+   "lat": 57.061075,
+   "lon": 15.065018,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -350,8 +357,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/PchcrTj8FVXJcCkxRFwMx7Qk/yJ7KQgBHvdhTv7trrjCPFTy4",
-   "lat": null,
-   "lon": null,
+   "lat": 57.170294,
+   "lon": 14.584355,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -380,6 +388,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/yHxDVfxkPtmc8rHFjX4FQbgk",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -406,8 +415,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/residential/yFmBxCmKhxpXrvfRW78MdQ4P",
-   "lat": null,
-   "lon": null,
+   "lat": 57.061075,
+   "lon": 15.065018,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -434,8 +444,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/residential/y7WtHtmXCGVgDfxgDkPPyKx6",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -462,8 +473,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/KPJGYD7TJGMjXRVJCmbmtb7d/y7VMdGqQfMkk7hHWWWbVwxcx",
-   "lat": null,
-   "lon": null,
+   "lat": 56.826588,
+   "lon": 14.977845,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -490,8 +502,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/residential/xywCMVjhcGB4wr8GPKTrHjR7",
-   "lat": null,
-   "lon": null,
+   "lat": 56.874413,
+   "lon": 14.831922,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -518,8 +531,9 @@
    "inflytt": "2026-12-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/fQHrWQhP9kGBf8m7Mb6R88KB/xyTvp4KWKQqVmQY6bdwtVryQ",
-   "lat": null,
-   "lon": null,
+   "lat": 56.916494,
+   "lon": 14.812542,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -546,8 +560,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/xwYjcpDttVYBr8YrBmBhJFqR",
-   "lat": null,
-   "lon": null,
+   "lat": 56.854814,
+   "lon": 14.826428,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -574,8 +589,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/xtM97QqVW6Tk7RXYmkcv98jx",
-   "lat": null,
-   "lon": null,
+   "lat": 57.165942,
+   "lon": 14.572299,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -602,8 +618,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/xhvtxbG9PR98Y6t7pfBVmY9W",
-   "lat": null,
-   "lon": null,
+   "lat": 57.058262,
+   "lon": 15.052446,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -632,6 +649,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/xX7v6hQTDJqrkTxwftWtXqfx",
    "lat": 56.85368,
    "lon": 14.825565,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -658,8 +676,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/x9T6kRXBvHGqpXdW9tGYHtXG",
-   "lat": null,
-   "lon": null,
+   "lat": 56.855206,
+   "lon": 14.827943,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -686,8 +705,9 @@
    "inflytt": "2026-12-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/fQHrWQhP9kGBf8m7Mb6R88KB/x8mqdkWXhJ8VFBJXDfcTMWwG",
-   "lat": null,
-   "lon": null,
+   "lat": 56.916494,
+   "lon": 14.812542,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -714,8 +734,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/wwXTV4TYrfVD9yhbcJ9bMYgV",
-   "lat": null,
-   "lon": null,
+   "lat": 56.854814,
+   "lon": 14.826428,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -744,6 +765,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/wtHj8PXVDPyfYvkCPF9vQkff",
    "lat": 56.857178,
    "lon": 14.822446,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -770,8 +792,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/wqbk497PmK8KXWBj8PvpcwHf",
-   "lat": null,
-   "lon": null,
+   "lat": 56.854814,
+   "lon": 14.826428,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -798,8 +821,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/wqD4HHCmCcJJKwCwMkfGQjqv",
-   "lat": null,
-   "lon": null,
+   "lat": 56.854814,
+   "lon": 14.826428,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -826,8 +850,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/wRJqFgB7Jx8dg4yVQwPK4X4j",
-   "lat": null,
-   "lon": null,
+   "lat": 57.058177,
+   "lon": 15.054236,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -854,8 +879,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/wQ8qmDKDBGxcFVxMGwFQw4YD",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -882,8 +908,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/residential/wPbTrCxYxt76BCxx9mkR6mcP",
-   "lat": null,
-   "lon": null,
+   "lat": 57.022496,
+   "lon": 14.899564,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -910,8 +937,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/residential/wJwfy8fGj86TQvrprfRMXgVB",
-   "lat": null,
-   "lon": null,
+   "lat": 56.696615,
+   "lon": 15.020378,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -940,6 +968,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/wB4y9kbCRyY87pDkM6XmJT8G",
    "lat": 56.853589,
    "lon": 14.824541,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -966,8 +995,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/residential/w7Q8Khm4crfx6KHdjRvrqyq7",
-   "lat": null,
-   "lon": null,
+   "lat": 57.17107,
+   "lon": 14.587654,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -994,8 +1024,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/vrcFkBdgCwCJCJKXGTk6x9Jq",
-   "lat": null,
-   "lon": null,
+   "lat": 57.17107,
+   "lon": 14.587654,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1022,8 +1053,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/vdDKW8JtgMbhDtWfJB9krJyG",
-   "lat": null,
-   "lon": null,
+   "lat": 57.059942,
+   "lon": 15.052233,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1050,8 +1082,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/vVFxpCdPvgkRbv9xRgvf7wyb",
-   "lat": null,
-   "lon": null,
+   "lat": 57.023739,
+   "lon": 14.89295,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1078,8 +1111,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/vV87YvbxJYt7btmmwgHyjRWp",
-   "lat": null,
-   "lon": null,
+   "lat": 56.855206,
+   "lon": 14.827943,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1106,8 +1140,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/vKthrCKpCDjwvdtX6G4cGQgg",
-   "lat": null,
-   "lon": null,
+   "lat": 57.173401,
+   "lon": 14.591926,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1134,8 +1169,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/KPJGYD7TJGMjXRVJCmbmtb7d/v9xBtTX9t98QkKMwptvB8y4j",
-   "lat": null,
-   "lon": null,
+   "lat": 57.014254,
+   "lon": 14.902071,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1162,8 +1198,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/v4PD97wqtW7R8jJYTXWbF8TB",
-   "lat": null,
-   "lon": null,
+   "lat": 57.17107,
+   "lon": 14.587654,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1190,8 +1227,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/fQHrWQhP9kGBf8m7Mb6R88KB/tyKvdjgFcHxF9tjJxwRBPCVF",
-   "lat": null,
-   "lon": null,
+   "lat": 56.908934,
+   "lon": 14.844437,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1218,8 +1256,9 @@
    "inflytt": "2026-12-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/residential/txBFqkpM9VRdWvjdmV9gKQXm",
-   "lat": null,
-   "lon": null,
+   "lat": 56.695457,
+   "lon": 15.019713,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1246,8 +1285,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/residential/tqQP6hmFJ8dfVYQXQfbCDjTB",
-   "lat": null,
-   "lon": null,
+   "lat": 57.17107,
+   "lon": 14.587654,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1274,8 +1314,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/tjqCb8CmfpvBd9Wq9xvPvkb9",
-   "lat": null,
-   "lon": null,
+   "lat": 57.173401,
+   "lon": 14.591926,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1302,8 +1343,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/residential/tbcGgWMVk8CJ8b6PbPTMJRxf",
-   "lat": null,
-   "lon": null,
+   "lat": 57.058262,
+   "lon": 15.052446,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1332,6 +1374,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/tCHd6BgMJtfb8hpyPxKCJV8D",
    "lat": 56.854945,
    "lon": 14.834599,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1358,8 +1401,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/t88WmC9Gw6Rt98FyBjfkDypr",
-   "lat": null,
-   "lon": null,
+   "lat": 57.022496,
+   "lon": 14.899564,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1386,8 +1430,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/rydrHcqFbqCwtwDfjJpPp6Jg",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1414,8 +1459,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/residential/rwxmyH88WfwdDKhVjwpHFhTD",
-   "lat": null,
-   "lon": null,
+   "lat": 57.165942,
+   "lon": 14.572299,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1444,6 +1490,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/rmbY7gGdqhXHgjQdwH74dcDT",
    "lat": 56.852315,
    "lon": 14.829183,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1470,8 +1517,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/rWkJr4KFgxJmHXmBWKfmb4d8",
-   "lat": null,
-   "lon": null,
+   "lat": 57.173093,
+   "lon": 14.591377,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1498,8 +1546,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/residential/rTphqTxHCgWFgWMhtgYh4PYx",
-   "lat": null,
-   "lon": null,
+   "lat": 56.908269,
+   "lon": 14.864354,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1526,8 +1575,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/rRBcqKTgJ6PVPGqwPqtFdg8G",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1556,6 +1606,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/rJyRq4WBY9W4TMGBtmPKMFRy",
    "lat": 56.853627,
    "lon": 14.825023,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1584,6 +1635,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/rJrGqKhDPcQdrBRWfQcCjCPf",
    "lat": 56.85368,
    "lon": 14.825565,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1610,8 +1662,9 @@
    "inflytt": "2026-12-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/residential/rFh7VgCWygd9vY6MJ9VkrXWH",
-   "lat": null,
-   "lon": null,
+   "lat": 56.871936,
+   "lon": 14.745313,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1640,6 +1693,7 @@
    "url": "https://minasidor.vidingehem.se/market/residential/qrBGVFTQgXB4ymC9VDfmwgPH",
    "lat": 56.89684,
    "lon": 14.790938,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1668,6 +1722,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/qkTPPhR6HXCwhXVHTWthtPcw",
    "lat": 56.853566,
    "lon": 14.823961,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1694,8 +1749,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/residential/qhPrvxfwYyt8TmbMCxgPWqbc",
-   "lat": null,
-   "lon": null,
+   "lat": 57.020344,
+   "lon": 14.89561,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1724,6 +1780,7 @@
    "url": "https://minasidor.vidingehem.se/market/residential/qfwMkgRT96DjcDxThC6ckJch",
    "lat": 56.896943,
    "lon": 14.789068,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1752,6 +1809,7 @@
    "url": "https://minasidor.vidingehem.se/market/residential/qYRVmDrGmMKDjxR77fXBqJqP",
    "lat": 56.89684,
    "lon": 14.790938,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1778,8 +1836,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/qXm4Fcqkyg8Grq9pRmYDJTCf",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1808,6 +1867,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/qV6c6QBXhHV9BfFQTBDcthfk",
    "lat": 56.853627,
    "lon": 14.825023,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1834,8 +1894,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/residential/qC84xmpF7wyR89Jw7FrTFjPM",
-   "lat": null,
-   "lon": null,
+   "lat": 56.884511,
+   "lon": 14.814479,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1864,6 +1925,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/qBXXKcMcwpFhcd8B7GHdyr8T",
    "lat": 56.857178,
    "lon": 14.822446,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1892,6 +1954,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/q8B9mFYpVWcYqmhgtW8cJbMG",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1920,6 +1983,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/pqDQwP9T7DhbCdtCW6TXCM4j",
    "lat": 56.857178,
    "lon": 14.822446,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1948,6 +2012,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/ppkG74mmtQKYgywqxTkrjMmc",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -1974,8 +2039,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/pkgHFfdjVDQqhX7VwVcM99p7",
-   "lat": null,
-   "lon": null,
+   "lat": 56.871936,
+   "lon": 14.745313,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2002,8 +2068,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/pdH47GYJYK7cxYkdbmy4WggK",
-   "lat": null,
-   "lon": null,
+   "lat": 57.062193,
+   "lon": 15.053376,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2030,8 +2097,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/residential/pQpxX9V4DKjrjFQPxmg849KM",
-   "lat": null,
-   "lon": null,
+   "lat": 57.058262,
+   "lon": 15.052446,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2058,8 +2126,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/pPJbhbj9YX9J8bKhFfrmjyQc",
-   "lat": null,
-   "lon": null,
+   "lat": 57.061075,
+   "lon": 15.065018,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2086,8 +2155,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/pMCJFJ7c4wbqy87QGrXHxBDx",
-   "lat": null,
-   "lon": null,
+   "lat": 56.855206,
+   "lon": 14.827943,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2116,6 +2186,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/pCqxTvyYTCWv8YDkGDkJQtWf",
    "lat": 56.85368,
    "lon": 14.825565,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2142,8 +2213,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/residential/p9DxGjVbtwFqdk4Pfh8Qbcy9",
-   "lat": null,
-   "lon": null,
+   "lat": 56.854052,
+   "lon": 14.814399,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2172,6 +2244,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/mxd4Q4CQgBhMwtfyb4rYYcwD",
    "lat": 56.85368,
    "lon": 14.825565,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2198,8 +2271,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/mfXYHXdyxbfRBXt6htqyKtxV",
-   "lat": null,
-   "lon": null,
+   "lat": 57.17107,
+   "lon": 14.587654,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2226,8 +2300,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/residential/mfMMPK9dj8G8GQG8rKB6qH9q",
-   "lat": null,
-   "lon": null,
+   "lat": 57.17107,
+   "lon": 14.587654,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2254,8 +2329,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/mbj6Pdw9c77kcPDQdwHp8xR6",
-   "lat": null,
-   "lon": null,
+   "lat": 57.173401,
+   "lon": 14.591926,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2282,8 +2358,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/mbJ4GfkYf6xjrRyfVjMxjPF7",
-   "lat": null,
-   "lon": null,
+   "lat": 57.058262,
+   "lon": 15.052446,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2310,8 +2387,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/mbHGj4yqBdG9fyVCf8pHTWTH",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2340,6 +2418,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/mVpRyV4gHTdwmbG9jxdqBWQr",
    "lat": 56.853627,
    "lon": 14.825023,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2366,8 +2445,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/residential/mJwxFYyXBqdKHXpt4d76jThT",
-   "lat": null,
-   "lon": null,
+   "lat": 56.871936,
+   "lon": 14.745313,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2394,8 +2474,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/mJCxdgvMFd96YgK8FjQvjCGB",
-   "lat": null,
-   "lon": null,
+   "lat": 56.854814,
+   "lon": 14.826428,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2424,6 +2505,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/mHtTDrJPjyBFqXbvCCMyBwjQ",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2450,8 +2532,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/mGfMGkjXHGkMFhM6GGgHdpj9",
-   "lat": null,
-   "lon": null,
+   "lat": 56.854814,
+   "lon": 14.826428,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2480,6 +2563,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/mFCMx9gwMKQkx9FrRvVvM7MM",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2506,8 +2590,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/mDTrCdqj8dX8KWXqXVMxxJ7B",
-   "lat": null,
-   "lon": null,
+   "lat": 56.854814,
+   "lon": 14.826428,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2534,8 +2619,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/residential/mChc7JdXK6GbfY9QG6bPJg4M",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2564,6 +2650,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/mBRMjtwBjyG4ThHddx6pjHxm",
    "lat": 56.85368,
    "lon": 14.825565,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2592,6 +2679,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/m79GTPpj8VHRgxqbmBRmdFdH",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2618,8 +2706,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/kw76WjktR9fMV8v9brr4JF74",
-   "lat": null,
-   "lon": null,
+   "lat": 56.854814,
+   "lon": 14.826428,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2646,8 +2735,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/kvDqCcpwhWbgqghytPRKPRrP",
-   "lat": null,
-   "lon": null,
+   "lat": 56.871936,
+   "lon": 14.745313,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2676,6 +2766,7 @@
    "url": "https://minasidor.vidingehem.se/market/residential/kqH97j6HfgQ8GYf9wt4jmpwr",
    "lat": 56.89684,
    "lon": 14.790938,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2702,8 +2793,9 @@
    "inflytt": "2026-11-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/kpFDpKbpbpbKGTXdPjmBvxT4",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2730,8 +2822,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/fQHrWQhP9kGBf8m7Mb6R88KB/kTdmr7Wdq6rcrPKjjbDHrQkb",
-   "lat": null,
-   "lon": null,
+   "lat": 56.916494,
+   "lon": 14.812542,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2760,6 +2853,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/kQRPpdYbRtjQRBfJVdPwrk4h",
    "lat": 56.853589,
    "lon": 14.824541,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2786,8 +2880,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/residential/kFGVJDfMfB4Vjry9p6wgcwBm",
-   "lat": null,
-   "lon": null,
+   "lat": 57.061075,
+   "lon": 15.065018,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2816,6 +2911,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/k8jffyMJhm9HrHHrhXmwkyFK",
    "lat": 56.857847,
    "lon": 14.822216,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2842,8 +2938,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/k7xrHMbfKkQCygKKJthCfqDx",
-   "lat": null,
-   "lon": null,
+   "lat": 56.854814,
+   "lon": 14.826428,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2870,8 +2967,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/residential/k4tKyQWkGwdKpMxXJj9cQvG9",
-   "lat": null,
-   "lon": null,
+   "lat": 57.061075,
+   "lon": 15.065018,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2898,8 +2996,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/residential/jpVVKcxXRW9wHBgQdFDP4G4X",
-   "lat": null,
-   "lon": null,
+   "lat": 57.058177,
+   "lon": 15.054236,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2928,6 +3027,7 @@
    "url": "https://minasidor.vidingehem.se/market/residential/jmmHWRFTRG6GbTP4M9CyjVXw",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2954,8 +3054,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/jjHpFhDdptwjHmTKK8p68htc",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -2984,6 +3085,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/jWMgjdyYymR8GwDCf68bPvCw",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3012,6 +3114,7 @@
    "url": "https://minasidor.vidingehem.se/market/residential/jTHt9WjcPb89kWcHPcfmtQGX",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3038,8 +3141,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/residential/jRygBGRr4XvBmhwwMqKQbgFc",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3066,8 +3170,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/residential/jQJpPvRVk7xGCwmfWRyk7y7m",
-   "lat": null,
-   "lon": null,
+   "lat": 57.061075,
+   "lon": 15.065018,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3096,6 +3201,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/j6wJYHhhrXm9qT8DMMwFM49F",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3122,8 +3228,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/residential/j64XPVTpKpYMM9db9b8YJgwW",
-   "lat": null,
-   "lon": null,
+   "lat": 57.17107,
+   "lon": 14.587654,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3150,8 +3257,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/hgRptRHYxPCFMX6pYXKTtTVF",
-   "lat": null,
-   "lon": null,
+   "lat": 56.854814,
+   "lon": 14.826428,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3178,8 +3286,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/hWfxWy7qVH4QFwxYB8cBVCyr",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3206,8 +3315,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/residential/hMHVkmpccfgmJtPr4phjCmcP",
-   "lat": null,
-   "lon": null,
+   "lat": 56.918955,
+   "lon": 14.812686,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3236,6 +3346,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/hMBjVt9PVRPP4kf4PGBbpGHT",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3262,8 +3373,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/residential/hK9t6XDbkwT94cCbqCxCcG6d",
-   "lat": null,
-   "lon": null,
+   "lat": 56.865207,
+   "lon": 14.819964,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3290,8 +3402,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/hB9brkCgbHd9CQwqvDtVVJJQ",
-   "lat": null,
-   "lon": null,
+   "lat": 57.165942,
+   "lon": 14.572299,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3318,8 +3431,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/residential/gyDCbTt8rKCjkrXjGg4Mbbbf",
-   "lat": null,
-   "lon": null,
+   "lat": 57.17107,
+   "lon": 14.587654,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3348,6 +3462,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/ghBQXW9TtRBGvc7FRMbjPt9J",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3376,6 +3491,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/gXPrgvCmTFFbGvCy7hqM6wW4",
    "lat": 56.853627,
    "lon": 14.825023,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3402,8 +3518,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/residential/gFcM44P7hdFJvw9BmPmcvjGT",
-   "lat": null,
-   "lon": null,
+   "lat": 56.886753,
+   "lon": 14.798517,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3430,8 +3547,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/gCMTKWFmgfbD9cMCxGV69XVG",
-   "lat": null,
-   "lon": null,
+   "lat": 57.058262,
+   "lon": 15.052446,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3458,8 +3576,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/gC66dPWWJ4JVtTjvymhQVvqk",
-   "lat": null,
-   "lon": null,
+   "lat": 56.854814,
+   "lon": 14.826428,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3486,8 +3605,9 @@
    "inflytt": "2026-11-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/g7qGhJDjpCCqvqHtDCh6QhCq",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3516,6 +3636,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/g4QdxVfcqgg98H4xd8XBfyPR",
    "lat": 56.853749,
    "lon": 14.834786,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3542,8 +3663,9 @@
    "inflytt": "2026-12-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/fQHrWQhP9kGBf8m7Mb6R88KB/fyMY9WqRRCV9VjWbDPF778F6",
-   "lat": null,
-   "lon": null,
+   "lat": 56.853541,
+   "lon": 14.821173,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3572,6 +3694,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/fkxYKMYyqyR6ghJyJyPFQkRM",
    "lat": 56.853589,
    "lon": 14.824541,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3598,8 +3721,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/residential/fjrmy7WHwGJfpT7KHmDCfkVX",
-   "lat": null,
-   "lon": null,
+   "lat": 56.892991,
+   "lon": 14.774142,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3628,6 +3752,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/fQqfdcbMbp6687VjF9y4KkDB",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3654,8 +3779,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/fPtwkd9KH7XGWYQctjTHcDKJ",
-   "lat": null,
-   "lon": null,
+   "lat": 57.022496,
+   "lon": 14.899564,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3682,8 +3808,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/residential/fMXb6qBCTKBXTVFYRDQWxKTt",
-   "lat": null,
-   "lon": null,
+   "lat": 57.023157,
+   "lon": 14.892227,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3710,8 +3837,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/residential/fD7GxvDjdcWxBHPDwWVbQPv9",
-   "lat": null,
-   "lon": null,
+   "lat": 56.918955,
+   "lon": 14.812686,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3738,8 +3866,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/residential/f4RYyQqPgK8MVMQDKpjKWjmP",
-   "lat": null,
-   "lon": null,
+   "lat": 57.173401,
+   "lon": 14.591926,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3766,8 +3895,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/PchcrTj8FVXJcCkxRFwMx7Qk/dwvd4xfvVxjT9k78BV4R8vfq",
-   "lat": null,
-   "lon": null,
+   "lat": 57.170294,
+   "lon": 14.584355,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3794,8 +3924,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/dw7QGJWtKDyhgp4x4MKBj97T",
-   "lat": null,
-   "lon": null,
+   "lat": 56.854814,
+   "lon": 14.826428,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3822,8 +3953,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/residential/dtwhr474r4mbR7FqDVkPTgDg",
-   "lat": null,
-   "lon": null,
+   "lat": 56.873795,
+   "lon": 14.743931,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3852,6 +3984,7 @@
    "url": "https://minasidor.vidingehem.se/market/residential/dVcK44XHmR9kHjvVhgKv6bTM",
    "lat": 56.851339,
    "lon": 14.819088,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3878,8 +4011,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/fQHrWQhP9kGBf8m7Mb6R88KB/dRfdGHpDPff9DXC7vJY68kxx",
-   "lat": null,
-   "lon": null,
+   "lat": 57.014254,
+   "lon": 14.902071,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3906,8 +4040,9 @@
    "inflytt": "2026-04-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/residential/cjrrPqktdRG7tycBdmk4444f",
-   "lat": null,
-   "lon": null,
+   "lat": 57.023157,
+   "lon": 14.892227,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3934,8 +4069,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/KPJGYD7TJGMjXRVJCmbmtb7d/ccmm7F6KqH7KdCbckb9mwrWT",
-   "lat": null,
-   "lon": null,
+   "lat": 56.826588,
+   "lon": 14.977845,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3962,8 +4098,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/residential/cXy9fmjpxGwyxHJHBpQvjYqB",
-   "lat": null,
-   "lon": null,
+   "lat": 56.758777,
+   "lon": 14.899122,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -3990,8 +4127,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/KPJGYD7TJGMjXRVJCmbmtb7d/cWFdcG8RKqqcWMbwxtTcgmxy",
-   "lat": null,
-   "lon": null,
+   "lat": 57.165942,
+   "lon": 14.572299,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4018,8 +4156,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/residential/cTpmGgBMPBvVbXKhrDjdqcHd",
-   "lat": null,
-   "lon": null,
+   "lat": 57.022128,
+   "lon": 14.889657,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4046,8 +4185,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/residential/cK7gKxTm7dBbw7fdkfDdMRjP",
-   "lat": null,
-   "lon": null,
+   "lat": 57.022496,
+   "lon": 14.899564,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4074,8 +4214,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/cGxqHgxJHYfcPrJCPyqCMtr8",
-   "lat": null,
-   "lon": null,
+   "lat": 56.854814,
+   "lon": 14.826428,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4102,8 +4243,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/cBvj7f7HwfvWtx9kqxRcvJb8",
-   "lat": null,
-   "lon": null,
+   "lat": 57.17107,
+   "lon": 14.587654,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4132,6 +4274,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/btxFXyHRtxF9rqr46pGqFbqm",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4158,8 +4301,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/residential/bpkJpx6TQPrtrQGcdqX8Mdgk",
-   "lat": null,
-   "lon": null,
+   "lat": 56.873795,
+   "lon": 14.743931,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4188,6 +4332,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/bmQHVJFfgy7HQmq9wJV9VHFQ",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4214,8 +4359,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/residential/bPmMvfqJthh9cvPKc6gXJhfg",
-   "lat": null,
-   "lon": null,
+   "lat": 57.17107,
+   "lon": 14.587654,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4244,6 +4390,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/bGGfvWPTQw7YFcWvHpCJCMKF",
    "lat": 56.854536,
    "lon": 14.825797,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4272,6 +4419,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/bDgqVC7jVgYPv6MRMWVpF4cb",
    "lat": 56.855029,
    "lon": 14.825928,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4300,6 +4448,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/bBC99gfXyYdm8gGjYFVHcgKy",
    "lat": 56.853296,
    "lon": 14.825144,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4328,6 +4477,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/b9WTVcDFGyy9DWFm4g7Bwxqr",
    "lat": 56.854017,
    "lon": 14.82385,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4354,8 +4504,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/YxMTbHRRb44xpq9kMC7vc8WX",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4384,6 +4535,7 @@
    "url": "https://minasidor.vidingehem.se/market/residential/YkdjRq4TmRHqkbH78J6kjBHr",
    "lat": 56.89684,
    "lon": 14.790938,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4410,8 +4562,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/residential/YhtpcjhFYp9k6q8cT8BMKw9w",
-   "lat": null,
-   "lon": null,
+   "lat": 56.869143,
+   "lon": 14.826426,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4438,8 +4591,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/YgvctxH9JRyGqKcTB9dmYDCd",
-   "lat": null,
-   "lon": null,
+   "lat": 56.854814,
+   "lon": 14.826428,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4466,8 +4620,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/KPJGYD7TJGMjXRVJCmbmtb7d/YdFKDfQBXgjfV8JJkQVQ9BVj",
-   "lat": null,
-   "lon": null,
+   "lat": 56.871936,
+   "lon": 14.745313,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4494,8 +4649,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/residential/YRvVHhmvTKVhYqywTVjgwd6c",
-   "lat": null,
-   "lon": null,
+   "lat": 56.826588,
+   "lon": 14.977845,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4524,6 +4680,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/YRDDxyxQGWXJ7j6989BcJrtq",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4550,8 +4707,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/residential/YQrpk8BGT4FQHtFtmbgppvV7",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4578,8 +4736,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/YKv6hVkXhJ9hVYwPdqxVCvtX",
-   "lat": null,
-   "lon": null,
+   "lat": 57.058177,
+   "lon": 15.054236,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4606,8 +4765,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/residential/YFyBFYvvjG8VFWPHHbYHDQ8R",
-   "lat": null,
-   "lon": null,
+   "lat": 56.892991,
+   "lon": 14.774142,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4634,8 +4794,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/residential/XrfpBRKYBWJcXFjjg6bvGgBp",
-   "lat": null,
-   "lon": null,
+   "lat": 57.17107,
+   "lon": 14.587654,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4662,8 +4823,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/fQHrWQhP9kGBf8m7Mb6R88KB/XqgqMKH7rVyWGp4gTP9JT7j9",
-   "lat": null,
-   "lon": null,
+   "lat": 56.853541,
+   "lon": 14.821173,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4692,6 +4854,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/Xq4JK7xxTgKGymThYG7gYcKV",
    "lat": 56.85368,
    "lon": 14.825565,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4718,8 +4881,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/XkcmMQJVTXVvf6mCpG64RCGB",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4748,6 +4912,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/XhJHBCvKTBGpyTD6KqG44b4p",
    "lat": 56.857178,
    "lon": 14.822446,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4776,6 +4941,7 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/XW6McfFYxJxfhyjhgx7xRT4D",
    "lat": 56.89684,
    "lon": 14.790938,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4802,8 +4968,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/XVmhPTfvmq6cWcjFfGhQrTxj",
-   "lat": null,
-   "lon": null,
+   "lat": 56.854814,
+   "lon": 14.826428,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4830,8 +4997,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/XQhDvDXBKpvrj66KB49KHRv4",
-   "lat": null,
-   "lon": null,
+   "lat": 57.17107,
+   "lon": 14.587654,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4858,8 +5026,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/XC9tYHtdTMh7mVBB9RvvQmTM",
-   "lat": null,
-   "lon": null,
+   "lat": 56.855206,
+   "lon": 14.827943,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4886,8 +5055,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/XBDwyVMQ7G6yHGybff6qhybM",
-   "lat": null,
-   "lon": null,
+   "lat": 57.17107,
+   "lon": 14.587654,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4916,6 +5086,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/Wtk7g8fVgkrt6XmWBqwqT8f8",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4944,6 +5115,7 @@
    "url": "https://minasidor.vidingehem.se/market/residential/WmggBkvPCvmDM8KjHk4WfQxc",
    "lat": 56.89684,
    "lon": 14.790938,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -4972,6 +5144,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/WbjGjQjyd9GprxRxjtPVtvHR",
    "lat": 56.853627,
    "lon": 14.825023,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5000,6 +5173,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/WWy9xyD978kjdgXmc4ByxR6H",
    "lat": 56.857178,
    "lon": 14.822446,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5028,6 +5202,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/WVWbwDWKGkxJtk46FX8Xm8wF",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5054,8 +5229,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/WHVcp8K6Rdy8WFTDcQX7RKJt",
-   "lat": null,
-   "lon": null,
+   "lat": 57.022496,
+   "lon": 14.899564,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5082,8 +5258,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/WBxcJm8bVCWYB9PdgbcHFj8w",
-   "lat": null,
-   "lon": null,
+   "lat": 57.173401,
+   "lon": 14.591926,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5110,8 +5287,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/PchcrTj8FVXJcCkxRFwMx7Qk/VykJdMm4KwdyWtx7dVxwB7FG",
-   "lat": null,
-   "lon": null,
+   "lat": 57.170294,
+   "lon": 14.584355,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5140,6 +5318,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/VghJqttbr4YFjf8vPbjdymTf",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5168,6 +5347,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/VgBqTxYDR9whq4WVKJVrvyhr",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5194,8 +5374,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/residential/Vfptp7CCjwcP4XxqDm8g84bY",
-   "lat": null,
-   "lon": null,
+   "lat": 57.173401,
+   "lon": 14.591926,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5222,8 +5403,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/Vd7RCVF6t6dBvk7fXjgHq79m",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5250,8 +5432,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/residential/VYtFk4DxPvkGCgVYRwbHJKVY",
-   "lat": null,
-   "lon": null,
+   "lat": 56.865207,
+   "lon": 14.819964,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5280,6 +5463,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/VVKTtTmmYKttBMGwKRxyY9wB",
    "lat": 56.857847,
    "lon": 14.822216,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5306,8 +5490,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/residential/VHvFRWkMgMwhbkRpbq74gpfh",
-   "lat": null,
-   "lon": null,
+   "lat": 56.826588,
+   "lon": 14.977845,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5336,6 +5521,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/V9FB9bdmyt7JrmH647kQRCKv",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5364,6 +5550,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/V8qP9b48WMD7hmMVHVHfmdyw",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5392,6 +5579,7 @@
    "url": "https://minasidor.vidingehem.se/market/residential/TmjvCdfkbxbVjjHKW9MKPjpW",
    "lat": 56.89684,
    "lon": 14.790938,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5418,8 +5606,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/residential/ThPrgWqBPYDjfdq9wCjQkJpk",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5446,8 +5635,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/TbmJg4gd7Y7Vw8Wkmfy7jM7X",
-   "lat": null,
-   "lon": null,
+   "lat": 56.855206,
+   "lon": 14.827943,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5476,6 +5666,7 @@
    "url": "https://minasidor.vidingehem.se/market/residential/TW7f7Bwt8YWGQTvv6yVqGtMC",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5502,8 +5693,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/residential/TPBrbvRpjDJkwBBVDkYgPX6B",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5530,8 +5722,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/residential/TMvFwbM7xQRrVfQ4qYDjjGW8",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5558,8 +5751,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/residential/T8wVx8G9BjQcBDcdqPQ8XJMv",
-   "lat": null,
-   "lon": null,
+   "lat": 56.695457,
+   "lon": 15.019713,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5586,8 +5780,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/residential/RwjFXPYD6TYMXx4KVyvPqWjJ",
-   "lat": null,
-   "lon": null,
+   "lat": 56.871936,
+   "lon": 14.745313,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5614,8 +5809,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/residential/Rtj8yTF7rbGhw87YvBKDTKtG",
-   "lat": null,
-   "lon": null,
+   "lat": 56.871936,
+   "lon": 14.745313,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5642,8 +5838,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/residential/Rpjw4HDG7gqyMM48fy8BgHpQ",
-   "lat": null,
-   "lon": null,
+   "lat": 56.773171,
+   "lon": 14.825817,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5670,8 +5867,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/RkXjrQXtDmFhyKgfxJtvxQjD",
-   "lat": null,
-   "lon": null,
+   "lat": 56.855206,
+   "lon": 14.827943,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5698,8 +5896,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/residential/RKxKMVR4vP8cRddGytyfQPdX",
-   "lat": null,
-   "lon": null,
+   "lat": 57.17107,
+   "lon": 14.587654,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5726,8 +5925,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/RGtvkYH6QFYCfQ6DfdkFx6Xk",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5756,6 +5956,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/RGK8vjDFKm8QjdX6cMX8km7y",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5784,6 +5985,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/R8TPQg9qwCH466MrWBBXgPQF",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5812,6 +6014,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/R7DqpGqkYFh9VPm7KBWrBCBY",
    "lat": 56.853566,
    "lon": 14.823961,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5840,6 +6043,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/R6HHmDb4BDDKDPhXbXMfhP9T",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5868,6 +6072,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/QybmWytk7grCRTjhMRcVrXyV",
    "lat": 56.854945,
    "lon": 14.834599,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5894,8 +6099,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/QxFcg4CrmXWmW4Thg9GVKrGr",
-   "lat": null,
-   "lon": null,
+   "lat": 57.17107,
+   "lon": 14.587654,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5922,8 +6128,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/Qmy9qjThM88PxvP6kTcTMDK9",
-   "lat": null,
-   "lon": null,
+   "lat": 56.869143,
+   "lon": 14.826426,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5950,8 +6157,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/QmTJTmgjrp8BddqqxKxrwXgc",
-   "lat": null,
-   "lon": null,
+   "lat": 57.173093,
+   "lon": 14.591377,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -5978,8 +6186,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/residential/QjPVt8yV4yW9cBxpVkfQQCV6",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6008,6 +6217,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/QbJwJg9B4TGQYyWgmYmPhfc6",
    "lat": 56.853589,
    "lon": 14.824541,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6036,6 +6246,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/QYmhdmpBmtjMRxhT8GQ6WyFV",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6062,8 +6273,9 @@
    "inflytt": "2027-01-29",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/KPJGYD7TJGMjXRVJCmbmtb7d/QTfFCCYJqgCpp9HQWCxXKG9q",
-   "lat": null,
-   "lon": null,
+   "lat": 57.062422,
+   "lon": 15.051716,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6090,8 +6302,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/QKwVXhFqKYpwFxqGk9x7tFRh",
-   "lat": null,
-   "lon": null,
+   "lat": 56.854814,
+   "lon": 14.826428,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6118,8 +6331,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/QBCJbmp7tRKbPdDk7RPMFbHb",
-   "lat": null,
-   "lon": null,
+   "lat": 57.170294,
+   "lon": 14.584355,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6146,8 +6360,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/Q6qty6VFCMwFGM6wG9JBmpBW",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6174,8 +6389,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/fQHrWQhP9kGBf8m7Mb6R88KB/PpFFvyrXPMHch4XgW8VwrPRF",
-   "lat": null,
-   "lon": null,
+   "lat": 56.882759,
+   "lon": 14.789589,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6202,8 +6418,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/PXD7ppDdywHkFJjgq9RfTdFy",
-   "lat": null,
-   "lon": null,
+   "lat": 56.855206,
+   "lon": 14.827943,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6230,8 +6447,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/P6TKyWdTVXQpCThYjhvXMfdx",
-   "lat": null,
-   "lon": null,
+   "lat": 57.173401,
+   "lon": 14.591926,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6258,8 +6476,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/residential/MxmjqWKTFwV7FQWWpxCbDpYG",
-   "lat": null,
-   "lon": null,
+   "lat": 57.058262,
+   "lon": 15.052446,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6288,6 +6507,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/KmJcyP8V7rFYHJfxvPFhcBPm",
    "lat": 56.853627,
    "lon": 14.825023,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6314,8 +6534,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/residential/KdFDwQG9jxDqcKT7yvPxG89Q",
-   "lat": null,
-   "lon": null,
+   "lat": 56.874413,
+   "lon": 14.831922,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6344,6 +6565,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/KbtpmBpmdr4dBFtwYdvG9HK7",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6370,8 +6592,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/residential/KYtrvrgpJYqCbjYprWjwxP9j",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6400,6 +6623,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/KYphqB6qmxhmgmfckm9pbVMQ",
    "lat": 56.852925,
    "lon": 14.825292,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6426,8 +6650,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/KQcfHywfggK476MGBqDk9mhV",
-   "lat": null,
-   "lon": null,
+   "lat": 57.171394,
+   "lon": 14.580809,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6454,8 +6679,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/residential/KKwmhJjxkFpX4kvXHgjbRdtr",
-   "lat": null,
-   "lon": null,
+   "lat": 56.856506,
+   "lon": 15.030966,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6482,8 +6708,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/residential/K8V6vwdmHxKVbthTGhK8RvTW",
-   "lat": null,
-   "lon": null,
+   "lat": 57.014254,
+   "lon": 14.902071,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6510,8 +6737,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/JbRPhfxJmBtmJrHJB7j6cHGf",
-   "lat": null,
-   "lon": null,
+   "lat": 57.058262,
+   "lon": 15.052446,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6538,8 +6766,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/JQbT68Mx9qmmMgcpdFwGqhKY",
-   "lat": null,
-   "lon": null,
+   "lat": 56.855206,
+   "lon": 14.827943,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6568,6 +6797,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/J8gp7prWtchBVT7BHYCQ8QcQ",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6594,8 +6824,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/HyVFWwpX47YpbggvdR6tCG9K",
-   "lat": null,
-   "lon": null,
+   "lat": 56.855206,
+   "lon": 14.827943,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6624,6 +6855,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/Ht6bk7DMfXkrD8XDjTbCgDFD",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6650,8 +6882,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/residential/HqpFmfHKfrKMYFY9gD4xDymQ",
-   "lat": null,
-   "lon": null,
+   "lat": 56.744184,
+   "lon": 14.929149,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6678,8 +6911,9 @@
    "inflytt": "2027-07-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/residential/HqCWpJH7pqm8jr4WxKHCqyRH",
-   "lat": null,
-   "lon": null,
+   "lat": 57.173401,
+   "lon": 14.591926,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6706,8 +6940,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/residential/HjjcK4htDFV9RcRwwvKfdgXt",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6736,6 +6971,7 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/HjbVJxvwCYMQhVyyH6KFFjgB",
    "lat": 56.896943,
    "lon": 14.789068,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6762,8 +6998,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/residential/HgdWGfBdcBt4gVcRyFKYCKrw",
-   "lat": null,
-   "lon": null,
+   "lat": 57.17107,
+   "lon": 14.587654,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6792,6 +7029,7 @@
    "url": "https://minasidor.vidingehem.se/market/residential/HdktjXd8Bb46qWFTXkQQDrd4",
    "lat": 56.89684,
    "lon": 14.790938,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6818,8 +7056,9 @@
    "inflytt": "2026-11-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/HGCWkJr6RDThd4crcRqtMPDG",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6848,6 +7087,7 @@
    "url": "https://minasidor.vidingehem.se/market/residential/HFBXVXcyMJ9W4xMHDtXPh848",
    "lat": 56.89684,
    "lon": 14.790938,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6874,8 +7114,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/GwVxkJfGdQJGkV4XqYF7kJGy",
-   "lat": null,
-   "lon": null,
+   "lat": 56.854814,
+   "lon": 14.826428,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6902,8 +7143,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/residential/GGFFw47wg4qhtgtRpVcQVDXb",
-   "lat": null,
-   "lon": null,
+   "lat": 57.017172,
+   "lon": 14.894042,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6930,8 +7172,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/KPJGYD7TJGMjXRVJCmbmtb7d/GDpMXvmR8HDRyPGW4Pm8qbfF",
-   "lat": null,
-   "lon": null,
+   "lat": 57.014254,
+   "lon": 14.902071,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6960,6 +7203,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/G4VyCty4BpQ9MvWGCKFDgJ66",
    "lat": 56.854965,
    "lon": 14.835454,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -6986,8 +7230,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/PchcrTj8FVXJcCkxRFwMx7Qk/Fg7hybXfkbHpWWXCcHjhbP7F",
-   "lat": null,
-   "lon": null,
+   "lat": 57.170294,
+   "lon": 14.584355,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7014,8 +7259,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/residential/FfFCCdqBJyQyMkFMPCMWXfmK",
-   "lat": null,
-   "lon": null,
+   "lat": 57.165942,
+   "lon": 14.572299,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7044,6 +7290,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/FHvyPRHdbVP7mrHtRjhyVg8X",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7070,8 +7317,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/FC7vMxHFhxgyyRXFCBKdHbKV",
-   "lat": null,
-   "lon": null,
+   "lat": 56.826588,
+   "lon": 14.977845,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7100,6 +7348,7 @@
    "url": "https://minasidor.vidingehem.se/market/residential/DWgKTVjM7H9RY6DDMtXYmfcb",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7128,6 +7377,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/DTq7t8VMBddWDmQP8XPBY6tf",
    "lat": 56.853566,
    "lon": 14.823961,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7154,8 +7404,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/residential/DMPHJ8CqKPGP9dBmMJKGypKx",
-   "lat": null,
-   "lon": null,
+   "lat": 57.058262,
+   "lon": 15.052446,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7182,8 +7433,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/residential/DKP8KdRfJFrdgxJRXCrWpD6T",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7210,8 +7462,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/D9Ctt66k8GPtYrWmGJx7Rvck",
-   "lat": null,
-   "lon": null,
+   "lat": 56.854814,
+   "lon": 14.826428,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7238,8 +7491,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/fQHrWQhP9kGBf8m7Mb6R88KB/CvcGmvtKF9vYxqfXDfdfVhG4",
-   "lat": null,
-   "lon": null,
+   "lat": 57.019629,
+   "lon": 14.893377,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7266,8 +7520,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/CvPrhbXRTjwGtGpbwfDTdxC8",
-   "lat": null,
-   "lon": null,
+   "lat": 57.058177,
+   "lon": 15.054236,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7294,8 +7549,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/residential/Cr8mGrjHdVBtXfXjDrWfJ9KP",
-   "lat": null,
-   "lon": null,
+   "lat": 57.017172,
+   "lon": 14.894042,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7322,8 +7578,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/KPJGYD7TJGMjXRVJCmbmtb7d/CWH4dJPwVkWFyKmYQQjFjQGQ",
-   "lat": null,
-   "lon": null,
+   "lat": 57.061075,
+   "lon": 15.065018,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7350,8 +7607,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-24",
    "url": "https://minasidor.vidingehem.se/market/KPJGYD7TJGMjXRVJCmbmtb7d/CRWX4mttvvXtGGG6C94fxFQJ",
-   "lat": null,
-   "lon": null,
+   "lat": 56.867148,
+   "lon": 14.820203,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7380,6 +7638,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/CR6FjwMqDMvkXyKQ9qRH8MfR",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7408,6 +7667,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/C8RmRvvgmPfdKvfdvQQpMwT4",
    "lat": 56.853566,
    "lon": 14.823961,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7436,6 +7696,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/C7qtBB9bjcjfFMrpDKYyyxcc",
    "lat": 56.85368,
    "lon": 14.825565,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7462,8 +7723,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/BQyMmXg7yV6vvhCv4jGHt7kC",
-   "lat": null,
-   "lon": null,
+   "lat": 56.892991,
+   "lon": 14.774142,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7492,6 +7754,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/BGKyY7y4GJWc9hCvcBpPHkjy",
    "lat": 56.857515,
    "lon": 14.822378,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7520,6 +7783,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/B8hdDXcCXKPhjh4BbW4yCWWW",
    "lat": 56.854945,
    "lon": 14.834599,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7546,8 +7810,9 @@
    "inflytt": "2026-12-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/B8QPwkbxg6YVwxMPvm9GYVf8",
-   "lat": null,
-   "lon": null,
+   "lat": 56.758777,
+   "lon": 14.899122,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7574,8 +7839,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/fQHrWQhP9kGBf8m7Mb6R88KB/B7fX7fdRT4gFBW4qQccvgRr7",
-   "lat": null,
-   "lon": null,
+   "lat": 56.853541,
+   "lon": 14.821173,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7602,8 +7868,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/9qwPDhCjJ4P6cdMPFcM7CJrC",
-   "lat": null,
-   "lon": null,
+   "lat": 56.854814,
+   "lon": 14.826428,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7632,6 +7899,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/9pxJdVHfGx8Bm4HXVWtyBdkf",
    "lat": 56.857178,
    "lon": 14.822446,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7658,8 +7926,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/residential/9bFTFx7ygY6dMhMyyffvqCc7",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7688,6 +7957,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/9Q69mYqCcPCc9GJxVPVXVFwK",
    "lat": 56.852878,
    "lon": 14.831444,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7714,8 +7984,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/9P8tFF6dVfGFMmwkbJgw8VHq",
-   "lat": null,
-   "lon": null,
+   "lat": 57.022496,
+   "lon": 14.899564,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7744,6 +8015,7 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/9JBtfmpdrm97DBbhJKyXqMYR",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7770,8 +8042,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/9HFCD8xVQgWM7t9KXj6rrR7f",
-   "lat": null,
-   "lon": null,
+   "lat": 56.854814,
+   "lon": 14.826428,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7800,6 +8073,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/9CwdmPQQTbhb6ymKCrYvDtJR",
    "lat": 56.854158,
    "lon": 14.825859,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7826,8 +8100,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/96mVCFcGMXtr6VxRdYtXkhFq",
-   "lat": null,
-   "lon": null,
+   "lat": 57.17107,
+   "lon": 14.587654,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7854,8 +8129,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/fQHrWQhP9kGBf8m7Mb6R88KB/96jvdRchVDC6HGj7xBDHH9kD",
-   "lat": null,
-   "lon": null,
+   "lat": 56.916494,
+   "lon": 14.812542,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7882,8 +8158,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/94h47x7d8Cvy8Y4WpQTDcMxP",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7912,6 +8189,7 @@
    "url": "https://minasidor.vidingehem.se/market/residential/949ghjKRTvRKwHKmFGdHxYY8",
    "lat": 56.896943,
    "lon": 14.789068,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7938,8 +8216,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/residential/8yHWwMtDR9Pjt9MKxxhMkd8q",
-   "lat": null,
-   "lon": null,
+   "lat": 57.058177,
+   "lon": 15.054236,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7966,8 +8245,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/8gXgjD78t6KxfHPgtYjqmXKk",
-   "lat": null,
-   "lon": null,
+   "lat": 56.871936,
+   "lon": 14.745313,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -7994,8 +8274,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/8XBdK4TRTFjVKgTKhHG6ryRh",
-   "lat": null,
-   "lon": null,
+   "lat": 56.855206,
+   "lon": 14.827943,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -8022,8 +8303,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/88TMKwvV4cJ48DQwGfJpCVQP",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -8050,8 +8332,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/87gGFqgKWJcgF7MpH9MtHrxb",
-   "lat": null,
-   "lon": null,
+   "lat": 57.17107,
+   "lon": 14.587654,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -8080,6 +8363,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/87MDHMMBtBbTf9vmMQCFVxtt",
    "lat": 56.853627,
    "lon": 14.825023,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -8106,8 +8390,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/7t4Gyx9tpxRQ9XJgTQ6KVKqf",
-   "lat": null,
-   "lon": null,
+   "lat": 56.854814,
+   "lon": 14.826428,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -8134,8 +8419,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/residential/7kGh4YTqjf6wQGPWr4yvFKWb",
-   "lat": null,
-   "lon": null,
+   "lat": 57.165942,
+   "lon": 14.572299,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -8162,8 +8448,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/7k9cyMT4rGvxTdrwkHYxYPCw",
-   "lat": null,
-   "lon": null,
+   "lat": 57.17107,
+   "lon": 14.587654,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -8190,8 +8477,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/residential/7gjgwDfHKYf4jXpMBpGfvCGV",
-   "lat": null,
-   "lon": null,
+   "lat": 57.173401,
+   "lon": 14.591926,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -8218,8 +8506,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/residential/7QGvbX7dCgVjVQ7TcWVVQdmb",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -8246,8 +8535,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/7PPkJVPkW68JbBctJ8BTxhtm",
-   "lat": null,
-   "lon": null,
+   "lat": 57.058177,
+   "lon": 15.054236,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -8274,8 +8564,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/residential/7GkMdHXBXx7MDdVJJb6RygpT",
-   "lat": null,
-   "lon": null,
+   "lat": 57.058177,
+   "lon": 15.054236,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -8304,6 +8595,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/79RXGvmXvgcyfDVddHmDkj6j",
    "lat": 56.853589,
    "lon": 14.824541,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -8330,8 +8622,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/79BVTV6mbxHVdpf87Vcjx6vV",
-   "lat": null,
-   "lon": null,
+   "lat": 57.017172,
+   "lon": 14.894042,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -8358,8 +8651,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.vidingehem.se/market/residential/77KjhKTRmW4MHjjqmR7Htgmm",
-   "lat": null,
-   "lon": null,
+   "lat": 56.873795,
+   "lon": 14.743931,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -8388,6 +8682,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/6jgrMBfv7Qwp9kDdhc6GdgVW",
    "lat": 56.853627,
    "lon": 14.825023,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -8416,6 +8711,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/6fhxVcycYWKJGfXT7c4yHfxM",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -8444,6 +8740,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/6WYJyHq6WBkDpjvccXbXjwx9",
    "lat": 56.853627,
    "lon": 14.825023,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -8470,8 +8767,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/fQHrWQhP9kGBf8m7Mb6R88KB/6FwHyDDGWPhJP9yTrXqQgHgW",
-   "lat": null,
-   "lon": null,
+   "lat": 57.021676,
+   "lon": 14.895343,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -8498,8 +8796,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/68YBr9KfJBkVcVvqbTvRM4hR",
-   "lat": null,
-   "lon": null,
+   "lat": 56.758777,
+   "lon": 14.899122,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -8528,6 +8827,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/687qTHqKJF78mpRWDMxxTWfY",
    "lat": 56.857515,
    "lon": 14.822378,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -8556,6 +8856,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/67yPwmcrpxMykDthmQVpwFtG",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -8582,8 +8883,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/residential/4cDkqQYKfdxXJRjTtkfkkwt4",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -8610,8 +8912,9 @@
    "inflytt": "2026-10-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/residential/4VdGg7jBrh7DkHV8pgMghPwm",
-   "lat": null,
-   "lon": null,
+   "lat": 56.854052,
+   "lon": 14.814399,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -8640,6 +8943,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/4Tx499vVP9GdMggP4JQDRfgg",
    "lat": 56.85368,
    "lon": 14.825565,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -8668,6 +8972,7 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/4GvbXxkbKq4dtfvXybCfRtY7",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -8694,8 +8999,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/48QgPbPx4fhpRchMfWFjVygT",
-   "lat": null,
-   "lon": null,
+   "lat": 57.022496,
+   "lon": 14.899564,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "vidingehem",
@@ -8722,8 +9028,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6402-003-60051",
-   "lat": null,
-   "lon": null,
+   "lat": 56.884828,
+   "lon": 14.819333,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "victoriahem",
@@ -8750,8 +9057,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6402-002-01083",
-   "lat": null,
-   "lon": null,
+   "lat": 56.884828,
+   "lon": 14.819333,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "victoriahem",
@@ -8778,8 +9086,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6402-002-00961",
-   "lat": null,
-   "lon": null,
+   "lat": 56.884828,
+   "lon": 14.819333,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "victoriahem",
@@ -8806,8 +9115,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-024-10003",
-   "lat": null,
-   "lon": null,
+   "lat": 56.892959,
+   "lon": 14.794628,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "victoriahem",
@@ -8834,8 +9144,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-023-80591",
-   "lat": null,
-   "lon": null,
+   "lat": 56.892959,
+   "lon": 14.794628,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "victoriahem",
@@ -8862,8 +9173,9 @@
    "inflytt": "2027-01-02",
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-022-80644",
-   "lat": null,
-   "lon": null,
+   "lat": 56.892959,
+   "lon": 14.794628,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "victoriahem",
@@ -8890,8 +9202,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-022-80589",
-   "lat": null,
-   "lon": null,
+   "lat": 56.892959,
+   "lon": 14.794628,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "victoriahem",
@@ -8918,8 +9231,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-021-70560",
-   "lat": null,
-   "lon": null,
+   "lat": 56.892959,
+   "lon": 14.794628,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "victoriahem",
@@ -8946,8 +9260,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-021-70539",
-   "lat": null,
-   "lon": null,
+   "lat": 56.892959,
+   "lon": 14.794628,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "victoriahem",
@@ -8974,8 +9289,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-020-70510",
-   "lat": null,
-   "lon": null,
+   "lat": 56.892959,
+   "lon": 14.794628,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "victoriahem",
@@ -9002,8 +9318,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-016-91739",
-   "lat": null,
-   "lon": null,
+   "lat": 56.895593,
+   "lon": 14.798877,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "victoriahem",
@@ -9032,6 +9349,7 @@
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-016-90688",
    "lat": 56.894683,
    "lon": 14.797936,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "victoriahem",
@@ -9058,8 +9376,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-014-00778",
-   "lat": null,
-   "lon": null,
+   "lat": 56.895593,
+   "lon": 14.798877,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "victoriahem",
@@ -9086,8 +9405,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-011-10438",
-   "lat": null,
-   "lon": null,
+   "lat": 56.895593,
+   "lon": 14.798877,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "victoriahem",
@@ -9114,8 +9434,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-011-10375",
-   "lat": null,
-   "lon": null,
+   "lat": 56.895593,
+   "lon": 14.798877,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "victoriahem",
@@ -9142,8 +9463,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-011-10368",
-   "lat": null,
-   "lon": null,
+   "lat": 56.895593,
+   "lon": 14.798877,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "victoriahem",
@@ -9170,8 +9492,9 @@
    "inflytt": "2026-12-01",
    "sista_ansokan": null,
    "url": "https://www.varendshem.se/kv-sjospegeln-2/",
-   "lat": null,
-   "lon": null,
+   "lat": 56.871936,
+   "lon": 14.745313,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "varendshem",
@@ -9198,8 +9521,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": null,
    "url": "https://www.varendshem.se/hogovagen-7-1301-2/",
-   "lat": null,
-   "lon": null,
+   "lat": 56.871936,
+   "lon": 14.745313,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "varendshem",
@@ -9226,8 +9550,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": null,
    "url": "https://www.varendshem.se/hogovagen-7-1102-2/",
-   "lat": null,
-   "lon": null,
+   "lat": 56.871936,
+   "lon": 14.745313,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "varendshem",
@@ -9254,8 +9579,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": null,
    "url": "https://www.varendshem.se/hogovagen-5-1303/",
-   "lat": null,
-   "lon": null,
+   "lat": 56.871936,
+   "lon": 14.745313,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "varendshem",
@@ -9282,8 +9608,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": null,
    "url": "https://www.varendshem.se/hogovagen-3-1303/",
-   "lat": null,
-   "lon": null,
+   "lat": 56.871936,
+   "lon": 14.745313,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "varendshem",
@@ -9310,8 +9637,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": null,
    "url": "https://minasidor.sveafastigheter.se/ledigt/detalj/id/8832701-77B-1201",
-   "lat": null,
-   "lon": null,
+   "lat": 56.888419,
+   "lon": 14.80562,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "sveafastigheter",
@@ -9338,8 +9666,9 @@
    "inflytt": null,
    "sista_ansokan": null,
    "url": "https://minasidor.sveafastigheter.se/ledigt/detalj/id/8832701-58B-1102",
-   "lat": null,
-   "lon": null,
+   "lat": 56.88646,
+   "lon": 14.767387,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "sveafastigheter",
@@ -9366,8 +9695,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": null,
    "url": "https://minasidor.sveafastigheter.se/ledigt/detalj/id/8832701-58A-1301",
-   "lat": null,
-   "lon": null,
+   "lat": 56.88646,
+   "lon": 14.767387,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "sveafastigheter",
@@ -9394,8 +9724,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": null,
    "url": "https://minasidor.sveafastigheter.se/ledigt/detalj/id/8832701-56A-1102",
-   "lat": null,
-   "lon": null,
+   "lat": 56.88646,
+   "lon": 14.767387,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "sveafastigheter",
@@ -9422,8 +9753,9 @@
    "inflytt": "2027-02-15",
    "sista_ansokan": null,
    "url": "https://minasidor.sveafastigheter.se/ledigt/detalj/id/8820501-21G-1005",
-   "lat": null,
-   "lon": null,
+   "lat": 56.909017,
+   "lon": 14.800068,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "sveafastigheter",
@@ -9450,8 +9782,9 @@
    "inflytt": null,
    "sista_ansokan": null,
    "url": "https://minasidor.sveafastigheter.se/ledigt/detalj/id/8820501-21F-1004",
-   "lat": null,
-   "lon": null,
+   "lat": 56.909017,
+   "lon": 14.800068,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "sveafastigheter",
@@ -9478,8 +9811,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": null,
    "url": "https://minasidor.sveafastigheter.se/ledigt/detalj/id/8820501-21D-1506",
-   "lat": null,
-   "lon": null,
+   "lat": 56.909017,
+   "lon": 14.800068,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "sveafastigheter",
@@ -9506,8 +9840,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": null,
    "url": "https://minasidor.sveafastigheter.se/ledigt/detalj/id/8820501-21D-1405",
-   "lat": null,
-   "lon": null,
+   "lat": 56.909017,
+   "lon": 14.800068,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "sveafastigheter",
@@ -9534,8 +9869,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": null,
    "url": "https://minasidor.sveafastigheter.se/ledigt/detalj/id/8820501-21D-1403",
-   "lat": null,
-   "lon": null,
+   "lat": 56.909017,
+   "lon": 14.800068,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "sveafastigheter",
@@ -9562,8 +9898,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": null,
    "url": "https://minasidor.sveafastigheter.se/ledigt/detalj/id/8820501-21D-1108",
-   "lat": null,
-   "lon": null,
+   "lat": 56.909017,
+   "lon": 14.800068,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "sveafastigheter",
@@ -9590,8 +9927,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": null,
    "url": "https://minasidor.sveafastigheter.se/ledigt/detalj/id/8820501-19E-1406",
-   "lat": null,
-   "lon": null,
+   "lat": 56.909017,
+   "lon": 14.800068,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "sveafastigheter",
@@ -9618,8 +9956,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": null,
    "url": "https://minasidor.sveafastigheter.se/ledigt/detalj/id/8820501-19E-1305",
-   "lat": null,
-   "lon": null,
+   "lat": 56.909017,
+   "lon": 14.800068,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "sveafastigheter",
@@ -9646,8 +9985,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": null,
    "url": "https://minasidor.sveafastigheter.se/ledigt/detalj/id/8820501-19E-1102",
-   "lat": null,
-   "lon": null,
+   "lat": 56.909017,
+   "lon": 14.800068,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "sveafastigheter",
@@ -9674,8 +10014,9 @@
    "inflytt": null,
    "sista_ansokan": null,
    "url": "https://sbsstudent.se/lediga-bostader/gamla-teleborgsvagen-9f-lgh-1001/",
-   "lat": null,
-   "lon": null,
+   "lat": 56.842536,
+   "lon": 14.824785,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "sbs",
@@ -9702,8 +10043,9 @@
    "inflytt": null,
    "sista_ansokan": null,
    "url": "https://sbsstudent.se/lediga-bostader/gamla-teleborgsvagen-7e-lgh-1001/",
-   "lat": null,
-   "lon": null,
+   "lat": 56.842536,
+   "lon": 14.824785,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "sbs",
@@ -9730,8 +10072,9 @@
    "inflytt": null,
    "sista_ansokan": null,
    "url": "https://sbsstudent.se/lediga-bostader/gamla-teleborgsvagen-3i-lgh-1001/",
-   "lat": null,
-   "lon": null,
+   "lat": 56.842536,
+   "lon": 14.824785,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "sbs",
@@ -9758,8 +10101,9 @@
    "inflytt": null,
    "sista_ansokan": null,
    "url": "https://sbsstudent.se/lediga-bostader/gamla-teleborgsvagen-3g-lgh-1001/",
-   "lat": null,
-   "lon": null,
+   "lat": 56.842536,
+   "lon": 14.824785,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "sbs",
@@ -9786,8 +10130,9 @@
    "inflytt": null,
    "sista_ansokan": null,
    "url": "https://sbsstudent.se/lediga-bostader/gamla-teleborgsvagen-1k-lgh-1001/",
-   "lat": null,
-   "lon": null,
+   "lat": 56.842536,
+   "lon": 14.824785,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "sbs",
@@ -9814,8 +10159,9 @@
    "inflytt": null,
    "sista_ansokan": null,
    "url": "https://sbsstudent.se/lediga-bostader/gamla-teleborgsvagen-11a-lgh-1001/",
-   "lat": null,
-   "lon": null,
+   "lat": 56.842536,
+   "lon": 14.824785,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "sbs",
@@ -9842,8 +10188,9 @@
    "inflytt": null,
    "sista_ansokan": null,
    "url": "https://rappefastigheter.com/bergsnas-1-rok-22-m2/",
-   "lat": null,
-   "lon": null,
+   "lat": 56.884575,
+   "lon": 14.751018,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "rappe",
@@ -9870,8 +10217,9 @@
    "inflytt": null,
    "sista_ansokan": null,
    "url": "https://rappefastigheter.com/bergsnas-1-rok-28-m2/",
-   "lat": null,
-   "lon": null,
+   "lat": 56.884575,
+   "lon": 14.751018,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "rappe",
@@ -9900,6 +10248,7 @@
    "url": "https://rappefastigheter.com/fastampen-drettinge-gard-ca-80-m2/",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "rappe",
@@ -9928,6 +10277,7 @@
    "url": "https://rappefastigheter.com/ljus-och-trevlig-5a-mitt-i-city/",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "rappe",
@@ -9956,6 +10306,7 @@
    "url": "https://rappefastigheter.com/morkaskog-hus-pa-landet-ca-155-m2/",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "rappe",
@@ -9982,8 +10333,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": null,
    "url": "https://www.nordiccare.se/lediga-lagenheter/raskens-1rok-825723",
-   "lat": null,
-   "lon": null,
+   "lat": 56.846221,
+   "lon": 14.820078,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "nordiccare",
@@ -10010,8 +10362,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": null,
    "url": "https://www.nordiccare.se/lediga-lagenheter/raskens-1rok-4e6145",
-   "lat": null,
-   "lon": null,
+   "lat": 56.846221,
+   "lon": 14.820078,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "nordiccare",
@@ -10038,8 +10391,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.k2a.se/market/residential/xMFkjGCTrKT8QbdtRJByjkd4",
-   "lat": null,
-   "lon": null,
+   "lat": 56.884334,
+   "lon": 14.761923,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "k2a",
@@ -10066,8 +10420,9 @@
    "inflytt": "2026-12-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.k2a.se/market/residential/tgqqQfjHm4PddPRDcTMYJ8hq",
-   "lat": null,
-   "lon": null,
+   "lat": 56.884334,
+   "lon": 14.761923,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "k2a",
@@ -10096,6 +10451,7 @@
    "url": "https://minasidor.k2a.se/market/KBvv4jwRFvFgjb9xmJ8pHhvp/tDKrCK98hqc8HbXvYF4bfTqj",
    "lat": 56.851049,
    "lon": 14.833949,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "k2a",
@@ -10122,8 +10478,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.k2a.se/market/residential/mTKM9GjpKJxhFQrrYvjXw8JC",
-   "lat": null,
-   "lon": null,
+   "lat": 56.884334,
+   "lon": 14.761923,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "k2a",
@@ -10152,6 +10509,7 @@
    "url": "https://minasidor.k2a.se/market/KBvv4jwRFvFgjb9xmJ8pHhvp/mGrMYD69yxGRtbqqdKDyBK4m",
    "lat": 56.851265,
    "lon": 14.833664,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "k2a",
@@ -10178,8 +10536,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.k2a.se/market/residential/kq7Hf7KHcM97trFHYMxdW7Qt",
-   "lat": null,
-   "lon": null,
+   "lat": 56.884334,
+   "lon": 14.761923,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "k2a",
@@ -10206,8 +10565,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.k2a.se/market/residential/j44Cwjr9TYMrkgJT9DHFPtwG",
-   "lat": null,
-   "lon": null,
+   "lat": 56.884334,
+   "lon": 14.761923,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "k2a",
@@ -10236,6 +10596,7 @@
    "url": "https://minasidor.k2a.se/market/residential/fGw7Gr6BVgQ47hGjKgCGgtPB",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "k2a",
@@ -10262,8 +10623,9 @@
    "inflytt": "2027-02-02",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.k2a.se/market/residential/bmxkbWmYFgP9yBvY7pfrdMxk",
-   "lat": null,
-   "lon": null,
+   "lat": 56.884334,
+   "lon": 14.761923,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "k2a",
@@ -10290,8 +10652,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.k2a.se/market/KBvv4jwRFvFgjb9xmJ8pHhvp/bRJR77yDHKKMvrKggbqwY8mm",
-   "lat": null,
-   "lon": null,
+   "lat": 56.884334,
+   "lon": 14.761923,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "k2a",
@@ -10320,6 +10683,7 @@
    "url": "https://minasidor.k2a.se/market/KBvv4jwRFvFgjb9xmJ8pHhvp/VxQbqWQ7JRTFQCjHX6dQxjtc",
    "lat": 56.851049,
    "lon": 14.833949,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "k2a",
@@ -10348,6 +10712,7 @@
    "url": "https://minasidor.k2a.se/market/residential/VrgPfRPQ9ygYKTj9Wf4MwjC7",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "k2a",
@@ -10374,8 +10739,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-25",
    "url": "https://minasidor.k2a.se/market/residential/TPjGCPHqkfGPYKdDtFVhfywH",
-   "lat": null,
-   "lon": null,
+   "lat": 56.884334,
+   "lon": 14.761923,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "k2a",
@@ -10404,6 +10770,7 @@
    "url": "https://minasidor.k2a.se/market/residential/Qv88YRKcf6DJ8Pj67pPKtyqR",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "k2a",
@@ -10432,6 +10799,7 @@
    "url": "https://minasidor.k2a.se/market/residential/Qqvt9QJhppkwVC67PC4bkhTm",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "k2a",
@@ -10460,6 +10828,7 @@
    "url": "https://minasidor.k2a.se/market/residential/Q7mgW7g4cPmmf7jTtBWJWQdp",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "k2a",
@@ -10486,8 +10855,9 @@
    "inflytt": "2026-12-10",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.k2a.se/market/residential/Mv4XFK6TCMPH9rRR7hTYYfVH",
-   "lat": null,
-   "lon": null,
+   "lat": 56.884334,
+   "lon": 14.761923,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "k2a",
@@ -10516,6 +10886,7 @@
    "url": "https://minasidor.k2a.se/market/KBvv4jwRFvFgjb9xmJ8pHhvp/MdGKQVwKD9HQYdKwkdPXmBdD",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "k2a",
@@ -10542,8 +10913,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.k2a.se/market/residential/GdhgfdwMmTckXFPBMGXFBJdm",
-   "lat": null,
-   "lon": null,
+   "lat": 56.884334,
+   "lon": 14.761923,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "k2a",
@@ -10570,8 +10942,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.k2a.se/market/residential/GMqmcYyTmwmDtFjMB8VYtjBJ",
-   "lat": null,
-   "lon": null,
+   "lat": 56.884334,
+   "lon": 14.761923,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "k2a",
@@ -10598,8 +10971,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.k2a.se/market/KBvv4jwRFvFgjb9xmJ8pHhvp/CtCbXhQQktjmdcYGFMfxXbP9",
-   "lat": null,
-   "lon": null,
+   "lat": 56.884334,
+   "lon": 14.761923,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "k2a",
@@ -10628,6 +11002,7 @@
    "url": "https://minasidor.k2a.se/market/KBvv4jwRFvFgjb9xmJ8pHhvp/CTfmKBWHVTmBGxdwRFptrcK7",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "k2a",
@@ -10656,6 +11031,7 @@
    "url": "https://minasidor.k2a.se/market/KBvv4jwRFvFgjb9xmJ8pHhvp/9cgVWWmqHdkQCTHy7KhVQ7D9",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "k2a",
@@ -10684,6 +11060,7 @@
    "url": "https://minasidor.k2a.se/market/KBvv4jwRFvFgjb9xmJ8pHhvp/9DxRDtyx6XGGhp86PG7QRVF7",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "k2a",
@@ -10712,6 +11089,7 @@
    "url": "https://www.homeq.se/lagenhet/94136-1rum-växjö-kronobergs-län-vintervägen-2-b",
    "lat": 56.8878425,
    "lon": 14.7952054,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -10740,6 +11118,7 @@
    "url": "https://www.homeq.se/lagenhet/94135-1rum-växjö-kronobergs-län-vintervägen-2-b",
    "lat": 56.8878425,
    "lon": 14.7952054,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -10768,6 +11147,7 @@
    "url": "https://www.homeq.se/lagenhet/94134-1rum-växjö-kronobergs-län-vintervägen-2-b",
    "lat": 56.8878425,
    "lon": 14.7952054,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -10796,6 +11176,7 @@
    "url": "https://www.homeq.se/lagenhet/94133-1rum-växjö-kronobergs-län-vintervägen-2-b",
    "lat": 56.8878425,
    "lon": 14.7952054,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -10824,6 +11205,7 @@
    "url": "https://www.homeq.se/lagenhet/94132-1rum-växjö-kronobergs-län-vintervägen-2-b",
    "lat": 56.8878425,
    "lon": 14.7952054,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -10852,6 +11234,7 @@
    "url": "https://www.homeq.se/lagenhet/94131-1rum-växjö-kronobergs-län-vintervägen-2-b",
    "lat": 56.8878425,
    "lon": 14.7952054,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -10880,6 +11263,7 @@
    "url": "https://www.homeq.se/lagenhet/94130-1rum-växjö-kronobergs-län-vintervägen-2-b",
    "lat": 56.8878425,
    "lon": 14.7952054,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -10908,6 +11292,7 @@
    "url": "https://www.homeq.se/lagenhet/94123-1rum-växjö-kronobergs-län-vintervägen-2-b",
    "lat": 56.8878425,
    "lon": 14.7952054,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -10936,6 +11321,7 @@
    "url": "https://www.homeq.se/lagenhet/301360-3rum-växjö-kronobergs-län-linnégatan-24",
    "lat": 56.8804148,
    "lon": 14.8112749,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -10964,6 +11350,7 @@
    "url": "https://www.homeq.se/lagenhet/301358-2rum-växjö-kronobergs-län-linnégatan-24",
    "lat": 56.8804148,
    "lon": 14.8112749,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -10992,6 +11379,7 @@
    "url": "https://www.homeq.se/lagenhet/301352-1rum-växjö-kronobergs-län-wennerbergsgatan-2b",
    "lat": 56.8757245,
    "lon": 14.7982191,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11020,6 +11408,7 @@
    "url": "https://www.homeq.se/lagenhet/301345-2rum-växjö-kronobergs-län-wennerbergsgatan-2b",
    "lat": 56.8757245,
    "lon": 14.7982191,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11048,6 +11437,7 @@
    "url": "https://www.homeq.se/lagenhet/301342-1rum-växjö-kronobergs-län-norrtullsgatan-14",
    "lat": 56.8825307,
    "lon": 14.8133375,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11076,6 +11466,7 @@
    "url": "https://www.homeq.se/lagenhet/301001-1rum-växjö-kronobergs-län-viktor-rydbergsgatan-23",
    "lat": 56.8815,
    "lon": 14.7884,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11104,6 +11495,7 @@
    "url": "https://www.homeq.se/lagenhet/301000-1rum-växjö-kronobergs-län-viktor-rydbergsgatan-23",
    "lat": 56.8815,
    "lon": 14.7884,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11132,6 +11524,7 @@
    "url": "https://www.homeq.se/lagenhet/300996-3rum-växjö-kronobergs-län-frejagatan-3b",
    "lat": 56.8748,
    "lon": 14.7975,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11160,6 +11553,7 @@
    "url": "https://www.homeq.se/lagenhet/300646-1rum-lammhult-kronobergs-län-järnvägsgatan-5",
    "lat": 57.1685,
    "lon": 14.5861,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11188,6 +11582,7 @@
    "url": "https://www.homeq.se/lagenhet/300571-3rum-växjö-kronobergs-län-kringelvägen-10a",
    "lat": 56.9000174,
    "lon": 14.8030167,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11216,6 +11611,7 @@
    "url": "https://www.homeq.se/lagenhet/300570-1rum-växjö-kronobergs-län-kungsvägen-114a",
    "lat": 56.8975654,
    "lon": 14.8040889,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11244,6 +11640,7 @@
    "url": "https://www.homeq.se/lagenhet/300272-3rum-växjö-kronobergs-län-merkuriusvägen-19-f",
    "lat": 56.9153689,
    "lon": 14.8124889,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11272,6 +11669,7 @@
    "url": "https://www.homeq.se/lagenhet/300092-3rum-växjö-kronobergs-län-kringelvägen-10a",
    "lat": 56.9000174,
    "lon": 14.8030167,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11300,6 +11698,7 @@
    "url": "https://www.homeq.se/lagenhet/299961-2rum-växjö-kronobergs-län-vikaholmsallen-4a",
    "lat": 56.8369907,
    "lon": 14.7993459,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11328,6 +11727,7 @@
    "url": "https://www.homeq.se/lagenhet/299960-2rum-växjö-kronobergs-län-vikaholmsallen-2-b",
    "lat": 56.83747,
    "lon": 14.7983358,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11356,6 +11756,7 @@
    "url": "https://www.homeq.se/lagenhet/299959-3rum-växjö-kronobergs-län-vikaholmsallen-4a",
    "lat": 56.8369907,
    "lon": 14.7993459,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11384,6 +11785,7 @@
    "url": "https://www.homeq.se/lagenhet/299958-3rum-växjö-kronobergs-län-vikaholmsallen-2-e",
    "lat": 56.83747,
    "lon": 14.7983358,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11412,6 +11814,7 @@
    "url": "https://www.homeq.se/lagenhet/299957-3rum-växjö-kronobergs-län-vikaholmsallen-2-b",
    "lat": 56.83747,
    "lon": 14.7983358,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11440,6 +11843,7 @@
    "url": "https://www.homeq.se/lagenhet/299528-1rum-växjö-kronobergs-län-linnégatan-22",
    "lat": 56.8804148,
    "lon": 14.8112749,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11468,6 +11872,7 @@
    "url": "https://www.homeq.se/lagenhet/299171-4rum-lammhult-kronobergs-län-växjövägen-18",
    "lat": 57.167,
    "lon": 14.5878,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11496,6 +11901,7 @@
    "url": "https://www.homeq.se/lagenhet/297904-2rum-lammhult-kronobergs-län-växjövägen-12",
    "lat": 57.167,
    "lon": 14.5878,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11524,6 +11930,7 @@
    "url": "https://www.homeq.se/lagenhet/297391-2rum-växjö-kronobergs-län-kringelvägen-12b",
    "lat": 56.8995363,
    "lon": 14.8035055,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11552,6 +11959,7 @@
    "url": "https://www.homeq.se/lagenhet/296731-2rum-växjö-kronobergs-län-kungsvägen-122a",
    "lat": 56.8983103,
    "lon": 14.8029148,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11580,6 +11988,7 @@
    "url": "https://www.homeq.se/lagenhet/294203-3rum-växjö-kronobergs-län-londonvägen-1d",
    "lat": 56.853003,
    "lon": 14.8032724,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11608,6 +12017,7 @@
    "url": "https://www.homeq.se/lagenhet/294202-4rum-växjö-kronobergs-län-londonvägen-1f",
    "lat": 56.8537324,
    "lon": 14.8031418,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11636,6 +12046,7 @@
    "url": "https://www.homeq.se/lagenhet/294201-3rum-växjö-kronobergs-län-londonvägen-1f",
    "lat": 56.8537324,
    "lon": 14.8031418,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11664,6 +12075,7 @@
    "url": "https://www.homeq.se/lagenhet/294197-4rum-växjö-kronobergs-län-londonvägen-1f",
    "lat": 56.8531607,
    "lon": 14.802991,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11692,6 +12104,7 @@
    "url": "https://www.homeq.se/lagenhet/293666-1rum-växjö-kronobergs-län-riddaregatan-75",
    "lat": 56.8837,
    "lon": 14.7854,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11720,6 +12133,7 @@
    "url": "https://www.homeq.se/lagenhet/292858-1rum-växjö-kronobergs-län-vintervägen-2b",
    "lat": 56.8875681,
    "lon": 14.7951603,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11748,6 +12162,7 @@
    "url": "https://www.homeq.se/lagenhet/292438-1rum-växjö-kronobergs-län-vintervägen-2b",
    "lat": 56.887614,
    "lon": 14.795113,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11776,6 +12191,7 @@
    "url": "https://www.homeq.se/lagenhet/292030-3rum-lammhult-kronobergs-län-ljungsbergsgatan-19a",
    "lat": 57.1709595,
    "lon": 14.5752063,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11804,6 +12220,7 @@
    "url": "https://www.homeq.se/lagenhet/290878-2.5rum-växjö-kronobergs-län-gamla-vägen-17",
    "lat": 56.8771321,
    "lon": 14.8236652,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11832,6 +12249,7 @@
    "url": "https://www.homeq.se/lagenhet/290342-1rum-växjö-kronobergs-län-stallvägen-24",
    "lat": 56.8513,
    "lon": 14.8363,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11860,6 +12278,7 @@
    "url": "https://www.homeq.se/lagenhet/289756-2rum-växjö-kronobergs-län-sandgärdsgatan-23",
    "lat": 56.8777092,
    "lon": 14.805663,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11888,6 +12307,7 @@
    "url": "https://www.homeq.se/lagenhet/288995-2rum-växjö-kronobergs-län-kringelvägen-6a",
    "lat": 56.9003656,
    "lon": 14.8017475,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11916,6 +12336,7 @@
    "url": "https://www.homeq.se/lagenhet/287889-3rum-växjö-kronobergs-län-norrtullsgatan-14",
    "lat": 56.8825307,
    "lon": 14.8133375,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11944,6 +12365,7 @@
    "url": "https://www.homeq.se/lagenhet/286851-3rum-växjö-kronobergs-län-anna-koskulls-gata-2",
    "lat": 56.8605496,
    "lon": 14.8220962,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -11972,6 +12394,7 @@
    "url": "https://www.homeq.se/lagenhet/286837-3rum-växjö-kronobergs-län-sjöbågen-1",
    "lat": 56.8609894,
    "lon": 14.8219138,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -12000,6 +12423,7 @@
    "url": "https://www.homeq.se/lagenhet/285403-1rum-växjö-kronobergs-län-kungsvägen-124c",
    "lat": 56.8986728,
    "lon": 14.8033317,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -12028,6 +12452,7 @@
    "url": "https://www.homeq.se/lagenhet/284273-3rum-växjö-kronobergs-län-vikaholmsallen-2-e",
    "lat": 56.8374391,
    "lon": 14.7987771,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -12056,6 +12481,7 @@
    "url": "https://www.homeq.se/lagenhet/283589-1rum-växjö-kronobergs-län-stallvägen-32",
    "lat": 56.8531,
    "lon": 14.8355,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -12084,6 +12510,7 @@
    "url": "https://www.homeq.se/lagenhet/283586-1rum-växjö-kronobergs-län-stallvägen-28",
    "lat": 56.8515,
    "lon": 14.8369,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -12112,6 +12539,7 @@
    "url": "https://www.homeq.se/lagenhet/283583-1rum-växjö-kronobergs-län-stallvägen-20",
    "lat": 56.8521,
    "lon": 14.8354,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -12140,6 +12568,7 @@
    "url": "https://www.homeq.se/lagenhet/283358-2rum-växjö-kronobergs-län-björksätravägen-5ab",
    "lat": 56.9080659,
    "lon": 14.8025913,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -12168,6 +12597,7 @@
    "url": "https://www.homeq.se/lagenhet/280311-4rum-växjö-kronobergs-län-anna-koskulls-gata-1g",
    "lat": 56.8597984,
    "lon": 14.8217608,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -12196,6 +12626,7 @@
    "url": "https://www.homeq.se/lagenhet/278504-3rum-böksholm-kronobergs-län-pressarevägen-4",
    "lat": 57.0914014,
    "lon": 15.0029093,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -12224,6 +12655,7 @@
    "url": "https://www.homeq.se/lagenhet/277923-2rum-braås-kronobergs-län-läkarvägen-2c",
    "lat": 57.0617254,
    "lon": 15.0496075,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -12252,6 +12684,7 @@
    "url": "https://www.homeq.se/lagenhet/277338-5rum-växjö-kronobergs-län-båtsmanstorget-1",
    "lat": 56.8775,
    "lon": 14.8047,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -12280,6 +12713,7 @@
    "url": "https://www.homeq.se/lagenhet/276661-4rum-växjö-kronobergs-län-anna-koskulls-gata-1g",
    "lat": 56.8597984,
    "lon": 14.8217608,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -12308,6 +12742,7 @@
    "url": "https://www.homeq.se/lagenhet/276569-4rum-braås-kronobergs-län-läkarvägen-2d",
    "lat": 57.0617721,
    "lon": 15.0496921,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -12336,6 +12771,7 @@
    "url": "https://www.homeq.se/lagenhet/273070-2rum-växjö-kronobergs-län-gamla-norrvägen-28",
    "lat": 56.8869,
    "lon": 14.819,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -12364,6 +12800,7 @@
    "url": "https://www.homeq.se/lagenhet/267860-2rum-lammhult--kronobergs-län-centrumgatan-6b",
    "lat": 57.1696,
    "lon": 14.5833,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -12392,6 +12829,7 @@
    "url": "https://www.homeq.se/lagenhet/267846-3rum-lammhult--kronobergs-län-köpmannagatan-25",
    "lat": 57.1716,
    "lon": 14.5841,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -12420,6 +12858,7 @@
    "url": "https://www.homeq.se/lagenhet/144906-4rum-växjö-kronobergs-län-mörners-väg-64j",
    "lat": 56.8902707,
    "lon": 14.7962303,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -12448,6 +12887,7 @@
    "url": "https://www.homeq.se/lagenhet/144811-3rum-växjö-kronobergs-län-mörners-väg-64e",
    "lat": 56.8903522,
    "lon": 14.7955544,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -12476,6 +12916,7 @@
    "url": "https://www.homeq.se/lagenhet/144807-3rum-växjö-kronobergs-län-mörners-väg-64b",
    "lat": 56.8899253,
    "lon": 14.7954195,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -12504,6 +12945,7 @@
    "url": "https://www.homeq.se/lagenhet/144805-3rum-växjö-kronobergs-län-mörners-väg-64j",
    "lat": 56.8902707,
    "lon": 14.7962303,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -12532,6 +12974,7 @@
    "url": "https://www.homeq.se/lagenhet/144775-2rum-växjö-kronobergs-län-mörners-väg-64e",
    "lat": 56.8903522,
    "lon": 14.7955544,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "homeq",
@@ -12560,6 +13003,7 @@
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-42m²-1287452-1001/",
    "lat": 56.841297,
    "lon": 14.799608,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "heimstaden",
@@ -12588,6 +13032,7 @@
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-33m²-1042250-1206/",
    "lat": 56.85184,
    "lon": 14.82601,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "heimstaden",
@@ -12616,6 +13061,7 @@
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-33m²-1042240-1106/",
    "lat": 56.8520575,
    "lon": 14.8263133,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "heimstaden",
@@ -12644,6 +13090,7 @@
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-34m²-1042240-1101/",
    "lat": 56.85206,
    "lon": 14.826316,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "heimstaden",
@@ -12672,6 +13119,7 @@
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-34m²-1042230-1103/",
    "lat": 56.8520887,
    "lon": 14.8268534,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "heimstaden",
@@ -12700,6 +13148,7 @@
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-26m²-1042220-1109/",
    "lat": 56.8521241,
    "lon": 14.8279343,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "heimstaden",
@@ -12728,6 +13177,7 @@
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-54m²-1042210-1107/",
    "lat": 56.851807,
    "lon": 14.827486,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "heimstaden",
@@ -12756,6 +13206,7 @@
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-42m²-1042210-1001/",
    "lat": 56.851807,
    "lon": 14.827486,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "heimstaden",
@@ -12784,6 +13235,7 @@
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-54m²-1042200-1010/",
    "lat": 56.851402,
    "lon": 14.827398,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "heimstaden",
@@ -12812,6 +13264,7 @@
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-54m²-1042200-1004/",
    "lat": 56.851402,
    "lon": 14.827398,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "heimstaden",
@@ -12840,6 +13293,7 @@
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-41m²-1042200-1001/",
    "lat": 56.851402,
    "lon": 14.827398,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "heimstaden",
@@ -12868,6 +13322,7 @@
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-23m²-1042190-1212/",
    "lat": 56.8512961,
    "lon": 14.8265627,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "heimstaden",
@@ -12896,6 +13351,7 @@
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-26m²-1042180-1006/",
    "lat": 56.8512,
    "lon": 14.825731,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "heimstaden",
@@ -12924,6 +13380,7 @@
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-26m²-1042130-1203/",
    "lat": 56.8522,
    "lon": 14.823739,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "heimstaden",
@@ -12952,6 +13409,7 @@
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-62m²-1040120-1203/",
    "lat": 56.846424,
    "lon": 14.81776,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "heimstaden",
@@ -12980,6 +13438,7 @@
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-62m²-1039130-1202/",
    "lat": 56.8459,
    "lon": 14.817887,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "heimstaden",
@@ -13008,6 +13467,7 @@
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-80m²-1038170-1303/",
    "lat": 56.8472424,
    "lon": 14.8192773,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "heimstaden",
@@ -13036,6 +13496,7 @@
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-68m²-1037100-1403/",
    "lat": 56.843235,
    "lon": 14.797247,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "heimstaden",
@@ -13064,6 +13525,7 @@
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-69m²-1036100-1004/",
    "lat": 56.843174,
    "lon": 14.798155,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "heimstaden",
@@ -13092,6 +13554,7 @@
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-62m²-1033250-1302/",
    "lat": 56.846176,
    "lon": 14.814883,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "heimstaden",
@@ -13120,6 +13583,7 @@
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-52m²-1032690-1001/",
    "lat": 56.84528,
    "lon": 14.822904,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "heimstaden",
@@ -13148,6 +13612,7 @@
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-68m²-1032570-1203/",
    "lat": 56.84595,
    "lon": 14.821821,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "heimstaden",
@@ -13174,8 +13639,9 @@
    "inflytt": null,
    "sista_ansokan": null,
    "url": "https://famera.se/ledig-hyresratt/4-rok-seminarievagen-40",
-   "lat": null,
-   "lon": null,
+   "lat": 56.88746,
+   "lon": 14.803034,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "famera",
@@ -13202,8 +13668,9 @@
    "inflytt": null,
    "sista_ansokan": null,
    "url": "https://famera.se/ledig-hyresratt/3-rok-seminarievagen-40",
-   "lat": null,
-   "lon": null,
+   "lat": 56.88746,
+   "lon": 14.803034,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "famera",
@@ -13230,8 +13697,9 @@
    "inflytt": null,
    "sista_ansokan": null,
    "url": "https://famera.se/ledig-hyresratt/3-rok-oxtorget-8-2",
-   "lat": null,
-   "lon": null,
+   "lat": 56.878717,
+   "lon": 14.79874,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "famera",
@@ -13258,8 +13726,9 @@
    "inflytt": null,
    "sista_ansokan": null,
    "url": "https://famera.se/ledig-hyresratt/2-rok-smedsvangen-28-b",
-   "lat": null,
-   "lon": null,
+   "lat": 56.853541,
+   "lon": 14.821173,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "famera",
@@ -13286,8 +13755,9 @@
    "inflytt": null,
    "sista_ansokan": null,
    "url": "https://famera.se/ledig-hyresratt/2-rok-seminarievagen-34",
-   "lat": null,
-   "lon": null,
+   "lat": 56.88746,
+   "lon": 14.803034,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "famera",
@@ -13314,8 +13784,9 @@
    "inflytt": null,
    "sista_ansokan": null,
    "url": "https://famera.se/ledig-hyresratt/2-rok-kungsvagen-65-a",
-   "lat": null,
-   "lon": null,
+   "lat": 56.888419,
+   "lon": 14.80562,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "famera",
@@ -13342,8 +13813,9 @@
    "inflytt": null,
    "sista_ansokan": null,
    "url": "https://famera.se/ledig-hyresratt/1-rok-smedsvangen-44-b",
-   "lat": null,
-   "lon": null,
+   "lat": 56.853541,
+   "lon": 14.821173,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "famera",
@@ -13370,8 +13842,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": null,
    "url": "https://minasidor.cafastigheter.se/ledigt/detalj/id/43702-15607",
-   "lat": null,
-   "lon": null,
+   "lat": 56.897941,
+   "lon": 14.796208,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "cafastigheter",
@@ -13398,8 +13871,9 @@
    "inflytt": "2027-04-07",
    "sista_ansokan": null,
    "url": "https://minasidor.cafastigheter.se/ledigt/detalj/id/43702-15211",
-   "lat": null,
-   "lon": null,
+   "lat": 56.897941,
+   "lon": 14.796208,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "cafastigheter",
@@ -13426,8 +13900,9 @@
    "inflytt": "2027-04-12",
    "sista_ansokan": null,
    "url": "https://minasidor.cafastigheter.se/ledigt/detalj/id/43701-13905",
-   "lat": null,
-   "lon": null,
+   "lat": 56.897941,
+   "lon": 14.796208,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "cafastigheter",
@@ -13454,8 +13929,9 @@
    "inflytt": null,
    "sista_ansokan": null,
    "url": "https://minasidor.cafastigheter.se/ledigt/detalj/id/43701-13106",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "cafastigheter",
@@ -13482,8 +13958,9 @@
    "inflytt": null,
    "sista_ansokan": null,
    "url": "https://minasidor.cafastigheter.se/ledigt/detalj/id/43701-12933",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "cafastigheter",
@@ -13510,8 +13987,9 @@
    "inflytt": null,
    "sista_ansokan": null,
    "url": "https://minasidor.cafastigheter.se/ledigt/detalj/id/43701-11810",
-   "lat": null,
-   "lon": null,
+   "lat": 56.898993,
+   "lon": 14.789772,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "cafastigheter",
@@ -13538,8 +14016,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": null,
    "url": "https://minasidor.cafastigheter.se/ledigt/detalj/id/43501-20218",
-   "lat": null,
-   "lon": null,
+   "lat": 56.894548,
+   "lon": 14.800054,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "cafastigheter",
@@ -13566,8 +14045,9 @@
    "inflytt": null,
    "sista_ansokan": null,
    "url": "https://minasidor.cafastigheter.se/ledigt/detalj/id/43501-20213",
-   "lat": null,
-   "lon": null,
+   "lat": 56.894548,
+   "lon": 14.800054,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "cafastigheter",
@@ -13594,8 +14074,9 @@
    "inflytt": null,
    "sista_ansokan": null,
    "url": "https://minasidor.cafastigheter.se/ledigt/detalj/id/43501-20121",
-   "lat": null,
-   "lon": null,
+   "lat": 56.894548,
+   "lon": 14.800054,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "cafastigheter",
@@ -13622,8 +14103,9 @@
    "inflytt": "2027-04-19",
    "sista_ansokan": null,
    "url": "https://minasidor.cafastigheter.se/ledigt/detalj/id/43501-20111",
-   "lat": null,
-   "lon": null,
+   "lat": 56.894548,
+   "lon": 14.800054,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "cafastigheter",
@@ -13650,8 +14132,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2027-01-07",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35810040",
-   "lat": null,
-   "lon": null,
+   "lat": 56.842536,
+   "lon": 14.824785,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "brinova",
@@ -13678,8 +14161,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2027-01-07",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35810004",
-   "lat": null,
-   "lon": null,
+   "lat": 56.842536,
+   "lon": 14.824785,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "brinova",
@@ -13706,8 +14190,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35810002",
-   "lat": null,
-   "lon": null,
+   "lat": 56.842536,
+   "lon": 14.824785,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "brinova",
@@ -13736,6 +14221,7 @@
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35610068",
    "lat": 56.887006,
    "lon": 14.794684,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "brinova",
@@ -13764,6 +14250,7 @@
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35610061",
    "lat": 56.887006,
    "lon": 14.794684,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "brinova",
@@ -13792,6 +14279,7 @@
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35610055",
    "lat": 56.887006,
    "lon": 14.794684,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "brinova",
@@ -13820,6 +14308,7 @@
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35610054",
    "lat": 56.887006,
    "lon": 14.794684,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "brinova",
@@ -13846,8 +14335,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": "2026-12-30",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35510089",
-   "lat": null,
-   "lon": null,
+   "lat": 56.885326,
+   "lon": 14.793343,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "brinova",
@@ -13874,8 +14364,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-30",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35510073",
-   "lat": null,
-   "lon": null,
+   "lat": 56.885326,
+   "lon": 14.793343,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "brinova",
@@ -13902,8 +14393,9 @@
    "inflytt": null,
    "sista_ansokan": "2027-01-04",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35510069",
-   "lat": null,
-   "lon": null,
+   "lat": 56.885326,
+   "lon": 14.793343,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "brinova",
@@ -13930,8 +14422,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-30",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35410143",
-   "lat": null,
-   "lon": null,
+   "lat": 56.835986,
+   "lon": 14.817264,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "brinova",
@@ -13958,8 +14451,9 @@
    "inflytt": "2027-02-09",
    "sista_ansokan": "2026-12-23",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35410137",
-   "lat": null,
-   "lon": null,
+   "lat": 56.835986,
+   "lon": 14.817264,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "brinova",
@@ -13986,8 +14480,9 @@
    "inflytt": null,
    "sista_ansokan": "2027-01-04",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35410115",
-   "lat": null,
-   "lon": null,
+   "lat": 56.835986,
+   "lon": 14.817264,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "brinova",
@@ -14016,6 +14511,7 @@
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35320016",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "brinova",
@@ -14044,6 +14540,7 @@
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35320013",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "brinova",
@@ -14072,6 +14569,7 @@
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35320008",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "brinova",
@@ -14100,6 +14598,7 @@
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35310024",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "brinova",
@@ -14126,8 +14625,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2027-01-07",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35310015",
-   "lat": null,
-   "lon": null,
+   "lat": 56.833806,
+   "lon": 14.806222,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "brinova",
@@ -14156,6 +14656,7 @@
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35210039",
    "lat": 56.887022,
    "lon": 14.795579,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "brinova",
@@ -14184,6 +14685,7 @@
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35210021",
    "lat": 56.887166,
    "lon": 14.795226,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "brinova",
@@ -14210,8 +14712,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2027-01-07",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35110040",
-   "lat": null,
-   "lon": null,
+   "lat": 56.888247,
+   "lon": 14.793929,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "brinova",
@@ -14238,8 +14741,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-29",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35110010",
-   "lat": null,
-   "lon": null,
+   "lat": 56.888247,
+   "lon": 14.793929,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "brinova",
@@ -14268,6 +14772,7 @@
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35010032",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "brinova",
@@ -14294,8 +14799,9 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-29",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35010012",
-   "lat": null,
-   "lon": null,
+   "lat": 56.834319,
+   "lon": 14.797751,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "brinova",
@@ -14324,6 +14830,7 @@
    "url": "https://battenfastigheter.se/lagenheter/lediga-lagenheter/",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "batten",
@@ -14350,8 +14857,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": null,
    "url": "https://battenfastigheter.se/lagenheter/lediga-lagenheter/",
-   "lat": null,
-   "lon": null,
+   "lat": 56.879639,
+   "lon": 14.806408,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "batten",
@@ -14378,8 +14886,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": null,
    "url": "https://battenfastigheter.se/lagenheter/lediga-lagenheter/",
-   "lat": null,
-   "lon": null,
+   "lat": 56.860477,
+   "lon": 14.818483,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "batten",
@@ -14406,8 +14915,9 @@
    "inflytt": null,
    "sista_ansokan": null,
    "url": "https://battenfastigheter.se/lagenheter/lediga-lagenheter/",
-   "lat": null,
-   "lon": null,
+   "lat": 56.860477,
+   "lon": 14.818483,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "batten",
@@ -14436,6 +14946,7 @@
    "url": "https://battenfastigheter.se/lagenheter/lediga-lagenheter/",
    "lat": null,
    "lon": null,
+   "lage": null,
    "kallor": [
     {
      "kalla": "batten",
@@ -14462,8 +14973,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": null,
    "url": "https://battenfastigheter.se/lagenheter/lediga-lagenheter/",
-   "lat": null,
-   "lon": null,
+   "lat": 56.879639,
+   "lon": 14.806408,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "batten",
@@ -14492,6 +15004,7 @@
    "url": "https://battenfastigheter.se/lagenheter/lediga-lagenheter/",
    "lat": 56.909535,
    "lon": 14.736852,
+   "lage": "hus",
    "kallor": [
     {
      "kalla": "batten",
@@ -14518,8 +15031,9 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": null,
    "url": "https://battenfastigheter.se/lagenheter/lediga-lagenheter/",
-   "lat": null,
-   "lon": null,
+   "lat": 56.909175,
+   "lon": 14.737872,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "batten",
@@ -14546,8 +15060,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": null,
    "url": "https://battenfastigheter.se/lagenheter/lediga-lagenheter/",
-   "lat": null,
-   "lon": null,
+   "lat": 56.878919,
+   "lon": 14.819029,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "batten",
@@ -14574,8 +15089,9 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": null,
    "url": "https://battenfastigheter.se/lagenheter/lediga-lagenheter/",
-   "lat": null,
-   "lon": null,
+   "lat": 56.906521,
+   "lon": 14.739316,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "batten",
@@ -14602,8 +15118,9 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": null,
    "url": "https://battenfastigheter.se/lagenheter/lediga-lagenheter/",
-   "lat": null,
-   "lon": null,
+   "lat": 56.887081,
+   "lon": 14.82267,
+   "lage": "gata",
    "kallor": [
     {
      "kalla": "batten",
