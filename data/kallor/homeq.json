@@ -1,6 +1,42 @@
 {
- "hamtad": "2026-12-22T11:48:21+00:00",
+ "hamtad": "2026-12-22T12:53:08+00:00",
  "annonser": [
+  {
+   "id": "homeq:301345",
+   "kalla": "homeq",
+   "hyresvard": "Lansa",
+   "typ": "bostad",
+   "adress": "Wennerbergsgatan 2B",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 2.0,
+   "yta": 54.1,
+   "hyra": 8128,
+   "inflytt": "2027-04-01",
+   "sista_ansokan": null,
+   "url": "https://www.homeq.se/lagenhet/301345-2rum-växjö-kronobergs-län-wennerbergsgatan-2b",
+   "lat": 56.8757245,
+   "lon": 14.7982191
+  },
+  {
+   "id": "homeq:301342",
+   "kalla": "homeq",
+   "hyresvard": "Lansa",
+   "typ": "bostad",
+   "adress": "Norrtullsgatan 14",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 1.0,
+   "yta": 27.8,
+   "hyra": 6353,
+   "inflytt": "2027-04-01",
+   "sista_ansokan": null,
+   "url": "https://www.homeq.se/lagenhet/301342-1rum-växjö-kronobergs-län-norrtullsgatan-14",
+   "lat": 56.8825307,
+   "lon": 14.8133375
+  },
   {
    "id": "homeq:301001",
    "kalla": "homeq",

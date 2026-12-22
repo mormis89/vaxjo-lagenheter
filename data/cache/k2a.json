@@ -1097,12 +1097,6 @@
   "lgh_nr": "903",
   "sista_ansokan": "2026-12-27"
  },
- "bqGhXdmm4bBrxJdcDxHFdFqc": {
-  "adress": "Universitetsgatan 18 A",
-  "ort": "Karlstad",
-  "lgh_nr": "1106",
-  "sista_ansokan": "2026-12-27"
- },
  "vJ6RMRkVB9XgJHTHkh7mx7V8": {
   "adress": "Jan Brauners väg 1 A",
   "ort": "Uppsala",
@@ -1365,12 +1359,6 @@
   "adress": "Dragonvägen 13",
   "ort": "Örebro",
   "lgh_nr": "1302",
-  "sista_ansokan": "2026-12-26"
- },
- "dgBRXbhDjfWhvdqggWBWgHXq": {
-  "adress": "Dragonvägen 3",
-  "ort": "Örebro",
-  "lgh_nr": "1316",
   "sista_ansokan": "2026-12-26"
  },
  "gh7C4pDKrX84QKCDppYDqfQt": {
@@ -1894,5 +1882,11 @@
   "ort": "Sundsvall",
   "lgh_nr": "1001 E",
   "sista_ansokan": "2026-12-23"
+ },
+ "y8qQ4xRg6Qv8PTJhxT8PCq7Y": {
+  "adress": "Havsfrugatan 7",
+  "ort": "Västerås",
+  "lgh_nr": "1005",
+  "sista_ansokan": "2026-12-28"
  }
 }

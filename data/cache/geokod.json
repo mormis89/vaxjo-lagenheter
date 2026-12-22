@@ -1119,5 +1119,113 @@
   "lat": null,
   "lon": null,
   "datum": "2026-12-22"
+ },
+ "ejdervägen 55 b|lammhult": {
+  "lat": null,
+  "lon": null,
+  "datum": "2026-12-22"
+ },
+ "ejdervägen 33 b|lammhult": {
+  "lat": null,
+  "lon": null,
+  "datum": "2026-12-22"
+ },
+ "hjalmar petris väg 2|växjö": {
+  "lat": 56.89684,
+  "lon": 14.790938,
+  "kalla": "OpenStreetMap",
+  "datum": "2026-12-22"
+ },
+ "rönnvägen 3 c|braås": {
+  "lat": null,
+  "lon": null,
+  "datum": "2026-12-22"
+ },
+ "högövägen 26|växjö": {
+  "lat": null,
+  "lon": null,
+  "datum": "2026-12-22"
+ },
+ "skansvägen 216 f|rottne": {
+  "lat": null,
+  "lon": null,
+  "datum": "2026-12-22"
+ },
+ "gransholmsvägen 101 a|gemla": {
+  "lat": null,
+  "lon": null,
+  "datum": "2026-12-22"
+ },
+ "p g vejdes väg 18 b|växjö": {
+  "lat": 56.852925,
+  "lon": 14.825292,
+  "kalla": "OpenStreetMap",
+  "datum": "2026-12-22"
+ },
+ "höstvägen 24|växjö": {
+  "lat": null,
+  "lon": null,
+  "datum": "2026-12-22"
+ },
+ "norrgatan 9f|växjö": {
+  "lat": null,
+  "lon": null,
+  "datum": "2026-12-22"
+ },
+ "toragårdsvägen 14|öjaby": {
+  "lat": 56.909535,
+  "lon": 14.736852,
+  "kalla": "OpenStreetMap",
+  "datum": "2026-12-22"
+ },
+ "norrgatan 9a|växjö": {
+  "lat": null,
+  "lon": null,
+  "datum": "2026-12-22"
+ },
+ "risingevägen 18|växjö": {
+  "lat": null,
+  "lon": null,
+  "datum": "2026-12-22"
+ },
+ "sven baelters väg 3|växjö": {
+  "lat": null,
+  "lon": null,
+  "datum": "2026-12-22"
+ },
+ "öjabyvägen 45c|öjaby": {
+  "lat": null,
+  "lon": null,
+  "datum": "2026-12-22"
+ },
+ "skogsuddevägen 10a|växjö": {
+  "lat": null,
+  "lon": null,
+  "datum": "2026-12-22"
+ },
+ "toragårdsvägen 8|öjaby": {
+  "lat": null,
+  "lon": null,
+  "datum": "2026-12-22"
+ },
+ "skogsuddevägen 18a|växjö": {
+  "lat": null,
+  "lon": null,
+  "datum": "2026-12-22"
+ },
+ "högövägen 5|växjö": {
+  "lat": null,
+  "lon": null,
+  "datum": "2026-12-22"
+ },
+ "högövägen 7|växjö": {
+  "lat": null,
+  "lon": null,
+  "datum": "2026-12-22"
+ },
+ "högövägen 3|växjö": {
+  "lat": null,
+  "lon": null,
+  "datum": "2026-12-22"
  }
 }

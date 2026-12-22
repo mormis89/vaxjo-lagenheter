@@ -1822,5 +1822,29 @@
   "ort": "Lammhult",
   "lgh_nr": "1201",
   "sista_ansokan": "2026-12-24"
+ },
+ "7kGh4YTqjf6wQGPWr4yvFKWb": {
+  "adress": "Näktergalsgränd 23 ",
+  "ort": "Lammhult",
+  "lgh_nr": "1102",
+  "sista_ansokan": "2026-12-27"
+ },
+ "7gjgwDfHKYf4jXpMBpGfvCGV": {
+  "adress": "Ejdervägen 55 B",
+  "ort": "Lammhult",
+  "lgh_nr": null,
+  "sista_ansokan": "2026-12-27"
+ },
+ "f4RYyQqPgK8MVMQDKpjKWjmP": {
+  "adress": "Ejdervägen 33 B",
+  "ort": "Lammhult",
+  "lgh_nr": null,
+  "sista_ansokan": "2026-12-27"
+ },
+ "KYphqB6qmxhmgmfckm9pbVMQ": {
+  "adress": "P G Vejdes väg 18 B",
+  "ort": "Växjö",
+  "lgh_nr": "1205",
+  "sista_ansokan": "2026-12-25"
  }
 }

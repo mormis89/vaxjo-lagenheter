@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-22T11:23:45+00:00",
+ "hamtad": "2026-12-22T12:51:37+00:00",
  "annonser": [
   {
    "id": "victoriahem:6402-002-00961",
@@ -34,6 +34,24 @@
    "inflytt": "2027-01-02",
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-022-80644",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "victoriahem:6401-024-10003",
+   "kalla": "victoriahem",
+   "hyresvard": "Victoriahem",
+   "typ": "bostad",
+   "adress": "Höstvägen 24",
+   "omrade": "Dalbo",
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 2.0,
+   "yta": 55.0,
+   "hyra": 8323,
+   "inflytt": "2027-04-01",
+   "sista_ansokan": null,
+   "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-024-10003",
    "lat": null,
    "lon": null
   },
