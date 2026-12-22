@@ -1,94 +1,171 @@
+/* Färger: papper, bläck och lingon. Typsnitt: systemets serif för rubriker, sans för text. */
 :root {
-  --text: #1d232a;
-  --svag: #5a6672;
-  --linje: #d9dee3;
-  --yta: #ffffff;
-  --bakgrund: #f4f6f8;
-  --accent: #1f5f99;
+  --papper: #f4f1ea;
+  --kort: #fffdf8;
+  --black: #1d1c19;
+  --svag: #6a655b;
+  --linje: #e0dacd;
+  --lingon: #b3372b;
+  --lingon-mjuk: #f3dcd6;
+  --gran: #2e5a4c;
   --varning: #8a5a00;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --text: #e6e9ec;
-    --svag: #a3adb7;
-    --linje: #333b44;
-    --yta: #1b2128;
-    --bakgrund: #12171c;
-    --accent: #7fb6ea;
+    --papper: #171613;
+    --kort: #201e1a;
+    --black: #ece7dc;
+    --svag: #a59f93;
+    --linje: #36332c;
+    --lingon: #f08070;
+    --lingon-mjuk: #3d2420;
+    --gran: #8cc4b0;
     --varning: #e3b04b;
   }
 }
 * { box-sizing: border-box; }
-body {
-  margin: 0;
-  font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  color: var(--text);
-  background: var(--bakgrund);
-}
-.sidhuvud, main, .sidfot { max-width: 960px; margin: 0 auto; padding: 0 16px; }
-.sidhuvud { padding-top: 20px; }
-h1 { font-size: 1.5rem; margin: 0 0 4px; }
-.uppdaterad, .antal, .kalla { color: var(--svag); margin: 4px 0 12px; font-size: .95rem; }
-a { color: var(--accent); }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font: 16px/1.45 var(--sans); color: var(--black); background: var(--papper); }
+a { color: var(--lingon); text-underline-offset: 2px; }
+[hidden] { display: none !important; }
 
-.flikar { display: flex; gap: 4px; border-bottom: 1px solid var(--linje); margin-bottom: 16px; }
+/* Sidhuvud */
+.topp {
+  display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 24px;
+  max-width: 1440px; margin: 0 auto; padding: 22px 20px 0;
+  border-bottom: 2px solid var(--black);
+}
+h1 { font: 600 1.85rem/1.1 var(--serif); letter-spacing: -.01em; margin: 0; }
+h1 span { font-weight: 400; font-style: italic; color: var(--svag); }
+.uppdaterad { color: var(--svag); margin: 6px 0 12px; font-size: .9rem; }
+.flikar { display: flex; gap: 22px; }
 .flikar a {
-  padding: 8px 14px; text-decoration: none; color: var(--svag);
-  border-bottom: 3px solid transparent; margin-bottom: -1px;
+  padding: 0 0 10px; text-decoration: none; color: var(--svag); font-weight: 500;
+  border-bottom: 3px solid transparent; margin-bottom: -2px;
 }
-.flikar a[aria-current="page"] { color: var(--text); border-bottom-color: var(--accent); font-weight: 600; }
+.flikar a[aria-current="page"] { color: var(--black); border-bottom-color: var(--lingon); }
 
+main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
+.smal { max-width: 760px; }
+
+/* Filter */
 .filter {
-  display: grid; gap: 10px 12px;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-  background: var(--yta); border: 1px solid var(--linje); border-radius: 8px; padding: 12px;
+  display: grid; gap: 10px 12px; padding: 16px 0;
+  grid-template-columns: minmax(200px, 2fr) repeat(7, minmax(0, 1fr));
+  border-bottom: 1px solid var(--linje);
 }
-.filter label { min-width: 0; display: flex; flex-direction: column; font-size: .85rem; color: var(--svag); gap: 4px; }
+.filter label { min-width: 0; display: flex; flex-direction: column; gap: 4px;
+  font-size: .72rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--svag); }
 .filter input, .filter select {
-  font: inherit; color: var(--text); background: var(--bakgrund);
-  border: 1px solid var(--linje); border-radius: 6px; padding: 7px 8px; min-height: 40px;
-  width: 100%; box-sizing: border-box;
+  font: 400 1rem var(--sans); letter-spacing: 0; text-transform: none; color: var(--black); background: var(--kort);
+  border: 1px solid var(--linje); border-radius: 4px; padding: 7px 9px; min-height: 40px; width: 100%;
 }
+.filter input:focus, .filter select:focus { outline: 2px solid var(--lingon); outline-offset: -1px; border-color: transparent; }
 
+/* Lista + karta */
+.arbetsyta { display: grid; grid-template-columns: minmax(380px, 5fr) 6fr; gap: 0 28px; align-items: start; }
+.kartkolumn { order: 2; position: sticky; top: 0; padding-top: 16px; }
+.karta { height: calc(100vh - 80px); min-height: 360px; border: 1px solid var(--linje); background: var(--linje); }
+.kartrad { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 8px 0 12px; }
+.utsnitt { font-size: .9rem; display: flex; align-items: center; gap: 6px; cursor: pointer; }
+.utsnitt input { accent-color: var(--lingon); width: 17px; height: 17px; margin: 0; }
+.kartnot { font-size: .85rem; color: var(--svag); margin: 0; }
+.listkolumn { order: 1; min-width: 0; }
+.listhuvud { display: flex; align-items: baseline; justify-content: space-between; padding: 16px 0 6px; }
+.antal, .kalla { color: var(--svag); margin: 0; font-size: .95rem; }
+.antal b { color: var(--black); font: 600 1.25rem var(--serif); }
+.kartknapp, .filterknapp { display: none; }
+.leaflet-tile-pane { filter: saturate(.55) sepia(.12) contrast(.95); }
+@media (prefers-color-scheme: dark) { .leaflet-tile-pane { filter: invert(.9) hue-rotate(180deg) saturate(.45) brightness(.95); } }
+
+/* Annonser: rader, inte kort */
 .annonser, .vardar, #kallor { list-style: none; padding: 0; margin: 0; }
-.annons, .vard {
-  background: var(--yta); border: 1px solid var(--linje); border-radius: 8px;
-  padding: 12px 14px; margin-bottom: 10px;
-}
-.annons h2, .vard h2 { font-size: 1.05rem; margin: 0 0 2px; }
-.annons h2 a { text-decoration: none; }
-.annons h2 a:hover { text-decoration: underline; }
-.plats, .vard .adress { color: var(--svag); margin: 0 0 8px; font-size: .95rem; }
-.fakta { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0; padding: 0; list-style: none; }
-.fakta li b { font-weight: 600; }
+.annons { padding: 14px 10px 14px 12px; margin: 0 -10px 0 -12px; border-bottom: 1px solid var(--linje);
+  border-left: 3px solid transparent; transition: background .12s; }
+.annons:hover, .annons.markerad { background: var(--kort); border-left-color: var(--lingon); }
+.annons.blink { animation: blink 1.4s ease-out; }
+@keyframes blink { from { background: var(--lingon-mjuk); } to { background: transparent; } }
+.rad1 { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.annons h2 { font: 600 1.15rem/1.25 var(--serif); margin: 0; }
+.annons h2 a { color: var(--black); text-decoration: none; }
+.annons h2 a:hover { color: var(--lingon); text-decoration: underline; }
+.hyra { font: 600 1.15rem var(--serif); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.hyra small { font: 400 .8rem var(--sans); color: var(--svag); }
+.plats { color: var(--svag); margin: 2px 0 6px; font-size: .93rem; }
+.fakta { display: flex; flex-wrap: wrap; gap: 2px 0; margin: 0; padding: 0; list-style: none; font-size: .93rem; }
+.fakta li:not(:last-child)::after { content: "·"; margin: 0 8px; color: var(--svag); }
+.fakta li span { color: var(--svag); }
 .saknas { color: var(--svag); font-style: italic; }
-.etiketter { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px; font-size: .8rem; }
-.etikett { border: 1px solid var(--linje); border-radius: 999px; padding: 1px 8px; color: var(--svag); }
-.etikett.ny { border-color: var(--accent); color: var(--accent); }
-.etikett.sparr { border-color: var(--varning); color: var(--varning); }
-.fler-kallor { font-size: .85rem; color: var(--svag); margin-top: 6px; }
+.etiketter { margin-top: 7px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px;
+  font-size: .72rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--svag); }
+.etikett { white-space: nowrap; }
+.etikett.ny { color: #fff; background: var(--lingon); padding: 1px 6px; border-radius: 2px; text-decoration: none; }
+.etikett.sparr { color: var(--varning); }
+.visapakarta { font: inherit; letter-spacing: inherit; text-transform: inherit; color: var(--gran); background: none;
+  border: 0; padding: 0; cursor: pointer; margin-left: auto; }
+.visapakarta:hover { text-decoration: underline; }
+.fler-kallor { font-size: .85rem; color: var(--svag); margin: 6px 0 0; }
 
-.sidfot { color: var(--svag); font-size: .9rem; padding-bottom: 40px; margin-top: 24px; }
+/* Hyresvärdar */
+.ingress { font: 1.1rem/1.5 var(--serif); margin: 20px 0 8px; }
+.vard { padding: 14px 0; border-bottom: 1px solid var(--linje); }
+.vard h2 { font: 600 1.15rem var(--serif); margin: 0 0 4px; }
+
+/* Kartmarkörer */
+.markor { display: inline-block; transform: translate(-50%, -100%); white-space: nowrap;
+  font: 600 12px/1 var(--sans); color: #fff; background: var(--lingon); padding: 5px 7px; border-radius: 3px;
+  box-shadow: 0 1px 3px rgba(0,0,0,.35); position: relative; }
+.markor::after { content: ""; position: absolute; left: 50%; bottom: -5px; margin-left: -5px;
+  border: 5px solid transparent; border-bottom: 0; border-top-color: var(--lingon); }
+.markor.grupp { background: var(--gran); }
+.markor.grupp::after { border-top-color: var(--gran); }
+.markor.aktiv { background: var(--black); z-index: 1000; transform: translate(-50%, -100%) scale(1.15); }
+.markor.aktiv::after { border-top-color: var(--black); }
+.leaflet-marker-icon.lyft { z-index: 10000 !important; }
+.marker-cluster-small, .marker-cluster-medium, .marker-cluster-large { background: rgba(46, 90, 76, .25) !important; }
+.marker-cluster-small div, .marker-cluster-medium div, .marker-cluster-large div {
+  background: var(--gran) !important; color: #fff; font: 600 12px var(--sans); }
+.kartlista { margin: 0; padding: 0; list-style: none; max-height: 260px; overflow: auto; }
+.kartlista li { padding: 6px 0; border-bottom: 1px solid #e4e0d6; }
+.kartlista li:last-child { border-bottom: 0; }
+.kartlista button { font: inherit; font-size: 12px; color: #2e5a4c; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; }
+.leaflet-popup-content { font: 14px/1.4 var(--sans); }
+.leaflet-popup-content a { color: #b3372b; font-weight: 600; }
+
+/* Sidfot */
+.sidfot { max-width: 1440px; margin: 32px auto 0; padding: 16px 20px 40px; color: var(--svag); font-size: .9rem; border-top: 1px solid var(--linje); }
 .sidfot summary { cursor: pointer; }
 #kallor li { padding: 2px 0; }
 #kallor .fel { color: var(--varning); }
 
-@media (max-width: 520px) {
-  h1 { font-size: 1.25rem; }
-  .filter { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-  .filter label:first-child { grid-column: 1 / -1; }
+/* Mellanbredd: filtret i två rader */
+@media (max-width: 1180px) {
+  .filter { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .sokfalt { grid-column: span 2; }
 }
-
-/* Lista/karta */
-.vyval { display: inline-flex; margin: 12px 0 0; border: 1px solid var(--linje); border-radius: 8px; overflow: hidden; }
-.vyval button { font: inherit; padding: 8px 18px; border: 0; background: var(--yta); color: var(--text); cursor: pointer; min-height: 40px; }
-.vyval button[aria-pressed="true"] { background: var(--accent); color: var(--bakgrund); }
-.karta { height: min(70vh, 640px); border: 1px solid var(--linje); border-radius: 8px; margin-top: 8px; }
-.kartnot { font-size: .85rem; color: var(--svag); }
-.prick { background: #1f5f9e; color: #fff; border: 2px solid #fff; border-radius: 50%; box-shadow: 0 1px 4px rgba(0,0,0,.4);
-  display: flex; align-items: center; justify-content: center; font: 600 12px/1 system-ui, sans-serif; }
-.kartlista { margin: 0; padding: 0; list-style: none; max-height: 260px; overflow: auto; }
-.kartlista li { padding: 6px 0; border-bottom: 1px solid #ddd; }
-.kartlista li:last-child { border-bottom: 0; }
-.leaflet-popup-content { font: 14px/1.4 system-ui, sans-serif; }
+/* Mobil och smal skärm: kartan överst, kan fällas ihop */
+@media (max-width: 860px) {
+  .topp, main { padding-left: 14px; padding-right: 14px; }
+  h1 { font-size: 1.45rem; }
+  h1 span { display: block; font-size: 1.05rem; }
+  .filter { grid-template-columns: minmax(0, 1fr) auto; padding: 12px 0; }
+  .filter.oppen { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .filter:not(.oppen) label:not(.sokfalt) { display: none; }
+  .filter:not(.oppen) .sokfalt, .filter.oppen .sokfalt { grid-column: 1; }
+  .uppdaterad { margin-bottom: 8px; }
+  .topp { padding-top: 14px; }
+  .filterknapp { display: block; align-self: end; font: 600 .9rem var(--sans); color: var(--black); background: var(--kort);
+    border: 1px solid var(--linje); border-radius: 4px; padding: 0 14px; min-height: 40px; cursor: pointer; }
+  .filterknapp[aria-expanded="true"] { background: var(--black); color: var(--papper); }
+  .arbetsyta { display: flex; flex-direction: column; }
+  .kartkolumn { position: static; order: 1; padding-top: 12px; width: 100%; }
+  .karta { height: 42vh; min-height: 240px; }
+  .listkolumn { order: 2; width: 100%; }
+  .listhuvud { padding-top: 4px; }
+  .kartknapp { display: inline-block; font: 600 .85rem var(--sans); color: var(--gran); background: none;
+    border: 1px solid var(--linje); border-radius: 4px; padding: 6px 10px; min-height: 36px; cursor: pointer; }
+  .annons { margin: 0 -14px; padding-left: 14px; padding-right: 14px; }
+}

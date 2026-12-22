@@ -8,9 +8,11 @@
   <link rel="stylesheet" href="stil.css">
 </head>
 <body>
-  <header class="sidhuvud">
-    <h1>Lediga hyreslägenheter i Växjö</h1>
-    <p class="uppdaterad" id="uppdaterad">Laddar …</p>
+  <header class="topp">
+    <div class="varumarke">
+      <h1>Lediga hyreslägenheter <span>i Växjö kommun</span></h1>
+      <p class="uppdaterad" id="uppdaterad">Laddar …</p>
+    </div>
     <nav class="flikar" aria-label="Vy">
       <a href="#lagenheter" id="flik-lagenheter" aria-current="page">Lägenheter</a>
       <a href="#vardar" id="flik-vardar">Hyresvärdar</a>
@@ -20,7 +22,8 @@
   <main>
     <section id="vy-lagenheter" aria-labelledby="flik-lagenheter">
       <form class="filter" id="filter" role="search">
-        <label>Sök <input type="search" name="sok" placeholder="Adress, område, värd"></label>
+        <label class="sokfalt">Sök <input type="search" name="sok" placeholder="Adress, område eller hyresvärd"></label>
+        <button type="button" class="filterknapp" id="fler-filter" aria-expanded="false" aria-controls="filter">Filter</button>
         <label>Var
           <select name="var">
             <option value="kommun">Hela kommunen</option>
@@ -52,18 +55,27 @@
           </select>
         </label>
       </form>
-      <div class="vyval" role="group" aria-label="Visa som">
-        <button type="button" id="visa-lista" aria-pressed="true">Lista</button>
-        <button type="button" id="visa-karta" aria-pressed="false">Karta</button>
+
+      <div class="arbetsyta">
+        <div class="kartkolumn" id="kartkolumn">
+          <div id="karta" class="karta" role="region" aria-label="Karta över lediga lägenheter"></div>
+          <div class="kartrad">
+            <label class="utsnitt"><input type="checkbox" id="utsnitt"> Lista bara det som syns på kartan</label>
+            <p class="kartnot" id="kartnot"></p>
+          </div>
+        </div>
+        <div class="listkolumn">
+          <div class="listhuvud">
+            <p class="antal" id="antal" aria-live="polite"></p>
+            <button type="button" class="kartknapp" id="vaxla-karta" aria-controls="kartkolumn" aria-expanded="true">Dölj karta</button>
+          </div>
+          <ul class="annonser" id="annonser"></ul>
+        </div>
       </div>
-      <p class="antal" id="antal" aria-live="polite"></p>
-      <div id="karta" class="karta" hidden></div>
-      <p class="kartnot" id="kartnot" hidden></p>
-      <ul class="annonser" id="annonser"></ul>
     </section>
 
-    <section id="vy-vardar" aria-labelledby="flik-vardar" hidden>
-      <p>Hyresvärdar i Växjö kommun som har lediga lägenheter här eller en egen webbplats.
+    <section id="vy-vardar" class="smal" aria-labelledby="flik-vardar" hidden>
+      <p class="ingress">Hyresvärdar i Växjö kommun som har lediga lägenheter här eller en egen webbplats.
         Fler hittas via SCB:s företagsregister och läggs till när vi har kontrollerat var de annonserar.</p>
       <p class="antal" id="vardar-antal"></p>
       <ul class="vardar" id="vardar"></ul>
