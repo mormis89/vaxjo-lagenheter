@@ -42,7 +42,12 @@ def tolka_lista(html_text: str) -> list[dict]:
 def tolka_detalj(html_text: str) -> dict:
     text = rensa(BeautifulSoup(html_text, "html.parser").get_text(" "))
     m = re.search(r"Publicerad till\s+(\d{4}-\d{2}-\d{2})", text)
-    return {"sista_ansokan": m.group(1) if m else None}
+    har = set(re.findall(r'data-cy="object-property-([\w-]+)"', html_text))
+    return {
+        "sista_ansokan": m.group(1) if m else None,
+        "balkong": bool(har & {"balkong", "balkong-ja", "inglasad-balkong"}) or None,
+        "uteplats": bool(har & {"uteplats", "uteplats-ja"}) or None,
+    }
 
 
 def hitta_ortfilter(html_text: str, ort: str) -> str | None:
@@ -77,12 +82,13 @@ def hamta(klient, kalla: dict, cache: dict, i_kommunen) -> list[dict]:
         if not i_kommunen(p["ort"]):
             continue
         url = f"{bas}/ledigt/detalj/id/{oid}"
-        if oid not in cache:
+        if oid not in cache or "balkong" not in cache[oid]:  # äldre cache saknar uppgiften
             cache[oid] = tolka_detalj(klient.text(url))
         ut.append(annons(
             id=f"{kalla['id']}:{oid}", kalla=kalla["id"], hyresvard=kalla["hyresvard"],
             typ=kalla.get("typ", "bostad"), adress=p["adress"], omrade=p["omrade"], ort=p["ort"],
             rum=p["rum"], yta=p["yta"], hyra=p["hyra"], inflytt=p["inflytt"],
             sista_ansokan=cache[oid]["sista_ansokan"], url=url,
+            balkong=cache[oid]["balkong"], uteplats=cache[oid]["uteplats"],
         ))
     return ut

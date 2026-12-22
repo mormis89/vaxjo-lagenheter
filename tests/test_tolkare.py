@@ -32,6 +32,7 @@ def test_momentum_lista_och_detalj():
     assert p["inflytt"] == "2026-10-01"
 
     det = momentum.tolka_detalj(las("mom_det.json"))
+    assert det.pop("balkong") in (True, None) and det.pop("uteplats") in (True, None)
     assert det == {"adress": "Furutåvägen 43 C", "ort": "Växjö", "lgh_nr": "1003", "sista_ansokan": "2026-12-27"}
 
 
@@ -48,8 +49,8 @@ def test_ledigt_lista():
 
 
 def test_ledigt_detalj():
-    assert ledigt.tolka_detalj(las("ledigt_detalj.html")) == {"sista_ansokan": "2027-01-07"}
-    assert ledigt.tolka_detalj("<p>Inget datum här</p>") == {"sista_ansokan": None}
+    assert ledigt.tolka_detalj(las("ledigt_detalj.html"))["sista_ansokan"] == "2027-01-07"
+    assert ledigt.tolka_detalj("<p>Inget datum här</p>") == {"sista_ansokan": None, "balkong": None, "uteplats": None}
 
 
 def test_heimstaden():
@@ -192,3 +193,14 @@ def test_qasa():
     assert priv["inflytt"] == "2027-02-01" and priv["url"] == "https://qasa.com/se/sv/home/1488762"
     assert priv["lat"] is None                                     # Qasas avrundade koordinater används inte
     assert ut["qasa:1496240"]["privat"] is False and ut["qasa:1496240"]["hyresvard"] == "JD Fast AB"
+
+
+def test_balkong_och_uteplats():
+    """Bara källornas egna egenskaper räknas, aldrig fritext."""
+    det = momentum.tolka_detalj({"included": [{"displayName": "Inglasad balkong/uterum"}, {"displayName": "Uteplats"}]})
+    assert det["balkong"] is True and det["uteplats"] is True
+    det = ledigt.tolka_detalj('<p>Två uteplatser</p><div data-cy="object-property-balkong"></div>')
+    assert det["balkong"] is True and det["uteplats"] is None
+    assert ledigt.tolka_detalj('<div data-cy="object-property-balkong-nej"></div>')["balkong"] is None
+    assert homeq.tolka_detalj({"object_ad": {"x": {"has_balcony": False, "has_patio": True}}}) == {
+        "balkong": None, "uteplats": True}

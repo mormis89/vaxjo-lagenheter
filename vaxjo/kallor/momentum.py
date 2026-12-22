@@ -33,7 +33,10 @@ def tolka_detalj(d: dict) -> dict:
     """Uppgifter som bara finns på detaljnivå. Ändras sällan och cachas."""
     plats = d.get("location") or {}
     adr = plats.get("address") or {}
+    har = {(x.get("displayName") or "").casefold() for x in d.get("included") or []}
     return {
+        "balkong": bool(har & {"balkong", "inglasad balkong/uterum"}) or None,
+        "uteplats": "uteplats" in har or None,
         "adress": adr.get("address"),
         "ort": stor_bokstav(adr.get("city")),
         "lgh_nr": plats.get("officialApartmentNumber"),
@@ -61,7 +64,7 @@ def hamta(klient, kalla: dict, cache: dict, i_kommunen) -> list[dict]:
         oid = p["objekt_id"]
         if p["ort"] and not i_kommunen(p["ort"]):
             continue  # Listan visar redan att objektet ligger utanför kommunen.
-        if oid not in cache:
+        if oid not in cache or "balkong" not in cache[oid]:  # äldre cache saknar uppgiften
             cache[oid] = tolka_detalj(klient.json(f"{api}/{oid}", headers=huvud))
         det = cache[oid]
         if not i_kommunen(det["ort"] or p["ort"]):
@@ -80,6 +83,7 @@ def hamta(klient, kalla: dict, cache: dict, i_kommunen) -> list[dict]:
             hyra=p["hyra"],
             inflytt=p["inflytt"],
             sista_ansokan=det["sista_ansokan"],
+            balkong=det["balkong"], uteplats=det["uteplats"],
             url=f"{minasidor}/market/{p['typkod']}/{oid}",
         ))
     return ut

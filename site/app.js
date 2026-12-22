@@ -38,6 +38,7 @@ function filtrera() {
   const sok = f.sok.trim().toLowerCase();
   let lista = data.annonser.filter((a) => {
     if (a.privat && !f.privat) return false;
+    if (f.utemiljo && !(a.balkong || a.uteplats)) return false;
     if (f.var === "tatort" && !a.tatort) return false;
     if (f.var === "ovriga" && a.tatort) return false;
     if (f.typ && a.typ !== f.typ) return false;
@@ -110,6 +111,7 @@ function annonsHtml(a) {
       <li>${eller(a.rum, (v) => tal(v) + " rum")}${a.rum === null || a.rum === undefined ? " <span>(rum)</span>" : ""}</li>
       <li>${eller(a.yta, (v) => tal(v) + " m²")}${a.yta === null || a.yta === undefined ? " <span>(yta)</span>" : ""}</li>
       <li>${tillCentrum}</li>
+      ${a.balkong ? "<li>Balkong</li>" : ""}${a.uteplats ? "<li>Uteplats</li>" : ""}
       <li><span>Inflytt</span> ${eller(a.inflytt, datum)}</li>
       <li><span>Sista ansökan</span> ${eller(a.sista_ansokan, datum)}</li>
     </ul>
@@ -139,7 +141,7 @@ function visaLista() {
 
 function visaAnnonser() {
   const f = Object.fromEntries(new FormData($("#filter")));
-  const aktiva = ["typ", "rum_min", "rum_max", "hyra", "yta_min", "yta_max", "avstand"].filter((k) => f[k]).length
+  const aktiva = ["typ", "rum_min", "rum_max", "hyra", "yta_min", "yta_max", "avstand", "utemiljo"].filter((k) => f[k]).length
     + (f.var !== "kommun" ? 1 : 0) + (f.privat ? 0 : 1);
   $("#fler-filter").textContent = aktiva ? `Filter (${aktiva})` : "Filter";
   senastFiltrerad = filtrera();

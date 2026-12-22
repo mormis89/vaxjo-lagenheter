@@ -4,6 +4,7 @@ from __future__ import annotations
 import re
 
 from ..modell import annons, heltal, iso_datum, rensa, tal
+from ..natverk import HamtFel
 
 # Bara namn som tydligt är bolag eller organisationer sparas. Privatpersoner som hyr ut
 # via HomeQ syns med namn i portalen, men vi lagrar inga personuppgifter.
@@ -19,6 +20,7 @@ def ar_bolag(namn: str | None) -> bool:
 
 
 SOK = "https://api.homeq.se/api/v3/search"
+OBJEKT = "https://api.homeq.se/api/v1/object/{}"
 VARDAR = "https://homeq-media-live.s3.eu-north-1.amazonaws.com/landlords-in-area/municipality-landlord-mapping.json"
 
 
@@ -87,6 +89,16 @@ def projektannonser(projekt: dict, svar: dict) -> list[dict]:
     return ut
 
 
+def tolka_detalj(svar) -> dict:
+    """Balkong och uteplats finns bara på objektet, inte i söklistan."""
+    def finns(o, nyckel: str) -> bool:
+        if isinstance(o, dict):
+            return o.get(nyckel) is True or any(finns(v, nyckel) for v in o.values())
+        return isinstance(o, list) and any(finns(v, nyckel) for v in o)
+
+    return {"balkong": finns(svar, "has_balcony") or None, "uteplats": finns(svar, "has_patio") or None}
+
+
 def hamta(klient, kalla: dict, cache: dict, i_kommunen) -> list[dict]:
     try:
         namn = vardnamn(klient.json(VARDAR), set(kalla.get("kanda_bolag", [])))
@@ -105,6 +117,19 @@ def hamta(klient, kalla: dict, cache: dict, i_kommunen) -> list[dict]:
         if rensa(p.get("municipality")) == kommun and p.get("active_ads"):
             resultat += projektannonser(p, klient.json(SOK, metod="POST", json={"project": p["id"], "amount": 100, "page": 1}))
     ut = tolka(resultat, kalla, namn, kommun)
+    detaljer = cache.get("objekt", {})
+    fel_i_rad = 0
+    for a in ut:
+        oid = a["id"].split(":", 1)[1]
+        if oid not in detaljer and fel_i_rad < 3:
+            try:
+                detaljer[oid] = tolka_detalj(klient.json(OBJEKT.format(oid)))
+                fel_i_rad = 0
+            except (HamtFel, ValueError):  # tillägg: annonsen visas ändå, utan uppgiften
+                fel_i_rad += 1
+        a.update(detaljer.get(oid, {}))
+    sedda = {a["id"].split(":", 1)[1] for a in ut}
+    cache["objekt"] = {k: v for k, v in detaljer.items() if k in sedda}
     # Spara bara namnen som faktiskt används i kommunen.
     anvanda = {a["hyresvard"] for a in ut}
     cache["vardnamn"] = {k: v for k, v in namn.items() if v in anvanda}

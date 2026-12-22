@@ -23,6 +23,8 @@ def tolka(svar: dict, kalla: dict, typ: str = "bostad") -> list[dict]:
             yta=tal(o.get("size_main")), hyra=heltal(o.get("rental_cost")),
             inflytt=iso_datum(o.get("available_from_date")),
             url=o.get("permalink"),
+            balkong=o.get("has_property_balcony") == "1" or None,
+            uteplats=o.get("has_property_terrace") == "1" or None,
             lat=tal(o.get("latitude")), lon=tal(o.get("longitude")),
         ))
     return ut

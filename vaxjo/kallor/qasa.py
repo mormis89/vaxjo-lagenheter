@@ -21,6 +21,7 @@ FRAGA = """query($omrade: [ID!], $offset: Int!) {
         duration { startAsap startOptimal }
         location { route streetNumber locality }
         landlord { professional companyName }
+        traits { type }
       }
     }
   }
@@ -46,6 +47,7 @@ def tolka(hem: list[dict], kalla: dict) -> list[dict]:
         gata = rensa(plats.get("route"))
         nr = rensa(plats.get("streetNumber"))
         start = (h.get("duration") or {}).get("startOptimal")
+        har = {t.get("type") for t in h.get("traits") or []}
         ut.append(annons(
             id=f"{kalla['id']}:{h['id']}", kalla=kalla["id"],
             hyresvard=(rensa(vard.get("companyName")) or None) if bolag else None,
@@ -55,6 +57,7 @@ def tolka(hem: list[dict], kalla: dict) -> list[dict]:
             inflytt=iso_datum(start),
             url=f"https://qasa.com/se/sv/home/{h['id']}",
             privat=not bolag,
+            balkong="balcony" in har or None, uteplats="patio" in har or None,
         ))
     return ut
 

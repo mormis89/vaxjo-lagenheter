@@ -52,7 +52,8 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
   font: 400 1rem var(--sans); letter-spacing: 0; text-transform: none; color: var(--black); background: var(--kort);
   border: 1px solid var(--linje); border-radius: 4px; padding: 7px 9px; min-height: 40px; width: 100%;
 }
-.filter .kryss { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 8px;
+.kryssrad { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px 24px; }
+.filter .kryss { flex-direction: row; align-items: center; gap: 8px;
   font-size: .9rem; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--black); cursor: pointer; }
 .filter .kryss input { width: auto; min-height: 0; accent-color: var(--gran); }
 .etikett.privat { background: #f3e7c9; color: #5c4510; }
@@ -149,7 +150,7 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
   .filter { grid-template-columns: minmax(0, 1fr) auto; margin: 0 -14px; padding: 10px 14px; }
   .filter.oppen { max-height: 75vh; overflow-y: auto; }
   .filter.oppen { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-  .filter:not(.oppen) label:not(.sokfalt) { display: none; }
+  .filter:not(.oppen) label:not(.sokfalt), .filter:not(.oppen) .kryssrad { display: none; }
   .sokfalt { grid-column: auto; }
   .filter:not(.oppen) .sokfalt, .filter.oppen .sokfalt { grid-column: 1; }
   .uppdaterad { margin-bottom: 8px; }
