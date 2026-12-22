@@ -1,0 +1,41 @@
+{
+ "hamtad": "2026-12-22T11:52:49+00:00",
+ "annonser": [
+  {
+   "id": "nordiccare:raskens-1rok-4e6145",
+   "kalla": "nordiccare",
+   "hyresvard": "Nordic Care",
+   "typ": "bostad",
+   "adress": "Raskens väg 209 I",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 1.0,
+   "yta": 34.0,
+   "hyra": 5450,
+   "inflytt": "2027-03-01",
+   "sista_ansokan": null,
+   "url": "https://www.nordiccare.se/lediga-lagenheter/raskens-1rok-4e6145",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "nordiccare:raskens-1rok-825723",
+   "kalla": "nordiccare",
+   "hyresvard": "Nordic Care",
+   "typ": "bostad",
+   "adress": "Raskens väg 209 H",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 1.0,
+   "yta": 34.0,
+   "hyra": 5300,
+   "inflytt": "2027-02-01",
+   "sista_ansokan": null,
+   "url": "https://www.nordiccare.se/lediga-lagenheter/raskens-1rok-825723",
+   "lat": null,
+   "lon": null
+  }
+ ]
+}

@@ -1,11 +1,11 @@
 {
- "uppdaterad": "2026-12-22T11:25:45+00:00",
+ "uppdaterad": "2026-12-22T11:53:04+00:00",
  "kallor": [
   {
    "id": "vidingehem",
    "namn": "Vidingehem (Boplats Växjö)",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T11:23:22+00:00",
+   "senast_lyckad": "2026-12-22T11:05:31+00:00",
    "antal": 302,
    "fel": false
   },
@@ -13,7 +13,7 @@
    "id": "k2a",
    "namn": "K2A",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T11:23:28+00:00",
+   "senast_lyckad": "2026-12-22T11:05:37+00:00",
    "antal": 24,
    "fel": false
   },
@@ -21,7 +21,7 @@
    "id": "heimstaden",
    "namn": "Heimstaden",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T11:23:29+00:00",
+   "senast_lyckad": "2026-12-22T11:05:39+00:00",
    "antal": 23,
    "fel": false
   },
@@ -29,7 +29,7 @@
    "id": "brinova",
    "namn": "Brinova",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T11:23:34+00:00",
+   "senast_lyckad": "2026-12-22T11:05:43+00:00",
    "antal": 24,
    "fel": false
   },
@@ -37,7 +37,7 @@
    "id": "cafastigheter",
    "namn": "CA Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T11:23:41+00:00",
+   "senast_lyckad": "2026-12-22T11:05:50+00:00",
    "antal": 10,
    "fel": false
   },
@@ -45,7 +45,7 @@
    "id": "victoriahem",
    "namn": "Victoriahem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T11:23:45+00:00",
+   "senast_lyckad": "2026-12-22T11:05:54+00:00",
    "antal": 15,
    "fel": false
   },
@@ -53,7 +53,7 @@
    "id": "sveafastigheter",
    "namn": "Sveafastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T11:25:12+00:00",
+   "senast_lyckad": "2026-12-22T11:07:31+00:00",
    "antal": 13,
    "fel": false
   },
@@ -61,7 +61,7 @@
    "id": "nivika",
    "namn": "Nivika",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T11:25:14+00:00",
+   "senast_lyckad": "2026-12-22T11:07:34+00:00",
    "antal": 0,
    "fel": false
   },
@@ -69,7 +69,15 @@
    "id": "m2gruppen",
    "namn": "M2 Gruppen",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T11:25:17+00:00",
+   "senast_lyckad": "2026-12-22T11:07:37+00:00",
+   "antal": 0,
+   "fel": false
+  },
+  {
+   "id": "kfastigheter",
+   "namn": "K-Fastigheter",
+   "aktiv": true,
+   "senast_lyckad": "2026-12-22T11:48:17+00:00",
    "antal": 0,
    "fel": false
   },
@@ -77,7 +85,7 @@
    "id": "homeq",
    "namn": "HomeQ",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T11:25:20+00:00",
+   "senast_lyckad": "2026-12-22T11:48:21+00:00",
    "antal": 48,
    "fel": false
   },
@@ -85,7 +93,7 @@
    "id": "sbs",
    "namn": "SBS Student",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T11:25:32+00:00",
+   "senast_lyckad": "2026-12-22T11:07:53+00:00",
    "antal": 6,
    "fel": false
   },
@@ -93,15 +101,23 @@
    "id": "famera",
    "namn": "Famera",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T11:25:32+00:00",
+   "senast_lyckad": "2026-12-22T11:07:53+00:00",
    "antal": 7,
+   "fel": false
+  },
+  {
+   "id": "nordiccare",
+   "namn": "Nordic Care",
+   "aktiv": true,
+   "senast_lyckad": "2026-12-22T11:52:49+00:00",
+   "antal": 2,
    "fel": false
   },
   {
    "id": "rappe",
    "namn": "Rappe Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T11:25:45+00:00",
+   "senast_lyckad": "2026-12-22T11:07:58+00:00",
    "antal": 5,
    "fel": false
   }
@@ -9656,6 +9672,62 @@
    "tatort": false
   },
   {
+   "id": "nordiccare:raskens-1rok-825723",
+   "kalla": "nordiccare",
+   "hyresvard": "Nordic Care",
+   "typ": "bostad",
+   "adress": "Raskens väg 209 H",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 1.0,
+   "yta": 34.0,
+   "hyra": 5300,
+   "inflytt": "2027-02-01",
+   "sista_ansokan": null,
+   "url": "https://www.nordiccare.se/lediga-lagenheter/raskens-1rok-825723",
+   "lat": null,
+   "lon": null,
+   "kallor": [
+    {
+     "kalla": "nordiccare",
+     "namn": "Nordic Care",
+     "url": "https://www.nordiccare.se/lediga-lagenheter/raskens-1rok-825723"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-22",
+   "tatort": true
+  },
+  {
+   "id": "nordiccare:raskens-1rok-4e6145",
+   "kalla": "nordiccare",
+   "hyresvard": "Nordic Care",
+   "typ": "bostad",
+   "adress": "Raskens väg 209 I",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 1.0,
+   "yta": 34.0,
+   "hyra": 5450,
+   "inflytt": "2027-03-01",
+   "sista_ansokan": null,
+   "url": "https://www.nordiccare.se/lediga-lagenheter/raskens-1rok-4e6145",
+   "lat": null,
+   "lon": null,
+   "kallor": [
+    {
+     "kalla": "nordiccare",
+     "namn": "Nordic Care",
+     "url": "https://www.nordiccare.se/lediga-lagenheter/raskens-1rok-4e6145"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-22",
+   "tatort": true
+  },
+  {
    "id": "k2a:xMFkjGCTrKT8QbdtRJByjkd4",
    "kalla": "k2a",
    "hyresvard": "K2A",
@@ -10442,7 +10514,7 @@
   {
    "id": "homeq:300571",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "NeoBo",
    "typ": "bostad",
    "adress": "Kringelvägen 10A",
    "omrade": null,
@@ -10470,7 +10542,7 @@
   {
    "id": "homeq:300570",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "NeoBo",
    "typ": "bostad",
    "adress": "Kungsvägen 114A",
    "omrade": null,
@@ -10526,7 +10598,7 @@
   {
    "id": "homeq:300092",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "NeoBo",
    "typ": "bostad",
    "adress": "Kringelvägen 10A",
    "omrade": null,
@@ -10694,7 +10766,7 @@
   {
    "id": "homeq:299528",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "Lansa",
    "typ": "bostad",
    "adress": "Linnégatan 22",
    "omrade": null,
@@ -10778,7 +10850,7 @@
   {
    "id": "homeq:297391",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "NeoBo",
    "typ": "bostad",
    "adress": "Kringelvägen 12B",
    "omrade": null,
@@ -10806,7 +10878,7 @@
   {
    "id": "homeq:296731",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "NeoBo",
    "typ": "bostad",
    "adress": "Kungsvägen 122A",
    "omrade": null,
@@ -11142,7 +11214,7 @@
   {
    "id": "homeq:288995",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "NeoBo",
    "typ": "bostad",
    "adress": "Kringelvägen 6A",
    "omrade": null,
@@ -11170,7 +11242,7 @@
   {
    "id": "homeq:287889",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "Lansa",
    "typ": "bostad",
    "adress": "Norrtullsgatan 14",
    "omrade": null,
@@ -11254,7 +11326,7 @@
   {
    "id": "homeq:285403",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "NeoBo",
    "typ": "bostad",
    "adress": "Kungsvägen 124C",
    "omrade": null,

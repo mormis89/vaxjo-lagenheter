@@ -22,7 +22,7 @@ SOK = "https://api.homeq.se/api/v3/search"
 VARDAR = "https://homeq-media-live.s3.eu-north-1.amazonaws.com/landlords-in-area/municipality-landlord-mapping.json"
 
 
-def vardnamn(karta: dict) -> dict[str, str]:
+def vardnamn(karta: dict, kanda: set[str] | frozenset = frozenset()) -> dict[str, str]:
     """Plockar ut {företags-id: namn} ur HomeQ:s kartfil, var den än ligger."""
     namn: dict[str, str] = {}
 
@@ -37,7 +37,7 @@ def vardnamn(karta: dict) -> dict[str, str]:
                 gå(v)
 
     gå(karta)
-    return {k: v for k, v in namn.items() if ar_bolag(v)}
+    return {k: v for k, v in namn.items() if ar_bolag(v) or v in kanda}
 
 
 def typ_for(malgrupp) -> str:
@@ -73,7 +73,7 @@ def tolka(resultat: list[dict], kalla: dict, namn: dict[str, str], kommun: str) 
 
 def hamta(klient, kalla: dict, cache: dict, i_kommunen) -> list[dict]:
     try:
-        namn = vardnamn(klient.json(VARDAR))
+        namn = vardnamn(klient.json(VARDAR), set(kalla.get("kanda_bolag", [])))
     except Exception:  # noqa: BLE001 – namnen är bara ett tillägg; använd förra körningens
         namn = cache.get("vardnamn", {})
     resultat, sida = [], 1

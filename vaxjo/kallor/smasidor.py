@@ -68,6 +68,39 @@ def hamta_famera(klient, kalla, cache, i_kommunen):
     return [a for a in tolka_famera(klient.text(kalla["lista"]), kalla) if i_kommunen(a["ort"])]
 
 
+# ---------- Nordic Care (egen sida, alla annonser på en sida) ----------
+def tolka_nordiccare(html_text: str, kalla: dict) -> list[dict]:
+    ut = []
+    for kort in BeautifulSoup(html_text, "html.parser").select('a[href^="/lediga-lagenheter/"]'):
+        rubrik = kort.select_one("h2")
+        if not rubrik:
+            continue
+        texter = [rensa(p.get_text(" ")) for p in kort.select("p")]
+        plats = texter[0] if texter else ""          # "Växjö Ryttartorpet 1" (ort + fastighet)
+        typtext = texter[1] if len(texter) > 1 else ""  # "Bostad · 1 rum och kök · 34 m²"
+        hyrtext = texter[2] if len(texter) > 2 else ""  # "5 450 kr/mån · Tillträde 1 mars 2027"
+        if not typtext.lower().startswith("bostad"):
+            continue  # lokaler hoppas över
+        ort = plats.split(" ")[0] if plats else None
+        m_rum = re.search(r"(\d+(?:[.,]5)?)\s*rum", typtext)
+        m_yta = re.search(r"(\d+(?:[.,]\d+)?)\s*m²", typtext)
+        m_hyra = re.search(r"([\d\s]+)\s*kr/mån", hyrtext)
+        m_till = re.search(r"Tillträde\s+(.+)$", hyrtext)
+        ut.append(annons(
+            id=f"{kalla['id']}:{kort['href'].rstrip('/').rsplit('/', 1)[-1]}", kalla=kalla["id"],
+            hyresvard=kalla["hyresvard"], typ="bostad", adress=rensa(rubrik.get_text()), ort=ort,
+            rum=tal(m_rum.group(1)) if m_rum else None, yta=tal(m_yta.group(1)) if m_yta else None,
+            hyra=heltal(m_hyra.group(1)) if m_hyra else None,
+            inflytt=iso_datum(m_till.group(1)) if m_till else None,
+            url=kalla["bas"].rstrip("/") + kort["href"],
+        ))
+    return ut
+
+
+def hamta_nordiccare(klient, kalla, cache, i_kommunen):
+    return [a for a in tolka_nordiccare(klient.text(kalla["lista"]), kalla) if i_kommunen(a["ort"])]
+
+
 # ---------- Rappe Fastigheter (WordPress-inlägg med etiketten "ledig") ----------
 def tolka_rappe(inlagg: list[dict], kalla: dict) -> list[dict]:
     """Bara rubrik, länk och siffror sparas; inläggstexten innehåller kontaktpersoner."""

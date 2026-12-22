@@ -97,12 +97,23 @@ kallor:
     max_sidor: 20
     tom_ok: true
 
+  - id: kfastigheter
+    namn: K-Fastigheter
+    hyresvard: K-Fastigheter
+    plattform: ledigt
+    aktiv: true
+    bas: https://minasidor.k-fastigheter.se
+    max_sidor: 60
+    tom_ok: true   # länkas från Boplats Växjö men har ofta inget ledigt i kommunen
+
   - id: homeq
     namn: HomeQ
     hyresvard: null   # anges per annons
     plattform: homeq
     aktiv: true
     kommun: Växjö
+    # Bolag vars namn inte innehåller "AB", "Fastighet" o.d. men som är kända bolag (inte privatpersoner).
+    kanda_bolag: [Lansa, NeoBo]
     omrade: {min_lat: 56.55, min_lng: 14.25, max_lat: 57.25, max_lng: 15.35}
 
   - id: sbs
@@ -119,6 +130,15 @@ kallor:
     aktiv: true
     bas: https://famera.se
     lista: https://famera.se/lediga-lagenheter
+    tom_ok: true
+
+  - id: nordiccare
+    namn: Nordic Care
+    hyresvard: Nordic Care
+    plattform: nordiccare
+    aktiv: true
+    bas: https://www.nordiccare.se
+    lista: https://www.nordiccare.se/lediga-lagenheter
     tom_ok: true
 
   - id: rappe

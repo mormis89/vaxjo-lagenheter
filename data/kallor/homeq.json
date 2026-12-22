@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-22T11:25:20+00:00",
+ "hamtad": "2026-12-22T11:48:21+00:00",
  "annonser": [
   {
    "id": "homeq:301001",
@@ -76,7 +76,7 @@
   {
    "id": "homeq:300571",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "NeoBo",
    "typ": "bostad",
    "adress": "Kringelvägen 10A",
    "omrade": null,
@@ -94,7 +94,7 @@
   {
    "id": "homeq:300570",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "NeoBo",
    "typ": "bostad",
    "adress": "Kungsvägen 114A",
    "omrade": null,
@@ -130,7 +130,7 @@
   {
    "id": "homeq:300092",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "NeoBo",
    "typ": "bostad",
    "adress": "Kringelvägen 10A",
    "omrade": null,
@@ -238,7 +238,7 @@
   {
    "id": "homeq:299528",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "Lansa",
    "typ": "bostad",
    "adress": "Linnégatan 22",
    "omrade": null,
@@ -274,7 +274,7 @@
   {
    "id": "homeq:287889",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "Lansa",
    "typ": "bostad",
    "adress": "Norrtullsgatan 14",
    "omrade": null,
@@ -310,7 +310,7 @@
   {
    "id": "homeq:297391",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "NeoBo",
    "typ": "bostad",
    "adress": "Kringelvägen 12B",
    "omrade": null,
@@ -328,7 +328,7 @@
   {
    "id": "homeq:296731",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "NeoBo",
    "typ": "bostad",
    "adress": "Kungsvägen 122A",
    "omrade": null,
@@ -598,7 +598,7 @@
   {
    "id": "homeq:288995",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "NeoBo",
    "typ": "bostad",
    "adress": "Kringelvägen 6A",
    "omrade": null,
@@ -616,7 +616,7 @@
   {
    "id": "homeq:285403",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "NeoBo",
    "typ": "bostad",
    "adress": "Kungsvägen 124C",
    "omrade": null,

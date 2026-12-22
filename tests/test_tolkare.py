@@ -87,6 +87,8 @@ def test_homeq_vardnamn():
         "4": {"name": "Sveaviken PM", "logo_key": None, "tier": "base"},
     }}
     assert homeq.vardnamn(karta) == {"1516": "MJ Bostad", "2": "Exempel Fastighets AB", "4": "Sveaviken PM"}
+    karta["companies"]["5"] = {"name": "Lansa", "logo_key": None, "tier": "base"}
+    assert homeq.vardnamn(karta, {"Lansa"})["5"] == "Lansa"
 
 
 def test_sbs():
@@ -126,3 +128,14 @@ def test_ledigt_hittar_ortfilter():
     )
     assert ledigt.hitta_ortfilter(html_text, "Växjö") == "/ledigt/lagenhet?recursiveparentareas=x&filter=1"
     assert ledigt.hitta_ortfilter(html_text, "Kalmar") is None
+
+
+def test_nordiccare():
+    ut = smasidor.tolka_nordiccare(las("nordiccare.html"), kalla(bas="https://www.nordiccare.se"))
+    assert len(ut) == 2  # lokalen hoppas över
+    a = ut[0]
+    assert a["adress"] == "Raskens väg 209 I" and a["ort"] == "Växjö"
+    assert a["rum"] == 1 and a["yta"] == 34 and a["hyra"] == 5450 and a["inflytt"] == "2027-03-01"
+    assert a["url"] == "https://www.nordiccare.se/lediga-lagenheter/raskens-1rok-4e6145"
+    b = ut[1]
+    assert b["yta"] == 55.5 and b["inflytt"] is None and b["ort"] == "Kalmar"
