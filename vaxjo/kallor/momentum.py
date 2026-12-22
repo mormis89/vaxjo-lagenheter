@@ -64,6 +64,8 @@ def hamta(klient, kalla: dict, cache: dict, i_kommunen) -> list[dict]:
         oid = p["objekt_id"]
         if p["ort"] and not i_kommunen(p["ort"]):
             continue  # Listan visar redan att objektet ligger utanför kommunen.
+        if oid in cache and cache[oid].get("ort") and not i_kommunen(cache[oid]["ort"]):
+            continue  # Känt sedan tidigare. K2A:s lista saknar ort och omfattar hela landet.
         if oid not in cache or "balkong" not in cache[oid]:  # äldre cache saknar uppgiften
             cache[oid] = tolka_detalj(klient.json(f"{api}/{oid}", headers=huvud))
         det = cache[oid]

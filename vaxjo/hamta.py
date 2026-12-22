@@ -1,14 +1,18 @@
 """Steg 1: hämta annonser från varje aktiv källa.
 
 Ett fel i en källa stoppar inte de andra och raderar inte förra resultatet.
+Plattformarna hämtas samtidigt. Källor på samma plattform tas en i taget, eftersom de
+ofta delar server (t.ex. Vidingehem och K2A hos Momentum).
 Kör: python -m vaxjo.hamta [källa ...]
 """
 from __future__ import annotations
 
 import json
 import sys
+import threading
 import time
 import traceback
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -132,9 +136,24 @@ def kor_kalla(cfg: dict, kalla: dict, status: dict) -> None:
           f"({st['tid_s']} s, {st['forsok']} försök)", flush=True)
 
 
+STATUSLAS = threading.Lock()
+
+
+def kor_grupp(cfg: dict, grupp: list[dict], status: dict) -> None:
+    """Kör källorna på en plattform i tur och ordning och sparar status efter var och en."""
+    for kalla in grupp:
+        kor_kalla(cfg, kalla, status)
+        # Läs om filen och uppdatera bara den här källan, så att parallella körningar inte skriver över varandra.
+        with STATUSLAS:
+            aktuell = las_json(DATA / "status.json", {})
+            aktuell[kalla["id"]] = status[kalla["id"]]
+            skriv_json(DATA / "status.json", aktuell)
+
+
 def main(valda: list[str]) -> int:
     cfg = las_config()
     status = las_json(DATA / "status.json", {})
+    grupper: dict[str, list[dict]] = {}
     for kalla in cfg["kallor"]:
         if valda and kalla["id"] not in valda:
             continue
@@ -144,11 +163,12 @@ def main(valda: list[str]) -> int:
         if not valda and nyligen_hamtad(kalla, status.get(kalla["id"], {})):
             print(f"{kalla['id']}: hämtad för mindre än {kalla['min_timmar']} h sedan, hoppar över (snällt mot källan)")
             continue
-        kor_kalla(cfg, kalla, status)
-        # Läs om filen och uppdatera bara den här källan, så att parallella körningar inte skriver över varandra.
-        aktuell = las_json(DATA / "status.json", {})
-        aktuell[kalla["id"]] = status[kalla["id"]]
-        skriv_json(DATA / "status.json", aktuell)
+        grupper.setdefault(kalla["plattform"], []).append(kalla)
+    if grupper:
+        with ThreadPoolExecutor(max_workers=len(grupper)) as pool:
+            jobb = [pool.submit(kor_grupp, cfg, grupp, status) for grupp in grupper.values()]
+        for j in jobb:
+            j.result()  # oväntade fel utanför kor_kalla ska synas, men först när alla är klara
     return 0
 
 
