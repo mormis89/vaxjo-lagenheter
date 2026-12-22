@@ -1,11 +1,11 @@
 {
- "uppdaterad": "2026-12-22T12:54:02+00:00",
+ "uppdaterad": "2026-12-22T13:20:40+00:00",
  "kallor": [
   {
    "id": "vidingehem",
    "namn": "Vidingehem (Boplats Växjö)",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T12:51:14+00:00",
+   "senast_lyckad": "2026-12-22T13:18:20+00:00",
    "antal": 306,
    "fel": false
   },
@@ -13,7 +13,7 @@
    "id": "k2a",
    "namn": "K2A",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T12:51:19+00:00",
+   "senast_lyckad": "2026-12-22T13:18:25+00:00",
    "antal": 24,
    "fel": false
   },
@@ -21,7 +21,7 @@
    "id": "heimstaden",
    "namn": "Heimstaden",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T12:51:21+00:00",
+   "senast_lyckad": "2026-12-22T13:18:26+00:00",
    "antal": 22,
    "fel": false
   },
@@ -29,7 +29,7 @@
    "id": "brinova",
    "namn": "Brinova",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T12:51:25+00:00",
+   "senast_lyckad": "2026-12-22T13:18:30+00:00",
    "antal": 24,
    "fel": false
   },
@@ -37,7 +37,7 @@
    "id": "cafastigheter",
    "namn": "CA Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T12:51:31+00:00",
+   "senast_lyckad": "2026-12-22T13:18:37+00:00",
    "antal": 10,
    "fel": false
   },
@@ -45,7 +45,7 @@
    "id": "victoriahem",
    "namn": "Victoriahem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T12:51:37+00:00",
+   "senast_lyckad": "2026-12-22T13:18:41+00:00",
    "antal": 16,
    "fel": false
   },
@@ -53,7 +53,7 @@
    "id": "sveafastigheter",
    "namn": "Sveafastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T12:52:53+00:00",
+   "senast_lyckad": "2026-12-22T13:20:01+00:00",
    "antal": 13,
    "fel": false
   },
@@ -61,7 +61,7 @@
    "id": "nivika",
    "namn": "Nivika",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T12:52:56+00:00",
+   "senast_lyckad": "2026-12-22T13:20:04+00:00",
    "antal": 0,
    "fel": false
   },
@@ -69,7 +69,7 @@
    "id": "m2gruppen",
    "namn": "M2 Gruppen",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T12:52:58+00:00",
+   "senast_lyckad": "2026-12-22T13:20:06+00:00",
    "antal": 0,
    "fel": false
   },
@@ -77,7 +77,7 @@
    "id": "kfastigheter",
    "namn": "K-Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T12:53:05+00:00",
+   "senast_lyckad": "2026-12-22T13:20:13+00:00",
    "antal": 0,
    "fel": false
   },
@@ -85,15 +85,15 @@
    "id": "homeq",
    "namn": "HomeQ",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T12:53:08+00:00",
-   "antal": 50,
+   "senast_lyckad": "2026-12-22T13:20:18+00:00",
+   "antal": 66,
    "fel": false
   },
   {
    "id": "sbs",
    "namn": "SBS Student",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T12:53:18+00:00",
+   "senast_lyckad": "2026-12-22T13:20:28+00:00",
    "antal": 6,
    "fel": false
   },
@@ -101,7 +101,7 @@
    "id": "famera",
    "namn": "Famera",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T12:53:19+00:00",
+   "senast_lyckad": "2026-12-22T13:20:29+00:00",
    "antal": 7,
    "fel": false
   },
@@ -109,7 +109,7 @@
    "id": "nordiccare",
    "namn": "Nordic Care",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T12:53:21+00:00",
+   "senast_lyckad": "2026-12-22T13:20:32+00:00",
    "antal": 2,
    "fel": false
   },
@@ -117,7 +117,7 @@
    "id": "batten",
    "namn": "Batten Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T12:53:23+00:00",
+   "senast_lyckad": "2026-12-22T13:20:34+00:00",
    "antal": 11,
    "fel": false
   },
@@ -125,7 +125,7 @@
    "id": "varendshem",
    "namn": "Värendshem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T12:53:30+00:00",
+   "senast_lyckad": "2026-12-22T13:20:34+00:00",
    "antal": 5,
    "fel": false
   },
@@ -133,7 +133,7 @@
    "id": "rappe",
    "namn": "Rappe Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T12:53:34+00:00",
+   "senast_lyckad": "2026-12-22T13:20:39+00:00",
    "antal": 5,
    "fel": false
   }
@@ -10696,6 +10696,314 @@
    "tatort": true
   },
   {
+   "id": "homeq:94136",
+   "kalla": "homeq",
+   "hyresvard": null,
+   "typ": "bostad",
+   "adress": null,
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 1.0,
+   "yta": 25.0,
+   "hyra": 4940,
+   "inflytt": null,
+   "sista_ansokan": null,
+   "url": "https://www.homeq.se/lagenhet/94136-1rum-växjö-kronobergs-län-vintervägen-2-b",
+   "lat": 56.8878425,
+   "lon": 14.7952054,
+   "kallor": [
+    {
+     "kalla": "homeq",
+     "namn": "HomeQ",
+     "url": "https://www.homeq.se/lagenhet/94136-1rum-växjö-kronobergs-län-vintervägen-2-b"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-22",
+   "tatort": true
+  },
+  {
+   "id": "homeq:94135",
+   "kalla": "homeq",
+   "hyresvard": null,
+   "typ": "bostad",
+   "adress": null,
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 1.0,
+   "yta": 25.0,
+   "hyra": 4940,
+   "inflytt": null,
+   "sista_ansokan": null,
+   "url": "https://www.homeq.se/lagenhet/94135-1rum-växjö-kronobergs-län-vintervägen-2-b",
+   "lat": 56.8878425,
+   "lon": 14.7952054,
+   "kallor": [
+    {
+     "kalla": "homeq",
+     "namn": "HomeQ",
+     "url": "https://www.homeq.se/lagenhet/94135-1rum-växjö-kronobergs-län-vintervägen-2-b"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-22",
+   "tatort": true
+  },
+  {
+   "id": "homeq:94134",
+   "kalla": "homeq",
+   "hyresvard": null,
+   "typ": "bostad",
+   "adress": null,
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 1.0,
+   "yta": 25.0,
+   "hyra": 4940,
+   "inflytt": null,
+   "sista_ansokan": null,
+   "url": "https://www.homeq.se/lagenhet/94134-1rum-växjö-kronobergs-län-vintervägen-2-b",
+   "lat": 56.8878425,
+   "lon": 14.7952054,
+   "kallor": [
+    {
+     "kalla": "homeq",
+     "namn": "HomeQ",
+     "url": "https://www.homeq.se/lagenhet/94134-1rum-växjö-kronobergs-län-vintervägen-2-b"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-22",
+   "tatort": true
+  },
+  {
+   "id": "homeq:94133",
+   "kalla": "homeq",
+   "hyresvard": null,
+   "typ": "bostad",
+   "adress": null,
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 1.0,
+   "yta": 25.0,
+   "hyra": 4940,
+   "inflytt": null,
+   "sista_ansokan": null,
+   "url": "https://www.homeq.se/lagenhet/94133-1rum-växjö-kronobergs-län-vintervägen-2-b",
+   "lat": 56.8878425,
+   "lon": 14.7952054,
+   "kallor": [
+    {
+     "kalla": "homeq",
+     "namn": "HomeQ",
+     "url": "https://www.homeq.se/lagenhet/94133-1rum-växjö-kronobergs-län-vintervägen-2-b"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-22",
+   "tatort": true
+  },
+  {
+   "id": "homeq:94132",
+   "kalla": "homeq",
+   "hyresvard": null,
+   "typ": "bostad",
+   "adress": null,
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 1.0,
+   "yta": 25.0,
+   "hyra": 4940,
+   "inflytt": null,
+   "sista_ansokan": null,
+   "url": "https://www.homeq.se/lagenhet/94132-1rum-växjö-kronobergs-län-vintervägen-2-b",
+   "lat": 56.8878425,
+   "lon": 14.7952054,
+   "kallor": [
+    {
+     "kalla": "homeq",
+     "namn": "HomeQ",
+     "url": "https://www.homeq.se/lagenhet/94132-1rum-växjö-kronobergs-län-vintervägen-2-b"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-22",
+   "tatort": true
+  },
+  {
+   "id": "homeq:94131",
+   "kalla": "homeq",
+   "hyresvard": null,
+   "typ": "bostad",
+   "adress": null,
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 1.0,
+   "yta": 25.0,
+   "hyra": 4940,
+   "inflytt": null,
+   "sista_ansokan": null,
+   "url": "https://www.homeq.se/lagenhet/94131-1rum-växjö-kronobergs-län-vintervägen-2-b",
+   "lat": 56.8878425,
+   "lon": 14.7952054,
+   "kallor": [
+    {
+     "kalla": "homeq",
+     "namn": "HomeQ",
+     "url": "https://www.homeq.se/lagenhet/94131-1rum-växjö-kronobergs-län-vintervägen-2-b"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-22",
+   "tatort": true
+  },
+  {
+   "id": "homeq:94130",
+   "kalla": "homeq",
+   "hyresvard": null,
+   "typ": "bostad",
+   "adress": null,
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 1.0,
+   "yta": 25.0,
+   "hyra": 4940,
+   "inflytt": null,
+   "sista_ansokan": null,
+   "url": "https://www.homeq.se/lagenhet/94130-1rum-växjö-kronobergs-län-vintervägen-2-b",
+   "lat": 56.8878425,
+   "lon": 14.7952054,
+   "kallor": [
+    {
+     "kalla": "homeq",
+     "namn": "HomeQ",
+     "url": "https://www.homeq.se/lagenhet/94130-1rum-växjö-kronobergs-län-vintervägen-2-b"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-22",
+   "tatort": true
+  },
+  {
+   "id": "homeq:94123",
+   "kalla": "homeq",
+   "hyresvard": null,
+   "typ": "bostad",
+   "adress": null,
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 1.0,
+   "yta": 21.0,
+   "hyra": 4480,
+   "inflytt": null,
+   "sista_ansokan": null,
+   "url": "https://www.homeq.se/lagenhet/94123-1rum-växjö-kronobergs-län-vintervägen-2-b",
+   "lat": 56.8878425,
+   "lon": 14.7952054,
+   "kallor": [
+    {
+     "kalla": "homeq",
+     "namn": "HomeQ",
+     "url": "https://www.homeq.se/lagenhet/94123-1rum-växjö-kronobergs-län-vintervägen-2-b"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-22",
+   "tatort": true
+  },
+  {
+   "id": "homeq:301360",
+   "kalla": "homeq",
+   "hyresvard": "Lansa",
+   "typ": "bostad",
+   "adress": "Linnégatan 24",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 3.0,
+   "yta": 85.8,
+   "hyra": 13772,
+   "inflytt": null,
+   "sista_ansokan": null,
+   "url": "https://www.homeq.se/lagenhet/301360-3rum-växjö-kronobergs-län-linnégatan-24",
+   "lat": 56.8804148,
+   "lon": 14.8112749,
+   "kallor": [
+    {
+     "kalla": "homeq",
+     "namn": "HomeQ",
+     "url": "https://www.homeq.se/lagenhet/301360-3rum-växjö-kronobergs-län-linnégatan-24"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-22",
+   "tatort": true
+  },
+  {
+   "id": "homeq:301358",
+   "kalla": "homeq",
+   "hyresvard": "Lansa",
+   "typ": "bostad",
+   "adress": "Linnégatan 24",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 2.0,
+   "yta": 70.3,
+   "hyra": 11839,
+   "inflytt": "2027-04-01",
+   "sista_ansokan": null,
+   "url": "https://www.homeq.se/lagenhet/301358-2rum-växjö-kronobergs-län-linnégatan-24",
+   "lat": 56.8804148,
+   "lon": 14.8112749,
+   "kallor": [
+    {
+     "kalla": "homeq",
+     "namn": "HomeQ",
+     "url": "https://www.homeq.se/lagenhet/301358-2rum-växjö-kronobergs-län-linnégatan-24"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-22",
+   "tatort": true
+  },
+  {
+   "id": "homeq:301352",
+   "kalla": "homeq",
+   "hyresvard": "Lansa",
+   "typ": "bostad",
+   "adress": "Wennerbergsgatan 2B",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 1.0,
+   "yta": 34.8,
+   "hyra": 5932,
+   "inflytt": null,
+   "sista_ansokan": null,
+   "url": "https://www.homeq.se/lagenhet/301352-1rum-växjö-kronobergs-län-wennerbergsgatan-2b",
+   "lat": 56.8757245,
+   "lon": 14.7982191,
+   "kallor": [
+    {
+     "kalla": "homeq",
+     "namn": "HomeQ",
+     "url": "https://www.homeq.se/lagenhet/301352-1rum-växjö-kronobergs-län-wennerbergsgatan-2b"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-22",
+   "tatort": true
+  },
+  {
    "id": "homeq:301345",
    "kalla": "homeq",
    "hyresvard": "Lansa",
@@ -12094,6 +12402,146 @@
    "andra_id": [],
    "forst_sedd": "2026-12-22",
    "tatort": false
+  },
+  {
+   "id": "homeq:144906",
+   "kalla": "homeq",
+   "hyresvard": "P&E Fastighetspartner AB",
+   "typ": "bostad",
+   "adress": "Mörners väg 64J",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 4.0,
+   "yta": 77.0,
+   "hyra": 10375,
+   "inflytt": null,
+   "sista_ansokan": null,
+   "url": "https://www.homeq.se/lagenhet/144906-4rum-växjö-kronobergs-län-mörners-väg-64j",
+   "lat": 56.8902707,
+   "lon": 14.7962303,
+   "kallor": [
+    {
+     "kalla": "homeq",
+     "namn": "HomeQ",
+     "url": "https://www.homeq.se/lagenhet/144906-4rum-växjö-kronobergs-län-mörners-väg-64j"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-22",
+   "tatort": true
+  },
+  {
+   "id": "homeq:144811",
+   "kalla": "homeq",
+   "hyresvard": "P&E Fastighetspartner AB",
+   "typ": "bostad",
+   "adress": "Mörners väg 64E",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 3.0,
+   "yta": 62.0,
+   "hyra": 8728,
+   "inflytt": null,
+   "sista_ansokan": null,
+   "url": "https://www.homeq.se/lagenhet/144811-3rum-växjö-kronobergs-län-mörners-väg-64e",
+   "lat": 56.8903522,
+   "lon": 14.7955544,
+   "kallor": [
+    {
+     "kalla": "homeq",
+     "namn": "HomeQ",
+     "url": "https://www.homeq.se/lagenhet/144811-3rum-växjö-kronobergs-län-mörners-väg-64e"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-22",
+   "tatort": true
+  },
+  {
+   "id": "homeq:144807",
+   "kalla": "homeq",
+   "hyresvard": "P&E Fastighetspartner AB",
+   "typ": "bostad",
+   "adress": "Mörners väg 64B",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 3.0,
+   "yta": 63.0,
+   "hyra": 8810,
+   "inflytt": null,
+   "sista_ansokan": null,
+   "url": "https://www.homeq.se/lagenhet/144807-3rum-växjö-kronobergs-län-mörners-väg-64b",
+   "lat": 56.8899253,
+   "lon": 14.7954195,
+   "kallor": [
+    {
+     "kalla": "homeq",
+     "namn": "HomeQ",
+     "url": "https://www.homeq.se/lagenhet/144807-3rum-växjö-kronobergs-län-mörners-väg-64b"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-22",
+   "tatort": true
+  },
+  {
+   "id": "homeq:144805",
+   "kalla": "homeq",
+   "hyresvard": "P&E Fastighetspartner AB",
+   "typ": "bostad",
+   "adress": "Mörners väg 64J",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 3.0,
+   "yta": 57.0,
+   "hyra": 8317,
+   "inflytt": null,
+   "sista_ansokan": null,
+   "url": "https://www.homeq.se/lagenhet/144805-3rum-växjö-kronobergs-län-mörners-väg-64j",
+   "lat": 56.8902707,
+   "lon": 14.7962303,
+   "kallor": [
+    {
+     "kalla": "homeq",
+     "namn": "HomeQ",
+     "url": "https://www.homeq.se/lagenhet/144805-3rum-växjö-kronobergs-län-mörners-väg-64j"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-22",
+   "tatort": true
+  },
+  {
+   "id": "homeq:144775",
+   "kalla": "homeq",
+   "hyresvard": "P&E Fastighetspartner AB",
+   "typ": "bostad",
+   "adress": "Mörners väg 64E",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 2.0,
+   "yta": 56.0,
+   "hyra": 7905,
+   "inflytt": null,
+   "sista_ansokan": null,
+   "url": "https://www.homeq.se/lagenhet/144775-2rum-växjö-kronobergs-län-mörners-väg-64e",
+   "lat": 56.8903522,
+   "lon": 14.7955544,
+   "kallor": [
+    {
+     "kalla": "homeq",
+     "namn": "HomeQ",
+     "url": "https://www.homeq.se/lagenhet/144775-2rum-växjö-kronobergs-län-mörners-väg-64e"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-22",
+   "tatort": true
   },
   {
    "id": "heimstaden:1287452-1001",

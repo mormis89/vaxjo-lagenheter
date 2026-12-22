@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-22T12:51:14+00:00",
+ "hamtad": "2026-12-22T13:18:20+00:00",
  "annonser": [
   {
    "id": "vidingehem:7kGh4YTqjf6wQGPWr4yvFKWb",
@@ -938,24 +938,6 @@
    "lon": null
   },
   {
-   "id": "vidingehem:HGCWkJr6RDThd4crcRqtMPDG",
-   "kalla": "vidingehem",
-   "hyresvard": "Vidingehem",
-   "typ": "bostad",
-   "adress": "Nydalavägen 10 D",
-   "omrade": "Araby",
-   "ort": "Växjö",
-   "lgh_nr": "1201",
-   "rum": 3.0,
-   "yta": 79.2,
-   "hyra": 9172,
-   "inflytt": "2026-11-01",
-   "sista_ansokan": "2026-12-26",
-   "url": "https://minasidor.vidingehem.se/market/residential/HGCWkJr6RDThd4crcRqtMPDG",
-   "lat": null,
-   "lon": null
-  },
-  {
    "id": "vidingehem:v4PD97wqtW7R8jJYTXWbF8TB",
    "kalla": "vidingehem",
    "hyresvard": "Vidingehem",
@@ -970,6 +952,24 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/residential/v4PD97wqtW7R8jJYTXWbF8TB",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "vidingehem:HGCWkJr6RDThd4crcRqtMPDG",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "bostad",
+   "adress": "Nydalavägen 10 D",
+   "omrade": "Araby",
+   "ort": "Växjö",
+   "lgh_nr": "1201",
+   "rum": 3.0,
+   "yta": 79.2,
+   "hyra": 9172,
+   "inflytt": "2026-11-01",
+   "sista_ansokan": "2026-12-26",
+   "url": "https://minasidor.vidingehem.se/market/residential/HGCWkJr6RDThd4crcRqtMPDG",
    "lat": null,
    "lon": null
   },
@@ -2468,24 +2468,6 @@
    "lon": null
   },
   {
-   "id": "vidingehem:xtM97QqVW6Tk7RXYmkcv98jx",
-   "kalla": "vidingehem",
-   "hyresvard": "Vidingehem",
-   "typ": "poangfritt",
-   "adress": "Näktergalsgränd 21",
-   "omrade": null,
-   "ort": "Lammhult",
-   "lgh_nr": "1103",
-   "rum": 3.0,
-   "yta": 70.0,
-   "hyra": 6941,
-   "inflytt": "2027-04-01",
-   "sista_ansokan": "2026-12-26",
-   "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/xtM97QqVW6Tk7RXYmkcv98jx",
-   "lat": null,
-   "lon": null
-  },
-  {
    "id": "vidingehem:88TMKwvV4cJ48DQwGfJpCVQP",
    "kalla": "vidingehem",
    "hyresvard": "Vidingehem",
@@ -2500,6 +2482,24 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-26",
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/88TMKwvV4cJ48DQwGfJpCVQP",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "vidingehem:xtM97QqVW6Tk7RXYmkcv98jx",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "poangfritt",
+   "adress": "Näktergalsgränd 21",
+   "omrade": null,
+   "ort": "Lammhult",
+   "lgh_nr": "1103",
+   "rum": 3.0,
+   "yta": 70.0,
+   "hyra": 6941,
+   "inflytt": "2027-04-01",
+   "sista_ansokan": "2026-12-26",
+   "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/xtM97QqVW6Tk7RXYmkcv98jx",
    "lat": null,
    "lon": null
   },
@@ -5240,24 +5240,6 @@
    "lon": null
   },
   {
-   "id": "vidingehem:x8mqdkWXhJ8VFBJXDfcTMWwG",
-   "kalla": "vidingehem",
-   "hyresvard": "Vidingehem",
-   "typ": "senior",
-   "adress": "Planetvägen 1",
-   "omrade": "Östra Lugnet",
-   "ort": "Växjö",
-   "lgh_nr": "1101",
-   "rum": 3.0,
-   "yta": 73.1,
-   "hyra": 10331,
-   "inflytt": "2026-12-01",
-   "sista_ansokan": "2026-12-27",
-   "url": "https://minasidor.vidingehem.se/market/fQHrWQhP9kGBf8m7Mb6R88KB/x8mqdkWXhJ8VFBJXDfcTMWwG",
-   "lat": null,
-   "lon": null
-  },
-  {
    "id": "vidingehem:6FwHyDDGWPhJP9yTrXqQgHgW",
    "kalla": "vidingehem",
    "hyresvard": "Vidingehem",
@@ -5272,6 +5254,24 @@
    "inflytt": "2027-03-01",
    "sista_ansokan": "2026-12-27",
    "url": "https://minasidor.vidingehem.se/market/fQHrWQhP9kGBf8m7Mb6R88KB/6FwHyDDGWPhJP9yTrXqQgHgW",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "vidingehem:x8mqdkWXhJ8VFBJXDfcTMWwG",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "senior",
+   "adress": "Planetvägen 1",
+   "omrade": "Östra Lugnet",
+   "ort": "Växjö",
+   "lgh_nr": "1101",
+   "rum": 3.0,
+   "yta": 73.1,
+   "hyra": 10331,
+   "inflytt": "2026-12-01",
+   "sista_ansokan": "2026-12-27",
+   "url": "https://minasidor.vidingehem.se/market/fQHrWQhP9kGBf8m7Mb6R88KB/x8mqdkWXhJ8VFBJXDfcTMWwG",
    "lat": null,
    "lon": null
   },
