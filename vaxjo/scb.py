@@ -80,10 +80,12 @@ def bygg_vardar(ae: list[dict], je_per_nr: dict[str, dict], jurformer: dict[str,
         adress = ", ".join(x for x in (bel.get("bGatuAdress"), bel.get("bPostOrt")) if x)
         if adress and adress not in v["adresser"]:
             v["adresser"].append(adress)
-        # Reklamspärr: på bolaget eller något av arbetsställena räcker.
+        # Reklamspärr: på bolaget eller något av arbetsställena räcker. Kodtabellen har även
+        # ett värde för "Tar emot reklam", så bara koder vars klartext inte säger det räknas.
         for typ in (je.get("reklamSparrTyp"), a.get("reklamSparrTyp")):
-            if typ not in (None, 0, "0"):
-                v["reklamsparr"] = reklam.get(str(typ)) or "Reklamspärr"
+            text = reklam.get(str(typ))
+            if text and "tar emot" not in text.lower():
+                v["reklamsparr"] = text
     for v in vardar.values():
         v["adresser"].sort()
         extra = (handrattat or {}).get(v["orgnr"]) or {}

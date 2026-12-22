@@ -7,5 +7,5 @@ naringsgrenar: ["68201"]
 tillat_juridisk_form:
   [aktiebolag, handelsbolag, kommanditbolag, ekonomisk förening, ekonomiska föreningar,
    bostadsrättsförening, stiftelse, kommun, region, ideell förening, ideella föreningar,
-   samfällighet, statlig, landsting]
+   samfällighet, statlig, landsting, hyresrättsförening]
 aktiv_status: "Är verksam"   # exakt klartext i SCB:s kodtabell för arbetsställestatus
