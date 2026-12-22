@@ -44,7 +44,7 @@ npm ci && node tests/roktest.mjs       # röktest av _site/
 - Nyckeln `SCB_API_NYCKEL` är personlig: bara som GitHub Secret, skrivs aldrig ut, delas aldrig.
 - Högst 5 anrop/s (vi pausar 0,3 s). Inte 04:00–04:30. Månadsvis räcker.
 - Använd bara "urval"-anropen (utan `/full`) – de saknar telefon och e-post.
-- Ta bort enskilda näringsidkare och allt som liknar personnummer. Spara bara bolagsuppgifter.
+- Ta bara med tillåtna juridiska former (`config/scb.yaml`) och inget som liknar personnummer. Spara bara bolagsuppgifter.
 - Ange källa: "SCB … egen bearbetning". Visa reklamspärr.
 
 ## Arbetssätt

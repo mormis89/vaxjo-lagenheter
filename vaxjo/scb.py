@@ -4,7 +4,8 @@ Villkor vi följer (se CLAUDE.md):
 - Nyckeln läses från miljövariabeln SCB_API_NYCKEL (GitHub Secret) och skrivs aldrig ut.
 - Högst 5 anrop/s; vi pausar 0,3 s mellan anrop. API:t är nere 04:00–04:30.
 - Inga personuppgifter: vi använder bara "urval"-anropen (utan telefon/e-post),
-  tar bort enskilda näringsidkare och allt som ser ut som ett personnummer,
+  tar bara med tillåtna juridiska former (bolag, föreningar, stiftelser, kommuner),
+  tar bort allt som ser ut som ett personnummer,
   och sparar bara bolagsnamn, organisationsnummer, juridisk form och besöksadress.
 - Reklamspärr sparas och visas. Källa anges: "SCB, egen bearbetning".
 
@@ -15,6 +16,7 @@ from __future__ import annotations
 import os
 import re
 import sys
+from collections import Counter
 
 import yaml
 
@@ -133,14 +135,14 @@ def main() -> int:
         print(f"Näringsgren {k}: {kanda[k]}")
 
     jurformer = klartexter(scb.get("/kodtabeller/jurformkoder"))
-    uteslut = {k for k, t in jurformer.items() if any(o in t.lower() for o in cfg["uteslut_juridisk_form"])}
-    print(f"Utesluter juridiska former: {sorted(jurformer[k] for k in uteslut)}")
+    tillatna = {k for k, t in jurformer.items() if any(o in t.lower() for o in cfg["tillat_juridisk_form"])}
+    uteslut = set(jurformer) - tillatna
+    print(f"Tillåtna juridiska former: {sorted(jurformer[k] for k in tillatna)}")
     reklam = klartexter(scb.get("/kodtabeller/reklamsparrtypkoder"))
     aestat = klartexter(scb.get("/kodtabeller/aestatkoder"))
-    aktiva = {k for k, t in aestat.items() if t.lower().startswith(cfg["aktiv_status_borjar_med"].lower())}
+    aktiva = {k for k, t in aestat.items() if t.strip().casefold() == cfg["aktiv_status"].casefold()}
     if not aktiva:
-        print(f"Hittade ingen arbetsställestatus som börjar med {cfg['aktiv_status_borjar_med']!r}: {aestat}",
-              file=sys.stderr)
+        print(f"Hittade ingen arbetsställestatus {cfg['aktiv_status']!r}: {aestat}", file=sys.stderr)
         return 1
 
     ae = scb.alla(f"/arbetsstallen/kommun/{cfg['kommunkod']}", "arbetsstallen")
@@ -152,6 +154,9 @@ def main() -> int:
     for nr in sorted({a["peOrgNr"] for a in ae}):
         je_per_nr[nr] = scb.get(f"/juridiskaenheter/{nr}")
     vardar = bygg_vardar(ae, je_per_nr, jurformer, reklam, uteslut, handrattat)
+    bortvalda = Counter(jurformer.get(str(j.get("jurform")), "okänd") for j in je_per_nr.values()
+                        if str(j.get("jurform")) in uteslut)
+    print(f"Bortvalda juridiska former (antal enheter): {dict(bortvalda)}")
 
     forra = {v["orgnr"] for v in las_json(DATA / "vardar.json", {}).get("vardar", [])}
     nya = [v for v in vardar if v["orgnr"] not in forra and not v["granskad"]]

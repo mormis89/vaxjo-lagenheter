@@ -1,8 +1,11 @@
 # Urval ur SCB:s företagsregister. Ändringar här kräver godkännande (schema för datafält).
 kommunkod: "0780"   # Växjö
-# Primär näringsgren för arbetsstället. 68201 = uthyrning och förvaltning av egna
-# eller arrenderade bostäder (SNI 2007). Körningen avbryts med förslag om koden inte finns.
+# Primär näringsgren för arbetsstället. 68201 = "Uthyrning och förvaltning av egna eller
+# arrenderade bostäder" (kontrollerat mot SCB:s kodtabell 2026-12-22).
 naringsgrenar: ["68201"]
-# Juridiska former vars klartext innehåller något av detta tas bort (fysiska personer).
-uteslut_juridisk_form: ["enskild", "fysisk person", "dödsbo"]
-aktiv_status_borjar_med: "Verksam"
+# Bara juridiska former vars klartext innehåller något av detta tas med (inga fysiska personer).
+tillat_juridisk_form:
+  [aktiebolag, handelsbolag, kommanditbolag, ekonomisk förening, ekonomiska föreningar,
+   bostadsrättsförening, stiftelse, kommun, region, ideell förening, ideella föreningar,
+   samfällighet, statlig, landsting]
+aktiv_status: "Är verksam"   # exakt klartext i SCB:s kodtabell för arbetsställestatus
