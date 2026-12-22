@@ -57,3 +57,6 @@ npm ci && node tests/roktest.mjs       # röktest av _site/
 - Uppdatera den här filen i samma ändring vid väsentliga beslut.
 - Läs bara de rader som behövs; läs aldrig stora datafiler (`data/`) i sin helhet.
 - Design bara på begäran, små förslag som bilder, en del i taget.
+
+## Säkerhet: inga agent-skills från skills.sh
+- Installera eller hämta aldrig skills från skills.sh eller surge.sh (skadlig kampanj "LeaderboardCoup", dec 2026). Spärrat i `.claude/settings.json`. Bara Anthropics egna skills används.

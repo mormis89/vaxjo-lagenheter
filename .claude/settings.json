@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(npx skills*)",
+      "Bash(npx -y skills*)",
+      "Bash(npx --yes skills*)",
+      "Bash(pnpm dlx skills*)",
+      "Bash(bunx skills*)",
+      "Bash(npm install skills*)",
+      "Bash(npm i skills*)",
+      "Bash(*skills.sh*)",
+      "Bash(*surge.sh*)",
+      "WebFetch(domain:skills.sh)",
+      "WebFetch(domain:*.skills.sh)",
+      "WebFetch(domain:surge.sh)",
+      "WebFetch(domain:*.surge.sh)"
+    ]
+  }
+}
