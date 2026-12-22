@@ -1,0 +1,54 @@
+# CLAUDE.md – Lediga hyreslägenheter i Växjö
+
+Svenska i gränssnitt, kod och svar. Privat bruk.
+
+## Status (2026-12-22)
+- 13 källor i `config/kallor.yaml`, varav 11 med annonser vid start (~480 annonser i hela kommunen).
+- Daglig hämtning och publicering på GitHub Pages via Actions. Månadsvis hyresvärdslista från SCB.
+- Ej klart: SCB-körningen är inte provkörd mot riktiga API:t än; `config/vardar.yaml` är tom (värdarnas webbplatser ska letas upp).
+
+## Filkarta
+- `vaxjo/hamta.py` – steg 1, hämtar varje aktiv källa → `data/kallor/<id>.json`, `data/status.json`, `data/cache/<id>.json`
+- `vaxjo/sla_ihop.py` – steg 2, slår ihop → `data/annonser.json` (sajtens enda datafil för annonser)
+- `vaxjo/bygg.py` – steg 3, kopierar `site/` + datafiler till `_site/`
+- `vaxjo/kallor/` – en tolkare per plattform: `momentum` (Vidingehem, K2A), `ledigt` (CA, Brinova, Victoriahem, Sveafastigheter, Nivika, M2), `heimstaden`, `homeq`, `smasidor` (SBS, Famera, Rappe)
+- `vaxjo/modell.py` – annonsformatet (`FALT`) och tolkhjälp. `vaxjo/natverk.py` – snäll HTTP-klient.
+- `vaxjo/scb.py` – hyresvärdar ur SCB:s företagsregister → `data/vardar.json`, `data/nya_vardar.md`
+- `vaxjo/larm.py`, `vaxjo/lankkoll.py` – larmtexter till GitHub-issues
+- `config/kallor.yaml` (källregler, stäng av med `aktiv: false`), `config/rattelser.yaml` (handrättningar per annons), `config/vardar.yaml` (handrättningar per hyresvärd), `config/scb.yaml`
+- `site/` – statisk HTML/CSS/JS som läser `data/annonser.json` och `data/vardar.json`
+- `tests/` – pytest-tester mot `tests/fixtures/` (små sparade svar), `tests/roktest.mjs` (Playwright, dator + mobil)
+- `.github/workflows/` – `hamta` (dagligen), `publicera` (vid sajtändring + efter hämtning), `tester`, `veckokoll`, `scb` (månadsvis)
+
+## Kommandon
+```
+pip install -r requirements.txt -r requirements-dev.txt
+python scripts/snabbtest.py            # tester valda efter ändrade filer (mot HEAD~1)
+python -m pytest                       # alla offline-tester
+python -m vaxjo.hamta [källa ...]      # hämta (riktiga anrop)
+python -m vaxjo.sla_ihop && python -m vaxjo.bygg
+npm ci && node tests/roktest.mjs       # röktest av _site/
+```
+
+## Regler
+- Driften får aldrig bero på AI, en lokal dator eller tillfälliga filer. Allt beständigt ligger i repot; nycklar i GitHub Secrets.
+- Ett fel i en källa får inte stoppa andra eller radera data: förra resultatet behålls. Tomt svar från en tidigare full källa godtas först efter 3 körningar i rad (utom `tom_ok`).
+- Var snäll mot källorna: paus mellan anrop, respektera Retry-After, cacha detaljsidor och hämta bara nya.
+- Slå bara ihop dubbletter vid samma objekt-ID eller exakt adress + lägenhetsnummer. Gissa aldrig.
+- Saknas en uppgift: `null` i data, "saknas" på sajten. Uppskatta aldrig.
+- Lagra inga personuppgifter (inga namn, e-post eller telefon från annonser; Rappes inläggstext sparas inte).
+- Ny källa på känd plattform = en post i `config/kallor.yaml`. Ny plattform = ny tolkare + fixture + test.
+- Tredjepartskod (inofficiella actions) körs i eget jobb utan hemligheter och skrivrätt, med låst version. Alla actions är låsta till commit-SHA.
+
+### SCB:s API (användarvillkor godkända med BankID av ägaren)
+- Nyckeln `SCB_API_NYCKEL` är personlig: bara som GitHub Secret, skrivs aldrig ut, delas aldrig.
+- Högst 5 anrop/s (vi pausar 0,3 s). Inte 04:00–04:30. Månadsvis räcker.
+- Använd bara "urval"-anropen (utan `/full`) – de saknar telefon och e-post.
+- Ta bort enskilda näringsidkare och allt som liknar personnummer. Spara bara bolagsuppgifter.
+- Ange källa: "SCB … egen bearbetning". Visa reklamspärr.
+
+## Arbetssätt
+- Små ändringar med låg risk får gå direkt till `main` när testerna går igenom. Schema för datafält (`FALT`, datafilernas format), körschema, kostnader och stora riskabla ändringar kräver ägarens godkännande. Meddela kort när något är ute.
+- Uppdatera den här filen i samma ändring vid väsentliga beslut.
+- Läs bara de rader som behövs; läs aldrig stora datafiler (`data/`) i sin helhet.
+- Design bara på begäran, små förslag som bilder, en del i taget.

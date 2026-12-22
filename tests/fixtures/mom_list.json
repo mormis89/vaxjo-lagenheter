@@ -1,0 +1,110 @@
+{
+ "count": 125,
+ "items": [
+  {
+   "id": "4VdGg7jBrh7DkHV8pgMghPwm",
+   "localId": "4469465",
+   "displayName": "Furutåvägen 43 C",
+   "description": "",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 9714.12
+   },
+   "location": {
+    "area": {
+     "displayName": "Passet  2"
+    },
+    "areaPath": [
+     {
+      "id": "Dbhwr9x8CrKB7vvW9tWXWrvt",
+      "displayName": "Teleborg, Växjö"
+     }
+    ]
+   },
+   "availability": {
+    "availableFrom": "/Date(1790805600000)/"
+   },
+   "size": {
+    "roomsDisplayName": "2 rum och kök",
+    "shortRoomsDisplayName": "2 ROK",
+    "area": 63.8
+   },
+   "thumbnail": {
+    "exists": true,
+    "displayName": "Bild Passet",
+    "version": "f-565351"
+   }
+  },
+  {
+   "id": "gFcM44P7hdFJvw9BmPmcvjGT",
+   "localId": "4614305",
+   "displayName": "Vintervägen 6 C",
+   "description": "",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 4773.73
+   },
+   "location": {
+    "area": {
+     "displayName": "Kråkan"
+    },
+    "areaPath": [
+     {
+      "id": "CPKCrBH8VBFhPPR79vCyvbcv",
+      "displayName": "Centrum, Växjö"
+     }
+    ]
+   },
+   "availability": {
+    "availableFrom": "/Date(1806530400000)/"
+   },
+   "size": {
+    "roomsDisplayName": "2 rum och kokvrå",
+    "shortRoomsDisplayName": "2 ROKV",
+    "area": 44.3
+   },
+   "thumbnail": {
+    "exists": true,
+    "displayName": "Bild Kråkan",
+    "version": "f-789008"
+   }
+  },
+  {
+   "id": "HqCWpJH7pqm8jr4WxKHCqyRH",
+   "localId": "4572768",
+   "displayName": "Ejdervägen 21 A",
+   "description": "",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 7359.96
+   },
+   "location": {
+    "area": {
+     "displayName": "Lammhult   48:1."
+    },
+    "areaPath": [
+     {
+      "id": "DDY7fJqDcPhdth984WByDMB8",
+      "displayName": "Lammhult"
+     }
+    ]
+   },
+   "availability": {
+    "availableFrom": "/Date(1814392800000)/"
+   },
+   "size": {
+    "roomsDisplayName": "3 rum och kök",
+    "shortRoomsDisplayName": "3 ROK",
+    "area": 76.0
+   },
+   "thumbnail": {
+    "exists": true,
+    "displayName": "Bild Ejdervägen 1-61",
+    "version": "f-1139648"
+   }
+  }
+ ]
+}

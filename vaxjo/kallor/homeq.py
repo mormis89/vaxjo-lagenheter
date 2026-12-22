@@ -1,0 +1,91 @@
+"""HomeQ: portalens öppna sök-API. Samlar många små hyresvärdar."""
+from __future__ import annotations
+
+import re
+
+from ..modell import annons, heltal, iso_datum, rensa, tal
+
+# Bara namn som tydligt är bolag eller organisationer sparas. Privatpersoner som hyr ut
+# via HomeQ syns med namn i portalen, men vi lagrar inga personuppgifter.
+BOLAGSORD = re.compile(
+    r"\b(AB|Aktiebolag|HB|KB|Handelsbolag|Kommanditbolag|Stiftelse(n)?|Kommun|Region|Brf|Ek\.? ?för\.?)\b"
+    r"|fastighet|bostad|bostäder|hem\b|hem |förvaltning|housing|propert|invest|bygg|samhällsbyggnad|PM\b",
+    re.IGNORECASE,
+)
+
+
+def ar_bolag(namn: str | None) -> bool:
+    return bool(namn and BOLAGSORD.search(namn))
+
+
+SOK = "https://api.homeq.se/api/v3/search"
+VARDAR = "https://homeq-media-live.s3.eu-north-1.amazonaws.com/landlords-in-area/municipality-landlord-mapping.json"
+
+
+def vardnamn(karta: dict) -> dict[str, str]:
+    """Plockar ut {företags-id: namn} ur HomeQ:s kartfil, var den än ligger."""
+    namn: dict[str, str] = {}
+
+    def gå(o):
+        if isinstance(o, dict):
+            for k, v in o.items():
+                if isinstance(v, dict) and "name" in v and "tier" in v:
+                    namn[str(k)] = v["name"]
+                gå(v)
+        elif isinstance(o, list):
+            for v in o:
+                gå(v)
+
+    gå(karta)
+    return {k: v for k, v in namn.items() if ar_bolag(v)}
+
+
+def typ_for(malgrupp) -> str:
+    s = str(malgrupp).lower()
+    if "student" in s:
+        return "student"
+    if "senior" in s or "55" in s:
+        return "senior"
+    if "young" in s or "ungdom" in s or "youth" in s:
+        return "ungdom"
+    return "bostad"
+
+
+def tolka(resultat: list[dict], kalla: dict, namn: dict[str, str], kommun: str) -> list[dict]:
+    ut = []
+    for r in resultat:
+        if r.get("type") != "individual" or rensa(r.get("municipality")) != kommun:
+            continue
+        foretag = str((r.get("references") or {}).get("company", ""))
+        plats = r.get("location") or {}
+        ut.append(annons(
+            id=f"{kalla['id']}:{r['id']}", kalla=kalla["id"],
+            hyresvard=namn.get(foretag),
+            typ=typ_for(r.get("audience")),
+            adress=r.get("title"), ort=rensa(r.get("city")) or None,
+            rum=tal(r.get("rooms")), yta=tal(r.get("area")), hyra=heltal(r.get("rent")),
+            inflytt=iso_datum(r.get("date_access")),
+            url="https://www.homeq.se" + r["uri"] if r.get("uri") else None,
+            lat=tal(plats.get("lat")), lon=tal(plats.get("lon")),
+        ))
+    return ut
+
+
+def hamta(klient, kalla: dict, cache: dict, i_kommunen) -> list[dict]:
+    try:
+        namn = vardnamn(klient.json(VARDAR))
+    except Exception:  # noqa: BLE001 – namnen är bara ett tillägg; använd förra körningens
+        namn = cache.get("vardnamn", {})
+    resultat, sida = [], 1
+    while True:
+        fraga = {"sorting": "publish_date.desc", "geo_bounds": kalla["omrade"], "page": sida, "amount": 100}
+        svar = klient.json(SOK, metod="POST", json=fraga)
+        resultat += svar.get("results", [])
+        if not svar.get("results") or len(resultat) >= svar.get("total_hits", 0) or sida >= 20:
+            break
+        sida += 1
+    ut = tolka(resultat, kalla, namn, kalla.get("kommun", "Växjö"))
+    # Spara bara namnen som faktiskt används i kommunen.
+    anvanda = {a["hyresvard"] for a in ut}
+    cache["vardnamn"] = {k: v for k, v in namn.items() if v in anvanda}
+    return ut

@@ -1,0 +1,80 @@
+:root {
+  --text: #1d232a;
+  --svag: #5a6672;
+  --linje: #d9dee3;
+  --yta: #ffffff;
+  --bakgrund: #f4f6f8;
+  --accent: #1f5f99;
+  --varning: #8a5a00;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #e6e9ec;
+    --svag: #a3adb7;
+    --linje: #333b44;
+    --yta: #1b2128;
+    --bakgrund: #12171c;
+    --accent: #7fb6ea;
+    --varning: #e3b04b;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--text);
+  background: var(--bakgrund);
+}
+.sidhuvud, main, .sidfot { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+.sidhuvud { padding-top: 20px; }
+h1 { font-size: 1.5rem; margin: 0 0 4px; }
+.uppdaterad, .antal, .kalla { color: var(--svag); margin: 4px 0 12px; font-size: .95rem; }
+a { color: var(--accent); }
+
+.flikar { display: flex; gap: 4px; border-bottom: 1px solid var(--linje); margin-bottom: 16px; }
+.flikar a {
+  padding: 8px 14px; text-decoration: none; color: var(--svag);
+  border-bottom: 3px solid transparent; margin-bottom: -1px;
+}
+.flikar a[aria-current="page"] { color: var(--text); border-bottom-color: var(--accent); font-weight: 600; }
+
+.filter {
+  display: grid; gap: 10px 12px;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  background: var(--yta); border: 1px solid var(--linje); border-radius: 8px; padding: 12px;
+}
+.filter label { display: flex; flex-direction: column; font-size: .85rem; color: var(--svag); gap: 4px; }
+.filter input, .filter select {
+  font: inherit; color: var(--text); background: var(--bakgrund);
+  border: 1px solid var(--linje); border-radius: 6px; padding: 7px 8px; min-height: 40px;
+}
+
+.annonser, .vardar, #kallor { list-style: none; padding: 0; margin: 0; }
+.annons, .vard {
+  background: var(--yta); border: 1px solid var(--linje); border-radius: 8px;
+  padding: 12px 14px; margin-bottom: 10px;
+}
+.annons h2, .vard h2 { font-size: 1.05rem; margin: 0 0 2px; }
+.annons h2 a { text-decoration: none; }
+.annons h2 a:hover { text-decoration: underline; }
+.plats, .vard .adress { color: var(--svag); margin: 0 0 8px; font-size: .95rem; }
+.fakta { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0; padding: 0; list-style: none; }
+.fakta li b { font-weight: 600; }
+.saknas { color: var(--svag); font-style: italic; }
+.etiketter { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px; font-size: .8rem; }
+.etikett { border: 1px solid var(--linje); border-radius: 999px; padding: 1px 8px; color: var(--svag); }
+.etikett.ny { border-color: var(--accent); color: var(--accent); }
+.etikett.sparr { border-color: var(--varning); color: var(--varning); }
+.fler-kallor { font-size: .85rem; color: var(--svag); margin-top: 6px; }
+
+.sidfot { color: var(--svag); font-size: .9rem; padding-bottom: 40px; margin-top: 24px; }
+.sidfot summary { cursor: pointer; }
+#kallor li { padding: 2px 0; }
+#kallor .fel { color: var(--varning); }
+
+@media (max-width: 520px) {
+  h1 { font-size: 1.25rem; }
+  .filter { grid-template-columns: 1fr 1fr; }
+  .filter label:first-child { grid-column: 1 / -1; }
+}

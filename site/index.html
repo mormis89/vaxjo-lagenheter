@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lediga hyreslägenheter i Växjö</title>
+  <meta name="description" content="Alla lediga hyreslägenheter i Växjö kommun samlade från hyresvärdar och portaler. Uppdateras dagligen.">
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <header class="sidhuvud">
+    <h1>Lediga hyreslägenheter i Växjö</h1>
+    <p class="uppdaterad" id="uppdaterad">Laddar …</p>
+    <nav class="flikar" aria-label="Vy">
+      <a href="#lagenheter" id="flik-lagenheter" aria-current="page">Lägenheter</a>
+      <a href="#vardar" id="flik-vardar">Hyresvärdar</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="vy-lagenheter" aria-labelledby="flik-lagenheter">
+      <form class="filter" id="filter" role="search">
+        <label>Sök <input type="search" name="sok" placeholder="Adress, område, värd"></label>
+        <label>Var
+          <select name="var">
+            <option value="kommun">Hela kommunen</option>
+            <option value="tatort">Växjö tätort</option>
+            <option value="ovriga">Övriga orter</option>
+          </select>
+        </label>
+        <label>Typ
+          <select name="typ">
+            <option value="">Alla</option>
+            <option value="bostad">Vanlig bostad</option>
+            <option value="student">Student</option>
+            <option value="ungdom">Ungdom</option>
+            <option value="senior">Senior</option>
+            <option value="poangfritt">Poängfritt</option>
+            <option value="trygghet">Trygghetsboende</option>
+          </select>
+        </label>
+        <label>Minst rum <input type="number" name="rum" min="1" max="8" step="1" inputmode="numeric"></label>
+        <label>Högst hyra <input type="number" name="hyra" min="0" step="500" inputmode="numeric" placeholder="kr/mån"></label>
+        <label>Sortera
+          <select name="sortera">
+            <option value="nyast">Nyast först</option>
+            <option value="hyra">Lägst hyra</option>
+            <option value="yta">Störst yta</option>
+            <option value="sista">Sista ansökan</option>
+          </select>
+        </label>
+      </form>
+      <p class="antal" id="antal" aria-live="polite"></p>
+      <ul class="annonser" id="annonser"></ul>
+    </section>
+
+    <section id="vy-vardar" aria-labelledby="flik-vardar" hidden>
+      <p>Hyresbolag i Växjö kommun enligt SCB:s företagsregister (näringsgren: uthyrning av egna bostäder).
+        Bolag vars annonser redan hämtas är markerade. Övriga kontaktar du via deras webbplats.</p>
+      <p class="antal" id="vardar-antal"></p>
+      <ul class="vardar" id="vardar"></ul>
+      <p class="kalla" id="vardar-kalla"></p>
+    </section>
+  </main>
+
+  <footer class="sidfot">
+    <details>
+      <summary>Källor och status</summary>
+      <ul id="kallor"></ul>
+    </details>
+    <p>Privat sajt. Uppgifterna hämtas automatiskt och kan vara fel – kontrollera alltid hos hyresvärden.
+      Saknas en uppgift i annonsen står det "saknas".</p>
+  </footer>
+  <script src="app.js" defer></script>
+</body>
+</html>

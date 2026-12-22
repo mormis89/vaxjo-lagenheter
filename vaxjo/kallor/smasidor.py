@@ -1,0 +1,98 @@
+"""Mindre källor med egna sidor: SBS Student, Famera, Rappe Fastigheter."""
+from __future__ import annotations
+
+import re
+
+from bs4 import BeautifulSoup
+
+from ..modell import annons, heltal, iso_datum, rensa, rum, tal
+
+
+# ---------- SBS Student (WordPress, ?paged=N) ----------
+def tolka_sbs(html_text: str, kalla: dict) -> list[dict]:
+    ut = []
+    for kort in BeautifulSoup(html_text, "html.parser").select("a.card--listing"):
+        stad = kort.select_one(".listing__city")
+        titel = rensa(kort.select_one(".card__title").get_text()) if kort.select_one(".card__title") else ""
+        adress, _, lgh = titel.partition(" lgh ")
+        detaljer = [rensa(li.get_text()) for li in kort.select(".listing__details li")]
+        inflytt = kort.select_one(".listing__date-vacancy")
+        url = kort.get("href")
+        ut.append(annons(
+            id=f"{kalla['id']}:{url.rstrip('/').rsplit('/', 1)[-1]}", kalla=kalla["id"],
+            hyresvard=kalla["hyresvard"], typ="student",
+            adress=adress or None, ort=rensa(stad.get_text()) if stad else None, lgh_nr=lgh or None,
+            hyra=heltal(next((d for d in detaljer if "kr" in d), None)),
+            yta=tal(next((d for d in detaljer if "m²" in d), None)),
+            rum=rum(next((d for d in detaljer if "rum" in d), None)),
+            inflytt=iso_datum(inflytt.get_text() if inflytt else None),
+            url=url,
+        ))
+    return ut
+
+
+def hamta_sbs(klient, kalla, cache, i_kommunen):
+    alla, sett = [], set()
+    for sida in range(1, kalla.get("max_sidor", 20) + 1):
+        nya = [a for a in tolka_sbs(klient.text(f"{kalla['lista']}?paged={sida}"), kalla) if a["id"] not in sett]
+        if not nya:
+            break
+        sett.update(a["id"] for a in nya)
+        alla += nya
+    return [a for a in alla if i_kommunen(a["ort"])]
+
+
+# ---------- Famera (egen sida, allt på en sida) ----------
+def tolka_famera(html_text: str, kalla: dict) -> list[dict]:
+    ut = []
+    for kort in BeautifulSoup(html_text, "html.parser").select("article.listing-card"):
+        lank = kort.select_one("a[href]")
+        delar = [d.strip() for d in rensa(kort.select_one(".listing-card__address").get_text()).split(",")]
+        adress = delar[0] if delar else None
+        ort = delar[-1] if len(delar) > 1 else None
+        omrade = delar[1] if len(delar) > 2 else None
+        hyra = kort.select_one(".listing-card__hyra")
+        yta = kort.select_one(".listing-card__area")
+        storlek = kort.select_one(".listing-card__size")
+        url = kalla["bas"].rstrip("/") + lank["href"]
+        ut.append(annons(
+            id=f"{kalla['id']}:{lank['href'].rstrip('/').rsplit('/', 1)[-1]}", kalla=kalla["id"],
+            hyresvard=kalla["hyresvard"], typ="bostad", adress=adress, omrade=omrade, ort=ort,
+            hyra=heltal(hyra.get_text() if hyra else None), yta=tal(yta.get_text() if yta else None),
+            rum=rum(storlek.get_text() if storlek else None), url=url,
+        ))
+    return ut
+
+
+def hamta_famera(klient, kalla, cache, i_kommunen):
+    return [a for a in tolka_famera(klient.text(kalla["lista"]), kalla) if i_kommunen(a["ort"])]
+
+
+# ---------- Rappe Fastigheter (WordPress-inlägg med etiketten "ledig") ----------
+def tolka_rappe(inlagg: list[dict], kalla: dict) -> list[dict]:
+    """Bara rubrik, länk och siffror sparas; inläggstexten innehåller kontaktpersoner."""
+    ut = []
+    for p in inlagg:
+        titel = rensa(BeautifulSoup(p["title"]["rendered"], "html.parser").get_text())
+        text = rensa(BeautifulSoup(p["content"]["rendered"], "html.parser").get_text(" "))
+        adr = re.match(r"([A-ZÅÄÖ][\wåäöÅÄÖ ]+? \d+ ?[A-Za-z]?)\s*,", text)
+        hyra = re.search(r"Hyra:?\s*(\d[\d ]*)\s*kr", text, re.I)
+        yta = re.search(r"(\d+(?:[.,]\d+)?)\s*m(?:2|²)", titel + " " + text)
+        ort = re.search(r",\s*(Växjö|Braås|Rottne|Gemla|Lammhult|Ingelstad|Åby|Åryd)\b", text)
+        ut.append(annons(
+            id=f"{kalla['id']}:{p['id']}", kalla=kalla["id"], hyresvard=kalla["hyresvard"], typ="bostad",
+            adress=adr.group(1) if adr else titel, ort=ort.group(1) if ort else None,
+            rum=rum(titel), yta=tal(yta.group(1)) if yta else None,
+            hyra=heltal(hyra.group(1)) if hyra else None, url=p.get("link"),
+        ))
+    return ut
+
+
+def hamta_rappe(klient, kalla, cache, i_kommunen):
+    bas = kalla["bas"].rstrip("/") + "/wp-json/wp/v2"
+    tagg = klient.json(f"{bas}/tags?slug=ledig")[0]["id"]
+    kat = [k["id"] for k in klient.json(f"{bas}/categories?slug={','.join(kalla['kategorier'])}&per_page=20")]
+    inlagg = klient.json(
+        f"{bas}/posts?tags={tagg}&categories={','.join(map(str, kat))}&per_page=50&_fields=id,link,title,content"
+    )
+    return [a for a in tolka_rappe(inlagg, kalla) if i_kommunen(a["ort"])]

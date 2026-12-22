@@ -1,0 +1,132 @@
+# Källregler. Sätt "aktiv: false" för att stänga av en källa utan kodändring.
+# Ordningen avgör vilken källa som visas först när samma lägenhet finns på flera ställen.
+
+kommun: Växjö
+# Orter i Växjö kommun. Annonser med andra orter sorteras bort.
+kommun_orter:
+  [Växjö, Braås, Rottne, Lammhult, Ingelstad, Gemla, Åby, Åryd, Ör, Värends Nöbbele,
+   Nöbbele, Tävelsås, Vederslöv, Furuby, Kalvsvik, Dänningelanda, Jät, Tolg, Sandsbro, Öjaby,
+   Bergsnäs, Uråsa, Drev, Lädja, Böksholm]
+tatort: Växjö
+
+standard:
+  paus_sekunder: 1.0      # paus mellan anrop till samma värd
+  tomma_svar_godtas_efter: 3  # så många tomma svar i rad innan en tidigare full källa töms
+
+kallor:
+  - id: vidingehem
+    namn: Vidingehem (Boplats Växjö)
+    hyresvard: Vidingehem
+    plattform: momentum
+    aktiv: true
+    minasidor: https://minasidor.vidingehem.se
+    typer:
+      residential: bostad
+      fdRCFvqgMwjfyQP4Y8hRwF4W: poangfritt
+      RwxTWw86hrYkBhPv4KhtBBrk: student
+      KPJGYD7TJGMjXRVJCmbmtb7d: ungdom
+      fQHrWQhP9kGBf8m7Mb6R88KB: senior
+      PchcrTj8FVXJcCkxRFwMx7Qk: trygghet
+
+  - id: k2a
+    namn: K2A
+    hyresvard: K2A
+    plattform: momentum
+    aktiv: true
+    minasidor: https://minasidor.k2a.se
+    typer:
+      residential: bostad
+      KBvv4jwRFvFgjb9xmJ8pHhvp: student
+      7cDCV94J668CfVVvRgbcpYWX: senior
+
+  - id: heimstaden
+    namn: Heimstaden
+    hyresvard: Heimstaden
+    plattform: heimstaden
+    aktiv: true
+    sokord: Växjö
+
+  - id: brinova
+    namn: Brinova
+    hyresvard: Brinova
+    plattform: ledigt
+    aktiv: true
+    bas: https://marknad.brinova.se
+    max_sidor: 60
+
+  - id: cafastigheter
+    namn: CA Fastigheter
+    hyresvard: CA Fastigheter
+    plattform: ledigt
+    aktiv: true
+    bas: https://minasidor.cafastigheter.se
+    max_sidor: 40
+
+  - id: victoriahem
+    namn: Victoriahem
+    hyresvard: Victoriahem
+    plattform: ledigt
+    aktiv: true
+    bas: https://minasidor.victoriahem.se
+    max_sidor: 80
+
+  - id: sveafastigheter
+    namn: Sveafastigheter
+    hyresvard: Sveafastigheter
+    plattform: ledigt
+    aktiv: true
+    bas: https://minasidor.sveafastigheter.se
+    max_sidor: 100
+
+  # Bevakas: listorna var tomma vid kartläggningen 2026-12-22.
+  - id: nivika
+    namn: Nivika
+    hyresvard: Nivika
+    plattform: ledigt
+    aktiv: true
+    bas: https://minasidor.nivika.se
+    max_sidor: 40
+    tom_ok: true
+
+  - id: m2gruppen
+    namn: M2 Gruppen
+    hyresvard: M2 Gruppen
+    plattform: ledigt
+    aktiv: true
+    bas: https://minasidor.m2gruppen.se
+    max_sidor: 20
+    tom_ok: true
+
+  - id: homeq
+    namn: HomeQ
+    hyresvard: null   # anges per annons
+    plattform: homeq
+    aktiv: true
+    kommun: Växjö
+    omrade: {min_lat: 56.55, min_lng: 14.25, max_lat: 57.25, max_lng: 15.35}
+
+  - id: sbs
+    namn: SBS Student
+    hyresvard: SBS Student
+    plattform: sbs
+    aktiv: true
+    lista: https://sbsstudent.se/lediga-bostader/
+
+  - id: famera
+    namn: Famera
+    hyresvard: Famera
+    plattform: famera
+    aktiv: true
+    bas: https://famera.se
+    lista: https://famera.se/lediga-lagenheter
+    tom_ok: true
+
+  - id: rappe
+    namn: Rappe Fastigheter
+    hyresvard: Rappe Fastigheter
+    plattform: rappe
+    aktiv: true
+    bas: https://rappefastigheter.com
+    kategorier: [lagenheter, hus-pa-landet]
+    endast_kommun: true   # värden har bara bostäder i kommunen; ort kan saknas i texten
+    tom_ok: true

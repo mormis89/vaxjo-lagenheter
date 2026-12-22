@@ -1,0 +1,85 @@
+"""Momentum (Vidingehem, K2A): öppet JSON-API bakom "Mina sidor".
+
+API-nyckeln är publik och står i sajtens egen app-settings.json, så den hämtas
+vid varje körning i stället för att lagras här.
+"""
+from __future__ import annotations
+
+from ..modell import annons, heltal, iso_datum, ort_och_omrade, rum, stor_bokstav, tal
+
+
+def tolka_lista(objekt: dict, typkod: str) -> list[dict]:
+    """Läser listsvaret. Ger delposter som kompletteras med detaljer."""
+    ut = []
+    for o in objekt.get("items", []):
+        plats = (o.get("location") or {}).get("areaPath") or []
+        ort, omrade = ort_och_omrade(plats[-1]["displayName"]) if plats else (None, None)
+        storlek = o.get("size") or {}
+        ut.append({
+            "objekt_id": o["id"],
+            "typkod": typkod,
+            "adress": o.get("displayName"),
+            "ort": ort,
+            "omrade": omrade,
+            "hyra": heltal((o.get("pricing") or {}).get("price")),
+            "yta": tal(storlek.get("area")),
+            "rum": rum(storlek.get("roomsDisplayName") or storlek.get("shortRoomsDisplayName")),
+            "inflytt": iso_datum((o.get("availability") or {}).get("availableFrom")),
+        })
+    return ut
+
+
+def tolka_detalj(d: dict) -> dict:
+    """Uppgifter som bara finns på detaljnivå. Ändras sällan och cachas."""
+    plats = d.get("location") or {}
+    adr = plats.get("address") or {}
+    return {
+        "adress": adr.get("address"),
+        "ort": stor_bokstav(adr.get("city")),
+        "lgh_nr": plats.get("officialApartmentNumber"),
+        "sista_ansokan": iso_datum((d.get("application") or {}).get("openTo")),
+    }
+
+
+def hamta(klient, kalla: dict, cache: dict, i_kommunen) -> list[dict]:
+    minasidor = kalla["minasidor"].rstrip("/")
+    inst = klient.json(f"{minasidor}/assets/app-settings.json")
+    api = inst["apiBaseUrl"].rstrip("/") + "/v2/market/objects"
+    huvud = {"x-api-key": inst["xApiKey"]}
+
+    poster = []
+    for typkod, typ in kalla["typer"].items():
+        svar = klient.json(f"{api}?type={typkod}&limit=1000", headers=huvud)
+        if svar.get("count", 0) > len(svar.get("items", [])):
+            raise RuntimeError(f"{typkod}: fick {len(svar['items'])} av {svar['count']} objekt")
+        for p in tolka_lista(svar, typkod):
+            p["typ"] = typ
+            poster.append(p)
+
+    ut = []
+    for p in poster:
+        oid = p["objekt_id"]
+        if p["ort"] and not i_kommunen(p["ort"]):
+            continue  # Listan visar redan att objektet ligger utanför kommunen.
+        if oid not in cache:
+            cache[oid] = tolka_detalj(klient.json(f"{api}/{oid}", headers=huvud))
+        det = cache[oid]
+        if not i_kommunen(det["ort"] or p["ort"]):
+            continue
+        ut.append(annons(
+            id=f"{kalla['id']}:{oid}",
+            kalla=kalla["id"],
+            hyresvard=kalla["hyresvard"],
+            typ=p["typ"],
+            adress=det["adress"] or p["adress"],
+            omrade=p["omrade"],
+            ort=det["ort"] or p["ort"],
+            lgh_nr=det["lgh_nr"],
+            rum=p["rum"],
+            yta=p["yta"],
+            hyra=p["hyra"],
+            inflytt=p["inflytt"],
+            sista_ansokan=det["sista_ansokan"],
+            url=f"{minasidor}/market/{p['typkod']}/{oid}",
+        ))
+    return ut
