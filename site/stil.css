@@ -156,3 +156,9 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
     border: 1px solid var(--linje); border-radius: 4px; padding: 6px 10px; min-height: 36px; cursor: pointer; }
   .annons { margin: 0 -14px; padding-left: 14px; padding-right: 14px; }
 }
+
+/* Till toppen */
+.till-toppen { position: fixed; right: 18px; bottom: 18px; z-index: 1100; font: 600 .9rem var(--sans);
+  color: var(--papper); background: var(--black); border: 0; border-radius: 4px; padding: 10px 14px; min-height: 44px;
+  cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,.25); }
+.till-toppen:hover { background: var(--lingon); }

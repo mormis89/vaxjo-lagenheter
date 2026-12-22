@@ -97,6 +97,14 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
     kontroll(await sida.isVisible("#karta"), `${namn}: kartan kommer inte tillbaka`);
   }
 
+  kontroll(await sida.isHidden("#till-toppen"), `${namn}: "Till toppen" syns innan man scrollat`);
+  await sida.evaluate(() => window.scrollTo(0, 3000));
+  await sida.waitForSelector("#till-toppen", { state: "visible", timeout: 3000 }).catch(() => {});
+  kontroll(await sida.isVisible("#till-toppen"), `${namn}: "Till toppen" syns inte efter scroll`);
+  await sida.click("#till-toppen");
+  await sida.waitForFunction(() => window.scrollY < 50, null, { timeout: 5000 }).catch(() => {});
+  kontroll(await sida.evaluate(() => window.scrollY < 50), `${namn}: "Till toppen" scrollar inte upp`);
+
   const bredd = await sida.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
   kontroll(bredd <= 1, `${namn}: sidan scrollar i sidled (${bredd}px)`);
   const utanfor = await sida.evaluate(() => {

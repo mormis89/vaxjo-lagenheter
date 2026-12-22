@@ -165,3 +165,15 @@ def test_varendshem():
     assert a["rum"] == 2 and a["yta"] == 53.5 and a["hyra"] == 8304 and a["inflytt"] == "2027-04-01"
     assert a["adress"] is None  # hämtas från detaljsidan
     assert smasidor.varendshem_adress("<title>Högövägen 5 - 1303 - Värendshem</title>") == "Högövägen 5"
+
+
+def test_homeq_projekt():
+    projekt = {"id": 987, "type": "project", "municipality": "Växjö", "city": "Växjö", "active_ads": 1}
+    svar = {"results": [{"id": 1, "type": "individual", "description": "Mörners väg 64E, 35237 - LGH 1407, 15501-E-1407",
+                         "references": {"company": 1260}, "rent": 8728, "area": 62.0, "rooms": 3.0,
+                         "location": {"lat": 56.89, "lon": 14.79}, "uri": "/lagenhet/1"},
+                        {"id": 2, "type": "individual", "description": "Ingen adress här", "references": {}}]}
+    ut = homeq.tolka(homeq.projektannonser(projekt, svar), kalla(), {"1260": "P&E Fastighetspartner AB"}, "Växjö")
+    assert len(ut) == 2
+    assert ut[0]["adress"] == "Mörners väg 64E" and ut[0]["ort"] == "Växjö" and ut[0]["hyra"] == 8728
+    assert ut[0]["hyresvard"] == "P&E Fastighetspartner AB" and ut[1]["adress"] is None

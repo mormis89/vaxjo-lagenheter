@@ -71,6 +71,22 @@ def tolka(resultat: list[dict], kalla: dict, namn: dict[str, str], kommun: str) 
     return ut
 
 
+PROJEKTADRESS = re.compile(r"^\s*(.+?\d+\s?[A-Za-z]?)\s*,\s*\d{3}\s?\d{2}")
+
+
+def projektannonser(projekt: dict, svar: dict) -> list[dict]:
+    """Lägenheter i ett nyproduktionsprojekt saknar titel och kommun; de ärvs från projektet.
+    Adressen tas ur beskrivningen ("Mörners väg 64E, 35237 - LGH 1407"); annars null."""
+    ut = []
+    for r in svar.get("results", []):
+        if r.get("type") != "individual":
+            continue
+        m = PROJEKTADRESS.match(r.get("description") or "")
+        ut.append({**r, "title": m.group(1) if m else None,
+                   "municipality": projekt.get("municipality"), "city": projekt.get("city")})
+    return ut
+
+
 def hamta(klient, kalla: dict, cache: dict, i_kommunen) -> list[dict]:
     try:
         namn = vardnamn(klient.json(VARDAR), set(kalla.get("kanda_bolag", [])))
@@ -84,7 +100,11 @@ def hamta(klient, kalla: dict, cache: dict, i_kommunen) -> list[dict]:
         if not svar.get("results") or len(resultat) >= svar.get("total_hits", 0) or sida >= 20:
             break
         sida += 1
-    ut = tolka(resultat, kalla, namn, kalla.get("kommun", "Växjö"))
+    kommun = kalla.get("kommun", "Växjö")
+    for p in [r for r in resultat if r.get("type") == "project"]:
+        if rensa(p.get("municipality")) == kommun and p.get("active_ads"):
+            resultat += projektannonser(p, klient.json(SOK, metod="POST", json={"project": p["id"], "amount": 100, "page": 1}))
+    ut = tolka(resultat, kalla, namn, kommun)
     # Spara bara namnen som faktiskt används i kommunen.
     anvanda = {a["hyresvard"] for a in ut}
     cache["vardnamn"] = {k: v for k, v in namn.items() if v in anvanda}

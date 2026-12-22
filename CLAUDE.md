@@ -3,9 +3,9 @@
 Svenska i gränssnitt, kod och svar. Privat bruk.
 
 ## Status (2026-12-22)
-- 17 källor i `config/kallor.yaml`, varav 14 med annonser (~495 annonser i hela kommunen). Qasa är samma bolag som HomeQ: alla förstahandsannonser där finns redan via HomeQ.
+- 17 källor i `config/kallor.yaml`, varav 14 med annonser (~495 annonser i hela kommunen). Qasa är samma bolag som HomeQ: alla förstahandsannonser där finns redan via HomeQ. HomeQ-nyproduktion (typ `project`) hämtas per projekt. GBJ Bostad har egen lista bakom robotspärr: kringgås inte, länkas från värdfliken.
 - Daglig hämtning och publicering på GitHub Pages via Actions. Månadsvis hyresvärdslista från SCB (provkörd: 170 bolag, näringsgren 68201).
-- Karta: ~28 % av annonserna har exakt position (källornas egna + OpenStreetMap). Lantmäteriets adresser valdes bort (kräver juridisk prövning och särskilda villkor).
+- Karta: ~31 % av annonserna har exakt position (källornas egna + OpenStreetMap). Resten saknas för att OpenStreetMap inte har husnummer på gatorna (kontrollerat 2026-12-22: t.ex. Nydalavägen, Hejaregatan). Lantmäteriets adresser kräver ansökan med prövning (valdes bort); Växjö kommun publicerar inga adresspunkter; gratis geokodare bygger alla på OpenStreetMap. Täckningen växer när OSM fyller på (cachen förnyas var 30:e dag).
 - Sajten: karta (vänster) och lista samtidigt på dator, kartan överst och hopfällbar på mobil. Ålder = dagar sedan `forst_sedd` (källorna anger inget publiceringsdatum); annonser från första spårningsdagen 2026-12-22 märks "Fanns redan".
 - Hyresvärdsfliken visar bara nåbara värdar (annonser eller webbplats); orgnr och adresser publiceras inte.
 - Ej klart: I `config/vardar.yaml` är 13 värdar granskade (Batten och Värendshem hittades via domänprov och Hyresgästföreningens pressmeddelanden; webbsökning på enskilda småbolag ger nästan inget). De flesta övriga SCB-bolagen är små enfastighetsbolag utan egen webbplats; deras lediga lägenheter syns i regel via HomeQ.

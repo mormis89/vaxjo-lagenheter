@@ -309,6 +309,10 @@ async function start() {
   lista.addEventListener("mouseout", (e) => { const li = e.target.closest(".annons"); if (li) markera(li.dataset.id, false); });
   lista.addEventListener("click", (e) => { const b = e.target.closest(".visapakarta"); if (b) visaPaKartan(b.dataset.id); });
   window.addEventListener("hashchange", visaVy);
+  const topp = $("#till-toppen");
+  const visaTopp = () => { topp.hidden = window.scrollY < 900; };
+  window.addEventListener("scroll", visaTopp, { passive: true });
+  topp.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
   visaKallor();
   visaAnnonser();
   visaVy();
