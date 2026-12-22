@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-22T17:56:57+00:00",
+ "hamtad": "2026-12-22T20:49:12+00:00",
  "annonser": [
   {
    "id": "rappe:1809",
@@ -18,7 +18,9 @@
    "url": "https://rappefastigheter.com/bergsnas-1-rok-22-m2/",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "rappe:1807",
@@ -37,7 +39,9 @@
    "url": "https://rappefastigheter.com/bergsnas-1-rok-28-m2/",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "rappe:1773",
@@ -56,7 +60,9 @@
    "url": "https://rappefastigheter.com/fastampen-drettinge-gard-ca-80-m2/",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "rappe:1759",
@@ -75,7 +81,9 @@
    "url": "https://rappefastigheter.com/ljus-och-trevlig-5a-mitt-i-city/",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "rappe:1482",
@@ -94,7 +102,9 @@
    "url": "https://rappefastigheter.com/morkaskog-hus-pa-landet-ca-155-m2/",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   }
  ]
 }

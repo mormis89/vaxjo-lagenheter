@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-22T17:55:47+00:00",
+ "hamtad": "2026-12-22T20:45:44+00:00",
  "annonser": [
   {
    "id": "k2a:VrgPfRPQ9ygYKTj9Wf4MwjC7",
@@ -18,7 +18,9 @@
    "url": "https://minasidor.k2a.se/market/residential/VrgPfRPQ9ygYKTj9Wf4MwjC7",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "k2a:Mv4XFK6TCMPH9rRR7hTYYfVH",
@@ -37,7 +39,9 @@
    "url": "https://minasidor.k2a.se/market/residential/Mv4XFK6TCMPH9rRR7hTYYfVH",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "k2a:GdhgfdwMmTckXFPBMGXFBJdm",
@@ -56,7 +60,9 @@
    "url": "https://minasidor.k2a.se/market/residential/GdhgfdwMmTckXFPBMGXFBJdm",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "k2a:fGw7Gr6BVgQ47hGjKgCGgtPB",
@@ -75,7 +81,9 @@
    "url": "https://minasidor.k2a.se/market/residential/fGw7Gr6BVgQ47hGjKgCGgtPB",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "k2a:bmxkbWmYFgP9yBvY7pfrdMxk",
@@ -94,7 +102,9 @@
    "url": "https://minasidor.k2a.se/market/residential/bmxkbWmYFgP9yBvY7pfrdMxk",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "k2a:mTKM9GjpKJxhFQrrYvjXw8JC",
@@ -113,7 +123,9 @@
    "url": "https://minasidor.k2a.se/market/residential/mTKM9GjpKJxhFQrrYvjXw8JC",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "k2a:kq7Hf7KHcM97trFHYMxdW7Qt",
@@ -132,7 +144,9 @@
    "url": "https://minasidor.k2a.se/market/residential/kq7Hf7KHcM97trFHYMxdW7Qt",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "k2a:GMqmcYyTmwmDtFjMB8VYtjBJ",
@@ -151,7 +165,9 @@
    "url": "https://minasidor.k2a.se/market/residential/GMqmcYyTmwmDtFjMB8VYtjBJ",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "k2a:Qv88YRKcf6DJ8Pj67pPKtyqR",
@@ -170,7 +186,9 @@
    "url": "https://minasidor.k2a.se/market/residential/Qv88YRKcf6DJ8Pj67pPKtyqR",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "k2a:tgqqQfjHm4PddPRDcTMYJ8hq",
@@ -189,7 +207,9 @@
    "url": "https://minasidor.k2a.se/market/residential/tgqqQfjHm4PddPRDcTMYJ8hq",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "k2a:j44Cwjr9TYMrkgJT9DHFPtwG",
@@ -208,7 +228,9 @@
    "url": "https://minasidor.k2a.se/market/residential/j44Cwjr9TYMrkgJT9DHFPtwG",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "k2a:Q7mgW7g4cPmmf7jTtBWJWQdp",
@@ -227,7 +249,9 @@
    "url": "https://minasidor.k2a.se/market/residential/Q7mgW7g4cPmmf7jTtBWJWQdp",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "k2a:TPjGCPHqkfGPYKdDtFVhfywH",
@@ -246,7 +270,9 @@
    "url": "https://minasidor.k2a.se/market/residential/TPjGCPHqkfGPYKdDtFVhfywH",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "k2a:Qqvt9QJhppkwVC67PC4bkhTm",
@@ -265,7 +291,9 @@
    "url": "https://minasidor.k2a.se/market/residential/Qqvt9QJhppkwVC67PC4bkhTm",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "k2a:xMFkjGCTrKT8QbdtRJByjkd4",
@@ -284,7 +312,9 @@
    "url": "https://minasidor.k2a.se/market/residential/xMFkjGCTrKT8QbdtRJByjkd4",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "k2a:VxQbqWQ7JRTFQCjHX6dQxjtc",
@@ -303,7 +333,9 @@
    "url": "https://minasidor.k2a.se/market/KBvv4jwRFvFgjb9xmJ8pHhvp/VxQbqWQ7JRTFQCjHX6dQxjtc",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "k2a:mGrMYD69yxGRtbqqdKDyBK4m",
@@ -322,7 +354,9 @@
    "url": "https://minasidor.k2a.se/market/KBvv4jwRFvFgjb9xmJ8pHhvp/mGrMYD69yxGRtbqqdKDyBK4m",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "k2a:9DxRDtyx6XGGhp86PG7QRVF7",
@@ -341,7 +375,9 @@
    "url": "https://minasidor.k2a.se/market/KBvv4jwRFvFgjb9xmJ8pHhvp/9DxRDtyx6XGGhp86PG7QRVF7",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "k2a:MdGKQVwKD9HQYdKwkdPXmBdD",
@@ -360,7 +396,9 @@
    "url": "https://minasidor.k2a.se/market/KBvv4jwRFvFgjb9xmJ8pHhvp/MdGKQVwKD9HQYdKwkdPXmBdD",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "k2a:CTfmKBWHVTmBGxdwRFptrcK7",
@@ -379,7 +417,9 @@
    "url": "https://minasidor.k2a.se/market/KBvv4jwRFvFgjb9xmJ8pHhvp/CTfmKBWHVTmBGxdwRFptrcK7",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "k2a:bRJR77yDHKKMvrKggbqwY8mm",
@@ -398,7 +438,9 @@
    "url": "https://minasidor.k2a.se/market/KBvv4jwRFvFgjb9xmJ8pHhvp/bRJR77yDHKKMvrKggbqwY8mm",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "k2a:tDKrCK98hqc8HbXvYF4bfTqj",
@@ -417,7 +459,9 @@
    "url": "https://minasidor.k2a.se/market/KBvv4jwRFvFgjb9xmJ8pHhvp/tDKrCK98hqc8HbXvYF4bfTqj",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "k2a:CtCbXhQQktjmdcYGFMfxXbP9",
@@ -436,7 +480,9 @@
    "url": "https://minasidor.k2a.se/market/KBvv4jwRFvFgjb9xmJ8pHhvp/CtCbXhQQktjmdcYGFMfxXbP9",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "k2a:9cgVWWmqHdkQCTHy7KhVQ7D9",
@@ -455,7 +501,9 @@
    "url": "https://minasidor.k2a.se/market/KBvv4jwRFvFgjb9xmJ8pHhvp/9cgVWWmqHdkQCTHy7KhVQ7D9",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   }
  ]
 }

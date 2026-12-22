@@ -1,74 +1,122 @@
 {
  "35110040": {
-  "sista_ansokan": "2027-01-07"
+  "sista_ansokan": "2027-01-07",
+  "balkong": true,
+  "uteplats": null
  },
  "35010032": {
-  "sista_ansokan": "2027-01-07"
+  "sista_ansokan": "2027-01-07",
+  "balkong": null,
+  "uteplats": null
  },
  "35810004": {
-  "sista_ansokan": "2027-01-07"
+  "sista_ansokan": "2027-01-07",
+  "balkong": null,
+  "uteplats": null
  },
  "35810040": {
-  "sista_ansokan": "2027-01-07"
+  "sista_ansokan": "2027-01-07",
+  "balkong": null,
+  "uteplats": null
  },
  "35310015": {
-  "sista_ansokan": "2027-01-07"
+  "sista_ansokan": "2027-01-07",
+  "balkong": null,
+  "uteplats": null
  },
  "35510069": {
-  "sista_ansokan": "2027-01-04"
+  "sista_ansokan": "2027-01-04",
+  "balkong": true,
+  "uteplats": true
  },
  "35410115": {
-  "sista_ansokan": "2027-01-04"
+  "sista_ansokan": "2027-01-08",
+  "balkong": null,
+  "uteplats": null
  },
  "35610054": {
-  "sista_ansokan": "2027-01-07"
+  "sista_ansokan": "2027-01-07",
+  "balkong": true,
+  "uteplats": null
  },
  "35210021": {
-  "sista_ansokan": "2027-01-07"
+  "sista_ansokan": "2027-01-07",
+  "balkong": null,
+  "uteplats": null
  },
  "35210039": {
-  "sista_ansokan": "2026-12-29"
+  "sista_ansokan": "2026-12-29",
+  "balkong": null,
+  "uteplats": null
  },
  "35010012": {
-  "sista_ansokan": "2026-12-29"
+  "sista_ansokan": "2026-12-29",
+  "balkong": null,
+  "uteplats": null
  },
  "35320016": {
-  "sista_ansokan": "2027-01-04"
+  "sista_ansokan": "2027-01-04",
+  "balkong": null,
+  "uteplats": null
  },
  "35510073": {
-  "sista_ansokan": "2026-12-30"
+  "sista_ansokan": "2026-12-30",
+  "balkong": true,
+  "uteplats": true
  },
  "35510089": {
-  "sista_ansokan": "2026-12-30"
+  "sista_ansokan": "2026-12-30",
+  "balkong": true,
+  "uteplats": null
  },
  "35310024": {
-  "sista_ansokan": "2026-12-30"
+  "sista_ansokan": "2026-12-30",
+  "balkong": null,
+  "uteplats": null
  },
  "35610061": {
-  "sista_ansokan": "2026-12-30"
+  "sista_ansokan": "2026-12-30",
+  "balkong": null,
+  "uteplats": null
  },
  "35320008": {
-  "sista_ansokan": "2026-12-30"
+  "sista_ansokan": "2026-12-30",
+  "balkong": null,
+  "uteplats": null
  },
  "35410143": {
-  "sista_ansokan": "2026-12-30"
+  "sista_ansokan": "2026-12-30",
+  "balkong": null,
+  "uteplats": null
  },
  "35110010": {
-  "sista_ansokan": "2026-12-29"
+  "sista_ansokan": "2026-12-29",
+  "balkong": true,
+  "uteplats": null
  },
  "35610068": {
-  "sista_ansokan": "2026-12-29"
+  "sista_ansokan": "2026-12-29",
+  "balkong": null,
+  "uteplats": null
  },
  "35320013": {
-  "sista_ansokan": "2026-12-28"
+  "sista_ansokan": "2027-01-08",
+  "balkong": null,
+  "uteplats": null
  },
  "35610055": {
-  "sista_ansokan": "2026-12-28"
+  "sista_ansokan": "2026-12-28",
+  "balkong": true,
+  "uteplats": null
  },
  "35810002": {
-  "sista_ansokan": "2026-12-23"
+  "sista_ansokan": "2027-01-08",
+  "balkong": null,
+  "uteplats": null
  },
  "35410137": {
-  "sista_ansokan": "2026-12-23"
+  "sista_ansokan": "2027-01-08",
+  "balkong": null,
+  "uteplats": null
  }
 }

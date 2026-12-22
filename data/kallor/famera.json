@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-22T17:56:45+00:00",
+ "hamtad": "2026-12-22T20:49:00+00:00",
  "annonser": [
   {
    "id": "famera:2-rok-kungsvagen-65-a",
@@ -18,7 +18,9 @@
    "url": "https://famera.se/ledig-hyresratt/2-rok-kungsvagen-65-a",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "famera:2-rok-seminarievagen-34",
@@ -37,7 +39,9 @@
    "url": "https://famera.se/ledig-hyresratt/2-rok-seminarievagen-34",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "famera:2-rok-smedsvangen-28-b",
@@ -56,7 +60,9 @@
    "url": "https://famera.se/ledig-hyresratt/2-rok-smedsvangen-28-b",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "famera:1-rok-smedsvangen-44-b",
@@ -75,7 +81,9 @@
    "url": "https://famera.se/ledig-hyresratt/1-rok-smedsvangen-44-b",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "famera:3-rok-seminarievagen-40",
@@ -94,7 +102,9 @@
    "url": "https://famera.se/ledig-hyresratt/3-rok-seminarievagen-40",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "famera:4-rok-seminarievagen-40",
@@ -113,7 +123,9 @@
    "url": "https://famera.se/ledig-hyresratt/4-rok-seminarievagen-40",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "famera:3-rok-oxtorget-8-2",
@@ -132,7 +144,9 @@
    "url": "https://famera.se/ledig-hyresratt/3-rok-oxtorget-8-2",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-22T17:56:07+00:00",
+ "hamtad": "2026-12-22T20:47:02+00:00",
  "annonser": [
   {
    "id": "victoriahem:6402-002-00961",
@@ -18,7 +18,9 @@
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6402-002-00961",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "victoriahem:6401-022-80644",
@@ -37,7 +39,9 @@
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-022-80644",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "victoriahem:6401-024-10003",
@@ -56,7 +60,9 @@
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-024-10003",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "victoriahem:6401-014-00803",
@@ -75,7 +81,9 @@
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-014-00803",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "victoriahem:6401-022-80589",
@@ -94,7 +102,9 @@
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-022-80589",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "victoriahem:6401-011-10438",
@@ -113,7 +123,9 @@
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-011-10438",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "victoriahem:6401-014-00778",
@@ -132,7 +144,9 @@
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-014-00778",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "victoriahem:6401-016-90688",
@@ -151,7 +165,9 @@
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-016-90688",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "victoriahem:6401-021-70560",
@@ -170,7 +186,9 @@
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-021-70560",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "victoriahem:6401-016-91739",
@@ -189,7 +207,9 @@
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-016-91739",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "victoriahem:6401-020-70510",
@@ -208,7 +228,9 @@
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-020-70510",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "victoriahem:6401-021-70539",
@@ -227,7 +249,9 @@
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-021-70539",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "victoriahem:6401-023-80591",
@@ -246,7 +270,9 @@
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-023-80591",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   }
  ]
 }

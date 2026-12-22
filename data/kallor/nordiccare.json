@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-22T17:56:49+00:00",
+ "hamtad": "2026-12-22T20:49:04+00:00",
  "annonser": [
   {
    "id": "nordiccare:raskens-1rok-4e6145",
@@ -18,7 +18,9 @@
    "url": "https://www.nordiccare.se/lediga-lagenheter/raskens-1rok-4e6145",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "nordiccare:raskens-1rok-825723",
@@ -37,7 +39,9 @@
    "url": "https://www.nordiccare.se/lediga-lagenheter/raskens-1rok-825723",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   }
  ]
 }

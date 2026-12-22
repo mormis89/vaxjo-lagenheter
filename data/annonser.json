@@ -1,11 +1,11 @@
 {
- "uppdaterad": "2026-12-22T17:56:58+00:00",
+ "uppdaterad": "2026-12-22T20:49:12+00:00",
  "kallor": [
   {
    "id": "vidingehem",
    "namn": "Vidingehem (Boplats Växjö)",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T17:55:40+00:00",
+   "senast_lyckad": "2026-12-22T20:39:27+00:00",
    "antal": 304,
    "fel": false
   },
@@ -13,7 +13,7 @@
    "id": "k2a",
    "namn": "K2A",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T17:55:47+00:00",
+   "senast_lyckad": "2026-12-22T20:45:44+00:00",
    "antal": 24,
    "fel": false
   },
@@ -21,7 +21,7 @@
    "id": "heimstaden",
    "namn": "Heimstaden",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T17:55:49+00:00",
+   "senast_lyckad": "2026-12-22T20:45:46+00:00",
    "antal": 22,
    "fel": false
   },
@@ -29,7 +29,7 @@
    "id": "brinova",
    "namn": "Brinova",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T17:55:54+00:00",
+   "senast_lyckad": "2026-12-22T20:46:20+00:00",
    "antal": 24,
    "fel": false
   },
@@ -37,7 +37,7 @@
    "id": "cafastigheter",
    "namn": "CA Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T17:56:01+00:00",
+   "senast_lyckad": "2026-12-22T20:46:40+00:00",
    "antal": 10,
    "fel": false
   },
@@ -45,7 +45,7 @@
    "id": "victoriahem",
    "namn": "Victoriahem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T17:56:07+00:00",
+   "senast_lyckad": "2026-12-22T20:47:02+00:00",
    "antal": 13,
    "fel": false
   },
@@ -61,7 +61,7 @@
    "id": "nivika",
    "namn": "Nivika",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T17:56:10+00:00",
+   "senast_lyckad": "2026-12-22T20:47:06+00:00",
    "antal": 0,
    "fel": false
   },
@@ -69,7 +69,7 @@
    "id": "m2gruppen",
    "namn": "M2 Gruppen",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T17:56:13+00:00",
+   "senast_lyckad": "2026-12-22T20:47:09+00:00",
    "antal": 0,
    "fel": false
   },
@@ -77,7 +77,7 @@
    "id": "kfastigheter",
    "namn": "K-Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T17:56:21+00:00",
+   "senast_lyckad": "2026-12-22T20:47:17+00:00",
    "antal": 0,
    "fel": false
   },
@@ -85,7 +85,7 @@
    "id": "homeq",
    "namn": "HomeQ",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T17:56:26+00:00",
+   "senast_lyckad": "2026-12-22T20:48:43+00:00",
    "antal": 67,
    "fel": false
   },
@@ -93,15 +93,15 @@
    "id": "qasa",
    "namn": "Qasa",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T17:56:31+00:00",
-   "antal": 65,
+   "senast_lyckad": "2026-12-22T20:48:45+00:00",
+   "antal": 61,
    "fel": false
   },
   {
    "id": "sbs",
    "namn": "SBS Student",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T17:56:44+00:00",
+   "senast_lyckad": "2026-12-22T20:48:59+00:00",
    "antal": 6,
    "fel": false
   },
@@ -109,7 +109,7 @@
    "id": "famera",
    "namn": "Famera",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T17:56:45+00:00",
+   "senast_lyckad": "2026-12-22T20:49:00+00:00",
    "antal": 7,
    "fel": false
   },
@@ -117,7 +117,7 @@
    "id": "nordiccare",
    "namn": "Nordic Care",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T17:56:49+00:00",
+   "senast_lyckad": "2026-12-22T20:49:04+00:00",
    "antal": 2,
    "fel": false
   },
@@ -125,7 +125,7 @@
    "id": "batten",
    "namn": "Batten Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T17:56:51+00:00",
+   "senast_lyckad": "2026-12-22T20:49:07+00:00",
    "antal": 11,
    "fel": false
   },
@@ -133,7 +133,7 @@
    "id": "varendshem",
    "namn": "Värendshem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T17:56:52+00:00",
+   "senast_lyckad": "2026-12-22T20:49:08+00:00",
    "antal": 5,
    "fel": false
   },
@@ -141,7 +141,7 @@
    "id": "rappe",
    "namn": "Rappe Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T17:56:57+00:00",
+   "senast_lyckad": "2026-12-22T20:49:12+00:00",
    "antal": 5,
    "fel": false
   }
@@ -165,6 +165,8 @@
    "lat": 57.173401,
    "lon": 14.591926,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -195,6 +197,8 @@
    "lat": 56.897338,
    "lon": 14.791913,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -225,6 +229,8 @@
    "lat": 56.857515,
    "lon": 14.822378,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -255,6 +261,8 @@
    "lat": 56.855627,
    "lon": 14.827545,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -285,6 +293,8 @@
    "lat": 57.020668,
    "lon": 14.895562,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -315,6 +325,8 @@
    "lat": 56.874291,
    "lon": 14.744425,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -345,6 +357,8 @@
    "lat": 57.061075,
    "lon": 15.065018,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -375,6 +389,8 @@
    "lat": 57.17014,
    "lon": 14.581726,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -405,6 +421,8 @@
    "lat": 56.853785,
    "lon": 14.824449,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -435,6 +453,8 @@
    "lat": 57.061075,
    "lon": 15.065018,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -465,6 +485,8 @@
    "lat": 56.897993,
    "lon": 14.788153,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -495,6 +517,8 @@
    "lat": 56.826588,
    "lon": 14.977845,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -525,6 +549,8 @@
    "lat": 56.873886,
    "lon": 14.831581,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -555,6 +581,8 @@
    "lat": 56.855322,
    "lon": 14.826917,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -585,6 +613,8 @@
    "lat": 57.166999,
    "lon": 14.572721,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -615,6 +645,8 @@
    "lat": 57.058987,
    "lon": 15.055435,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -645,6 +677,8 @@
    "lat": 56.85368,
    "lon": 14.825565,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -675,6 +709,8 @@
    "lat": 56.855627,
    "lon": 14.827545,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -705,6 +741,8 @@
    "lat": 56.855322,
    "lon": 14.826917,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -735,6 +773,8 @@
    "lat": 56.857178,
    "lon": 14.822446,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -765,6 +805,8 @@
    "lat": 56.855322,
    "lon": 14.826917,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -795,6 +837,8 @@
    "lat": 56.855322,
    "lon": 14.826917,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -825,6 +869,8 @@
    "lat": 57.058177,
    "lon": 15.054236,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -855,6 +901,8 @@
    "lat": 56.897722,
    "lon": 14.787915,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -885,6 +933,8 @@
    "lat": 57.022496,
    "lon": 14.899564,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -915,6 +965,8 @@
    "lat": 56.696767,
    "lon": 15.020744,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -945,6 +997,8 @@
    "lat": 56.853589,
    "lon": 14.824541,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -975,6 +1029,8 @@
    "lat": 57.170031,
    "lon": 14.587168,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -1005,6 +1061,8 @@
    "lat": 57.170039,
    "lon": 14.58697,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -1035,6 +1093,8 @@
    "lat": 57.05959,
    "lon": 15.049753,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -1065,6 +1125,8 @@
    "lat": 57.023246,
    "lon": 14.895647,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -1095,6 +1157,8 @@
    "lat": 56.855627,
    "lon": 14.827545,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -1125,6 +1189,8 @@
    "lat": 57.173401,
    "lon": 14.591926,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -1155,6 +1221,8 @@
    "lat": 57.022528,
    "lon": 14.890774,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -1185,6 +1253,8 @@
    "lat": 57.172565,
    "lon": 14.587234,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -1215,6 +1285,8 @@
    "lat": 56.908361,
    "lon": 14.842757,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -1245,6 +1317,8 @@
    "lat": 56.694894,
    "lon": 15.021371,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -1275,6 +1349,8 @@
    "lat": 57.170856,
    "lon": 14.586992,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -1305,6 +1381,8 @@
    "lat": 57.173401,
    "lon": 14.591926,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -1335,6 +1413,8 @@
    "lat": 57.058987,
    "lon": 15.055435,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -1365,6 +1445,8 @@
    "lat": 56.854945,
    "lon": 14.834599,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -1395,6 +1477,8 @@
    "lat": 57.022496,
    "lon": 14.899564,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -1425,6 +1509,8 @@
    "lat": 56.897749,
    "lon": 14.789079,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -1455,6 +1541,8 @@
    "lat": 57.166539,
    "lon": 14.572588,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -1485,6 +1573,8 @@
    "lat": 56.852315,
    "lon": 14.829183,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -1515,6 +1605,8 @@
    "lat": 57.173093,
    "lon": 14.591377,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -1545,6 +1637,8 @@
    "lat": 56.90693,
    "lon": 14.863912,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -1575,6 +1669,8 @@
    "lat": 56.897528,
    "lon": 14.787313,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -1605,6 +1701,8 @@
    "lat": 56.853627,
    "lon": 14.825023,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -1635,6 +1733,8 @@
    "lat": 56.85368,
    "lon": 14.825565,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -1665,6 +1765,8 @@
    "lat": 56.874557,
    "lon": 14.745175,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -1695,6 +1797,8 @@
    "lat": 56.89684,
    "lon": 14.790938,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -1725,6 +1829,8 @@
    "lat": 56.853566,
    "lon": 14.823961,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -1755,6 +1861,8 @@
    "lat": 57.020726,
    "lon": 14.894935,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -1785,6 +1893,8 @@
    "lat": 56.896943,
    "lon": 14.789068,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -1815,6 +1925,8 @@
    "lat": 56.89684,
    "lon": 14.790938,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -1845,6 +1957,8 @@
    "lat": 56.898452,
    "lon": 14.790488,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -1875,6 +1989,8 @@
    "lat": 56.853627,
    "lon": 14.825023,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -1905,6 +2021,8 @@
    "lat": 56.88321,
    "lon": 14.813638,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -1935,6 +2053,8 @@
    "lat": 56.857178,
    "lon": 14.822446,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -1965,6 +2085,8 @@
    "lat": 56.853979,
    "lon": 14.825083,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -1995,6 +2117,8 @@
    "lat": 56.857178,
    "lon": 14.822446,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2025,6 +2149,8 @@
    "lat": 56.853785,
    "lon": 14.824449,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2055,6 +2181,8 @@
    "lat": 56.874557,
    "lon": 14.745175,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2085,6 +2213,8 @@
    "lat": 57.062193,
    "lon": 15.053376,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -2115,6 +2245,8 @@
    "lat": 57.058687,
    "lon": 15.054848,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2145,6 +2277,8 @@
    "lat": 57.061075,
    "lon": 15.065018,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -2175,6 +2309,8 @@
    "lat": 56.855627,
    "lon": 14.827545,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2205,6 +2341,8 @@
    "lat": 56.85368,
    "lon": 14.825565,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2235,6 +2373,8 @@
    "lat": 56.8537,
    "lon": 14.810483,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2265,6 +2405,8 @@
    "lat": 56.85368,
    "lon": 14.825565,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2295,6 +2437,8 @@
    "lat": 57.170031,
    "lon": 14.587168,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2325,6 +2469,8 @@
    "lat": 57.170442,
    "lon": 14.58694,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2355,6 +2501,8 @@
    "lat": 57.173401,
    "lon": 14.591926,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -2385,6 +2533,8 @@
    "lat": 57.058687,
    "lon": 15.054848,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2415,6 +2565,8 @@
    "lat": 56.898452,
    "lon": 14.790488,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2445,6 +2597,8 @@
    "lat": 56.853627,
    "lon": 14.825023,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2475,6 +2629,8 @@
    "lat": 56.874841,
    "lon": 14.74544,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -2505,6 +2661,8 @@
    "lat": 56.855322,
    "lon": 14.826917,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2535,6 +2693,8 @@
    "lat": 56.853979,
    "lon": 14.825083,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2565,6 +2725,8 @@
    "lat": 56.855557,
    "lon": 14.827042,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2595,6 +2757,8 @@
    "lat": 56.853785,
    "lon": 14.824449,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2625,6 +2789,8 @@
    "lat": 56.855557,
    "lon": 14.827042,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2655,6 +2821,8 @@
    "lat": 56.898,
    "lon": 14.788925,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2685,6 +2853,8 @@
    "lat": 56.85368,
    "lon": 14.825565,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2715,6 +2885,8 @@
    "lat": 56.853979,
    "lon": 14.825083,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2745,6 +2917,8 @@
    "lat": 56.855322,
    "lon": 14.826917,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2775,6 +2949,8 @@
    "lat": 56.874557,
    "lon": 14.745175,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2805,6 +2981,8 @@
    "lat": 56.89684,
    "lon": 14.790938,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2835,6 +3013,8 @@
    "lat": 56.896895,
    "lon": 14.792133,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2865,6 +3045,8 @@
    "lat": 56.916494,
    "lon": 14.812542,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -2895,6 +3077,8 @@
    "lat": 56.853589,
    "lon": 14.824541,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2925,6 +3109,8 @@
    "lat": 57.061075,
    "lon": 15.065018,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -2955,6 +3141,8 @@
    "lat": 56.857847,
    "lon": 14.822216,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -2985,6 +3173,8 @@
    "lat": 56.855322,
    "lon": 14.826917,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -3015,6 +3205,8 @@
    "lat": 57.061075,
    "lon": 15.065018,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -3045,6 +3237,8 @@
    "lat": 57.058177,
    "lon": 15.054236,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -3075,6 +3269,8 @@
    "lat": 57.06385,
    "lon": 15.050276,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -3105,6 +3301,8 @@
    "lat": 56.897223,
    "lon": 14.787321,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -3135,6 +3333,8 @@
    "lat": 56.853785,
    "lon": 14.824449,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -3165,6 +3365,8 @@
    "lat": 56.850772,
    "lon": 14.618172,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -3195,6 +3397,8 @@
    "lat": 56.897817,
    "lon": 14.789635,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -3225,6 +3429,8 @@
    "lat": 57.061075,
    "lon": 15.065018,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -3255,6 +3461,8 @@
    "lat": 56.853785,
    "lon": 14.824449,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -3285,6 +3493,8 @@
    "lat": 57.17085,
    "lon": 14.587273,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -3315,6 +3525,8 @@
    "lat": 56.855557,
    "lon": 14.827042,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -3345,6 +3557,8 @@
    "lat": 56.897746,
    "lon": 14.790852,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -3375,6 +3589,8 @@
    "lat": 56.917632,
    "lon": 14.813766,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -3405,6 +3621,8 @@
    "lat": 56.853979,
    "lon": 14.825083,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -3435,6 +3653,8 @@
    "lat": 56.865414,
    "lon": 14.819811,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -3465,6 +3685,8 @@
    "lat": 57.166683,
    "lon": 14.572632,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -3495,6 +3717,8 @@
    "lat": 57.170436,
    "lon": 14.587221,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -3525,6 +3749,8 @@
    "lat": 56.853785,
    "lon": 14.824449,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -3555,6 +3781,8 @@
    "lat": 56.853627,
    "lon": 14.825023,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -3585,6 +3813,8 @@
    "lat": 56.886753,
    "lon": 14.798517,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -3615,6 +3845,8 @@
    "lat": 57.058725,
    "lon": 15.055209,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -3645,6 +3877,8 @@
    "lat": 56.855322,
    "lon": 14.826917,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -3675,6 +3909,8 @@
    "lat": 56.896895,
    "lon": 14.792133,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -3705,6 +3941,8 @@
    "lat": 56.853749,
    "lon": 14.834786,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -3735,6 +3973,8 @@
    "lat": 56.853541,
    "lon": 14.821173,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -3765,6 +4005,8 @@
    "lat": 56.853589,
    "lon": 14.824541,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -3795,6 +4037,8 @@
    "lat": 56.896932,
    "lon": 14.788002,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -3825,6 +4069,8 @@
    "lat": 56.853785,
    "lon": 14.824449,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -3855,6 +4101,8 @@
    "lat": 57.022496,
    "lon": 14.899564,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -3885,6 +4133,8 @@
    "lat": 57.022566,
    "lon": 14.893556,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -3915,6 +4165,8 @@
    "lat": 56.917398,
    "lon": 14.813618,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -3945,6 +4197,8 @@
    "lat": 57.173401,
    "lon": 14.591926,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -3975,6 +4229,8 @@
    "lat": 57.17014,
    "lon": 14.581726,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -4005,6 +4261,8 @@
    "lat": 56.855322,
    "lon": 14.826917,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -4035,6 +4293,8 @@
    "lat": 56.874646,
    "lon": 14.744731,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -4065,6 +4325,8 @@
    "lat": 56.851339,
    "lon": 14.819088,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -4095,6 +4357,8 @@
    "lat": 57.022528,
    "lon": 14.890774,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -4125,6 +4389,8 @@
    "lat": 57.022397,
    "lon": 14.893741,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -4155,6 +4421,8 @@
    "lat": 56.826588,
    "lon": 14.977845,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -4185,6 +4453,8 @@
    "lat": 56.745691,
    "lon": 14.919926,
    "privat": null,
+   "balkong": true,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -4215,6 +4485,8 @@
    "lat": 57.167151,
    "lon": 14.572733,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -4245,6 +4517,8 @@
    "lat": 57.021061,
    "lon": 14.891551,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -4275,6 +4549,8 @@
    "lat": 57.022496,
    "lon": 14.899564,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -4305,6 +4581,8 @@
    "lat": 56.855322,
    "lon": 14.826917,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -4335,6 +4613,8 @@
    "lat": 57.170442,
    "lon": 14.58694,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -4365,6 +4645,8 @@
    "lat": 56.853785,
    "lon": 14.824449,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -4395,6 +4677,8 @@
    "lat": 56.874291,
    "lon": 14.744425,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -4425,6 +4709,8 @@
    "lat": 56.853785,
    "lon": 14.824449,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -4455,6 +4741,8 @@
    "lat": 57.171693,
    "lon": 14.587229,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -4485,6 +4773,8 @@
    "lat": 56.854536,
    "lon": 14.825797,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -4515,6 +4805,8 @@
    "lat": 56.855029,
    "lon": 14.825928,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -4545,6 +4837,8 @@
    "lat": 56.853296,
    "lon": 14.825144,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -4575,6 +4869,8 @@
    "lat": 56.854017,
    "lon": 14.82385,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -4605,6 +4901,8 @@
    "lat": 56.898028,
    "lon": 14.790204,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -4635,6 +4933,8 @@
    "lat": 56.89684,
    "lon": 14.790938,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -4665,6 +4965,8 @@
    "lat": 56.87065,
    "lon": 14.820523,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -4695,6 +4997,8 @@
    "lat": 56.855322,
    "lon": 14.826917,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -4725,6 +5029,8 @@
    "lat": 56.874245,
    "lon": 14.744781,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -4755,6 +5061,8 @@
    "lat": 56.826588,
    "lon": 14.977845,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -4785,6 +5093,8 @@
    "lat": 56.853785,
    "lon": 14.824449,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -4815,6 +5125,8 @@
    "lat": 56.897749,
    "lon": 14.789079,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -4845,6 +5157,8 @@
    "lat": 57.058177,
    "lon": 15.054236,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -4875,6 +5189,8 @@
    "lat": 56.896926,
    "lon": 14.788265,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -4905,6 +5221,8 @@
    "lat": 57.171846,
    "lon": 14.587224,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -4935,6 +5253,8 @@
    "lat": 56.853541,
    "lon": 14.821173,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -4965,6 +5285,8 @@
    "lat": 56.85368,
    "lon": 14.825565,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -4995,6 +5317,8 @@
    "lat": 56.897691,
    "lon": 14.788506,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5025,6 +5349,8 @@
    "lat": 56.857178,
    "lon": 14.822446,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5055,6 +5381,8 @@
    "lat": 56.89684,
    "lon": 14.790938,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5085,6 +5413,8 @@
    "lat": 56.855322,
    "lon": 14.826917,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5115,6 +5445,8 @@
    "lat": 57.171999,
    "lon": 14.587236,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5145,6 +5477,8 @@
    "lat": 56.855184,
    "lon": 14.827576,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5175,6 +5509,8 @@
    "lat": 57.171228,
    "lon": 14.587377,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5205,6 +5541,8 @@
    "lat": 56.853785,
    "lon": 14.824449,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5235,6 +5573,8 @@
    "lat": 56.89684,
    "lon": 14.790938,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5265,6 +5605,8 @@
    "lat": 56.853627,
    "lon": 14.825023,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5295,6 +5637,8 @@
    "lat": 56.857178,
    "lon": 14.822446,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5325,6 +5669,8 @@
    "lat": 56.853979,
    "lon": 14.825083,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5355,6 +5701,8 @@
    "lat": 57.022496,
    "lon": 14.899564,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -5385,6 +5733,8 @@
    "lat": 57.173401,
    "lon": 14.591926,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -5415,6 +5765,8 @@
    "lat": 57.17014,
    "lon": 14.581726,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5445,6 +5797,8 @@
    "lat": 56.853979,
    "lon": 14.825083,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5475,6 +5829,8 @@
    "lat": 56.853785,
    "lon": 14.824449,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5505,6 +5861,8 @@
    "lat": 57.173401,
    "lon": 14.591926,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -5535,6 +5893,8 @@
    "lat": 56.897338,
    "lon": 14.791913,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5565,6 +5925,8 @@
    "lat": 56.865711,
    "lon": 14.820596,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5595,6 +5957,8 @@
    "lat": 56.857847,
    "lon": 14.822216,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5625,6 +5989,8 @@
    "lat": 56.826588,
    "lon": 14.977845,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -5655,6 +6021,8 @@
    "lat": 56.853979,
    "lon": 14.825083,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5685,6 +6053,8 @@
    "lat": 56.853979,
    "lon": 14.825083,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5715,6 +6085,8 @@
    "lat": 56.89684,
    "lon": 14.790938,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5745,6 +6117,8 @@
    "lat": 56.896895,
    "lon": 14.792133,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5775,6 +6149,8 @@
    "lat": 56.855184,
    "lon": 14.827576,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5805,6 +6181,8 @@
    "lat": 57.06385,
    "lon": 15.050276,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5835,6 +6213,8 @@
    "lat": 56.898248,
    "lon": 14.789706,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5865,6 +6245,8 @@
    "lat": 56.897223,
    "lon": 14.787321,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5895,6 +6277,8 @@
    "lat": 56.695231,
    "lon": 15.020711,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -5925,6 +6309,8 @@
    "lat": 56.874076,
    "lon": 14.744371,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5955,6 +6341,8 @@
    "lat": 56.874245,
    "lon": 14.744781,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -5985,6 +6373,8 @@
    "lat": 56.773477,
    "lon": 14.825189,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6015,6 +6405,8 @@
    "lat": 56.855184,
    "lon": 14.827576,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6045,6 +6437,8 @@
    "lat": 57.172565,
    "lon": 14.587234,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6075,6 +6469,8 @@
    "lat": 56.897482,
    "lon": 14.788233,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6105,6 +6501,8 @@
    "lat": 56.853785,
    "lon": 14.824449,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6135,6 +6533,8 @@
    "lat": 56.853785,
    "lon": 14.824449,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6165,6 +6565,8 @@
    "lat": 56.853566,
    "lon": 14.823961,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6195,6 +6597,8 @@
    "lat": 56.853979,
    "lon": 14.825083,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6225,6 +6629,8 @@
    "lat": 56.854945,
    "lon": 14.834599,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6255,6 +6661,8 @@
    "lat": 57.17085,
    "lon": 14.587273,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6285,6 +6693,8 @@
    "lat": 56.870802,
    "lon": 14.820277,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6315,6 +6725,8 @@
    "lat": 57.173093,
    "lon": 14.591377,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -6345,6 +6757,8 @@
    "lat": 56.89845,
    "lon": 14.790225,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6375,6 +6789,8 @@
    "lat": 56.853589,
    "lon": 14.824541,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6405,6 +6821,8 @@
    "lat": 56.853979,
    "lon": 14.825083,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6435,6 +6853,8 @@
    "lat": 57.062422,
    "lon": 15.051716,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -6465,6 +6885,8 @@
    "lat": 56.855322,
    "lon": 14.826917,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6495,6 +6917,8 @@
    "lat": 57.170318,
    "lon": 14.58334,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6525,6 +6949,8 @@
    "lat": 56.898454,
    "lon": 14.790734,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6555,6 +6981,8 @@
    "lat": 56.88348,
    "lon": 14.790082,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6585,6 +7013,8 @@
    "lat": 56.855184,
    "lon": 14.827576,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6615,6 +7045,8 @@
    "lat": 57.173401,
    "lon": 14.591926,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -6645,6 +7077,8 @@
    "lat": 57.058725,
    "lon": 15.055209,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6675,6 +7109,8 @@
    "lat": 56.853627,
    "lon": 14.825023,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6705,6 +7141,8 @@
    "lat": 56.875029,
    "lon": 14.830846,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6735,6 +7173,8 @@
    "lat": 56.853785,
    "lon": 14.824449,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6765,6 +7205,8 @@
    "lat": 56.897338,
    "lon": 14.791913,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6795,6 +7237,8 @@
    "lat": 56.852925,
    "lon": 14.825292,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6825,6 +7269,8 @@
    "lat": 57.171394,
    "lon": 14.580809,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -6855,6 +7301,8 @@
    "lat": 56.855522,
    "lon": 15.031878,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6885,6 +7333,8 @@
    "lat": 57.022528,
    "lon": 14.890774,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6915,6 +7365,8 @@
    "lat": 57.059166,
    "lon": 15.055382,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6945,6 +7397,8 @@
    "lat": 56.855184,
    "lon": 14.827576,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -6975,6 +7429,8 @@
    "lat": 56.853785,
    "lon": 14.824449,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7005,6 +7461,8 @@
    "lat": 56.855184,
    "lon": 14.827576,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7035,6 +7493,8 @@
    "lat": 56.853785,
    "lon": 14.824449,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7065,6 +7525,8 @@
    "lat": 56.743595,
    "lon": 14.925794,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7095,6 +7557,8 @@
    "lat": 57.173401,
    "lon": 14.591926,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -7125,6 +7589,8 @@
    "lat": 56.898452,
    "lon": 14.790488,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7155,6 +7621,8 @@
    "lat": 56.896943,
    "lon": 14.789068,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7185,6 +7653,8 @@
    "lat": 57.17085,
    "lon": 14.587273,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7215,6 +7685,8 @@
    "lat": 56.89684,
    "lon": 14.790938,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7245,6 +7717,8 @@
    "lat": 56.898,
    "lon": 14.788925,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7275,6 +7749,8 @@
    "lat": 56.89684,
    "lon": 14.790938,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7305,6 +7781,8 @@
    "lat": 56.855322,
    "lon": 14.826917,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7335,6 +7813,8 @@
    "lat": 57.020668,
    "lon": 14.895562,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7365,6 +7845,8 @@
    "lat": 57.022528,
    "lon": 14.890774,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -7395,6 +7877,8 @@
    "lat": 56.854965,
    "lon": 14.835454,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7425,6 +7909,8 @@
    "lat": 57.17014,
    "lon": 14.581726,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7455,6 +7941,8 @@
    "lat": 57.167151,
    "lon": 14.572733,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7485,6 +7973,8 @@
    "lat": 56.853979,
    "lon": 14.825083,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7515,6 +8005,8 @@
    "lat": 56.826588,
    "lon": 14.977845,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -7545,6 +8037,8 @@
    "lat": 56.788313,
    "lon": 14.731434,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7575,6 +8069,8 @@
    "lat": 56.853566,
    "lon": 14.823961,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7605,6 +8101,8 @@
    "lat": 57.058987,
    "lon": 15.055435,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7635,6 +8133,8 @@
    "lat": 56.897718,
    "lon": 14.78739,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7665,6 +8165,8 @@
    "lat": 56.855322,
    "lon": 14.826917,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7695,6 +8197,8 @@
    "lat": 57.020992,
    "lon": 14.893216,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7725,6 +8229,8 @@
    "lat": 57.058177,
    "lon": 15.054236,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -7755,6 +8261,8 @@
    "lat": 57.020668,
    "lon": 14.895562,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7785,6 +8293,8 @@
    "lat": 57.061075,
    "lon": 15.065018,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -7815,6 +8325,8 @@
    "lat": 56.868811,
    "lon": 14.820103,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7845,6 +8357,8 @@
    "lat": 56.853785,
    "lon": 14.824449,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7875,6 +8389,8 @@
    "lat": 56.853566,
    "lon": 14.823961,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7905,6 +8421,8 @@
    "lat": 56.85368,
    "lon": 14.825565,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7935,6 +8453,8 @@
    "lat": 56.89674,
    "lon": 14.787531,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7965,6 +8485,8 @@
    "lat": 56.857515,
    "lon": 14.822378,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -7995,6 +8517,8 @@
    "lat": 56.854945,
    "lon": 14.834599,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -8025,6 +8549,8 @@
    "lat": 56.745691,
    "lon": 14.919926,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -8055,6 +8581,8 @@
    "lat": 56.853541,
    "lon": 14.821173,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -8085,6 +8613,8 @@
    "lat": 56.855322,
    "lon": 14.826917,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -8115,6 +8645,8 @@
    "lat": 56.857178,
    "lon": 14.822446,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -8145,6 +8677,8 @@
    "lat": 56.897722,
    "lon": 14.787915,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -8175,6 +8709,8 @@
    "lat": 56.852878,
    "lon": 14.831444,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -8205,6 +8741,8 @@
    "lat": 57.022496,
    "lon": 14.899564,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -8235,6 +8773,8 @@
    "lat": 57.063956,
    "lon": 15.050027,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -8265,6 +8805,8 @@
    "lat": 56.855322,
    "lon": 14.826917,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -8295,6 +8837,8 @@
    "lat": 56.854158,
    "lon": 14.825859,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -8325,6 +8869,8 @@
    "lat": 57.171693,
    "lon": 14.587229,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -8355,6 +8901,8 @@
    "lat": 56.916494,
    "lon": 14.812542,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -8385,6 +8933,8 @@
    "lat": 56.897691,
    "lon": 14.788506,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -8415,6 +8965,8 @@
    "lat": 56.896943,
    "lon": 14.789068,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -8445,6 +8997,8 @@
    "lat": 57.058177,
    "lon": 15.054236,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -8475,6 +9029,8 @@
    "lat": 56.874076,
    "lon": 14.744371,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -8505,6 +9061,8 @@
    "lat": 56.855627,
    "lon": 14.827545,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -8535,6 +9093,8 @@
    "lat": 56.897997,
    "lon": 14.788662,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -8565,6 +9125,8 @@
    "lat": 57.172565,
    "lon": 14.587234,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -8595,6 +9157,8 @@
    "lat": 56.853627,
    "lon": 14.825023,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -8625,6 +9189,8 @@
    "lat": 56.855322,
    "lon": 14.826917,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -8655,6 +9221,8 @@
    "lat": 57.167151,
    "lon": 14.572733,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -8685,6 +9253,8 @@
    "lat": 57.171233,
    "lon": 14.586963,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -8715,6 +9285,8 @@
    "lat": 57.173401,
    "lon": 14.591926,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -8745,6 +9317,8 @@
    "lat": 56.898454,
    "lon": 14.790734,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -8775,6 +9349,8 @@
    "lat": 57.058177,
    "lon": 15.054236,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -8805,6 +9381,8 @@
    "lat": 57.058177,
    "lon": 15.054236,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -8835,6 +9413,8 @@
    "lat": 56.853589,
    "lon": 14.824541,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -8865,6 +9445,8 @@
    "lat": 57.020473,
    "lon": 14.896011,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -8895,6 +9477,8 @@
    "lat": 56.874646,
    "lon": 14.744731,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -8925,6 +9509,8 @@
    "lat": 56.853627,
    "lon": 14.825023,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -8955,6 +9541,8 @@
    "lat": 56.853785,
    "lon": 14.824449,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -8985,6 +9573,8 @@
    "lat": 56.853627,
    "lon": 14.825023,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -9015,6 +9605,8 @@
    "lat": 57.022498,
    "lon": 14.896272,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -9045,6 +9637,8 @@
    "lat": 56.743708,
    "lon": 14.925235,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -9075,6 +9669,8 @@
    "lat": 56.857515,
    "lon": 14.822378,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -9105,6 +9701,8 @@
    "lat": 56.853979,
    "lon": 14.825083,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -9135,6 +9733,8 @@
    "lat": 56.897691,
    "lon": 14.788506,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -9165,6 +9765,8 @@
    "lat": 56.853141,
    "lon": 14.810594,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -9195,6 +9797,8 @@
    "lat": 56.85368,
    "lon": 14.825565,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -9225,6 +9829,8 @@
    "lat": 56.853979,
    "lon": 14.825083,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -9255,6 +9861,8 @@
    "lat": 57.022496,
    "lon": 14.899564,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -9285,6 +9893,8 @@
    "lat": 56.885282,
    "lon": 14.819013,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -9315,6 +9925,8 @@
    "lat": 56.894776,
    "lon": 14.796398,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -9345,6 +9957,8 @@
    "lat": 56.893775,
    "lon": 14.795127,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -9375,6 +9989,8 @@
    "lat": 56.89398,
    "lon": 14.796008,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -9405,6 +10021,8 @@
    "lat": 56.89398,
    "lon": 14.796008,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -9435,6 +10053,8 @@
    "lat": 56.893357,
    "lon": 14.795631,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -9465,6 +10085,8 @@
    "lat": 56.893154,
    "lon": 14.794963,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -9495,6 +10117,8 @@
    "lat": 56.892757,
    "lon": 14.79586,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -9525,6 +10149,8 @@
    "lat": 56.894419,
    "lon": 14.796964,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -9555,6 +10181,8 @@
    "lat": 56.894683,
    "lon": 14.797936,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -9585,6 +10213,8 @@
    "lat": 56.893265,
    "lon": 14.797537,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -9615,6 +10245,8 @@
    "lat": 56.89303,
    "lon": 14.798462,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -9645,6 +10277,8 @@
    "lat": 56.891883,
    "lon": 14.79654,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -9675,6 +10309,8 @@
    "lat": 56.874922,
    "lon": 14.746172,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -9705,6 +10341,8 @@
    "lat": 56.874922,
    "lon": 14.746172,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -9735,6 +10373,8 @@
    "lat": 56.874922,
    "lon": 14.746172,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -9765,6 +10405,8 @@
    "lat": 56.875254,
    "lon": 14.746454,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -9795,6 +10437,8 @@
    "lat": 56.875625,
    "lon": 14.746649,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -10202,6 +10846,8 @@
    "lat": 56.841818,
    "lon": 14.825742,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -10232,6 +10878,8 @@
    "lat": 56.842367,
    "lon": 14.825092,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -10262,6 +10910,8 @@
    "lat": 56.842581,
    "lon": 14.824939,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -10292,6 +10942,8 @@
    "lat": 56.842492,
    "lon": 14.824974,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -10322,6 +10974,8 @@
    "lat": 56.842682,
    "lon": 14.825215,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -10352,6 +11006,8 @@
    "lat": 56.841763,
    "lon": 14.825348,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -10382,6 +11038,8 @@
    "lat": 56.884792,
    "lon": 14.752066,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -10412,6 +11070,8 @@
    "lat": 56.884792,
    "lon": 14.752066,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -10442,6 +11102,8 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": null,
    "kallor": [
     {
@@ -10472,6 +11134,8 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": null,
    "kallor": [
     {
@@ -10502,6 +11166,8 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": null,
    "kallor": [
     {
@@ -10532,6 +11198,8 @@
    "lat": null,
    "lon": null,
    "privat": true,
+   "balkong": true,
+   "uteplats": true,
    "lage": null,
    "kallor": [
     {
@@ -10562,6 +11230,8 @@
    "lat": null,
    "lon": null,
    "privat": true,
+   "balkong": true,
+   "uteplats": true,
    "lage": null,
    "kallor": [
     {
@@ -10592,6 +11262,8 @@
    "lat": 56.878955,
    "lon": 14.797322,
    "privat": true,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -10622,6 +11294,8 @@
    "lat": 56.880782,
    "lon": 14.826133,
    "privat": true,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -10652,6 +11326,8 @@
    "lat": 56.842536,
    "lon": 14.824785,
    "privat": true,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -10682,6 +11358,8 @@
    "lat": 56.887934,
    "lon": 14.79994,
    "privat": true,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -10712,6 +11390,8 @@
    "lat": 56.880684,
    "lon": 14.805441,
    "privat": true,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -10742,6 +11422,8 @@
    "lat": 56.876573,
    "lon": 14.830211,
    "privat": true,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -10772,6 +11454,8 @@
    "lat": 56.884511,
    "lon": 14.814479,
    "privat": true,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -10802,6 +11486,8 @@
    "lat": 56.878194,
    "lon": 14.831007,
    "privat": true,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -10832,6 +11518,8 @@
    "lat": 56.880893,
    "lon": 14.823102,
    "privat": true,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -10862,6 +11550,8 @@
    "lat": 56.877934,
    "lon": 14.788054,
    "privat": true,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -10892,6 +11582,8 @@
    "lat": null,
    "lon": null,
    "privat": true,
+   "balkong": null,
+   "uteplats": true,
    "lage": null,
    "kallor": [
     {
@@ -10922,6 +11614,8 @@
    "lat": 56.89246,
    "lon": 14.788057,
    "privat": true,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -10952,6 +11646,8 @@
    "lat": 56.851833,
    "lon": 14.851366,
    "privat": true,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -10982,6 +11678,8 @@
    "lat": 56.878955,
    "lon": 14.797322,
    "privat": true,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -11012,6 +11710,8 @@
    "lat": 56.882499,
    "lon": 14.809227,
    "privat": true,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -11042,6 +11742,8 @@
    "lat": 56.883225,
    "lon": 14.753156,
    "privat": true,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -11072,6 +11774,8 @@
    "lat": 56.89544,
    "lon": 14.81949,
    "privat": false,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -11102,42 +11806,14 @@
    "lat": 57.081848,
    "lon": 14.640104,
    "privat": true,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
      "kalla": "qasa",
      "namn": "Qasa",
      "url": "https://qasa.com/se/sv/home/1523837"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-22",
-   "tatort": false
-  },
-  {
-   "id": "qasa:1523779",
-   "kalla": "qasa",
-   "hyresvard": null,
-   "typ": "bostad",
-   "adress": "Rydet Torpet",
-   "omrade": null,
-   "ort": "Vederslöv",
-   "lgh_nr": null,
-   "rum": 3.0,
-   "yta": 78.0,
-   "hyra": 6850,
-   "inflytt": "2027-03-01",
-   "sista_ansokan": null,
-   "url": "https://qasa.com/se/sv/home/1523779",
-   "lat": null,
-   "lon": null,
-   "privat": true,
-   "lage": null,
-   "kallor": [
-    {
-     "kalla": "qasa",
-     "namn": "Qasa",
-     "url": "https://qasa.com/se/sv/home/1523779"
     }
    ],
    "andra_id": [],
@@ -11162,6 +11838,8 @@
    "lat": 56.851833,
    "lon": 14.851366,
    "privat": true,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -11192,6 +11870,8 @@
    "lat": 56.884581,
    "lon": 14.786838,
    "privat": true,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -11222,6 +11902,8 @@
    "lat": 56.87609,
    "lon": 14.798381,
    "privat": true,
+   "balkong": true,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -11252,6 +11934,8 @@
    "lat": 56.879963,
    "lon": 14.801572,
    "privat": true,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -11282,6 +11966,8 @@
    "lat": 56.869718,
    "lon": 14.79571,
    "privat": true,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -11312,6 +11998,8 @@
    "lat": 56.851915,
    "lon": 14.834389,
    "privat": true,
+   "balkong": true,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -11342,6 +12030,8 @@
    "lat": 56.887934,
    "lon": 14.79994,
    "privat": true,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -11372,6 +12062,8 @@
    "lat": 56.880893,
    "lon": 14.823102,
    "privat": true,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -11402,6 +12094,8 @@
    "lat": 56.878955,
    "lon": 14.797322,
    "privat": true,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -11432,6 +12126,8 @@
    "lat": 56.87609,
    "lon": 14.798381,
    "privat": true,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -11462,6 +12158,8 @@
    "lat": 57.081848,
    "lon": 14.640104,
    "privat": true,
+   "balkong": true,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -11492,6 +12190,8 @@
    "lat": 57.166435,
    "lon": 14.573908,
    "privat": true,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -11522,6 +12222,8 @@
    "lat": 56.87773,
    "lon": 14.794367,
    "privat": true,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -11552,6 +12254,8 @@
    "lat": 56.874992,
    "lon": 14.821768,
    "privat": true,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -11582,6 +12286,8 @@
    "lat": 56.878955,
    "lon": 14.797322,
    "privat": true,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -11612,6 +12318,8 @@
    "lat": 56.878955,
    "lon": 14.797322,
    "privat": true,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -11642,42 +12350,14 @@
    "lat": 56.87609,
    "lon": 14.798381,
    "privat": true,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
      "kalla": "qasa",
      "namn": "Qasa",
      "url": "https://qasa.com/se/sv/home/1497539"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-22",
-   "tatort": true
-  },
-  {
-   "id": "qasa:1496514",
-   "kalla": "qasa",
-   "hyresvard": null,
-   "typ": "bostad",
-   "adress": "Liedbergsgatan",
-   "omrade": null,
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 1.5,
-   "yta": 44.0,
-   "hyra": 6000,
-   "inflytt": null,
-   "sista_ansokan": null,
-   "url": "https://qasa.com/se/sv/home/1496514",
-   "lat": 56.887934,
-   "lon": 14.79994,
-   "privat": true,
-   "lage": "gata",
-   "kallor": [
-    {
-     "kalla": "qasa",
-     "namn": "Qasa",
-     "url": "https://qasa.com/se/sv/home/1496514"
     }
    ],
    "andra_id": [],
@@ -11702,6 +12382,8 @@
    "lat": null,
    "lon": null,
    "privat": false,
+   "balkong": null,
+   "uteplats": null,
    "lage": null,
    "kallor": [
     {
@@ -11732,6 +12414,8 @@
    "lat": null,
    "lon": null,
    "privat": true,
+   "balkong": null,
+   "uteplats": null,
    "lage": null,
    "kallor": [
     {
@@ -11762,42 +12446,14 @@
    "lat": 56.880099,
    "lon": 14.812541,
    "privat": true,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
      "kalla": "qasa",
      "namn": "Qasa",
      "url": "https://qasa.com/se/sv/home/1488762"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-22",
-   "tatort": true
-  },
-  {
-   "id": "qasa:1483580",
-   "kalla": "qasa",
-   "hyresvard": null,
-   "typ": "bostad",
-   "adress": "Linnégatan",
-   "omrade": null,
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 4.0,
-   "yta": 107.0,
-   "hyra": 12500,
-   "inflytt": null,
-   "sista_ansokan": null,
-   "url": "https://qasa.com/se/sv/home/1483580",
-   "lat": 56.879761,
-   "lon": 14.81163,
-   "privat": true,
-   "lage": "gata",
-   "kallor": [
-    {
-     "kalla": "qasa",
-     "namn": "Qasa",
-     "url": "https://qasa.com/se/sv/home/1483580"
     }
    ],
    "andra_id": [],
@@ -11822,6 +12478,8 @@
    "lat": 57.169073,
    "lon": 14.582581,
    "privat": false,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -11852,6 +12510,8 @@
    "lat": 56.887934,
    "lon": 14.79994,
    "privat": true,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -11882,42 +12542,14 @@
    "lat": 56.887934,
    "lon": 14.79994,
    "privat": true,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
      "kalla": "qasa",
      "namn": "Qasa",
      "url": "https://qasa.com/se/sv/home/1476914"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-22",
-   "tatort": true
-  },
-  {
-   "id": "qasa:1471531",
-   "kalla": "qasa",
-   "hyresvard": null,
-   "typ": "bostad",
-   "adress": "Axel Ohlssons gata",
-   "omrade": null,
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 2.0,
-   "yta": 55.0,
-   "hyra": 8800,
-   "inflytt": null,
-   "sista_ansokan": null,
-   "url": "https://qasa.com/se/sv/home/1471531",
-   "lat": 56.83704,
-   "lon": 14.815323,
-   "privat": true,
-   "lage": "gata",
-   "kallor": [
-    {
-     "kalla": "qasa",
-     "namn": "Qasa",
-     "url": "https://qasa.com/se/sv/home/1471531"
     }
    ],
    "andra_id": [],
@@ -11942,6 +12574,8 @@
    "lat": null,
    "lon": null,
    "privat": true,
+   "balkong": null,
+   "uteplats": true,
    "lage": null,
    "kallor": [
     {
@@ -11972,6 +12606,8 @@
    "lat": 56.908695,
    "lon": 14.805008,
    "privat": true,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -12002,6 +12638,8 @@
    "lat": 56.875039,
    "lon": 14.745427,
    "privat": true,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -12032,6 +12670,8 @@
    "lat": 56.909017,
    "lon": 14.800068,
    "privat": true,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -12062,6 +12702,8 @@
    "lat": 56.883409,
    "lon": 14.795996,
    "privat": true,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -12092,6 +12734,8 @@
    "lat": 57.171394,
    "lon": 14.580809,
    "privat": true,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -12122,6 +12766,8 @@
    "lat": 56.878955,
    "lon": 14.797322,
    "privat": true,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -12152,6 +12798,8 @@
    "lat": 56.878955,
    "lon": 14.797322,
    "privat": true,
+   "balkong": null,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -12182,6 +12830,8 @@
    "lat": 56.834638,
    "lon": 14.816553,
    "privat": true,
+   "balkong": true,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -12212,6 +12862,8 @@
    "lat": null,
    "lon": null,
    "privat": true,
+   "balkong": null,
+   "uteplats": true,
    "lage": null,
    "kallor": [
     {
@@ -12242,6 +12894,8 @@
    "lat": null,
    "lon": null,
    "privat": true,
+   "balkong": null,
+   "uteplats": null,
    "lage": null,
    "kallor": [
     {
@@ -12272,6 +12926,8 @@
    "lat": 56.878955,
    "lon": 14.797322,
    "privat": true,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -12302,6 +12958,8 @@
    "lat": 56.874992,
    "lon": 14.821768,
    "privat": true,
+   "balkong": true,
+   "uteplats": true,
    "lage": "gata",
    "kallor": [
     {
@@ -12332,42 +12990,14 @@
    "lat": 56.878955,
    "lon": 14.797322,
    "privat": true,
+   "balkong": true,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
      "kalla": "qasa",
      "namn": "Qasa",
      "url": "https://qasa.com/se/sv/home/1281120"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-22",
-   "tatort": true
-  },
-  {
-   "id": "qasa:1261605",
-   "kalla": "qasa",
-   "hyresvard": null,
-   "typ": "bostad",
-   "adress": "Kvarnhagsgatan",
-   "omrade": null,
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 3.0,
-   "yta": 85.0,
-   "hyra": 8900,
-   "inflytt": null,
-   "sista_ansokan": null,
-   "url": "https://qasa.com/se/sv/home/1261605",
-   "lat": 56.874992,
-   "lon": 14.821768,
-   "privat": true,
-   "lage": "gata",
-   "kallor": [
-    {
-     "kalla": "qasa",
-     "namn": "Qasa",
-     "url": "https://qasa.com/se/sv/home/1261605"
     }
    ],
    "andra_id": [],
@@ -12392,6 +13022,8 @@
    "lat": null,
    "lon": null,
    "privat": true,
+   "balkong": true,
+   "uteplats": null,
    "lage": null,
    "kallor": [
     {
@@ -12422,6 +13054,8 @@
    "lat": 56.845616,
    "lon": 14.820287,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -12452,6 +13086,8 @@
    "lat": 56.845553,
    "lon": 14.820289,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -12482,6 +13118,8 @@
    "lat": 56.882654,
    "lon": 14.768792,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -12512,6 +13150,8 @@
    "lat": 56.882656,
    "lon": 14.769252,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -12542,6 +13182,8 @@
    "lat": 56.851049,
    "lon": 14.833949,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -12572,6 +13214,8 @@
    "lat": 56.882654,
    "lon": 14.768792,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -12602,6 +13246,8 @@
    "lat": 56.851265,
    "lon": 14.833664,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -12632,6 +13278,8 @@
    "lat": 56.882654,
    "lon": 14.768792,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -12662,6 +13310,8 @@
    "lat": 56.882654,
    "lon": 14.768792,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -12692,6 +13342,8 @@
    "lat": 56.881877,
    "lon": 14.769264,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -12722,6 +13374,8 @@
    "lat": 56.882656,
    "lon": 14.769252,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -12752,6 +13406,8 @@
    "lat": 56.882654,
    "lon": 14.768792,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -12782,6 +13438,8 @@
    "lat": 56.851049,
    "lon": 14.833949,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -12812,6 +13470,8 @@
    "lat": 56.881875,
    "lon": 14.768803,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -12842,6 +13502,8 @@
    "lat": 56.882654,
    "lon": 14.768792,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -12872,6 +13534,8 @@
    "lat": 56.881877,
    "lon": 14.769264,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -12902,6 +13566,8 @@
    "lat": 56.881877,
    "lon": 14.769264,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -12932,6 +13598,8 @@
    "lat": 56.881877,
    "lon": 14.769264,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -12962,6 +13630,8 @@
    "lat": 56.882654,
    "lon": 14.768792,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -12992,6 +13662,8 @@
    "lat": 56.882273,
    "lon": 14.769553,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -13022,6 +13694,8 @@
    "lat": 56.882654,
    "lon": 14.768792,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -13052,6 +13726,8 @@
    "lat": 56.882656,
    "lon": 14.769252,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -13082,6 +13758,8 @@
    "lat": 56.882656,
    "lon": 14.769252,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -13112,6 +13790,8 @@
    "lat": 56.882273,
    "lon": 14.769553,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -13142,6 +13822,8 @@
    "lat": 56.881875,
    "lon": 14.768803,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -13172,6 +13854,8 @@
    "lat": 56.881875,
    "lon": 14.768803,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -13202,6 +13886,8 @@
    "lat": 56.8878425,
    "lon": 14.7952054,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -13232,6 +13918,8 @@
    "lat": 56.8878425,
    "lon": 14.7952054,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -13262,6 +13950,8 @@
    "lat": 56.8878425,
    "lon": 14.7952054,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -13292,6 +13982,8 @@
    "lat": 56.8878425,
    "lon": 14.7952054,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -13322,6 +14014,8 @@
    "lat": 56.8878425,
    "lon": 14.7952054,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -13352,6 +14046,8 @@
    "lat": 56.8878425,
    "lon": 14.7952054,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -13382,6 +14078,8 @@
    "lat": 56.8878425,
    "lon": 14.7952054,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -13412,6 +14110,8 @@
    "lat": 56.8878425,
    "lon": 14.7952054,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -13442,6 +14142,8 @@
    "lat": 56.8974283,
    "lon": 14.8031001,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -13472,6 +14174,8 @@
    "lat": 56.8804148,
    "lon": 14.8112749,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -13502,6 +14206,8 @@
    "lat": 56.8804148,
    "lon": 14.8112749,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -13532,6 +14238,8 @@
    "lat": 56.8757245,
    "lon": 14.7982191,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -13562,6 +14270,8 @@
    "lat": 56.8757245,
    "lon": 14.7982191,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -13592,6 +14302,8 @@
    "lat": 56.8825307,
    "lon": 14.8133375,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -13622,6 +14334,8 @@
    "lat": 56.8815,
    "lon": 14.7884,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -13652,6 +14366,8 @@
    "lat": 56.8815,
    "lon": 14.7884,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -13682,6 +14398,8 @@
    "lat": 56.8748,
    "lon": 14.7975,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -13712,6 +14430,8 @@
    "lat": 57.1685,
    "lon": 14.5861,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -13742,6 +14462,8 @@
    "lat": 56.9000174,
    "lon": 14.8030167,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -13772,6 +14494,8 @@
    "lat": 56.8975654,
    "lon": 14.8040889,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -13802,6 +14526,8 @@
    "lat": 56.9153689,
    "lon": 14.8124889,
    "privat": null,
+   "balkong": true,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -13832,6 +14558,8 @@
    "lat": 56.9000174,
    "lon": 14.8030167,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -13862,6 +14590,8 @@
    "lat": 56.8369907,
    "lon": 14.7993459,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -13892,6 +14622,8 @@
    "lat": 56.83747,
    "lon": 14.7983358,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -13922,6 +14654,8 @@
    "lat": 56.8369907,
    "lon": 14.7993459,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -13952,6 +14686,8 @@
    "lat": 56.83747,
    "lon": 14.7983358,
    "privat": null,
+   "balkong": true,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -13982,6 +14718,8 @@
    "lat": 56.83747,
    "lon": 14.7983358,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -14012,6 +14750,8 @@
    "lat": 56.8804148,
    "lon": 14.8112749,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -14042,6 +14782,8 @@
    "lat": 57.167,
    "lon": 14.5878,
    "privat": null,
+   "balkong": true,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -14072,6 +14814,8 @@
    "lat": 57.167,
    "lon": 14.5878,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -14102,6 +14846,8 @@
    "lat": 56.8995363,
    "lon": 14.8035055,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -14132,6 +14878,8 @@
    "lat": 56.8983103,
    "lon": 14.8029148,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -14162,6 +14910,8 @@
    "lat": 56.853003,
    "lon": 14.8032724,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -14192,6 +14942,8 @@
    "lat": 56.8537324,
    "lon": 14.8031418,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -14222,6 +14974,8 @@
    "lat": 56.8537324,
    "lon": 14.8031418,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -14252,6 +15006,8 @@
    "lat": 56.8531607,
    "lon": 14.802991,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -14282,6 +15038,8 @@
    "lat": 56.8837,
    "lon": 14.7854,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -14312,6 +15070,8 @@
    "lat": 56.8875681,
    "lon": 14.7951603,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -14342,6 +15102,8 @@
    "lat": 56.887614,
    "lon": 14.795113,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -14372,6 +15134,8 @@
    "lat": 57.1709595,
    "lon": 14.5752063,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -14402,6 +15166,8 @@
    "lat": 56.8771321,
    "lon": 14.8236652,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -14432,6 +15198,8 @@
    "lat": 56.8513,
    "lon": 14.8363,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -14462,6 +15230,8 @@
    "lat": 56.8777092,
    "lon": 14.805663,
    "privat": null,
+   "balkong": true,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -14492,6 +15262,8 @@
    "lat": 56.9003656,
    "lon": 14.8017475,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -14522,6 +15294,8 @@
    "lat": 56.8825307,
    "lon": 14.8133375,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -14552,6 +15326,8 @@
    "lat": 56.8605496,
    "lon": 14.8220962,
    "privat": null,
+   "balkong": true,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -14582,6 +15358,8 @@
    "lat": 56.8609894,
    "lon": 14.8219138,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -14612,6 +15390,8 @@
    "lat": 56.8986728,
    "lon": 14.8033317,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -14642,6 +15422,8 @@
    "lat": 56.8374391,
    "lon": 14.7987771,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -14672,6 +15454,8 @@
    "lat": 56.8531,
    "lon": 14.8355,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -14702,6 +15486,8 @@
    "lat": 56.8515,
    "lon": 14.8369,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -14732,6 +15518,8 @@
    "lat": 56.8521,
    "lon": 14.8354,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -14762,6 +15550,8 @@
    "lat": 56.9080659,
    "lon": 14.8025913,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -14792,6 +15582,8 @@
    "lat": 56.8597984,
    "lon": 14.8217608,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -14822,6 +15614,8 @@
    "lat": 57.0914014,
    "lon": 15.0029093,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -14852,6 +15646,8 @@
    "lat": 57.0617254,
    "lon": 15.0496075,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -14882,6 +15678,8 @@
    "lat": 56.8775,
    "lon": 14.8047,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -14912,6 +15710,8 @@
    "lat": 56.8597984,
    "lon": 14.8217608,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -14942,6 +15742,8 @@
    "lat": 57.0617721,
    "lon": 15.0496921,
    "privat": null,
+   "balkong": true,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -14972,6 +15774,8 @@
    "lat": 56.8869,
    "lon": 14.819,
    "privat": null,
+   "balkong": null,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -15002,6 +15806,8 @@
    "lat": 57.1696,
    "lon": 14.5833,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15032,6 +15838,8 @@
    "lat": 57.1716,
    "lon": 14.5841,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15062,6 +15870,8 @@
    "lat": 56.8902707,
    "lon": 14.7962303,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15092,6 +15902,8 @@
    "lat": 56.8903522,
    "lon": 14.7955544,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15122,6 +15934,8 @@
    "lat": 56.8899253,
    "lon": 14.7954195,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15152,6 +15966,8 @@
    "lat": 56.8902707,
    "lon": 14.7962303,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15182,6 +15998,8 @@
    "lat": 56.8903522,
    "lon": 14.7955544,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15212,6 +16030,8 @@
    "lat": 56.841297,
    "lon": 14.799608,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15242,6 +16062,8 @@
    "lat": 56.85184,
    "lon": 14.82601,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15272,6 +16094,8 @@
    "lat": 56.8520575,
    "lon": 14.8263133,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15302,6 +16126,8 @@
    "lat": 56.85206,
    "lon": 14.826316,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15332,6 +16158,8 @@
    "lat": 56.8520887,
    "lon": 14.8268534,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15362,6 +16190,8 @@
    "lat": 56.8521241,
    "lon": 14.8279343,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15385,13 +16215,15 @@
    "lgh_nr": "1107",
    "rum": 2.0,
    "yta": 54.0,
-   "hyra": 9401,
+   "hyra": 9151,
    "inflytt": "2027-02-01",
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-54m²-1042210-1107/",
    "lat": 56.851807,
    "lon": 14.827486,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15422,6 +16254,8 @@
    "lat": 56.851807,
    "lon": 14.827486,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15452,6 +16286,8 @@
    "lat": 56.851402,
    "lon": 14.827398,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15482,6 +16318,8 @@
    "lat": 56.851402,
    "lon": 14.827398,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15512,6 +16350,8 @@
    "lat": 56.851402,
    "lon": 14.827398,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15542,6 +16382,8 @@
    "lat": 56.8512961,
    "lon": 14.8265627,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15572,6 +16414,8 @@
    "lat": 56.8512,
    "lon": 14.825731,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15602,6 +16446,8 @@
    "lat": 56.8522,
    "lon": 14.823739,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15632,6 +16478,8 @@
    "lat": 56.846424,
    "lon": 14.81776,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15662,6 +16510,8 @@
    "lat": 56.8459,
    "lon": 14.817887,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15692,6 +16542,8 @@
    "lat": 56.8472424,
    "lon": 14.8192773,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15722,6 +16574,8 @@
    "lat": 56.843235,
    "lon": 14.797247,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15752,6 +16606,8 @@
    "lat": 56.843174,
    "lon": 14.798155,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15782,6 +16638,8 @@
    "lat": 56.846176,
    "lon": 14.814883,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15812,6 +16670,8 @@
    "lat": 56.84528,
    "lon": 14.822904,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15842,6 +16702,8 @@
    "lat": 56.84595,
    "lon": 14.821821,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15872,6 +16734,8 @@
    "lat": 56.889535,
    "lon": 14.80278,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15902,6 +16766,8 @@
    "lat": 56.889535,
    "lon": 14.80278,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15932,6 +16798,8 @@
    "lat": 56.8788,
    "lon": 14.797943,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -15962,6 +16830,8 @@
    "lat": 56.853541,
    "lon": 14.821173,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -15992,6 +16862,8 @@
    "lat": 56.888973,
    "lon": 14.803247,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -16022,6 +16894,8 @@
    "lat": 56.888419,
    "lon": 14.80562,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -16052,6 +16926,8 @@
    "lat": 56.853541,
    "lon": 14.821173,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "gata",
    "kallor": [
     {
@@ -16082,6 +16958,8 @@
    "lat": 56.8974,
    "lon": 14.796109,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -16112,6 +16990,8 @@
    "lat": 56.89775,
    "lon": 14.795598,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -16142,6 +17022,8 @@
    "lat": 56.896985,
    "lon": 14.796649,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -16172,6 +17054,8 @@
    "lat": 56.897934,
    "lon": 14.794178,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -16202,6 +17086,8 @@
    "lat": 56.898022,
    "lon": 14.795062,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -16232,6 +17118,8 @@
    "lat": 56.898034,
    "lon": 14.792042,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -16262,6 +17150,8 @@
    "lat": 56.894659,
    "lon": 14.800406,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -16292,6 +17182,8 @@
    "lat": 56.894659,
    "lon": 14.800406,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -16322,6 +17214,8 @@
    "lat": 56.894669,
    "lon": 14.801128,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -16352,6 +17246,8 @@
    "lat": 56.894659,
    "lon": 14.800406,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -16382,6 +17278,8 @@
    "lat": 56.841814,
    "lon": 14.824764,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -16412,6 +17310,8 @@
    "lat": 56.841818,
    "lon": 14.824529,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -16437,11 +17337,13 @@
    "yta": 27.0,
    "hyra": 6483,
    "inflytt": "2027-02-01",
-   "sista_ansokan": "2026-12-23",
+   "sista_ansokan": "2027-01-08",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35810002",
    "lat": 56.841803,
    "lon": 14.824406,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -16472,6 +17374,8 @@
    "lat": 56.887006,
    "lon": 14.794684,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -16502,6 +17406,8 @@
    "lat": 56.887006,
    "lon": 14.794684,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -16532,6 +17438,8 @@
    "lat": 56.887006,
    "lon": 14.794684,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -16562,6 +17470,8 @@
    "lat": 56.887006,
    "lon": 14.794684,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -16592,6 +17502,8 @@
    "lat": 56.886325,
    "lon": 14.794266,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -16622,6 +17534,8 @@
    "lat": 56.886558,
    "lon": 14.794265,
    "privat": null,
+   "balkong": true,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -16652,6 +17566,8 @@
    "lat": 56.886558,
    "lon": 14.794265,
    "privat": null,
+   "balkong": true,
+   "uteplats": true,
    "lage": "hus",
    "kallor": [
     {
@@ -16682,6 +17598,8 @@
    "lat": 56.836997,
    "lon": 14.818085,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -16707,11 +17625,13 @@
    "yta": 72.0,
    "hyra": 11800,
    "inflytt": "2027-02-09",
-   "sista_ansokan": "2026-12-23",
+   "sista_ansokan": "2027-01-08",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35410137",
    "lat": 56.836997,
    "lon": 14.818085,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -16737,11 +17657,13 @@
    "yta": 72.0,
    "hyra": 12305,
    "inflytt": null,
-   "sista_ansokan": "2027-01-04",
+   "sista_ansokan": "2027-01-08",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35410115",
    "lat": 56.837325,
    "lon": 14.81806,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -16772,6 +17694,8 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": null,
    "kallor": [
     {
@@ -16797,11 +17721,13 @@
    "yta": 72.0,
    "hyra": 11124,
    "inflytt": "2027-02-01",
-   "sista_ansokan": "2026-12-28",
+   "sista_ansokan": "2027-01-08",
    "url": "https://marknad.brinova.se/ledigt/detalj/id/35320013",
    "lat": null,
    "lon": null,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": null,
    "kallor": [
     {
@@ -16832,6 +17758,8 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": null,
    "kallor": [
     {
@@ -16862,6 +17790,8 @@
    "lat": 56.832955,
    "lon": 14.804977,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -16892,6 +17822,8 @@
    "lat": 56.833585,
    "lon": 14.805629,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -16922,6 +17854,8 @@
    "lat": 56.887022,
    "lon": 14.795579,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -16952,6 +17886,8 @@
    "lat": 56.887166,
    "lon": 14.795226,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -16982,6 +17918,8 @@
    "lat": 56.889126,
    "lon": 14.793939,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -17012,6 +17950,8 @@
    "lat": 56.888965,
    "lon": 14.794415,
    "privat": null,
+   "balkong": true,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -17042,6 +17982,8 @@
    "lat": 56.834974,
    "lon": 14.804164,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -17072,6 +18014,8 @@
    "lat": 56.835396,
    "lon": 14.803883,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -17102,6 +18046,8 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": null,
    "kallor": [
     {
@@ -17132,6 +18078,8 @@
    "lat": 56.879154,
    "lon": 14.80823,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -17162,6 +18110,8 @@
    "lat": 56.861354,
    "lon": 14.819519,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -17192,6 +18142,8 @@
    "lat": 56.861229,
    "lon": 14.819814,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -17222,6 +18174,8 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": null,
    "kallor": [
     {
@@ -17252,6 +18206,8 @@
    "lat": 56.879424,
    "lon": 14.808522,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -17282,6 +18238,8 @@
    "lat": 56.909535,
    "lon": 14.736852,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -17312,6 +18270,8 @@
    "lat": 56.909338,
    "lon": 14.737665,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -17342,6 +18302,8 @@
    "lat": 56.879456,
    "lon": 14.821627,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -17372,6 +18334,8 @@
    "lat": 56.897823,
    "lon": 14.738619,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {
@@ -17402,6 +18366,8 @@
    "lat": 56.886897,
    "lon": 14.824532,
    "privat": null,
+   "balkong": null,
+   "uteplats": null,
    "lage": "hus",
    "kallor": [
     {

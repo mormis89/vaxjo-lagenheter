@@ -9,5 +9,275 @@
   "1262": "ARC Fastighetspartner AB",
   "1997": "Haglinds Fastighetsförvaltning AB",
   "3245": "JOT Fastigheter"
+ },
+ "objekt": {
+  "301421": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "301360": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "301358": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "301352": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "301342": {
+   "balkong": null,
+   "uteplats": null
+  },
+  "301345": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "301001": {
+   "balkong": null,
+   "uteplats": true
+  },
+  "301000": {
+   "balkong": null,
+   "uteplats": true
+  },
+  "300996": {
+   "balkong": null,
+   "uteplats": true
+  },
+  "300646": {
+   "balkong": null,
+   "uteplats": true
+  },
+  "300571": {
+   "balkong": null,
+   "uteplats": true
+  },
+  "300570": {
+   "balkong": null,
+   "uteplats": null
+  },
+  "300272": {
+   "balkong": true,
+   "uteplats": true
+  },
+  "300092": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "299961": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "299960": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "299959": {
+   "balkong": null,
+   "uteplats": true
+  },
+  "299958": {
+   "balkong": true,
+   "uteplats": true
+  },
+  "299957": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "299528": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "299171": {
+   "balkong": true,
+   "uteplats": true
+  },
+  "287889": {
+   "balkong": null,
+   "uteplats": true
+  },
+  "297904": {
+   "balkong": null,
+   "uteplats": true
+  },
+  "297391": {
+   "balkong": null,
+   "uteplats": null
+  },
+  "296731": {
+   "balkong": null,
+   "uteplats": null
+  },
+  "286851": {
+   "balkong": true,
+   "uteplats": true
+  },
+  "294203": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "294202": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "294201": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "294197": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "293666": {
+   "balkong": null,
+   "uteplats": null
+  },
+  "292858": {
+   "balkong": null,
+   "uteplats": null
+  },
+  "292438": {
+   "balkong": null,
+   "uteplats": null
+  },
+  "286837": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "292030": {
+   "balkong": null,
+   "uteplats": true
+  },
+  "290342": {
+   "balkong": null,
+   "uteplats": null
+  },
+  "290878": {
+   "balkong": null,
+   "uteplats": null
+  },
+  "289756": {
+   "balkong": true,
+   "uteplats": true
+  },
+  "284273": {
+   "balkong": null,
+   "uteplats": true
+  },
+  "288995": {
+   "balkong": null,
+   "uteplats": null
+  },
+  "285403": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "283586": {
+   "balkong": null,
+   "uteplats": null
+  },
+  "283589": {
+   "balkong": null,
+   "uteplats": null
+  },
+  "283583": {
+   "balkong": null,
+   "uteplats": null
+  },
+  "283358": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "277923": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "280311": {
+   "balkong": null,
+   "uteplats": null
+  },
+  "278504": {
+   "balkong": null,
+   "uteplats": true
+  },
+  "277338": {
+   "balkong": null,
+   "uteplats": true
+  },
+  "276661": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "276569": {
+   "balkong": true,
+   "uteplats": true
+  },
+  "273070": {
+   "balkong": null,
+   "uteplats": true
+  },
+  "267860": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "267846": {
+   "balkong": null,
+   "uteplats": null
+  },
+  "144811": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "144807": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "144906": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "144805": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "144775": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "94130": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "94131": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "94132": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "94133": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "94134": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "94135": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "94136": {
+   "balkong": true,
+   "uteplats": null
+  },
+  "94123": {
+   "balkong": null,
+   "uteplats": null
+  }
  }
 }

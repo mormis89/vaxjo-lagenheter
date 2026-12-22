@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-22T17:55:40+00:00",
+ "hamtad": "2026-12-22T20:39:27+00:00",
  "annonser": [
   {
    "id": "vidingehem:7kGh4YTqjf6wQGPWr4yvFKWb",
@@ -18,7 +18,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/7kGh4YTqjf6wQGPWr4yvFKWb",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:7gjgwDfHKYf4jXpMBpGfvCGV",
@@ -37,7 +39,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/7gjgwDfHKYf4jXpMBpGfvCGV",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:f4RYyQqPgK8MVMQDKpjKWjmP",
@@ -56,7 +60,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/f4RYyQqPgK8MVMQDKpjKWjmP",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:4VdGg7jBrh7DkHV8pgMghPwm",
@@ -75,7 +81,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/4VdGg7jBrh7DkHV8pgMghPwm",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:gFcM44P7hdFJvw9BmPmcvjGT",
@@ -94,7 +102,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/gFcM44P7hdFJvw9BmPmcvjGT",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:HqCWpJH7pqm8jr4WxKHCqyRH",
@@ -113,7 +123,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/HqCWpJH7pqm8jr4WxKHCqyRH",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:cTpmGgBMPBvVbXKhrDjdqcHd",
@@ -132,7 +144,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/cTpmGgBMPBvVbXKhrDjdqcHd",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:kFGVJDfMfB4Vjry9p6wgcwBm",
@@ -151,7 +165,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/kFGVJDfMfB4Vjry9p6wgcwBm",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:9bFTFx7ygY6dMhMyyffvqCc7",
@@ -170,7 +186,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/9bFTFx7ygY6dMhMyyffvqCc7",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:hMHVkmpccfgmJtPr4phjCmcP",
@@ -189,7 +207,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/hMHVkmpccfgmJtPr4phjCmcP",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:yfBW76khTP4GHx7cmY68KXph",
@@ -208,7 +228,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/yfBW76khTP4GHx7cmY68KXph",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:y7WtHtmXCGVgDfxgDkPPyKx6",
@@ -227,7 +249,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/y7WtHtmXCGVgDfxgDkPPyKx6",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:VHvFRWkMgMwhbkRpbq74gpfh",
@@ -246,7 +270,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/VHvFRWkMgMwhbkRpbq74gpfh",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:jmmHWRFTRG6GbTP4M9CyjVXw",
@@ -265,7 +291,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/jmmHWRFTRG6GbTP4M9CyjVXw",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:4cDkqQYKfdxXJRjTtkfkkwt4",
@@ -284,7 +312,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/4cDkqQYKfdxXJRjTtkfkkwt4",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:kqH97j6HfgQ8GYf9wt4jmpwr",
@@ -303,7 +333,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/kqH97j6HfgQ8GYf9wt4jmpwr",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:yJryQctrgGQRVPMgwp9DDC9X",
@@ -322,7 +354,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/yJryQctrgGQRVPMgwp9DDC9X",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:fMXb6qBCTKBXTVFYRDQWxKTt",
@@ -341,7 +375,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/fMXb6qBCTKBXTVFYRDQWxKTt",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:cjrrPqktdRG7tycBdmk4444f",
@@ -360,7 +396,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/cjrrPqktdRG7tycBdmk4444f",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:8yHWwMtDR9Pjt9MKxxhMkd8q",
@@ -379,7 +417,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/8yHWwMtDR9Pjt9MKxxhMkd8q",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:QjPVt8yV4yW9cBxpVkfQQCV6",
@@ -398,7 +438,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/QjPVt8yV4yW9cBxpVkfQQCV6",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:Rpjw4HDG7gqyMM48fy8BgHpQ",
@@ -417,7 +459,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/Rpjw4HDG7gqyMM48fy8BgHpQ",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:K8V6vwdmHxKVbthTGhK8RvTW",
@@ -436,7 +480,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/K8V6vwdmHxKVbthTGhK8RvTW",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:YxMTbHRRb44xpq9kMC7vc8WX",
@@ -455,7 +501,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/YxMTbHRRb44xpq9kMC7vc8WX",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:Qmy9qjThM88PxvP6kTcTMDK9",
@@ -474,7 +522,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/Qmy9qjThM88PxvP6kTcTMDK9",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:hWfxWy7qVH4QFwxYB8cBVCyr",
@@ -493,7 +543,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/hWfxWy7qVH4QFwxYB8cBVCyr",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:79BVTV6mbxHVdpf87Vcjx6vV",
@@ -512,7 +564,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/79BVTV6mbxHVdpf87Vcjx6vV",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:8gXgjD78t6KxfHPgtYjqmXKk",
@@ -531,7 +585,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/8gXgjD78t6KxfHPgtYjqmXKk",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:CvPrhbXRTjwGtGpbwfDTdxC8",
@@ -550,7 +606,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/CvPrhbXRTjwGtGpbwfDTdxC8",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:7PPkJVPkW68JbBctJ8BTxhtm",
@@ -569,7 +627,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/7PPkJVPkW68JbBctJ8BTxhtm",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:kvDqCcpwhWbgqghytPRKPRrP",
@@ -588,7 +648,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/kvDqCcpwhWbgqghytPRKPRrP",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:WHVcp8K6Rdy8WFTDcQX7RKJt",
@@ -607,7 +669,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/WHVcp8K6Rdy8WFTDcQX7RKJt",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:jTHt9WjcPb89kWcHPcfmtQGX",
@@ -626,7 +690,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/jTHt9WjcPb89kWcHPcfmtQGX",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:Q6qty6VFCMwFGM6wG9JBmpBW",
@@ -645,7 +711,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/Q6qty6VFCMwFGM6wG9JBmpBW",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:mbJ4GfkYf6xjrRyfVjMxjPF7",
@@ -664,7 +732,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/mbJ4GfkYf6xjrRyfVjMxjPF7",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:QmTJTmgjrp8BddqqxKxrwXgc",
@@ -683,7 +753,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/QmTJTmgjrp8BddqqxKxrwXgc",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:qYRVmDrGmMKDjxR77fXBqJqP",
@@ -702,7 +774,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/qYRVmDrGmMKDjxR77fXBqJqP",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:XQhDvDXBKpvrj66KB49KHRv4",
@@ -721,7 +795,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/XQhDvDXBKpvrj66KB49KHRv4",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:B8QPwkbxg6YVwxMPvm9GYVf8",
@@ -740,7 +816,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/B8QPwkbxg6YVwxMPvm9GYVf8",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:P6TKyWdTVXQpCThYjhvXMfdx",
@@ -759,7 +837,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/P6TKyWdTVXQpCThYjhvXMfdx",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:mfXYHXdyxbfRBXt6htqyKtxV",
@@ -778,7 +858,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/mfXYHXdyxbfRBXt6htqyKtxV",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:yvCDWdy6D9rHqrxRt6kB686T",
@@ -797,7 +879,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/yvCDWdy6D9rHqrxRt6kB686T",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:rWkJr4KFgxJmHXmBWKfmb4d8",
@@ -816,7 +900,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/rWkJr4KFgxJmHXmBWKfmb4d8",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:pPJbhbj9YX9J8bKhFfrmjyQc",
@@ -835,7 +921,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/pPJbhbj9YX9J8bKhFfrmjyQc",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:pkgHFfdjVDQqhX7VwVcM99p7",
@@ -854,7 +942,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/pkgHFfdjVDQqhX7VwVcM99p7",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:vdDKW8JtgMbhDtWfJB9krJyG",
@@ -873,7 +963,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/vdDKW8JtgMbhDtWfJB9krJyG",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:g7qGhJDjpCCqvqHtDCh6QhCq",
@@ -892,7 +984,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/g7qGhJDjpCCqvqHtDCh6QhCq",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:BQyMmXg7yV6vvhCv4jGHt7kC",
@@ -911,7 +1005,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/BQyMmXg7yV6vvhCv4jGHt7kC",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:XkcmMQJVTXVvf6mCpG64RCGB",
@@ -930,7 +1026,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/XkcmMQJVTXVvf6mCpG64RCGB",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:vVFxpCdPvgkRbv9xRgvf7wyb",
@@ -949,7 +1047,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/vVFxpCdPvgkRbv9xRgvf7wyb",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:kpFDpKbpbpbKGTXdPjmBvxT4",
@@ -968,7 +1068,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/kpFDpKbpbpbKGTXdPjmBvxT4",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:cBvj7f7HwfvWtx9kqxRcvJb8",
@@ -987,7 +1089,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/cBvj7f7HwfvWtx9kqxRcvJb8",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:v4PD97wqtW7R8jJYTXWbF8TB",
@@ -1006,7 +1110,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/v4PD97wqtW7R8jJYTXWbF8TB",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:HGCWkJr6RDThd4crcRqtMPDG",
@@ -1025,7 +1131,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/HGCWkJr6RDThd4crcRqtMPDG",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:tjqCb8CmfpvBd9Wq9xvPvkb9",
@@ -1044,7 +1152,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/tjqCb8CmfpvBd9Wq9xvPvkb9",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:YkdjRq4TmRHqkbH78J6kjBHr",
@@ -1063,7 +1173,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/YkdjRq4TmRHqkbH78J6kjBHr",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:HqpFmfHKfrKMYFY9gD4xDymQ",
@@ -1082,7 +1194,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/HqpFmfHKfrKMYFY9gD4xDymQ",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:KdFDwQG9jxDqcKT7yvPxG89Q",
@@ -1101,7 +1215,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/KdFDwQG9jxDqcKT7yvPxG89Q",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:rTphqTxHCgWFgWMhtgYh4PYx",
@@ -1120,7 +1236,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/rTphqTxHCgWFgWMhtgYh4PYx",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:bpkJpx6TQPrtrQGcdqX8Mdgk",
@@ -1139,7 +1257,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/bpkJpx6TQPrtrQGcdqX8Mdgk",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:mfMMPK9dj8G8GQG8rKB6qH9q",
@@ -1158,7 +1278,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/mfMMPK9dj8G8GQG8rKB6qH9q",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:cXy9fmjpxGwyxHJHBpQvjYqB",
@@ -1177,7 +1299,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/cXy9fmjpxGwyxHJHBpQvjYqB",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": true
   },
   {
    "id": "vidingehem:T8wVx8G9BjQcBDcdqPQ8XJMv",
@@ -1196,7 +1320,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/T8wVx8G9BjQcBDcdqPQ8XJMv",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:qfwMkgRT96DjcDxThC6ckJch",
@@ -1215,7 +1341,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/qfwMkgRT96DjcDxThC6ckJch",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:rwxmyH88WfwdDKhVjwpHFhTD",
@@ -1234,7 +1362,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/rwxmyH88WfwdDKhVjwpHFhTD",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:DWgKTVjM7H9RY6DDMtXYmfcb",
@@ -1253,7 +1383,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/DWgKTVjM7H9RY6DDMtXYmfcb",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:TW7f7Bwt8YWGQTvv6yVqGtMC",
@@ -1272,7 +1404,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/TW7f7Bwt8YWGQTvv6yVqGtMC",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:yFmBxCmKhxpXrvfRW78MdQ4P",
@@ -1291,7 +1425,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/yFmBxCmKhxpXrvfRW78MdQ4P",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:Cr8mGrjHdVBtXfXjDrWfJ9KP",
@@ -1310,7 +1446,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/Cr8mGrjHdVBtXfXjDrWfJ9KP",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:77KjhKTRmW4MHjjqmR7Htgmm",
@@ -1329,7 +1467,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/77KjhKTRmW4MHjjqmR7Htgmm",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:RKxKMVR4vP8cRddGytyfQPdX",
@@ -1348,7 +1488,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/RKxKMVR4vP8cRddGytyfQPdX",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:FfFCCdqBJyQyMkFMPCMWXfmK",
@@ -1367,7 +1509,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/FfFCCdqBJyQyMkFMPCMWXfmK",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:7GkMdHXBXx7MDdVJJb6RygpT",
@@ -1386,7 +1530,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/7GkMdHXBXx7MDdVJJb6RygpT",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:jRygBGRr4XvBmhwwMqKQbgFc",
@@ -1405,7 +1551,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/jRygBGRr4XvBmhwwMqKQbgFc",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:j64XPVTpKpYMM9db9b8YJgwW",
@@ -1424,7 +1572,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/j64XPVTpKpYMM9db9b8YJgwW",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:gyDCbTt8rKCjkrXjGg4Mbbbf",
@@ -1443,7 +1593,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/gyDCbTt8rKCjkrXjGg4Mbbbf",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:7QGvbX7dCgVjVQ7TcWVVQdmb",
@@ -1462,7 +1614,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/7QGvbX7dCgVjVQ7TcWVVQdmb",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:wPbTrCxYxt76BCxx9mkR6mcP",
@@ -1481,7 +1635,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/wPbTrCxYxt76BCxx9mkR6mcP",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:mChc7JdXK6GbfY9QG6bPJg4M",
@@ -1500,7 +1656,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/mChc7JdXK6GbfY9QG6bPJg4M",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:Vfptp7CCjwcP4XxqDm8g84bY",
@@ -1519,7 +1677,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/Vfptp7CCjwcP4XxqDm8g84bY",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:cK7gKxTm7dBbw7fdkfDdMRjP",
@@ -1538,7 +1698,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/cK7gKxTm7dBbw7fdkfDdMRjP",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:rFh7VgCWygd9vY6MJ9VkrXWH",
@@ -1557,7 +1719,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/rFh7VgCWygd9vY6MJ9VkrXWH",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:fD7GxvDjdcWxBHPDwWVbQPv9",
@@ -1576,7 +1740,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/fD7GxvDjdcWxBHPDwWVbQPv9",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:qhPrvxfwYyt8TmbMCxgPWqbc",
@@ -1595,7 +1761,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/qhPrvxfwYyt8TmbMCxgPWqbc",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:MxmjqWKTFwV7FQWWpxCbDpYG",
@@ -1614,7 +1782,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/MxmjqWKTFwV7FQWWpxCbDpYG",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:dtwhr474r4mbR7FqDVkPTgDg",
@@ -1633,7 +1803,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/dtwhr474r4mbR7FqDVkPTgDg",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:Rtj8yTF7rbGhw87YvBKDTKtG",
@@ -1652,7 +1824,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/Rtj8yTF7rbGhw87YvBKDTKtG",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:RwjFXPYD6TYMXx4KVyvPqWjJ",
@@ -1671,7 +1845,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/RwjFXPYD6TYMXx4KVyvPqWjJ",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:DKP8KdRfJFrdgxJRXCrWpD6T",
@@ -1690,7 +1866,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/DKP8KdRfJFrdgxJRXCrWpD6T",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:dVcK44XHmR9kHjvVhgKv6bTM",
@@ -1709,7 +1887,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/dVcK44XHmR9kHjvVhgKv6bTM",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:fjrmy7WHwGJfpT7KHmDCfkVX",
@@ -1728,7 +1908,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/fjrmy7WHwGJfpT7KHmDCfkVX",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:XrfpBRKYBWJcXFjjg6bvGgBp",
@@ -1747,7 +1929,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/XrfpBRKYBWJcXFjjg6bvGgBp",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:YRvVHhmvTKVhYqywTVjgwd6c",
@@ -1766,7 +1950,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/YRvVHhmvTKVhYqywTVjgwd6c",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:GGFFw47wg4qhtgtRpVcQVDXb",
@@ -1785,7 +1971,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/GGFFw47wg4qhtgtRpVcQVDXb",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:txBFqkpM9VRdWvjdmV9gKQXm",
@@ -1804,7 +1992,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/txBFqkpM9VRdWvjdmV9gKQXm",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:949ghjKRTvRKwHKmFGdHxYY8",
@@ -1823,7 +2013,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/949ghjKRTvRKwHKmFGdHxYY8",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:jpVVKcxXRW9wHBgQdFDP4G4X",
@@ -1842,7 +2034,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/jpVVKcxXRW9wHBgQdFDP4G4X",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:HFBXVXcyMJ9W4xMHDtXPh848",
@@ -1861,7 +2055,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/HFBXVXcyMJ9W4xMHDtXPh848",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:ThPrgWqBPYDjfdq9wCjQkJpk",
@@ -1880,7 +2076,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/ThPrgWqBPYDjfdq9wCjQkJpk",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:tbcGgWMVk8CJ8b6PbPTMJRxf",
@@ -1899,7 +2097,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/tbcGgWMVk8CJ8b6PbPTMJRxf",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:HjjcK4htDFV9RcRwwvKfdgXt",
@@ -1918,7 +2118,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/HjjcK4htDFV9RcRwwvKfdgXt",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:tqQP6hmFJ8dfVYQXQfbCDjTB",
@@ -1937,7 +2139,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/tqQP6hmFJ8dfVYQXQfbCDjTB",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:hK9t6XDbkwT94cCbqCxCcG6d",
@@ -1956,7 +2160,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/hK9t6XDbkwT94cCbqCxCcG6d",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:HgdWGfBdcBt4gVcRyFKYCKrw",
@@ -1975,7 +2181,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/HgdWGfBdcBt4gVcRyFKYCKrw",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:YQrpk8BGT4FQHtFtmbgppvV7",
@@ -1994,7 +2202,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/YQrpk8BGT4FQHtFtmbgppvV7",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:pQpxX9V4DKjrjFQPxmg849KM",
@@ -2013,7 +2223,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/pQpxX9V4DKjrjFQPxmg849KM",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:DMPHJ8CqKPGP9dBmMJKGypKx",
@@ -2032,7 +2244,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/DMPHJ8CqKPGP9dBmMJKGypKx",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:qC84xmpF7wyR89Jw7FrTFjPM",
@@ -2051,7 +2265,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/qC84xmpF7wyR89Jw7FrTFjPM",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:wJwfy8fGj86TQvrprfRMXgVB",
@@ -2070,7 +2286,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/wJwfy8fGj86TQvrprfRMXgVB",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:KYtrvrgpJYqCbjYprWjwxP9j",
@@ -2089,7 +2307,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/KYtrvrgpJYqCbjYprWjwxP9j",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:xywCMVjhcGB4wr8GPKTrHjR7",
@@ -2108,7 +2328,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/xywCMVjhcGB4wr8GPKTrHjR7",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:KKwmhJjxkFpX4kvXHgjbRdtr",
@@ -2127,7 +2349,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/KKwmhJjxkFpX4kvXHgjbRdtr",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:VYtFk4DxPvkGCgVYRwbHJKVY",
@@ -2146,7 +2370,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/VYtFk4DxPvkGCgVYRwbHJKVY",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:TmjvCdfkbxbVjjHKW9MKPjpW",
@@ -2165,7 +2391,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/TmjvCdfkbxbVjjHKW9MKPjpW",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:WmggBkvPCvmDM8KjHk4WfQxc",
@@ -2184,7 +2412,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/WmggBkvPCvmDM8KjHk4WfQxc",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:p9DxGjVbtwFqdk4Pfh8Qbcy9",
@@ -2203,7 +2433,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/p9DxGjVbtwFqdk4Pfh8Qbcy9",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:YhtpcjhFYp9k6q8cT8BMKw9w",
@@ -2222,7 +2454,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/YhtpcjhFYp9k6q8cT8BMKw9w",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:mJwxFYyXBqdKHXpt4d76jThT",
@@ -2241,7 +2475,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/mJwxFYyXBqdKHXpt4d76jThT",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:k4tKyQWkGwdKpMxXJj9cQvG9",
@@ -2260,7 +2496,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/k4tKyQWkGwdKpMxXJj9cQvG9",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:bPmMvfqJthh9cvPKc6gXJhfg",
@@ -2279,7 +2517,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/bPmMvfqJthh9cvPKc6gXJhfg",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:HdktjXd8Bb46qWFTXkQQDrd4",
@@ -2298,7 +2538,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/HdktjXd8Bb46qWFTXkQQDrd4",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:w7Q8Khm4crfx6KHdjRvrqyq7",
@@ -2317,7 +2559,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/w7Q8Khm4crfx6KHdjRvrqyq7",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:YFyBFYvvjG8VFWPHHbYHDQ8R",
@@ -2336,7 +2580,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/YFyBFYvvjG8VFWPHHbYHDQ8R",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:jQJpPvRVk7xGCwmfWRyk7y7m",
@@ -2355,7 +2601,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/jQJpPvRVk7xGCwmfWRyk7y7m",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:TMvFwbM7xQRrVfQ4qYDjjGW8",
@@ -2374,7 +2622,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/TMvFwbM7xQRrVfQ4qYDjjGW8",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:TPBrbvRpjDJkwBBVDkYgPX6B",
@@ -2393,7 +2643,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/TPBrbvRpjDJkwBBVDkYgPX6B",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:qrBGVFTQgXB4ymC9VDfmwgPH",
@@ -2412,7 +2664,9 @@
    "url": "https://minasidor.vidingehem.se/market/residential/qrBGVFTQgXB4ymC9VDfmwgPH",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:qXm4Fcqkyg8Grq9pRmYDJTCf",
@@ -2431,7 +2685,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/qXm4Fcqkyg8Grq9pRmYDJTCf",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:vrcFkBdgCwCJCJKXGTk6x9Jq",
@@ -2450,7 +2706,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/vrcFkBdgCwCJCJKXGTk6x9Jq",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:68YBr9KfJBkVcVvqbTvRM4hR",
@@ -2469,7 +2727,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/68YBr9KfJBkVcVvqbTvRM4hR",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:48QgPbPx4fhpRchMfWFjVygT",
@@ -2488,7 +2748,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/48QgPbPx4fhpRchMfWFjVygT",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:mbHGj4yqBdG9fyVCf8pHTWTH",
@@ -2507,7 +2769,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/mbHGj4yqBdG9fyVCf8pHTWTH",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:9JBtfmpdrm97DBbhJKyXqMYR",
@@ -2526,7 +2790,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/9JBtfmpdrm97DBbhJKyXqMYR",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:9P8tFF6dVfGFMmwkbJgw8VHq",
@@ -2545,7 +2811,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/9P8tFF6dVfGFMmwkbJgw8VHq",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:fPtwkd9KH7XGWYQctjTHcDKJ",
@@ -2564,7 +2832,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/fPtwkd9KH7XGWYQctjTHcDKJ",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:RGtvkYH6QFYCfQ6DfdkFx6Xk",
@@ -2583,7 +2853,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/RGtvkYH6QFYCfQ6DfdkFx6Xk",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:QxFcg4CrmXWmW4Thg9GVKrGr",
@@ -2602,7 +2874,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/QxFcg4CrmXWmW4Thg9GVKrGr",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:88TMKwvV4cJ48DQwGfJpCVQP",
@@ -2621,7 +2895,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/88TMKwvV4cJ48DQwGfJpCVQP",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:xtM97QqVW6Tk7RXYmkcv98jx",
@@ -2640,7 +2916,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/xtM97QqVW6Tk7RXYmkcv98jx",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:ydKQyYkTH4VrRVY9j4K7RVQ6",
@@ -2659,7 +2937,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/ydKQyYkTH4VrRVY9j4K7RVQ6",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:t88WmC9Gw6Rt98FyBjfkDypr",
@@ -2678,7 +2958,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/t88WmC9Gw6Rt98FyBjfkDypr",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:XBDwyVMQ7G6yHGybff6qhybM",
@@ -2697,7 +2979,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/XBDwyVMQ7G6yHGybff6qhybM",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:JbRPhfxJmBtmJrHJB7j6cHGf",
@@ -2716,7 +3000,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/JbRPhfxJmBtmJrHJB7j6cHGf",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:mbj6Pdw9c77kcPDQdwHp8xR6",
@@ -2735,7 +3021,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/mbj6Pdw9c77kcPDQdwHp8xR6",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:Vd7RCVF6t6dBvk7fXjgHq79m",
@@ -2754,7 +3042,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/Vd7RCVF6t6dBvk7fXjgHq79m",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:ywdk9vxfDPHHtTkxgbPGVKMY",
@@ -2773,7 +3063,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/ywdk9vxfDPHHtTkxgbPGVKMY",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:vKthrCKpCDjwvdtX6G4cGQgg",
@@ -2792,7 +3084,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/vKthrCKpCDjwvdtX6G4cGQgg",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:XW6McfFYxJxfhyjhgx7xRT4D",
@@ -2811,7 +3105,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/XW6McfFYxJxfhyjhgx7xRT4D",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:87gGFqgKWJcgF7MpH9MtHrxb",
@@ -2830,7 +3126,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/87gGFqgKWJcgF7MpH9MtHrxb",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:rydrHcqFbqCwtwDfjJpPp6Jg",
@@ -2849,7 +3147,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/rydrHcqFbqCwtwDfjJpPp6Jg",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:KQcfHywfggK476MGBqDk9mhV",
@@ -2868,7 +3168,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/KQcfHywfggK476MGBqDk9mhV",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:WBxcJm8bVCWYB9PdgbcHFj8w",
@@ -2887,7 +3189,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/WBxcJm8bVCWYB9PdgbcHFj8w",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:QBCJbmp7tRKbPdDk7RPMFbHb",
@@ -2906,7 +3210,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/QBCJbmp7tRKbPdDk7RPMFbHb",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:pdH47GYJYK7cxYkdbmy4WggK",
@@ -2925,7 +3231,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/pdH47GYJYK7cxYkdbmy4WggK",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:HjbVJxvwCYMQhVyyH6KFFjgB",
@@ -2944,7 +3252,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/HjbVJxvwCYMQhVyyH6KFFjgB",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:hB9brkCgbHd9CQwqvDtVVJJQ",
@@ -2963,7 +3273,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/hB9brkCgbHd9CQwqvDtVVJJQ",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:94h47x7d8Cvy8Y4WpQTDcMxP",
@@ -2982,7 +3294,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/94h47x7d8Cvy8Y4WpQTDcMxP",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:7k9cyMT4rGvxTdrwkHYxYPCw",
@@ -3001,7 +3315,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/7k9cyMT4rGvxTdrwkHYxYPCw",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:rRBcqKTgJ6PVPGqwPqtFdg8G",
@@ -3020,7 +3336,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/rRBcqKTgJ6PVPGqwPqtFdg8G",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:96mVCFcGMXtr6VxRdYtXkhFq",
@@ -3039,7 +3357,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/96mVCFcGMXtr6VxRdYtXkhFq",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:YKv6hVkXhJ9hVYwPdqxVCvtX",
@@ -3058,7 +3378,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/YKv6hVkXhJ9hVYwPdqxVCvtX",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:FC7vMxHFhxgyyRXFCBKdHbKV",
@@ -3077,7 +3399,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/FC7vMxHFhxgyyRXFCBKdHbKV",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:jjHpFhDdptwjHmTKK8p68htc",
@@ -3096,7 +3420,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/jjHpFhDdptwjHmTKK8p68htc",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:wQ8qmDKDBGxcFVxMGwFQw4YD",
@@ -3115,7 +3441,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/wQ8qmDKDBGxcFVxMGwFQw4YD",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:xhvtxbG9PR98Y6t7pfBVmY9W",
@@ -3134,7 +3462,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/xhvtxbG9PR98Y6t7pfBVmY9W",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:wRJqFgB7Jx8dg4yVQwPK4X4j",
@@ -3153,7 +3483,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/wRJqFgB7Jx8dg4yVQwPK4X4j",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:gCMTKWFmgfbD9cMCxGV69XVG",
@@ -3172,7 +3504,9 @@
    "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/gCMTKWFmgfbD9cMCxGV69XVG",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:KYphqB6qmxhmgmfckm9pbVMQ",
@@ -3191,7 +3525,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/KYphqB6qmxhmgmfckm9pbVMQ",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:bDgqVC7jVgYPv6MRMWVpF4cb",
@@ -3210,7 +3546,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/bDgqVC7jVgYPv6MRMWVpF4cb",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:pMCJFJ7c4wbqy87QGrXHxBDx",
@@ -3229,7 +3567,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/pMCJFJ7c4wbqy87QGrXHxBDx",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:RGK8vjDFKm8QjdX6cMX8km7y",
@@ -3248,7 +3588,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/RGK8vjDFKm8QjdX6cMX8km7y",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:mVpRyV4gHTdwmbG9jxdqBWQr",
@@ -3267,7 +3609,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/mVpRyV4gHTdwmbG9jxdqBWQr",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:QKwVXhFqKYpwFxqGk9x7tFRh",
@@ -3286,7 +3630,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/QKwVXhFqKYpwFxqGk9x7tFRh",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:67yPwmcrpxMykDthmQVpwFtG",
@@ -3305,7 +3651,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/67yPwmcrpxMykDthmQVpwFtG",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:pqDQwP9T7DhbCdtCW6TXCM4j",
@@ -3324,7 +3672,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/pqDQwP9T7DhbCdtCW6TXCM4j",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:rJrGqKhDPcQdrBRWfQcCjCPf",
@@ -3343,7 +3693,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/rJrGqKhDPcQdrBRWfQcCjCPf",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:fkxYKMYyqyR6ghJyJyPFQkRM",
@@ -3362,7 +3714,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/fkxYKMYyqyR6ghJyJyPFQkRM",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:R6HHmDb4BDDKDPhXbXMfhP9T",
@@ -3381,7 +3735,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/R6HHmDb4BDDKDPhXbXMfhP9T",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:6WYJyHq6WBkDpjvccXbXjwx9",
@@ -3400,7 +3756,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/6WYJyHq6WBkDpjvccXbXjwx9",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:WVWbwDWKGkxJtk46FX8Xm8wF",
@@ -3419,7 +3777,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/WVWbwDWKGkxJtk46FX8Xm8wF",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:R8TPQg9qwCH466MrWBBXgPQF",
@@ -3438,7 +3798,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/R8TPQg9qwCH466MrWBBXgPQF",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:mBRMjtwBjyG4ThHddx6pjHxm",
@@ -3457,7 +3819,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/mBRMjtwBjyG4ThHddx6pjHxm",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:yqPhhVKb6DbBhHrRR9cMrgvk",
@@ -3476,7 +3840,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/yqPhhVKb6DbBhHrRR9cMrgvk",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:C7qtBB9bjcjfFMrpDKYyyxcc",
@@ -3495,7 +3861,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/C7qtBB9bjcjfFMrpDKYyyxcc",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:79RXGvmXvgcyfDVddHmDkj6j",
@@ -3514,7 +3882,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/79RXGvmXvgcyfDVddHmDkj6j",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:JQbT68Mx9qmmMgcpdFwGqhKY",
@@ -3533,7 +3903,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/JQbT68Mx9qmmMgcpdFwGqhKY",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:mFCMx9gwMKQkx9FrRvVvM7MM",
@@ -3552,7 +3924,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/mFCMx9gwMKQkx9FrRvVvM7MM",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:WbjGjQjyd9GprxRxjtPVtvHR",
@@ -3571,7 +3945,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/WbjGjQjyd9GprxRxjtPVtvHR",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:7t4Gyx9tpxRQ9XJgTQ6KVKqf",
@@ -3590,7 +3966,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/7t4Gyx9tpxRQ9XJgTQ6KVKqf",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:VgBqTxYDR9whq4WVKJVrvyhr",
@@ -3609,7 +3987,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/VgBqTxYDR9whq4WVKJVrvyhr",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:bmQHVJFfgy7HQmq9wJV9VHFQ",
@@ -3628,7 +4008,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/bmQHVJFfgy7HQmq9wJV9VHFQ",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:kQRPpdYbRtjQRBfJVdPwrk4h",
@@ -3647,7 +4029,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/kQRPpdYbRtjQRBfJVdPwrk4h",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:FHvyPRHdbVP7mrHtRjhyVg8X",
@@ -3666,7 +4050,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/FHvyPRHdbVP7mrHtRjhyVg8X",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:B8hdDXcCXKPhjh4BbW4yCWWW",
@@ -3685,7 +4071,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/B8hdDXcCXKPhjh4BbW4yCWWW",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:9HFCD8xVQgWM7t9KXj6rrR7f",
@@ -3704,7 +4092,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/9HFCD8xVQgWM7t9KXj6rrR7f",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:GwVxkJfGdQJGkV4XqYF7kJGy",
@@ -3723,7 +4113,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/GwVxkJfGdQJGkV4XqYF7kJGy",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:XC9tYHtdTMh7mVBB9RvvQmTM",
@@ -3742,7 +4134,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/XC9tYHtdTMh7mVBB9RvvQmTM",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:k7xrHMbfKkQCygKKJthCfqDx",
@@ -3761,7 +4155,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/k7xrHMbfKkQCygKKJthCfqDx",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:PXD7ppDdywHkFJjgq9RfTdFy",
@@ -3780,7 +4176,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/PXD7ppDdywHkFJjgq9RfTdFy",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:XVmhPTfvmq6cWcjFfGhQrTxj",
@@ -3799,7 +4197,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/XVmhPTfvmq6cWcjFfGhQrTxj",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:xwYjcpDttVYBr8YrBmBhJFqR",
@@ -3818,7 +4218,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/xwYjcpDttVYBr8YrBmBhJFqR",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:C8RmRvvgmPfdKvfdvQQpMwT4",
@@ -3837,7 +4239,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/C8RmRvvgmPfdKvfdvQQpMwT4",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:9Q69mYqCcPCc9GJxVPVXVFwK",
@@ -3856,7 +4260,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/9Q69mYqCcPCc9GJxVPVXVFwK",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:wwXTV4TYrfVD9yhbcJ9bMYgV",
@@ -3875,7 +4281,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/wwXTV4TYrfVD9yhbcJ9bMYgV",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:VVKTtTmmYKttBMGwKRxyY9wB",
@@ -3894,7 +4302,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/VVKTtTmmYKttBMGwKRxyY9wB",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:WWy9xyD978kjdgXmc4ByxR6H",
@@ -3913,7 +4323,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/WWy9xyD978kjdgXmc4ByxR6H",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:yrkhhkJCT6WQ7PBqQB8bjhmQ",
@@ -3932,7 +4344,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/yrkhhkJCT6WQ7PBqQB8bjhmQ",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:tCHd6BgMJtfb8hpyPxKCJV8D",
@@ -3951,7 +4365,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/tCHd6BgMJtfb8hpyPxKCJV8D",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:wtHj8PXVDPyfYvkCPF9vQkff",
@@ -3970,7 +4386,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/wtHj8PXVDPyfYvkCPF9vQkff",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:rmbY7gGdqhXHgjQdwH74dcDT",
@@ -3989,7 +4407,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/rmbY7gGdqhXHgjQdwH74dcDT",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:k8jffyMJhm9HrHHrhXmwkyFK",
@@ -4008,7 +4428,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/k8jffyMJhm9HrHHrhXmwkyFK",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:R7DqpGqkYFh9VPm7KBWrBCBY",
@@ -4027,7 +4449,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/R7DqpGqkYFh9VPm7KBWrBCBY",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:G4VyCty4BpQ9MvWGCKFDgJ66",
@@ -4046,7 +4470,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/G4VyCty4BpQ9MvWGCKFDgJ66",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:wB4y9kbCRyY87pDkM6XmJT8G",
@@ -4065,7 +4491,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/wB4y9kbCRyY87pDkM6XmJT8G",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:ghBQXW9TtRBGvc7FRMbjPt9J",
@@ -4084,7 +4512,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/ghBQXW9TtRBGvc7FRMbjPt9J",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:qkTPPhR6HXCwhXVHTWthtPcw",
@@ -4103,7 +4533,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/qkTPPhR6HXCwhXVHTWthtPcw",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:9CwdmPQQTbhb6ymKCrYvDtJR",
@@ -4122,7 +4554,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/9CwdmPQQTbhb6ymKCrYvDtJR",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:Xq4JK7xxTgKGymThYG7gYcKV",
@@ -4141,7 +4575,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/Xq4JK7xxTgKGymThYG7gYcKV",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:6jgrMBfv7Qwp9kDdhc6GdgVW",
@@ -4160,7 +4596,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/6jgrMBfv7Qwp9kDdhc6GdgVW",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:QybmWytk7grCRTjhMRcVrXyV",
@@ -4179,7 +4617,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/QybmWytk7grCRTjhMRcVrXyV",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:VghJqttbr4YFjf8vPbjdymTf",
@@ -4198,7 +4638,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/VghJqttbr4YFjf8vPbjdymTf",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:btxFXyHRtxF9rqr46pGqFbqm",
@@ -4217,7 +4659,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/btxFXyHRtxF9rqr46pGqFbqm",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:J8gp7prWtchBVT7BHYCQ8QcQ",
@@ -4236,7 +4680,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/J8gp7prWtchBVT7BHYCQ8QcQ",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:4GvbXxkbKq4dtfvXybCfRtY7",
@@ -4255,7 +4701,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/4GvbXxkbKq4dtfvXybCfRtY7",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:fQqfdcbMbp6687VjF9y4KkDB",
@@ -4274,7 +4722,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/fQqfdcbMbp6687VjF9y4KkDB",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:9pxJdVHfGx8Bm4HXVWtyBdkf",
@@ -4293,7 +4743,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/9pxJdVHfGx8Bm4HXVWtyBdkf",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:pCqxTvyYTCWv8YDkGDkJQtWf",
@@ -4312,7 +4764,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/pCqxTvyYTCWv8YDkGDkJQtWf",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:4Tx499vVP9GdMggP4JQDRfgg",
@@ -4331,7 +4785,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/4Tx499vVP9GdMggP4JQDRfgg",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:mGfMGkjXHGkMFhM6GGgHdpj9",
@@ -4350,7 +4806,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/mGfMGkjXHGkMFhM6GGgHdpj9",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:KbtpmBpmdr4dBFtwYdvG9HK7",
@@ -4369,7 +4827,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/KbtpmBpmdr4dBFtwYdvG9HK7",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:KmJcyP8V7rFYHJfxvPFhcBPm",
@@ -4388,7 +4848,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/KmJcyP8V7rFYHJfxvPFhcBPm",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:qV6c6QBXhHV9BfFQTBDcthfk",
@@ -4407,7 +4869,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/qV6c6QBXhHV9BfFQTBDcthfk",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:CR6FjwMqDMvkXyKQ9qRH8MfR",
@@ -4426,7 +4890,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/CR6FjwMqDMvkXyKQ9qRH8MfR",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:mxd4Q4CQgBhMwtfyb4rYYcwD",
@@ -4445,7 +4911,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/mxd4Q4CQgBhMwtfyb4rYYcwD",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:87MDHMMBtBbTf9vmMQCFVxtt",
@@ -4464,7 +4932,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/87MDHMMBtBbTf9vmMQCFVxtt",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:yHxDVfxkPtmc8rHFjX4FQbgk",
@@ -4483,7 +4953,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/yHxDVfxkPtmc8rHFjX4FQbgk",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:wqD4HHCmCcJJKwCwMkfGQjqv",
@@ -4502,7 +4974,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/wqD4HHCmCcJJKwCwMkfGQjqv",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:DTq7t8VMBddWDmQP8XPBY6tf",
@@ -4521,7 +4995,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/DTq7t8VMBddWDmQP8XPBY6tf",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:Ht6bk7DMfXkrD8XDjTbCgDFD",
@@ -4540,7 +5016,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/Ht6bk7DMfXkrD8XDjTbCgDFD",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:rJyRq4WBY9W4TMGBtmPKMFRy",
@@ -4559,7 +5037,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/rJyRq4WBY9W4TMGBtmPKMFRy",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:bGGfvWPTQw7YFcWvHpCJCMKF",
@@ -4578,7 +5058,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/bGGfvWPTQw7YFcWvHpCJCMKF",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:RkXjrQXtDmFhyKgfxJtvxQjD",
@@ -4597,7 +5079,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/RkXjrQXtDmFhyKgfxJtvxQjD",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:BGKyY7y4GJWc9hCvcBpPHkjy",
@@ -4616,7 +5100,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/BGKyY7y4GJWc9hCvcBpPHkjy",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:g4QdxVfcqgg98H4xd8XBfyPR",
@@ -4635,7 +5121,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/g4QdxVfcqgg98H4xd8XBfyPR",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:jWMgjdyYymR8GwDCf68bPvCw",
@@ -4654,7 +5142,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/jWMgjdyYymR8GwDCf68bPvCw",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:XhJHBCvKTBGpyTD6KqG44b4p",
@@ -4673,7 +5163,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/XhJHBCvKTBGpyTD6KqG44b4p",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:D9Ctt66k8GPtYrWmGJx7Rvck",
@@ -4692,7 +5184,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/D9Ctt66k8GPtYrWmGJx7Rvck",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:8XBdK4TRTFjVKgTKhHG6ryRh",
@@ -4711,7 +5205,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/8XBdK4TRTFjVKgTKhHG6ryRh",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:9qwPDhCjJ4P6cdMPFcM7CJrC",
@@ -4730,7 +5226,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/9qwPDhCjJ4P6cdMPFcM7CJrC",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:V8qP9b48WMD7hmMVHVHfmdyw",
@@ -4749,7 +5247,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/V8qP9b48WMD7hmMVHVHfmdyw",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:YRDDxyxQGWXJ7j6989BcJrtq",
@@ -4768,7 +5268,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/YRDDxyxQGWXJ7j6989BcJrtq",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:vV87YvbxJYt7btmmwgHyjRWp",
@@ -4787,7 +5289,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/vV87YvbxJYt7btmmwgHyjRWp",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:687qTHqKJF78mpRWDMxxTWfY",
@@ -4806,7 +5310,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/687qTHqKJF78mpRWDMxxTWfY",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:gXPrgvCmTFFbGvCy7hqM6wW4",
@@ -4825,7 +5331,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/gXPrgvCmTFFbGvCy7hqM6wW4",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:j6wJYHhhrXm9qT8DMMwFM49F",
@@ -4844,7 +5352,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/j6wJYHhhrXm9qT8DMMwFM49F",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:x9T6kRXBvHGqpXdW9tGYHtXG",
@@ -4863,7 +5373,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/x9T6kRXBvHGqpXdW9tGYHtXG",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:mDTrCdqj8dX8KWXqXVMxxJ7B",
@@ -4882,7 +5394,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/mDTrCdqj8dX8KWXqXVMxxJ7B",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:hMBjVt9PVRPP4kf4PGBbpGHT",
@@ -4901,7 +5415,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/hMBjVt9PVRPP4kf4PGBbpGHT",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:bBC99gfXyYdm8gGjYFVHcgKy",
@@ -4920,7 +5436,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/bBC99gfXyYdm8gGjYFVHcgKy",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:m79GTPpj8VHRgxqbmBRmdFdH",
@@ -4939,7 +5457,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/m79GTPpj8VHRgxqbmBRmdFdH",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:ppkG74mmtQKYgywqxTkrjMmc",
@@ -4958,7 +5478,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/ppkG74mmtQKYgywqxTkrjMmc",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:Wtk7g8fVgkrt6XmWBqwqT8f8",
@@ -4977,7 +5499,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/Wtk7g8fVgkrt6XmWBqwqT8f8",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:qBXXKcMcwpFhcd8B7GHdyr8T",
@@ -4996,7 +5520,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/qBXXKcMcwpFhcd8B7GHdyr8T",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:q8B9mFYpVWcYqmhgtW8cJbMG",
@@ -5015,7 +5541,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/q8B9mFYpVWcYqmhgtW8cJbMG",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:wqbk497PmK8KXWBj8PvpcwHf",
@@ -5034,7 +5562,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/wqbk497PmK8KXWBj8PvpcwHf",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:gC66dPWWJ4JVtTjvymhQVvqk",
@@ -5053,7 +5583,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/gC66dPWWJ4JVtTjvymhQVvqk",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:TbmJg4gd7Y7Vw8Wkmfy7jM7X",
@@ -5072,7 +5604,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/TbmJg4gd7Y7Vw8Wkmfy7jM7X",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:xX7v6hQTDJqrkTxwftWtXqfx",
@@ -5091,7 +5625,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/xX7v6hQTDJqrkTxwftWtXqfx",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:6fhxVcycYWKJGfXT7c4yHfxM",
@@ -5110,7 +5646,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/6fhxVcycYWKJGfXT7c4yHfxM",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:cGxqHgxJHYfcPrJCPyqCMtr8",
@@ -5129,7 +5667,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/cGxqHgxJHYfcPrJCPyqCMtr8",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:QYmhdmpBmtjMRxhT8GQ6WyFV",
@@ -5148,7 +5688,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/QYmhdmpBmtjMRxhT8GQ6WyFV",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:V9FB9bdmyt7JrmH647kQRCKv",
@@ -5167,7 +5709,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/V9FB9bdmyt7JrmH647kQRCKv",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:YgvctxH9JRyGqKcTB9dmYDCd",
@@ -5186,7 +5730,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/YgvctxH9JRyGqKcTB9dmYDCd",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:kw76WjktR9fMV8v9brr4JF74",
@@ -5205,7 +5751,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/kw76WjktR9fMV8v9brr4JF74",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:HyVFWwpX47YpbggvdR6tCG9K",
@@ -5224,7 +5772,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/HyVFWwpX47YpbggvdR6tCG9K",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:hgRptRHYxPCFMX6pYXKTtTVF",
@@ -5243,7 +5793,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/hgRptRHYxPCFMX6pYXKTtTVF",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:mJCxdgvMFd96YgK8FjQvjCGB",
@@ -5262,7 +5814,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/mJCxdgvMFd96YgK8FjQvjCGB",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:mHtTDrJPjyBFqXbvCCMyBwjQ",
@@ -5281,7 +5835,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/mHtTDrJPjyBFqXbvCCMyBwjQ",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:dw7QGJWtKDyhgp4x4MKBj97T",
@@ -5300,7 +5856,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/dw7QGJWtKDyhgp4x4MKBj97T",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:b9WTVcDFGyy9DWFm4g7Bwxqr",
@@ -5319,7 +5877,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/b9WTVcDFGyy9DWFm4g7Bwxqr",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:QbJwJg9B4TGQYyWgmYmPhfc6",
@@ -5338,7 +5898,9 @@
    "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/QbJwJg9B4TGQYyWgmYmPhfc6",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:CWH4dJPwVkWFyKmYQQjFjQGQ",
@@ -5357,7 +5919,9 @@
    "url": "https://minasidor.vidingehem.se/market/KPJGYD7TJGMjXRVJCmbmtb7d/CWH4dJPwVkWFyKmYQQjFjQGQ",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:YdFKDfQBXgjfV8JJkQVQ9BVj",
@@ -5376,7 +5940,9 @@
    "url": "https://minasidor.vidingehem.se/market/KPJGYD7TJGMjXRVJCmbmtb7d/YdFKDfQBXgjfV8JJkQVQ9BVj",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:y7VMdGqQfMkk7hHWWWbVwxcx",
@@ -5395,7 +5961,9 @@
    "url": "https://minasidor.vidingehem.se/market/KPJGYD7TJGMjXRVJCmbmtb7d/y7VMdGqQfMkk7hHWWWbVwxcx",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:cWFdcG8RKqqcWMbwxtTcgmxy",
@@ -5414,7 +5982,9 @@
    "url": "https://minasidor.vidingehem.se/market/KPJGYD7TJGMjXRVJCmbmtb7d/cWFdcG8RKqqcWMbwxtTcgmxy",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:CRWX4mttvvXtGGG6C94fxFQJ",
@@ -5433,7 +6003,9 @@
    "url": "https://minasidor.vidingehem.se/market/KPJGYD7TJGMjXRVJCmbmtb7d/CRWX4mttvvXtGGG6C94fxFQJ",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:QTfFCCYJqgCpp9HQWCxXKG9q",
@@ -5452,7 +6024,9 @@
    "url": "https://minasidor.vidingehem.se/market/KPJGYD7TJGMjXRVJCmbmtb7d/QTfFCCYJqgCpp9HQWCxXKG9q",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:v9xBtTX9t98QkKMwptvB8y4j",
@@ -5471,7 +6045,9 @@
    "url": "https://minasidor.vidingehem.se/market/KPJGYD7TJGMjXRVJCmbmtb7d/v9xBtTX9t98QkKMwptvB8y4j",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:GDpMXvmR8HDRyPGW4Pm8qbfF",
@@ -5490,7 +6066,9 @@
    "url": "https://minasidor.vidingehem.se/market/KPJGYD7TJGMjXRVJCmbmtb7d/GDpMXvmR8HDRyPGW4Pm8qbfF",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:ccmm7F6KqH7KdCbckb9mwrWT",
@@ -5509,7 +6087,9 @@
    "url": "https://minasidor.vidingehem.se/market/KPJGYD7TJGMjXRVJCmbmtb7d/ccmm7F6KqH7KdCbckb9mwrWT",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:kTdmr7Wdq6rcrPKjjbDHrQkb",
@@ -5528,7 +6108,9 @@
    "url": "https://minasidor.vidingehem.se/market/fQHrWQhP9kGBf8m7Mb6R88KB/kTdmr7Wdq6rcrPKjjbDHrQkb",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:6FwHyDDGWPhJP9yTrXqQgHgW",
@@ -5547,7 +6129,9 @@
    "url": "https://minasidor.vidingehem.se/market/fQHrWQhP9kGBf8m7Mb6R88KB/6FwHyDDGWPhJP9yTrXqQgHgW",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:B7fX7fdRT4gFBW4qQccvgRr7",
@@ -5566,7 +6150,9 @@
    "url": "https://minasidor.vidingehem.se/market/fQHrWQhP9kGBf8m7Mb6R88KB/B7fX7fdRT4gFBW4qQccvgRr7",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:PpFFvyrXPMHch4XgW8VwrPRF",
@@ -5585,7 +6171,9 @@
    "url": "https://minasidor.vidingehem.se/market/fQHrWQhP9kGBf8m7Mb6R88KB/PpFFvyrXPMHch4XgW8VwrPRF",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:CvcGmvtKF9vYxqfXDfdfVhG4",
@@ -5604,7 +6192,9 @@
    "url": "https://minasidor.vidingehem.se/market/fQHrWQhP9kGBf8m7Mb6R88KB/CvcGmvtKF9vYxqfXDfdfVhG4",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:96jvdRchVDC6HGj7xBDHH9kD",
@@ -5623,7 +6213,9 @@
    "url": "https://minasidor.vidingehem.se/market/fQHrWQhP9kGBf8m7Mb6R88KB/96jvdRchVDC6HGj7xBDHH9kD",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:tyKvdjgFcHxF9tjJxwRBPCVF",
@@ -5642,7 +6234,9 @@
    "url": "https://minasidor.vidingehem.se/market/fQHrWQhP9kGBf8m7Mb6R88KB/tyKvdjgFcHxF9tjJxwRBPCVF",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:fyMY9WqRRCV9VjWbDPF778F6",
@@ -5661,7 +6255,9 @@
    "url": "https://minasidor.vidingehem.se/market/fQHrWQhP9kGBf8m7Mb6R88KB/fyMY9WqRRCV9VjWbDPF778F6",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:XqgqMKH7rVyWGp4gTP9JT7j9",
@@ -5680,7 +6276,9 @@
    "url": "https://minasidor.vidingehem.se/market/fQHrWQhP9kGBf8m7Mb6R88KB/XqgqMKH7rVyWGp4gTP9JT7j9",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:dRfdGHpDPff9DXC7vJY68kxx",
@@ -5699,7 +6297,9 @@
    "url": "https://minasidor.vidingehem.se/market/fQHrWQhP9kGBf8m7Mb6R88KB/dRfdGHpDPff9DXC7vJY68kxx",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "vidingehem:dwvd4xfvVxjT9k78BV4R8vfq",
@@ -5718,7 +6318,9 @@
    "url": "https://minasidor.vidingehem.se/market/PchcrTj8FVXJcCkxRFwMx7Qk/dwvd4xfvVxjT9k78BV4R8vfq",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:yJ7KQgBHvdhTv7trrjCPFTy4",
@@ -5737,7 +6339,9 @@
    "url": "https://minasidor.vidingehem.se/market/PchcrTj8FVXJcCkxRFwMx7Qk/yJ7KQgBHvdhTv7trrjCPFTy4",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:VykJdMm4KwdyWtx7dVxwB7FG",
@@ -5756,7 +6360,9 @@
    "url": "https://minasidor.vidingehem.se/market/PchcrTj8FVXJcCkxRFwMx7Qk/VykJdMm4KwdyWtx7dVxwB7FG",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "vidingehem:Fg7hybXfkbHpWWXCcHjhbP7F",
@@ -5775,7 +6381,9 @@
    "url": "https://minasidor.vidingehem.se/market/PchcrTj8FVXJcCkxRFwMx7Qk/Fg7hybXfkbHpWWXCcHjhbP7F",
    "lat": null,
    "lon": null,
-   "privat": null
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   }
  ]
 }

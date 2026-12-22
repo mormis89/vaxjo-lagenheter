@@ -1,41 +1,67 @@
 {
  "6402-002-00961": {
-  "sista_ansokan": null
+  "sista_ansokan": null,
+  "balkong": true,
+  "uteplats": null
  },
  "6401-022-80644": {
-  "sista_ansokan": null
+  "sista_ansokan": null,
+  "balkong": null,
+  "uteplats": true
  },
  "6401-022-80589": {
-  "sista_ansokan": null
+  "sista_ansokan": null,
+  "balkong": true,
+  "uteplats": null
  },
  "6401-011-10438": {
-  "sista_ansokan": null
+  "sista_ansokan": null,
+  "balkong": true,
+  "uteplats": null
  },
  "6401-014-00778": {
-  "sista_ansokan": null
+  "sista_ansokan": null,
+  "balkong": true,
+  "uteplats": null
  },
  "6401-016-90688": {
-  "sista_ansokan": null
+  "sista_ansokan": null,
+  "balkong": true,
+  "uteplats": null
  },
  "6401-021-70560": {
-  "sista_ansokan": null
+  "sista_ansokan": null,
+  "balkong": true,
+  "uteplats": null
  },
  "6401-016-91739": {
-  "sista_ansokan": null
+  "sista_ansokan": null,
+  "balkong": null,
+  "uteplats": true
  },
  "6401-020-70510": {
-  "sista_ansokan": null
+  "sista_ansokan": null,
+  "balkong": true,
+  "uteplats": null
  },
  "6401-021-70539": {
-  "sista_ansokan": null
+  "sista_ansokan": null,
+  "balkong": true,
+  "uteplats": null
  },
  "6401-023-80591": {
-  "sista_ansokan": null
+  "sista_ansokan": null,
+  "balkong": null,
+  "uteplats": true
  },
  "6401-024-10003": {
-  "sista_ansokan": null
+  "sista_ansokan": null,
+  "balkong": true,
+  "uteplats": null
  },
  "6401-014-00803": {
-  "sista_ansokan": null
+  "sista_ansokan": null,
+  "balkong": true,
+  "uteplats": null
  }
 }
