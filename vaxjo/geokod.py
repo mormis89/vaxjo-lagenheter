@@ -48,15 +48,59 @@ def godkand(svar: dict, adress: str, omrade: dict) -> bool:
     return omrade["min_lat"] <= lat <= omrade["max_lat"] and omrade["min_lng"] <= lon <= omrade["max_lng"]
 
 
+def gatunamn(adress: str) -> str | None:
+    """'Nydalavägen 24 B' -> 'Nydalavägen'. Bara om adressen har gata + husnummer."""
+    m = re.match(r"\s*(\D+?)\s+\d", adress or "")
+    return m.group(1).strip() if m else None
+
+
+def godkand_gata(svar: dict, gata: str, omrade: dict) -> bool:
+    """Gatan måste heta exakt likadant (skiftläge oräknat) och ligga i kommunen."""
+    vag = ((svar.get("address") or {}).get("road") or "").casefold()
+    if vag != gata.casefold():
+        return False
+    lat, lon = float(svar["lat"]), float(svar["lon"])
+    return omrade["min_lat"] <= lat <= omrade["max_lat"] and omrade["min_lng"] <= lon <= omrade["max_lng"]
+
+
 def sla_upp(klient: Klient, adress: str, ort: str, omrade: dict) -> dict | None:
+    """Exakt husnummer i första hand. Annars gatans läge, märkt precision 'gata' (ungefärligt)."""
+    pos = sla_upp_hus(klient, adress, ort, omrade)
+    if pos:
+        return pos
+    gata = gatunamn(adress)
+    if not gata:
+        return None
+    svar = klient.json(NOMINATIM, params={
+        "street": gata, "city": ort, "countrycodes": "se", "format": "jsonv2", "addressdetails": 1, "limit": 5,
+    })
+    for s in svar or []:
+        if godkand_gata(s, gata, omrade):
+            return {"lat": round(float(s["lat"]), 6), "lon": round(float(s["lon"]), 6),
+                    "kalla": "OpenStreetMap", "precision": "gata"}
+    return None
+
+
+def sla_upp_hus(klient: Klient, adress: str, ort: str, omrade: dict) -> dict | None:
     svar = klient.json(NOMINATIM, params={
         "street": adress, "city": ort, "countrycodes": "se", "format": "jsonv2",
         "addressdetails": 1, "limit": 3,
     })
     for s in svar or []:
         if godkand(s, adress, omrade):
-            return {"lat": round(float(s["lat"]), 6), "lon": round(float(s["lon"]), 6), "kalla": "OpenStreetMap"}
+            return {"lat": round(float(s["lat"]), 6), "lon": round(float(s["lon"]), 6),
+                    "kalla": "OpenStreetMap", "precision": "hus"}
     return None
+
+
+def behover_uppslag(post: dict, idag: date) -> bool:
+    """Exakt hus: klart. Gata eller inget: prova igen efter 30 dagar (OpenStreetMap fylls på).
+    Poster från före gatuläget (utan 'precision') och utan position provas direkt."""
+    if post.get("lat") is not None and post.get("precision", "hus") == "hus":
+        return False
+    if post.get("lat") is None and "precision" not in post:
+        return True
+    return idag - date.fromisoformat(post["datum"]) >= FORNYA_EFTER
 
 
 def main() -> int:
@@ -74,25 +118,29 @@ def main() -> int:
             if not n or a.get("lat") is not None or n in att_gora:
                 continue
             post = cache.get(n)
-            if post and (post.get("lat") is not None or idag - date.fromisoformat(post["datum"]) < FORNYA_EFTER):
+            if post and not behover_uppslag(post, idag):
                 continue
             att_gora[n] = (a["adress"], a["ort"])
     klient = Klient(paus=1.1, forsok=2)
     klient.session.headers["User-Agent"] = ANVANDARAGENT
-    hittade = 0
+    hittade = pa_gata = 0
     for i, (n, (adress, ort)) in enumerate(list(att_gora.items())[:MAX_PER_KORNING]):
         try:
             pos = sla_upp(klient, adress, ort, omrade)
         except Exception as e:  # noqa: BLE001 – ett fel stoppar inte körningen
             print(f"{adress}, {ort}: {e}", file=sys.stderr)
             continue
-        cache[n] = {**(pos or {"lat": None, "lon": None}), "datum": idag.isoformat()}
-        hittade += pos is not None
+        gammal = cache.get(n) or {}
+        if pos is None and gammal.get("lat") is not None:
+            pos = {k: gammal[k] for k in ("lat", "lon", "kalla", "precision") if k in gammal}  # behåll gatuläget
+        cache[n] = {**(pos or {"lat": None, "lon": None, "precision": None}), "datum": idag.isoformat()}
+        hittade += bool(pos and pos.get("precision") == "hus")
+        pa_gata += bool(pos and pos.get("precision") == "gata")
         if i % 25 == 24:
             skriv_json(CACHE, cache)
     skriv_json(CACHE, cache)
     kvar = max(0, len(att_gora) - MAX_PER_KORNING)
-    print(f"Geokodning: {min(len(att_gora), MAX_PER_KORNING)} uppslag, {hittade} med exakt husnummer"
+    print(f"Geokodning: {min(len(att_gora), MAX_PER_KORNING)} uppslag, {hittade} med exakt husnummer, {pa_gata} bara på gatan"
           f"{f', {kvar} kvar till nästa körning' if kvar else ''}.")
     return 0
 

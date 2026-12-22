@@ -73,7 +73,7 @@ function annonsHtml(a) {
   if (a.forst_sedd) etiketter.push(`<span class="etikett alder" title="Första gången annonsen hittades här: ${esc(datum(a.forst_sedd))}">${esc(alder(a.forst_sedd))}</span>`);
   etiketter.push(`<span class="etikett">${esc(TYPNAMN[a.typ] || a.typ)}</span>`);
   etiketter.push(`<span class="etikett">via ${esc(a.kallor[0].namn)}</span>`);
-  if (harPos(a)) etiketter.push(`<button type="button" class="visapakarta" data-id="${esc(a.id)}">Visa på kartan</button>`);
+  if (harPos(a)) etiketter.push(`<button type="button" class="visapakarta" data-id="${esc(a.id)}">${a.lage === "gata" ? "Visa gatan på kartan" : "Visa på kartan"}</button>`);
   const fler = a.kallor.slice(1).map((k) => {
     const u = safeUrl(k.url);
     return u ? `<a href="${esc(u)}" rel="noopener" target="_blank">${esc(k.namn)}</a>` : esc(k.namn);
@@ -164,6 +164,7 @@ function kartRad(a) {
   const fakta = [eller(a.hyra, (v) => tal(v) + " kr"), eller(a.rum, (v) => tal(v) + " rum"), eller(a.yta, (v) => tal(v) + " m²")].join(" · ");
   return `<li>${url ? `<a href="${esc(url)}" rel="noopener" target="_blank">${titel}</a>` : titel}<br>
     <small>${fakta}<br>${esc(a.hyresvard || "Hyresvärd saknas")} · ${esc(TYPNAMN[a.typ] || a.typ)}</small><br>
+    ${a.lage === "gata" ? '<small class="ungefar-text">Ungefärligt läge – bara gatan är känd</small><br>' : ""}
     <button type="button" data-visa="${esc(a.id)}">Visa i listan</button></li>`;
 }
 
@@ -184,7 +185,8 @@ function ritaKarta(lista) {
   for (const grupp of perPlats.values()) {
     const n = grupp.length;
     const etikett = n > 1 ? `${n} st` : (grupp[0].hyra ? `${kortHyra(grupp[0].hyra)} kr` : "?");
-    const ikon = L.divIcon({ className: "", html: `<span class="markor${n > 1 ? " grupp" : ""}">${etikett}</span>`, iconSize: [0, 0] });
+    const ungefar = grupp.every((a) => a.lage === "gata");
+    const ikon = L.divIcon({ className: "", html: `<span class="markor${n > 1 ? " grupp" : ""}${ungefar ? " ungefar" : ""}" title="${ungefar ? "Ungefärligt läge (gatan)" : ""}">${etikett}</span>`, iconSize: [0, 0] });
     const m = L.marker([grupp[0].lat, grupp[0].lon], { icon: ikon, title: grupp[0].adress || "", riseOnHover: true })
       .bindPopup(`<ul class="kartlista">${grupp.map(kartRad).join("")}</ul>`, { maxWidth: 280, offset: [0, -24] })
       .addTo(kartlager);
@@ -192,9 +194,11 @@ function ritaKarta(lista) {
   }
   karta.addLayer(kartlager);
   const medPos = [...perPlats.values()].reduce((s, g) => s + g.length, 0);
+  const gata = lista.filter((a) => harPos(a) && a.lage === "gata").length;
+  const delar = gata ? ` (${medPos - gata} exakt, ${gata} ungefärligt på gatan – streckade)` : "";
   $("#kartnot").textContent = medPos === lista.length
-    ? `Alla ${medPos} visas på kartan.`
-    : `${medPos} av ${lista.length} visas på kartan – resten saknar exakt position.`;
+    ? `Alla ${medPos} visas på kartan${delar}.`
+    : `${medPos} av ${lista.length} visas på kartan${delar}. Resten saknar adress.`;
 }
 
 function markera(id, pa) {

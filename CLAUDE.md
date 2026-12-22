@@ -5,14 +5,14 @@ Svenska i gränssnitt, kod och svar. Privat bruk.
 ## Status (2026-12-22)
 - 17 källor i `config/kallor.yaml`, varav 14 med annonser (~495 annonser i hela kommunen). Qasa är samma bolag som HomeQ: alla förstahandsannonser där finns redan via HomeQ. HomeQ-nyproduktion (typ `project`) hämtas per projekt. GBJ Bostad har egen lista bakom robotspärr: kringgås inte, länkas från värdfliken.
 - Daglig hämtning och publicering på GitHub Pages via Actions. Månadsvis hyresvärdslista från SCB (provkörd: 170 bolag, näringsgren 68201).
-- Karta: ~31 % av annonserna har exakt position (källornas egna + OpenStreetMap). Resten saknas för att OpenStreetMap inte har husnummer på gatorna (kontrollerat 2026-12-22: t.ex. Nydalavägen, Hejaregatan). Lantmäteriets adresser kräver ansökan med prövning (valdes bort); Växjö kommun publicerar inga adresspunkter; gratis geokodare bygger alla på OpenStreetMap. Täckningen växer när OSM fyller på (cachen förnyas var 30:e dag).
+- Karta: ~31 % av annonserna har exakt position (källornas egna + OpenStreetMap). Resten saknas för att OpenStreetMap inte har husnummer på gatorna (kontrollerat 2026-12-22: t.ex. Nydalavägen, Hejaregatan). Lantmäteriets adresser kräver ansökan med prövning (valdes bort); Växjö kommun publicerar inga adresspunkter; gratis geokodare bygger alla på OpenStreetMap. Täckningen växer när OSM fyller på (cachen förnyas var 30:e dag). Saknas husnumret visas annonsen på gatans läge, märkt ungefärligt (`lage: "gata"`, streckad markör) – ägarens beslut 2026-12-22. Lantmäteriet (CC BY 4.0) kan ersätta det om ägarens ansökan beviljas; deras vanliga icke-kommersiella avtal duger inte (förbjuder spridning).
 - Sajten: karta (vänster) och lista samtidigt på dator, kartan överst och hopfällbar på mobil. Ålder = dagar sedan `forst_sedd` (källorna anger inget publiceringsdatum); annonser från första spårningsdagen 2026-12-22 märks "Fanns redan".
 - Hyresvärdsfliken visar bara nåbara värdar (annonser eller webbplats); orgnr och adresser publiceras inte.
 - Ej klart: I `config/vardar.yaml` är 13 värdar granskade (Batten och Värendshem hittades via domänprov och Hyresgästföreningens pressmeddelanden; webbsökning på enskilda småbolag ger nästan inget). De flesta övriga SCB-bolagen är små enfastighetsbolag utan egen webbplats; deras lediga lägenheter syns i regel via HomeQ.
 
 ## Filkarta
 - `vaxjo/hamta.py` – steg 1, hämtar varje aktiv källa → `data/kallor/<id>.json`, `data/status.json`, `data/cache/<id>.json`
-- `vaxjo/geokod.py` – steg 1b, kartposition via OpenStreetMap (Nominatim, 1 anrop/s, cache `data/cache/geokod.json`). Bara exakt husnummer godtas; annars ingen position.
+- `vaxjo/geokod.py` – steg 1b, kartposition via OpenStreetMap (Nominatim, 1 anrop/s, cache `data/cache/geokod.json`). Exakt husnummer i första hand, annars gatans läge (`precision: gata`); gatan måste heta exakt likadant.
 - `vaxjo/sla_ihop.py` – steg 2, slår ihop → `data/annonser.json` (sajtens enda datafil för annonser)
 - `vaxjo/bygg.py` – steg 3, kopierar `site/` + datafiler till `_site/` och lägger in `config/vardar.yaml` i värdlistan
 - `vaxjo/kallor/` – en tolkare per plattform: `momentum` (Vidingehem, K2A), `ledigt` (CA, Brinova, Victoriahem, Sveafastigheter, Nivika, M2, K-Fastigheter), `heimstaden`, `homeq`, `smasidor` (SBS, Famera, Rappe, Nordic Care, Batten, Värendshem)
@@ -40,7 +40,7 @@ npm ci && node tests/roktest.mjs       # röktest av _site/
 - Ett fel i en källa får inte stoppa andra eller radera data: förra resultatet behålls. Tomt svar från en tidigare full källa godtas först efter 3 körningar i rad (utom `tom_ok`).
 - Var snäll mot källorna: paus mellan anrop, respektera Retry-After, cacha detaljsidor och hämta bara nya.
 - Slå bara ihop dubbletter vid samma objekt-ID eller exakt adress + lägenhetsnummer. Gissa aldrig.
-- Saknas en uppgift: `null` i data, "saknas" på sajten. Uppskatta aldrig.
+- Saknas en uppgift: `null` i data, "saknas" på sajten. Uppskatta aldrig. Undantag: kartläge på gatan, alltid tydligt märkt som ungefärligt.
 - Lagra inga personuppgifter (inga namn, e-post eller telefon från annonser; Rappes inläggstext sparas inte).
 - Ny källa på känd plattform = en post i `config/kallor.yaml`. Ny plattform = ny tolkare + fixture + test.
 - Tredjepartskod (inofficiella actions) körs i eget jobb utan hemligheter och skrivrätt, med låst version. Alla actions är låsta till commit-SHA.

@@ -70,3 +70,27 @@ def test_position_fran_geokodning():
          {"adress": "Okänd väg 1", "ort": "Växjö", "lat": None, "lon": None}]
     fyll_position(a, {nyckel("Vikaholmsallen  2 B", "VÄXJÖ"): {"lat": 56.83, "lon": 14.79}})
     assert (a[0]["lat"], a[0]["lon"]) == (56.83, 14.79) and a[1]["lat"] is None
+
+
+def test_gatulage():
+    from datetime import date
+    from vaxjo.geokod import behover_uppslag, gatunamn, godkand_gata, nyckel
+    from vaxjo.sla_ihop import fyll_position
+    omrade = {"min_lat": 56.5, "max_lat": 57.3, "min_lng": 14.2, "max_lng": 15.4}
+    assert gatunamn("Nydalavägen 24 B") == "Nydalavägen" and gatunamn("Sven Baelters Väg 3") == "Sven Baelters Väg"
+    assert gatunamn("Lyan 61") == "Lyan" and gatunamn("Storgatan") is None   # utan nummer: ingen gata
+    svar = {"lat": "56.88", "lon": "14.80", "address": {"road": "Nydalavägen"}}
+    assert godkand_gata(svar, "nydalavägen", omrade)
+    assert not godkand_gata({**svar, "address": {"road": "Nydalagatan"}}, "Nydalavägen", omrade)
+    assert not godkand_gata({**svar, "lat": "59.3"}, "Nydalavägen", omrade)
+    idag = date(2027, 1, 10)
+    assert not behover_uppslag({"lat": 1, "precision": "hus", "datum": "2026-01-01"}, idag)
+    assert not behover_uppslag({"lat": 1, "datum": "2026-01-01"}, idag)                     # gammal exakt post
+    assert behover_uppslag({"lat": None, "datum": "2027-01-09"}, idag)                     # före gatuläget
+    assert not behover_uppslag({"lat": 1, "precision": "gata", "datum": "2027-01-01"}, idag)
+    assert behover_uppslag({"lat": 1, "precision": "gata", "datum": "2026-12-01"}, idag)   # försök exakt igen
+    a = [{"adress": "Nydalavägen 24 B", "ort": "Växjö", "lat": None, "lon": None},
+         {"adress": "X 1", "ort": "Växjö", "lat": 56.9, "lon": 14.8},
+         {"adress": "Okänd 1", "ort": "Växjö", "lat": None, "lon": None}]
+    fyll_position(a, {nyckel("Nydalavägen 24 B", "Växjö"): {"lat": 56.88, "lon": 14.8, "precision": "gata"}})
+    assert [x["lage"] for x in a] == ["gata", "hus", None] and a[0]["lat"] == 56.88

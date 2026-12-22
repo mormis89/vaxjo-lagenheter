@@ -36,11 +36,17 @@ def tillampa_rattelser(annonser: list[dict], rattelser: dict) -> None:
 
 def fyll_position(annonser: list[dict], geokod: dict) -> None:
     """Lägger in kartposition från geokodningen där källan inte har någon (se vaxjo/geokod.py)."""
+    """'lage' blir 'hus' (källans egen position eller exakt husnummer), 'gata' (bara gatan känd) eller null."""
     for a in annonser:
-        if a.get("lat") is None:
-            pos = geokod.get(nyckel_for_plats(a.get("adress"), a.get("ort"))) or {}
-            if pos.get("lat") is not None:
-                a["lat"], a["lon"] = pos["lat"], pos["lon"]
+        if a.get("lat") is not None:
+            a["lage"] = "hus"
+            continue
+        pos = geokod.get(nyckel_for_plats(a.get("adress"), a.get("ort"))) or {}
+        if pos.get("lat") is not None:
+            a["lat"], a["lon"] = pos["lat"], pos["lon"]
+            a["lage"] = pos.get("precision") or "hus"
+        else:
+            a["lage"] = None
 
 
 def sla_ihop(cfg: dict, kalldata: dict[str, list[dict]], forra: dict, idag: str) -> list[dict]:
@@ -67,6 +73,10 @@ def sla_ihop(cfg: dict, kalldata: dict[str, list[dict]], forra: dict, idag: str)
                 for falt in FALT:  # fyll bara i det som saknas
                     if huvud.get(falt) is None and a.get(falt) is not None:
                         huvud[falt] = a[falt]
+                if huvud.get("lage") != "hus" and a.get("lage") == "hus":  # exakt läge går före gatan
+                    huvud["lat"], huvud["lon"], huvud["lage"] = a["lat"], a["lon"], "hus"
+                elif huvud.get("lage") is None and a.get("lage"):
+                    huvud["lage"] = a["lage"]
                 continue
             post = dict(a)
             post["kallor"] = [lank]

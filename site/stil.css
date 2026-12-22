@@ -109,6 +109,11 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
   border: 5px solid transparent; border-bottom: 0; border-top-color: var(--lingon); }
 .markor.grupp { background: var(--gran); }
 .markor.grupp::after { border-top-color: var(--gran); }
+.markor.ungefar { background: var(--kort); color: var(--lingon); outline: 2px dashed var(--lingon); outline-offset: -2px; box-shadow: none; }
+.markor.ungefar::after { border-top-color: var(--lingon); }
+.markor.grupp.ungefar { color: var(--gran); outline-color: var(--gran); }
+.markor.grupp.ungefar::after { border-top-color: var(--gran); }
+.ungefar-text { color: #6a655b; font-style: italic; }
 .markor.aktiv { background: var(--black); z-index: 1000; transform: translate(-50%, -100%) scale(1.15); }
 .markor.aktiv::after { border-top-color: var(--black); }
 .leaflet-marker-icon.lyft { z-index: 10000 !important; }
