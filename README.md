@@ -1,6 +1,6 @@
 # vaxjo-lagenheter
 
-Alla lediga hyreslägenheter i Växjö kommun på ett ställe, från kommunala och privata hyresvärdar och portaler. Uppdateras dagligen med GitHub Actions och publiceras på GitHub Pages. Privat bruk.
+Alla lediga hyreslägenheter i Växjö kommun på ett ställe, från kommunala och privata hyresvärdar och portaler. Uppdateras var tredje timme under dagen med GitHub Actions och publiceras på GitHub Pages. Privat bruk.
 
 ## Källor
 Vidingehem (Boplats Växjö), K2A, Heimstaden, Brinova, CA Fastigheter, Victoriahem, Sveafastigheter, Nivika, M2 Gruppen, HomeQ, SBS Student, Famera och Rappe Fastigheter. Se `config/kallor.yaml`.

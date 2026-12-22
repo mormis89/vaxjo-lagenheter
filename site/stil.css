@@ -40,10 +40,12 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
 
 /* Filter */
 .filter {
-  display: grid; gap: 10px 12px; padding: 16px 0;
-  grid-template-columns: minmax(200px, 2fr) repeat(7, minmax(0, 1fr));
+  display: grid; gap: 8px 12px; padding: 12px 0 10px;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   border-bottom: 1px solid var(--linje);
+  position: sticky; top: 0; z-index: 1050; background: var(--papper); margin: 0 -20px; padding-left: 20px; padding-right: 20px;
 }
+.sokfalt { grid-column: span 2; }
 .filter label { min-width: 0; display: flex; flex-direction: column; gap: 4px;
   font-size: .72rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--svag); }
 .filter input, .filter select {
@@ -58,13 +60,15 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
 
 /* Lista + karta */
 .arbetsyta { display: grid; grid-template-columns: 6fr minmax(380px, 5fr); gap: 0 28px; align-items: start; }
-.kartkolumn { order: 1; position: sticky; top: 0; padding-top: 16px; }
-.karta { height: calc(100vh - 80px); min-height: 360px; border: 1px solid var(--linje); background: var(--linje); }
+.kartkolumn { order: 1; position: sticky; top: var(--filterhojd, 0px); padding-top: 12px; }
+.karta { height: calc(100vh - var(--filterhojd, 0px) - 100px); min-height: 280px; border: 1px solid var(--linje); background: var(--linje); }
 .kartrad { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 8px 0 12px; }
-.utsnitt { font-size: .9rem; display: flex; align-items: center; gap: 6px; cursor: pointer; }
+.utsnitt { font-size: .95rem; font-weight: 500; display: flex; align-items: center; gap: 8px; cursor: pointer;
+  background: var(--kort); border: 1px solid var(--linje); border-radius: 4px; padding: 0 12px; min-height: 40px; margin-bottom: 8px; }
 .utsnitt input { accent-color: var(--lingon); width: 17px; height: 17px; margin: 0; }
 .kartnot { font-size: .85rem; color: var(--svag); margin: 0; }
 .listkolumn { order: 2; min-width: 0; }
+.annons, #karta { scroll-margin-top: calc(var(--filterhojd, 0px) + 8px); }
 .listhuvud { display: flex; align-items: baseline; justify-content: space-between; padding: 16px 0 6px; }
 .antal, .kalla { color: var(--svag); margin: 0; font-size: .95rem; }
 .antal b { color: var(--black); font: 600 1.25rem var(--serif); }
@@ -137,19 +141,16 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
 #kallor li { padding: 2px 0; }
 #kallor .fel { color: var(--varning); }
 
-/* Mellanbredd: filtret i två rader */
-@media (max-width: 1180px) {
-  .filter { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .sokfalt { grid-column: span 2; }
-}
 /* Mobil och smal skärm: kartan överst, kan fällas ihop */
 @media (max-width: 860px) {
   .topp, main { padding-left: 14px; padding-right: 14px; }
   h1 { font-size: 1.45rem; }
   h1 span { display: block; font-size: 1.05rem; }
-  .filter { grid-template-columns: minmax(0, 1fr) auto; padding: 12px 0; }
+  .filter { grid-template-columns: minmax(0, 1fr) auto; margin: 0 -14px; padding: 10px 14px; }
+  .filter.oppen { max-height: 75vh; overflow-y: auto; }
   .filter.oppen { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .filter:not(.oppen) label:not(.sokfalt) { display: none; }
+  .sokfalt { grid-column: auto; }
   .filter:not(.oppen) .sokfalt, .filter.oppen .sokfalt { grid-column: 1; }
   .uppdaterad { margin-bottom: 8px; }
   .topp { padding-top: 14px; }
@@ -171,3 +172,9 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
   color: var(--papper); background: var(--black); border: 0; border-radius: 4px; padding: 10px 14px; min-height: 44px;
   cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,.25); }
 .till-toppen:hover { background: var(--lingon); }
+
+/* Låg skärm (t.ex. mobil på tvären): ett fast filter skulle skymma listan */
+@media (max-height: 560px) and (min-width: 861px) {
+  .filter, .kartkolumn { position: static; }
+  .annons, #karta { scroll-margin-top: 8px; }
+}

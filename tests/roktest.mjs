@@ -22,9 +22,10 @@ const server = createServer(async (req, res) => {
 await new Promise((ok) => server.listen(0, "127.0.0.1", ok));
 const url = `http://127.0.0.1:${server.address().port}/`;
 const allaData = JSON.parse(await readFile(join(ROT, "data", "annonser.json"), "utf8"));
-// Privata uthyrare (Qasa) visas bara när man kryssar i dem; testerna räknar med standardvyn.
-const data = { ...allaData, annonser: allaData.annonser.filter((a) => !a.privat) };
-const antalPrivata = allaData.annonser.length - data.annonser.length;
+// Privata uthyrare (Qasa) visas från början och kan stängas av.
+const data = allaData;
+const bolag = data.annonser.filter((a) => !a.privat);
+const antalPrivata = data.annonser.length - bolag.length;
 
 const fel = [];
 const kontroll = (villkor, text) => { if (!villkor) fel.push(text); };
@@ -50,11 +51,12 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
   kontroll(antal === data.annonser.length, `${namn}: visar ${antal} annonser, datafilen har ${data.annonser.length}`);
   kontroll(/\d+ av \d+/.test(await sida.textContent("#antal")), `${namn}: antalstexten saknas`);
   if (antalPrivata) {
-    await sida.check("input[name=privat]");
-    kontroll((await sida.locator(".annons").count()) === allaData.annonser.length, `${namn}: privata uthyrare visas inte när de kryssas i`);
+    kontroll(await sida.isChecked("input[name=privat]"), `${namn}: privata uthyrare är inte på från början`);
     kontroll((await sida.locator(".etikett.privat").count()) === antalPrivata, `${namn}: privata saknar etikett`);
     await sida.uncheck("input[name=privat]");
-    kontroll((await sida.locator(".annons").count()) === data.annonser.length, `${namn}: privata uthyrare döljs inte igen`);
+    kontroll((await sida.locator(".annons").count()) === bolag.length, `${namn}: privata uthyrare går inte att dölja`);
+    await sida.check("input[name=privat]");
+    kontroll((await sida.locator(".annons").count()) === data.annonser.length, `${namn}: privata uthyrare kommer inte tillbaka`);
   }
 
   if (data.annonser.length) {
@@ -72,6 +74,20 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
       `${namn}: ytfiltret räknar fel`);
     await sida.fill("input[name=yta_min]", "");
     await sida.fill("input[name=yta_max]", "");
+    await sida.selectOption("select[name=rum_min]", "2");
+    await sida.selectOption("select[name=rum_max]", "3");
+    kontroll((await sida.locator(".annons").count()) === data.annonser.filter((a) => a.rum !== null && a.rum >= 2 && a.rum <= 3).length,
+      `${namn}: rumsfiltret räknar fel`);
+    await sida.selectOption("select[name=rum_min]", "");
+    await sida.selectOption("select[name=rum_max]", "");
+    await sida.selectOption("select[name=avstand]", "2");
+    const nara = await sida.locator(".annons").count();
+    kontroll(nara > 0 && nara < data.annonser.length, `${namn}: avståndsfiltret ger ${nara} annonser`);
+    await sida.selectOption("select[name=avstand]", "");
+    await sida.selectOption("select[name=sortera]", "avstand");
+    const forsta = await sida.locator(".annons .avstand").first().textContent();
+    kontroll(/^(ca )?\d+ m /.test(forsta), `${namn}: närmast centrum hamnar inte först (${forsta})`);
+    await sida.selectOption("select[name=sortera]", "nyast");
   }
 
   if (namn === "dator") {
@@ -109,6 +125,8 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
 
   kontroll(await sida.isHidden("#till-toppen"), `${namn}: "Till toppen" syns innan man scrollat`);
   await sida.evaluate(() => window.scrollTo(0, 3000));
+  const filterTopp = await sida.evaluate(() => document.querySelector("#filter").getBoundingClientRect().top);
+  kontroll(Math.abs(filterTopp) <= 1, `${namn}: filtret följer inte med vid scroll (${filterTopp}px)`);
   await sida.waitForSelector("#till-toppen", { state: "visible", timeout: 3000 }).catch(() => {});
   kontroll(await sida.isVisible("#till-toppen"), `${namn}: "Till toppen" syns inte efter scroll`);
   await sida.click("#till-toppen");
@@ -147,4 +165,4 @@ if (fel.length) {
   console.error("Röktestet misslyckades:\n- " + fel.join("\n- "));
   process.exit(1);
 }
-console.log(`Röktest OK (dator och mobil, ${data.annonser.length} annonser + ${antalPrivata} privata).`);
+console.log(`Röktest OK (dator och mobil, ${data.annonser.length} annonser, varav ${antalPrivata} privata).`);

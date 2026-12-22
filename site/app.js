@@ -22,6 +22,17 @@ function safeUrl(u) {
   try { const x = new URL(u); return x.protocol === "https:" || x.protocol === "http:" ? x.href : null; } catch { return null; }
 }
 
+// Fågelvägen till Stortorget. Saknar annonsen position finns inget avstånd.
+const CENTRUM = [56.8785, 14.8093];
+function avstand(a) {
+  if (!harPos(a)) return null;
+  const rad = Math.PI / 180;
+  const x = (a.lon - CENTRUM[1]) * rad * Math.cos(CENTRUM[0] * rad);
+  const y = (a.lat - CENTRUM[0]) * rad;
+  return Math.hypot(x, y) * 6371;
+}
+const km = (d) => (d < 1 ? `${Math.max(1, Math.round(d * 10)) * 100} m` : `${d.toLocaleString("sv-SE", { maximumFractionDigits: 1 })} km`);
+
 function filtrera() {
   const f = Object.fromEntries(new FormData($("#filter")));
   const sok = f.sok.trim().toLowerCase();
@@ -31,7 +42,9 @@ function filtrera() {
     if (f.var === "ovriga" && a.tatort) return false;
     if (f.typ && a.typ !== f.typ) return false;
     // Saknas uppgiften visas annonsen inte när man filtrerar på den (null räknas annars som 0).
-    if (f.rum && (a.rum === null || a.rum < Number(f.rum))) return false;
+    if (f.rum_min && (a.rum === null || a.rum < Number(f.rum_min))) return false;
+    if (f.rum_max && (a.rum === null || a.rum > Number(f.rum_max))) return false;
+    if (f.avstand && (!harPos(a) || avstand(a) > Number(f.avstand))) return false;
     if (f.hyra && (a.hyra === null || a.hyra > Number(f.hyra))) return false;
     if (f.yta_min && (a.yta === null || a.yta < Number(f.yta_min))) return false;
     if (f.yta_max && (a.yta === null || a.yta > Number(f.yta_max))) return false;
@@ -44,6 +57,7 @@ function filtrera() {
   const nyckel = {
     nyast: (a, b) => (b.forst_sedd || "").localeCompare(a.forst_sedd || ""),
     hyra: (a, b) => (a.hyra ?? Infinity) - (b.hyra ?? Infinity),
+    avstand: (a, b) => (avstand(a) ?? Infinity) - (avstand(b) ?? Infinity),
     yta: (a, b) => (b.yta ?? -1) - (a.yta ?? -1),
     sista: (a, b) => (a.sista_ansokan || "9999").localeCompare(b.sista_ansokan || "9999"),
   }[f.sortera];
@@ -83,6 +97,9 @@ function annonsHtml(a) {
   const hyra = a.hyra === null || a.hyra === undefined
     ? `<span class="hyra saknas">Hyra saknas</span>`
     : `<span class="hyra">${tal(a.hyra)} <small>kr/mån</small></span>`;
+  const d = avstand(a);
+  const tillCentrum = d === null ? `${SAKNAS} <span>(avstånd)</span>`
+    : `<span class="avstand" title="Fågelvägen till Stortorget${a.lage === "gata" ? ", ungefärligt eftersom bara gatan är känd" : ""}">${a.lage === "gata" ? "ca " : ""}${km(d)} <span>till centrum</span></span>`;
   return `<li class="annons" data-id="${esc(a.id)}">
     <div class="rad1">
       <h2>${url ? `<a href="${esc(url)}" rel="noopener" target="_blank">${titel}</a>` : titel}</h2>
@@ -92,6 +109,7 @@ function annonsHtml(a) {
     <ul class="fakta">
       <li>${eller(a.rum, (v) => tal(v) + " rum")}${a.rum === null || a.rum === undefined ? " <span>(rum)</span>" : ""}</li>
       <li>${eller(a.yta, (v) => tal(v) + " m²")}${a.yta === null || a.yta === undefined ? " <span>(yta)</span>" : ""}</li>
+      <li>${tillCentrum}</li>
       <li><span>Inflytt</span> ${eller(a.inflytt, datum)}</li>
       <li><span>Sista ansökan</span> ${eller(a.sista_ansokan, datum)}</li>
     </ul>
@@ -121,7 +139,8 @@ function visaLista() {
 
 function visaAnnonser() {
   const f = Object.fromEntries(new FormData($("#filter")));
-  const aktiva = ["typ", "rum", "hyra", "yta_min", "yta_max", "privat"].filter((k) => f[k]).length + (f.var !== "kommun" ? 1 : 0);
+  const aktiva = ["typ", "rum_min", "rum_max", "hyra", "yta_min", "yta_max", "avstand"].filter((k) => f[k]).length
+    + (f.var !== "kommun" ? 1 : 0) + (f.privat ? 0 : 1);
   $("#fler-filter").textContent = aktiva ? `Filter (${aktiva})` : "Filter";
   senastFiltrerad = filtrera();
   ritaKarta(senastFiltrerad);
@@ -310,6 +329,10 @@ async function start() {
     $("#fler-filter").setAttribute("aria-expanded", String(oppen));
   });
   $("#utsnitt").addEventListener("change", visaLista);
+  new ResizeObserver(() => {
+    document.documentElement.style.setProperty("--filterhojd", `${$("#filter").offsetHeight}px`);
+    if (karta) karta.invalidateSize();
+  }).observe($("#filter"));
   const lista = $("#annonser");
   lista.addEventListener("mouseover", (e) => { const li = e.target.closest(".annons"); if (li) markera(li.dataset.id, true); });
   lista.addEventListener("mouseout", (e) => { const li = e.target.closest(".annons"); if (li) markera(li.dataset.id, false); });

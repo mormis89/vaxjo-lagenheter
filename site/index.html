@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lediga hyreslägenheter i Växjö</title>
-  <meta name="description" content="Alla lediga hyreslägenheter i Växjö kommun samlade från hyresvärdar och portaler. Uppdateras dagligen.">
+  <meta name="description" content="Alla lediga hyreslägenheter i Växjö kommun samlade från hyresvärdar och portaler. Uppdateras var tredje timme under dagen.">
   <link rel="stylesheet" href="stil.css">
 </head>
 <body>
@@ -42,26 +42,50 @@
             <option value="trygghet">Trygghetsboende</option>
           </select>
         </label>
-        <label>Minst rum <input type="number" name="rum" min="1" max="8" step="1" inputmode="numeric"></label>
+        <label>Minst rum
+          <select name="rum_min">
+            <option value="">Alla</option>
+            <option>1</option><option value="1.5">1,5</option><option>2</option><option value="2.5">2,5</option>
+            <option>3</option><option value="3.5">3,5</option><option>4</option><option>5</option><option>6</option>
+          </select>
+        </label>
+        <label>Max rum
+          <select name="rum_max">
+            <option value="">Alla</option>
+            <option>1</option><option value="1.5">1,5</option><option>2</option><option value="2.5">2,5</option>
+            <option>3</option><option value="3.5">3,5</option><option>4</option><option>5</option><option>6</option>
+          </select>
+        </label>
         <label>Högst hyra <input type="number" name="hyra" min="0" step="500" inputmode="numeric" placeholder="kr/mån"></label>
         <label>Minst yta <input type="number" name="yta_min" min="0" step="5" inputmode="numeric" placeholder="m²"></label>
         <label>Högst yta <input type="number" name="yta_max" min="0" step="5" inputmode="numeric" placeholder="m²"></label>
+        <label>Till centrum
+          <select name="avstand">
+            <option value="">Alla avstånd</option>
+            <option value="1">Högst 1 km</option>
+            <option value="2">Högst 2 km</option>
+            <option value="3">Högst 3 km</option>
+            <option value="5">Högst 5 km</option>
+            <option value="10">Högst 10 km</option>
+          </select>
+        </label>
         <label>Sortera
           <select name="sortera">
             <option value="nyast">Nyast först</option>
             <option value="hyra">Lägst hyra</option>
+            <option value="avstand">Närmast centrum</option>
             <option value="yta">Störst yta</option>
             <option value="sista">Sista ansökan</option>
           </select>
         </label>
-        <label class="kryss"><input type="checkbox" name="privat"> Visa även privata uthyrare och andrahand (från Qasa – kan också vara mindre bolag)</label>
+        <label class="kryss"><input type="checkbox" name="privat" checked> Visa privata uthyrare och andrahand (från Qasa – kan också vara mindre bolag)</label>
       </form>
 
       <div class="arbetsyta">
         <div class="kartkolumn" id="kartkolumn">
+          <label class="utsnitt"><input type="checkbox" id="utsnitt"> Lista bara det som syns på kartan</label>
           <div id="karta" class="karta" role="region" aria-label="Karta över lediga lägenheter"></div>
           <div class="kartrad">
-            <label class="utsnitt"><input type="checkbox" id="utsnitt"> Lista bara det som syns på kartan</label>
             <p class="kartnot" id="kartnot"></p>
           </div>
         </div>
