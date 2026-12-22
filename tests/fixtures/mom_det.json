@@ -1,0 +1,95 @@
+{
+ "id": "4VdGg7jBrh7DkHV8pgMghPwm",
+ "localId": "4469465",
+ "number": "AN-14137",
+ "displayName": "Furutåvägen 43 C",
+ "type": "residential",
+ "queueType": "residential",
+ "queueTypeDisplayName": "Bostad",
+ "nrApplications": 0,
+ "pricing": {
+  "price": 9714.12
+ },
+ "economy": {},
+ "location": {
+  "area": {
+   "displayName": "Passet  2"
+  },
+  "areaPath": [
+   {
+    "id": "Dbhwr9x8CrKB7vvW9tWXWrvt",
+    "displayName": "Teleborg, Växjö"
+   }
+  ],
+  "address": {
+   "address": "Furutåvägen 43 C",
+   "street": "Furutåvägen",
+   "streetnumber": "43",
+   "postcode": "35254",
+   "city": "VÄXJÖ",
+   "country": "Sverige",
+   "completeAdress": "Furutåvägen 43 C, 35254, VÄXJÖ, Sverige"
+  },
+  "floorDisplayName": "Våning BV",
+  "officialApartmentNumber": "1003"
+ },
+ "availability": {
+  "availableFrom": "/Date(1790805600000)/"
+ },
+ "publishing": {
+  "published": true
+ },
+ "application": {
+  "openTo": "/Date(1798325940000)/"
+ },
+ "size": {
+  "roomsDisplayName": "2 rum och kök",
+  "area": 63.8
+ },
+ "included": [
+  {
+   "displayName": "Balkong"
+  },
+  {
+   "displayName": "Diskmaskin"
+  },
+  {
+   "displayName": "FTX-ventilation"
+  },
+  {
+   "displayName": "Hiss"
+  },
+  {
+   "displayName": "Individuell mätning av varm/kallvatten"
+  },
+  {
+   "displayName": "P-plats finns att hyra i mån av tillgång"
+  },
+  {
+   "displayName": "Spis med induktionshäll"
+  },
+  {
+   "displayName": "Spridningsnät"
+  },
+  {
+   "displayName": "Säkerhetsdörr"
+  },
+  {
+   "displayName": "Torktumlare"
+  },
+  {
+   "displayName": "TV-grundutbud ingår"
+  },
+  {
+   "displayName": "Tvättmaskin"
+  },
+  {
+   "displayName": "Ökad tillgänglighet"
+  }
+ ],
+ "info": {
+  "list": []
+ },
+ "files": [],
+ "description": ""
+}

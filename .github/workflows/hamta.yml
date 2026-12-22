@@ -1,0 +1,61 @@
+name: Hämta annonser
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # dagligen 06:17 (vintertid) / 07:17 (sommartid) svensk tid
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: data
+  cancel-in-progress: false
+
+jobs:
+  hamta:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Hämta från alla källor (fel i en källa stoppar inte de andra)
+        run: python -m vaxjo.hamta
+      - name: Slå ihop
+        run: python -m vaxjo.sla_ihop
+      - name: Spara data i repot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -m "Data: $(date -u +%Y-%m-%d) $(python -c 'import json;print(len(json.load(open("data/annonser.json"))["annonser"]))') annonser"
+          for i in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep $((i * 10)); done
+          exit 1
+      - name: Larma vid fel (GitHub-issue)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python -m vaxjo.larm > larm.md
+          gh label create hamtfel --color B60205 --description "Fel vid hämtning" --force
+          nr=$(gh issue list --label hamtfel --state open --json number --jq '.[0].number')
+          if [ -s larm.md ]; then
+            if [ -n "$nr" ]; then gh issue comment "$nr" --body-file larm.md
+            else gh issue create --title "Fel vid hämtning av annonser" --label hamtfel --body-file larm.md; fi
+          elif [ -n "$nr" ]; then
+            gh issue close "$nr" --comment "Alla källor fungerar igen."
+          fi
+
+  publicera:
+    needs: hamta
+    uses: ./.github/workflows/publicera.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

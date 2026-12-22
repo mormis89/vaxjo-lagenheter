@@ -1,0 +1,57 @@
+name: Hyresvärdar från SCB
+
+# Månadsvis. SCB:s API är nere 04:00–04:30 varje natt, därför körs det dagtid.
+on:
+  schedule:
+    - cron: "23 9 3 * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: data
+  cancel-in-progress: false
+
+jobs:
+  scb:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Hämta från SCB (nyckeln skrivs aldrig ut)
+        env:
+          SCB_API_NYCKEL: ${{ secrets.SCB_API_NYCKEL }}
+        run: python -m vaxjo.scb
+      - name: Spara i repot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/vardar.json data/nya_vardar.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Data: hyresvärdar från SCB $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep $((i * 10)); done
+          exit 1
+      - name: Nya hyresvärdar att granska (GitHub-issue)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -s data/nya_vardar.md ] || exit 0
+          gh label create nya-vardar --color 0E8A16 --force
+          { echo "Nya hyresbolag i SCB:s register. Leta upp webbplats och var lediga lägenheter publiceras, och för in dem i config/vardar.yaml."; echo; cat data/nya_vardar.md; } > nya.md
+          gh issue create --title "Nya hyresvärdar att granska $(date -u +%Y-%m)" --label nya-vardar --body-file nya.md
+
+  publicera:
+    needs: scb
+    uses: ./.github/workflows/publicera.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

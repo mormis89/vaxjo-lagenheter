@@ -1,0 +1,10 @@
+# Handrättningar per hyresvärd (nyckel = organisationsnummer ÅÅÅÅÅÅ-NNNN).
+# Fylls i när vi har letat upp värdens webbplats och var lediga lägenheter publiceras.
+#   webbplats:   bolagets egen sida
+#   annonskalla: id i config/kallor.yaml om annonserna redan hämtas, annars null
+#   anteckning:  t.ex. "ingen annonslista, intresseanmälan via e-post på webbplatsen"
+# Exempel:
+# "556000-0000":
+#   webbplats: https://example.se
+#   annonskalla: null
+#   anteckning: ingen annonslista hittad 2026-12

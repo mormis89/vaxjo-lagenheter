@@ -1,0 +1,131 @@
+{
+ "results": [
+  {
+   "id": 301001,
+   "references": {
+    "object_ad": 301001,
+    "estate": 16121,
+    "project": null,
+    "company": 1516,
+    "office": 2445,
+    "apartment": 266824
+   },
+   "type": "individual",
+   "uri": "/lagenhet/301001-1rum-växjö-kronobergs-län-viktor-rydbergsgatan-23",
+   "municipality": "Växjö",
+   "county": "Kronobergs län",
+   "city": "Växjö",
+   "location": {
+    "lon": 14.7884,
+    "lat": 56.8815
+   },
+   "images": [],
+   "videos": [],
+   "boost_value": 0,
+   "discount": null,
+   "title": "Viktor Rydbergsgatan 23",
+   "audience": "everyone",
+   "is_short_lease": false,
+   "early_access": null,
+   "rent": 5010,
+   "rooms": 1.0,
+   "area": 30.0,
+   "date_access": null,
+   "is_quick_apply": true
+  },
+  {
+   "id": 301000,
+   "references": {
+    "object_ad": 301000,
+    "estate": 24232,
+    "project": null,
+    "company": 1516,
+    "office": 2445,
+    "apartment": 295775
+   },
+   "type": "individual",
+   "uri": "/lagenhet/301000-1rum-växjö-kronobergs-län-viktor-rydbergsgatan-23",
+   "municipality": "Växjö",
+   "county": "Kronobergs län",
+   "city": "Växjö",
+   "location": {
+    "lon": 14.7884,
+    "lat": 56.8815
+   },
+   "images": [],
+   "videos": [],
+   "boost_value": 0,
+   "discount": null,
+   "title": "Viktor Rydbergsgatan 23",
+   "audience": "everyone",
+   "is_short_lease": false,
+   "early_access": null,
+   "rent": 5481,
+   "rooms": 1.0,
+   "area": 30.0,
+   "date_access": null,
+   "is_quick_apply": true
+  },
+  {
+   "id": 300996,
+   "references": {
+    "object_ad": 300996,
+    "estate": 26393,
+    "project": null,
+    "company": 1516,
+    "office": 2445,
+    "apartment": 303582
+   },
+   "type": "individual",
+   "uri": "/lagenhet/300996-3rum-växjö-kronobergs-län-frejagatan-3b",
+   "municipality": "Växjö",
+   "county": "Kronobergs län",
+   "city": "Växjö",
+   "location": {
+    "lon": 14.7975,
+    "lat": 56.8748
+   },
+   "images": [],
+   "videos": [],
+   "boost_value": 0,
+   "discount": null,
+   "title": "Frejagatan 3B",
+   "audience": "everyone",
+   "is_short_lease": false,
+   "early_access": null,
+   "rent": 8765,
+   "rooms": 3.0,
+   "area": 55.0,
+   "date_access": "2027-04-01",
+   "is_quick_apply": true
+  },
+  {
+   "id": 1344,
+   "references": {
+    "project": 1344,
+    "company": 3732,
+    "office": 4773
+   },
+   "type": "project",
+   "uri": "/projekt/1344",
+   "municipality": "Växjö",
+   "county": "Kronobergs län",
+   "city": "Växjö",
+   "location": {
+    "lon": 14.7926734,
+    "lat": 56.8819421
+   },
+   "images": [],
+   "videos": [],
+   "boost_value": 10.0,
+   "discount": null,
+   "title": "Näktergalen 16",
+   "audience": [],
+   "is_short_lease": false,
+   "has_discount": false,
+   "rent_range": null,
+   "active_ads": 0,
+   "date_access": "2027-08-01"
+  }
+ ]
+}

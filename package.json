@@ -1,0 +1,11 @@
+{
+  "name": "vaxjo-lagenheter",
+  "private": true,
+  "description": "Röktest av sajten med Playwright",
+  "scripts": {
+    "roktest": "node tests/roktest.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}

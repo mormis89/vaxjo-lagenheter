@@ -1,0 +1,128 @@
+"""Offline-tester av varje tolkare mot små, sparade svar i tests/fixtures."""
+import json
+from pathlib import Path
+
+from vaxjo.kallor import heimstaden, homeq, ledigt, momentum, smasidor
+from vaxjo.modell import FALT
+
+FIX = Path(__file__).parent / "fixtures"
+
+
+def las(namn):
+    text = (FIX / namn).read_text(encoding="utf-8")
+    return json.loads(text) if namn.endswith(".json") else text
+
+
+def kalla(**kw):
+    return {"id": "test", "hyresvard": "Testvärd", **kw}
+
+
+def ar_annons(a):
+    assert list(a) == list(FALT)
+    assert a["id"].startswith("test:")
+
+
+def test_momentum_lista_och_detalj():
+    poster = momentum.tolka_lista(las("mom_list.json"), "residential")
+    assert len(poster) == 3
+    p = poster[0]
+    assert p["adress"] == "Furutåvägen 43 C"
+    assert (p["ort"], p["omrade"]) == ("Växjö", "Teleborg")
+    assert p["hyra"] == 9714 and p["yta"] == 63.8 and p["rum"] == 2
+    assert p["inflytt"] == "2026-10-01"
+
+    det = momentum.tolka_detalj(las("mom_det.json"))
+    assert det == {"adress": "Furutåvägen 43 C", "ort": "Växjö", "lgh_nr": "1003", "sista_ansokan": "2026-12-27"}
+
+
+def test_ledigt_lista():
+    poster = ledigt.tolka_lista(las("ledigt_lista.html"))
+    assert len(poster) == 2
+    vx = next(p for p in poster if p["ort"] == "Växjö")
+    assert vx["objekt_id"] == "43702-15211"
+    assert vx["adress"] == "Bokelundsvägen 6 K"
+    assert vx["omrade"] == "Araby"
+    assert vx["hyra"] == 9271 and vx["yta"] == 79 and vx["rum"] == 4
+    assert vx["inflytt"] == "2027-04-07"
+    assert any(p["ort"] != "Växjö" for p in poster)
+
+
+def test_ledigt_detalj():
+    assert ledigt.tolka_detalj(las("ledigt_detalj.html")) == {"sista_ansokan": "2027-01-07"}
+    assert ledigt.tolka_detalj("<p>Inget datum här</p>") == {"sista_ansokan": None}
+
+
+def test_heimstaden():
+    ut = heimstaden.tolka(las("heim.json"), kalla())
+    assert len(ut) == 2
+    a = ut[0]
+    ar_annons(a)
+    assert a["adress"] == "Plogvägen 103" and a["ort"] == "Växjö" and a["omrade"] == "Teleborg"
+    assert a["hyra"] == 10386 and a["yta"] == 69 and a["rum"] == 2 and a["lgh_nr"] == "1004"
+    assert a["inflytt"] == "2027-01-01" and a["typ"] == "bostad"
+    assert a["url"].startswith("https://heimstaden.com/")
+    assert heimstaden.tolka(las("heim.json"), kalla(), "student")[0]["typ"] == "student"
+
+
+def test_homeq():
+    d = las("homeq.json")
+    namn = {"1516": "MJ Bostad"}
+    ut = homeq.tolka(d["results"], kalla(), namn, "Växjö")
+    assert all(a["typ"] in ("bostad", "student", "senior", "ungdom") for a in ut)
+    assert len(ut) == len([r for r in d["results"] if r["type"] == "individual"])  # projekt hoppas över
+    a = next(a for a in ut if a["id"] == "test:301001")
+    ar_annons(a)
+    assert a["hyresvard"] == "MJ Bostad" and a["adress"] == "Viktor Rydbergsgatan 23"
+    assert a["hyra"] == 5010 and a["rum"] == 1 and a["yta"] == 30 and a["inflytt"] is None
+    assert a["url"].startswith("https://www.homeq.se/lagenhet/301001")
+    okand = homeq.tolka(d["results"], kalla(), {}, "Växjö")
+    assert all(x["hyresvard"] is None for x in okand)  # okänt bolag -> saknas, gissas inte
+
+
+def test_homeq_vardnamn():
+    karta = {"companies": {
+        "1516": {"name": "MJ Bostad", "logo_key": None, "tier": "base"},
+        "2": {"name": "Exempel Fastighets AB", "logo_key": None, "tier": "base"},
+        "3": {"name": "Anna Andersson", "logo_key": None, "tier": "base"},  # privatperson sparas inte
+        "4": {"name": "Sveaviken PM", "logo_key": None, "tier": "base"},
+    }}
+    assert homeq.vardnamn(karta) == {"1516": "MJ Bostad", "2": "Exempel Fastighets AB", "4": "Sveaviken PM"}
+
+
+def test_sbs():
+    ut = smasidor.tolka_sbs(las("sbs.html"), kalla())
+    vx = next(a for a in ut if a["ort"] == "Växjö")
+    ar_annons(vx)
+    assert vx["adress"] == "Gamla Teleborgsvägen 11A" and vx["lgh_nr"] == "1001"
+    assert vx["hyra"] == 5322 and vx["yta"] == 29 and vx["rum"] == 1
+    assert vx["typ"] == "student" and vx["inflytt"] is None  # "Enligt överenskommelse"
+
+
+def test_famera():
+    ut = smasidor.tolka_famera(las("famera.html"), kalla(bas="https://famera.se"))
+    assert len(ut) == 2
+    a, b = ut
+    ar_annons(a)
+    assert (a["adress"], a["ort"], a["omrade"]) == ("Kungsvägen 65 A", "Växjö", None)
+    assert (b["adress"], b["ort"], b["omrade"]) == ("Seminarievägen 34", "Växjö", "Hov")
+    assert a["hyra"] == 8849 and a["yta"] == 74 and a["rum"] == 2
+    assert b["yta"] == 76.6
+    assert a["url"] == "https://famera.se/ledig-hyresratt/2-rok-kungsvagen-65-a"
+
+
+def test_rappe_sparar_inga_kontaktuppgifter():
+    ut = smasidor.tolka_rappe(las("rappe.json"), kalla())
+    a, b = ut
+    assert (a["adress"], a["ort"], a["rum"], a["yta"], a["hyra"]) == ("Hordavägen 1", "Växjö", 1, 22, 3595)
+    assert b["ort"] is None and b["hyra"] is None and b["rum"] is None  # saknas -> None, gissas inte
+    assert "@" not in json.dumps(ut)
+
+
+def test_ledigt_hittar_ortfilter():
+    html_text = (
+        '<span><input data-argtype="recursiveareas" id="a1" data-href="/ledigt/lagenhet?recursiveparentareas=x&amp;filter=1" />'
+        '<label for="a1">V&#xE4;xj&#xF6;</label></span>'
+        '<span><input data-argtype="recursiveareas" id="a2" data-href="/fel" /><label for="a2">Växjö - Norr</label></span>'
+    )
+    assert ledigt.hitta_ortfilter(html_text, "Växjö") == "/ledigt/lagenhet?recursiveparentareas=x&filter=1"
+    assert ledigt.hitta_ortfilter(html_text, "Kalmar") is None

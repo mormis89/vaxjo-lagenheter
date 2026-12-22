@@ -1,0 +1,10 @@
+# Handrättningar som läggs ovanpå hämtad data i steget "slå ihop".
+# Rätta bara det du vet säkert. Exempel:
+#
+# annonser:
+#   "rappe:1773":
+#     ort: Braås
+#     lat: 56.94
+#     lon: 14.99
+
+annonser: {}

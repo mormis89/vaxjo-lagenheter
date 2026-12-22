@@ -1,0 +1,42 @@
+name: Veckokoll
+
+on:
+  schedule:
+    - cron: "41 8 * * 1"   # måndagar
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  kontroll:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      issues: write
+      actions: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt -r requirements-dev.txt
+      - name: Alla tester
+        run: python -m pytest
+      - name: Länkkoll
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python -m vaxjo.lankkoll > lankar.md
+          if [ -s lankar.md ]; then
+            gh label create lankkoll --color FBCA04 --force
+            gh issue create --title "Länkkoll $(date -u +%Y-%m-%d)" --label lankkoll --body-file lankar.md
+          fi
+      - name: Städa körningar äldre än 30 dagar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          grans=$(date -u -d '30 days ago' +%Y-%m-%dT%H:%M:%SZ)
+          gh api --paginate "repos/${{ github.repository }}/actions/runs?per_page=100&created=<$grans" --jq '.workflow_runs[].id' |
+            head -n 500 | while read -r id; do gh api -X DELETE "repos/${{ github.repository }}/actions/runs/$id" >/dev/null || true; done

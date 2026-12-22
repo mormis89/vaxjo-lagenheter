@@ -1,0 +1,42 @@
+name: Tester
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  snabbtest:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt -r requirements-dev.txt
+      - name: Tester valda efter ändrade filer
+        id: val
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then bas=origin/${{ github.base_ref }}
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "${{ github.event.before }}" = "0000000000000000000000000000000000000000" ]; then bas=$(git rev-list --max-parents=0 HEAD | tail -1)
+          else bas=${{ github.event.before }}; fi
+          python scripts/snabbtest.py "$bas"
+      - if: steps.val.outputs.rok == 'true'
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+          cache: npm
+      - name: Röktest
+        if: steps.val.outputs.rok == 'true'
+        run: |
+          python -m vaxjo.bygg
+          npm ci
+          npx playwright install --with-deps chromium
+          node tests/roktest.mjs
