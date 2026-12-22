@@ -42,3 +42,16 @@
   webbplats: null   # joshus.se har bara lägenheter i Hovmantorp (Lessebo kommun)
   annonskalla: null
   anteckning: egen lista med lediga objekt, men bara i Hovmantorp och inte uppdaterad sedan 2021 (kontrollerat 2026-12-22)
+
+# Hittade 2026-12-22 via domänprov + Hyresgästföreningens pressmeddelanden.
+"556550-8644":
+  webbplats: https://battenfastigheter.se
+  annonskalla: batten
+"559110-0275":
+  webbplats: https://www.varendshem.se
+  annonskalla: varendshem
+  anteckning: Kv Sjöspegeln, Bredvik
+"556966-2454":
+  webbplats: https://www.evedalum.se
+  annonskalla: null
+  anteckning: egen annonssida (tom 2026-12); lägenheter i Lammhult har synts via HomeQ

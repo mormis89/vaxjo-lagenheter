@@ -139,3 +139,29 @@ def test_nordiccare():
     assert a["url"] == "https://www.nordiccare.se/lediga-lagenheter/raskens-1rok-4e6145"
     b = ut[1]
     assert b["yta"] == 55.5 and b["inflytt"] is None and b["ort"] == "Kalmar"
+
+
+def test_batten():
+    ut = smasidor.tolka_batten(las("batten.html"), kalla(lista="https://battenfastigheter.se/l/",
+                                                          ojaby_gator=["Toragårdsvägen"]))
+    assert len(ut) == 4
+    for a in ut:
+        ar_annons(a)
+    a = ut[0]
+    assert a["adress"] == "Norrgatan 9F" and a["ort"] == "Växjö"
+    assert a["rum"] == 2 and a["yta"] == 28 and a["hyra"] == 7203 and a["inflytt"] == "2027-02-01"
+    b = ut[1]
+    assert b["adress"] == "Toragårdsvägen 14" and b["ort"] == "Öjaby" and b["hyra"] == 8369
+    assert ut[2]["yta"] == 45 and ut[2]["rum"] is None and ut[2]["lgh_nr"] == "1401" and ut[3]["adress"] == "Risingevägen 18" and ut[3]["yta"] == 39.1
+
+
+def test_varendshem():
+    ut = smasidor.tolka_varendshem(las("varendshem.html"), kalla())
+    assert len(ut) == 3
+    for a in ut:
+        ar_annons(a)
+    a = ut[0]
+    assert a["ort"] == "Växjö" and a["omrade"] == "Bredvik" and a["lgh_nr"] == "5:1303"
+    assert a["rum"] == 2 and a["yta"] == 53.5 and a["hyra"] == 8304 and a["inflytt"] == "2027-04-01"
+    assert a["adress"] is None  # hämtas från detaljsidan
+    assert smasidor.varendshem_adress("<title>Högövägen 5 - 1303 - Värendshem</title>") == "Högövägen 5"

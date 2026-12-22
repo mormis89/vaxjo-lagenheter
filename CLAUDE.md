@@ -3,18 +3,18 @@
 Svenska i gränssnitt, kod och svar. Privat bruk.
 
 ## Status (2026-12-22)
-- 15 källor i `config/kallor.yaml`, varav 12 med annonser (~480 annonser i hela kommunen). Qasa är samma bolag som HomeQ: alla förstahandsannonser där finns redan via HomeQ.
+- 17 källor i `config/kallor.yaml`, varav 14 med annonser (~495 annonser i hela kommunen). Qasa är samma bolag som HomeQ: alla förstahandsannonser där finns redan via HomeQ.
 - Daglig hämtning och publicering på GitHub Pages via Actions. Månadsvis hyresvärdslista från SCB (provkörd: 170 bolag, näringsgren 68201).
 - Karta: ~28 % av annonserna har exakt position (källornas egna + OpenStreetMap). Lantmäteriets adresser valdes bort (kräver juridisk prövning och särskilda villkor).
 - Hyresvärdsfliken visar bara nåbara värdar (annonser eller webbplats); orgnr och adresser publiceras inte.
-- Ej klart: I `config/vardar.yaml` är 10 värdar granskade. De flesta övriga SCB-bolagen är små enfastighetsbolag utan egen webbplats; deras lediga lägenheter syns i regel via HomeQ.
+- Ej klart: I `config/vardar.yaml` är 13 värdar granskade (Batten och Värendshem hittades via domänprov och Hyresgästföreningens pressmeddelanden; webbsökning på enskilda småbolag ger nästan inget). De flesta övriga SCB-bolagen är små enfastighetsbolag utan egen webbplats; deras lediga lägenheter syns i regel via HomeQ.
 
 ## Filkarta
 - `vaxjo/hamta.py` – steg 1, hämtar varje aktiv källa → `data/kallor/<id>.json`, `data/status.json`, `data/cache/<id>.json`
 - `vaxjo/geokod.py` – steg 1b, kartposition via OpenStreetMap (Nominatim, 1 anrop/s, cache `data/cache/geokod.json`). Bara exakt husnummer godtas; annars ingen position.
 - `vaxjo/sla_ihop.py` – steg 2, slår ihop → `data/annonser.json` (sajtens enda datafil för annonser)
 - `vaxjo/bygg.py` – steg 3, kopierar `site/` + datafiler till `_site/` och lägger in `config/vardar.yaml` i värdlistan
-- `vaxjo/kallor/` – en tolkare per plattform: `momentum` (Vidingehem, K2A), `ledigt` (CA, Brinova, Victoriahem, Sveafastigheter, Nivika, M2, K-Fastigheter), `heimstaden`, `homeq`, `smasidor` (SBS, Famera, Rappe, Nordic Care)
+- `vaxjo/kallor/` – en tolkare per plattform: `momentum` (Vidingehem, K2A), `ledigt` (CA, Brinova, Victoriahem, Sveafastigheter, Nivika, M2, K-Fastigheter), `heimstaden`, `homeq`, `smasidor` (SBS, Famera, Rappe, Nordic Care, Batten, Värendshem)
 - `vaxjo/modell.py` – annonsformatet (`FALT`) och tolkhjälp. `vaxjo/natverk.py` – snäll HTTP-klient.
 - `vaxjo/scb.py` – hyresvärdar ur SCB:s företagsregister → `data/vardar.json`, `data/nya_vardar.md`
 - `vaxjo/larm.py`, `vaxjo/lankkoll.py` – larmtexter till GitHub-issues

@@ -101,6 +101,98 @@ def hamta_nordiccare(klient, kalla, cache, i_kommunen):
     return [a for a in tolka_nordiccare(klient.text(kalla["lista"]), kalla) if i_kommunen(a["ort"])]
 
 
+# ---------- Batten (WordPress, alla lediga på en sida) ----------
+GATA = re.compile(
+    r"\b([A-ZÅÄÖ][\wåäöé]+(?:gatan|vägen|gränd|stigen|backen|torget|allén)|[A-ZÅÄÖ][\wåäöé]+ [A-ZÅÄÖ][\wåäöé]+ [Vv]äg)"
+    r"\s+(\d+(?:\s?[A-Z]\b)?)"
+)
+
+
+def tolka_batten(html_text: str, kalla: dict) -> list[dict]:
+    """Adressen står i fritext; saknas den blir den null. Ort: Öjaby om gatan eller texten säger det."""
+    ojaby = set(kalla.get("ojaby_gator", []))
+    ut = []
+    for kort in BeautifulSoup(html_text, "html.parser").select("div.col-sm-6"):
+        ansok = kort.select_one("a.ansok-link[data-ansok]")
+        rader = [rensa(li.get_text(" ")) for li in kort.select("li")]
+        if not ansok or not rader:
+            continue
+        rubrik = rader[0]
+        falt = {}
+        for r in rader[1:]:
+            if ":" in r:
+                k, v = r.split(":", 1)
+                falt[k.strip().lower()] = v.strip()
+        m_adr = GATA.search(rubrik)
+        gata = m_adr.group(1) if m_adr else None
+        ort = "Öjaby" if ("Öjaby" in rubrik or gata in ojaby) else "Växjö"
+        m_yta = re.search(r"(\d+(?:[.,]\d+)?)", falt.get("storlek", ""))
+        m_hyra = re.search(r"(\d[\d ]*)\s*sek", falt.get("hyra", ""), re.I)
+        m_lgh = re.search(r"lgh\s*(\d{4})", rubrik, re.I)
+        ut.append(annons(
+            id=f"{kalla['id']}:{ansok['data-ansok']}", kalla=kalla["id"], hyresvard=kalla["hyresvard"],
+            typ="bostad", adress=f"{gata} {m_adr.group(2).replace(' ', '')}" if m_adr else None, ort=ort,
+            lgh_nr=m_lgh.group(1) if m_lgh else None,
+            rum=None if "/" in falt.get("antal rum", "") else rum(falt.get("antal rum")),  # "1/2 RoK" är oklart
+            yta=tal(m_yta.group(1)) if m_yta else None,
+            hyra=heltal(m_hyra.group(1)) if m_hyra else None,
+            inflytt=iso_datum(falt.get("tillträde")), url=kalla["lista"],
+        ))
+    return ut
+
+
+def hamta_batten(klient, kalla, cache, i_kommunen):
+    return [a for a in tolka_batten(klient.text(kalla["lista"]), kalla) if i_kommunen(a["ort"])]
+
+
+# ---------- Värendshem (WordPress-kort; gatuadressen står bara på detaljsidan) ----------
+def tolka_varendshem(html_text: str, kalla: dict) -> list[dict]:
+    ut = []
+    for lank in BeautifulSoup(html_text, "html.parser").select("a[href]"):
+        kort = lank.select_one(".properties-place")
+        if not kort or "hyresrätt" not in rensa(lank.get_text(" ")).lower():
+            continue
+        falt = {}
+        for p in lank.select(".properties-item"):
+            t = rensa(p.get_text(" "))
+            if ":" in t:
+                k, v = t.split(":", 1)
+                falt[k.strip().lower()] = v.strip()
+        plats = rensa(kort.get_text(" "))          # "Bredvik, Växjö"
+        storlek = falt.get("storlek", "")          # "2 Rok, 53,5 kvm"
+        m_yta = re.search(r"(\d+(?:[.,]\d+)?)\s*kvm", storlek)
+        m_hyra = re.search(r"(\d[\d ]*)\s*sek", falt.get("månadshyra", ""), re.I)
+        ut.append(annons(
+            id=f"{kalla['id']}:{lank['href'].rstrip('/').rsplit('/', 1)[-1]}", kalla=kalla["id"],
+            hyresvard=kalla["hyresvard"], typ="bostad", adress=None,
+            ort=plats.rsplit(",", 1)[-1].strip() if "," in plats else None,
+            omrade=plats.split(",")[0].strip() if "," in plats else None,
+            lgh_nr=falt.get("lägenhets nr"),
+            rum=rum(storlek), yta=tal(m_yta.group(1)) if m_yta else None,
+            hyra=heltal(m_hyra.group(1)) if m_hyra else None,
+            inflytt=iso_datum(falt.get("ledig från")), url=lank["href"],
+        ))
+    return list({a["id"]: a for a in ut}.values())
+
+
+def varendshem_adress(html_text: str) -> str | None:
+    """Detaljsidans titel: 'Högövägen 5 - 1303 - Värendshem' -> 'Högövägen 5'."""
+    titel = BeautifulSoup(html_text, "html.parser").title
+    m = re.match(r"\s*(.+?\s\d+\s?[A-Za-z]?)\s+-\s", titel.get_text() if titel else "")
+    return m.group(1) if m else None
+
+
+def hamta_varendshem(klient, kalla, cache, i_kommunen):
+    ut = []
+    for a in tolka_varendshem(klient.text(kalla["lista"]), kalla):
+        if a["id"] not in cache:
+            cache[a["id"]] = {"adress": varendshem_adress(klient.text(a["url"]))}
+        a["adress"] = cache[a["id"]]["adress"]
+        if i_kommunen(a["ort"]):
+            ut.append(a)
+    return ut
+
+
 # ---------- Rappe Fastigheter (WordPress-inlägg med etiketten "ledig") ----------
 def tolka_rappe(inlagg: list[dict], kalla: dict) -> list[dict]:
     """Bara rubrik, länk och siffror sparas; inläggstexten innehåller kontaktpersoner."""

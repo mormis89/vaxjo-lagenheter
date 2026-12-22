@@ -157,6 +157,25 @@ kallor:
     lista: https://www.nordiccare.se/lediga-lagenheter
     tom_ok: true
 
+  - id: batten
+    namn: Batten Fastigheter
+    webbplats: https://battenfastigheter.se
+    hyresvard: Batten Fastigheter
+    plattform: batten
+    aktiv: true
+    lista: https://battenfastigheter.se/lagenheter/lediga-lagenheter/
+    ojaby_gator: [Toragårdsvägen, Öjabyvägen]   # Battens fastigheter Påfågeln och Viggen
+    tom_ok: true
+
+  - id: varendshem
+    namn: Värendshem
+    webbplats: https://www.varendshem.se
+    hyresvard: Värendshem
+    plattform: varendshem
+    aktiv: true
+    lista: https://www.varendshem.se/bostader/
+    tom_ok: true
+
   - id: rappe
     namn: Rappe Fastigheter
     webbplats: https://rappefastigheter.com

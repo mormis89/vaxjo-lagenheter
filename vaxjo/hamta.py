@@ -29,6 +29,8 @@ PLATTFORMAR = {
     "famera": smasidor.hamta_famera,
     "rappe": smasidor.hamta_rappe,
     "nordiccare": smasidor.hamta_nordiccare,
+    "batten": smasidor.hamta_batten,
+    "varendshem": smasidor.hamta_varendshem,
 }
 
 
