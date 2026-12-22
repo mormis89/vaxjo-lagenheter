@@ -188,7 +188,7 @@ function ritaKarta(lista) {
     const ungefar = grupp.every((a) => a.lage === "gata");
     const ikon = L.divIcon({ className: "", html: `<span class="markor${n > 1 ? " grupp" : ""}${ungefar ? " ungefar" : ""}" title="${ungefar ? "Ungefärligt läge (gatan)" : ""}">${etikett}</span>`, iconSize: [0, 0] });
     const m = L.marker([grupp[0].lat, grupp[0].lon], { icon: ikon, title: grupp[0].adress || "", riseOnHover: true })
-      .bindPopup(`<ul class="kartlista">${grupp.map(kartRad).join("")}</ul>`, { maxWidth: 280, offset: [0, -24] })
+      .bindPopup(`<ul class="kartlista">${grupp.map(kartRad).join("")}</ul>`, { maxWidth: 280, maxHeight: Math.max(110, karta.getSize().y - 110), offset: [0, -24] })
       .addTo(kartlager);
     for (const a of grupp) markorer.set(a.id, m);
   }
