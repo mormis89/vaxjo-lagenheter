@@ -37,6 +37,10 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
   sida.on("console", (m) => m.type() === "error" && konsol.push(m.text()));
   await sida.goto(url);
   await sida.waitForFunction(() => !document.querySelector("#uppdaterad").textContent.includes("Laddar"));
+  if (namn === "mobil") {
+    kontroll(await sida.isHidden("input[name=hyra]"), `${namn}: filtren är inte ihopfällda`);
+    await sida.click("#fler-filter");
+  }
 
   kontroll((await sida.textContent("h1")).includes("Växjö"), `${namn}: rubriken saknas`);
   const antal = await sida.locator(".annons").count();
@@ -60,15 +64,38 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
     await sida.fill("input[name=yta_max]", "");
   }
 
-  await sida.click("#visa-karta");
+  if (namn === "dator") {
+    const [k, l] = await sida.evaluate(() => [document.querySelector("#karta").getBoundingClientRect().left,
+      document.querySelector("#annonser").getBoundingClientRect().left]);
+    kontroll(k < l, `${namn}: kartan ska ligga till vänster om listan`);
+  }
+  kontroll((await sida.locator(".annons .alder").count()) === data.annonser.filter((a) => a.forst_sedd).length,
+    `${namn}: annonsens ålder saknas`);
+  // Lista och karta visas samtidigt.
   await sida.waitForFunction(() => document.querySelector("#kartnot").textContent.length > 0);
   const medPos = data.annonser.filter((a) => a.lat !== null && a.lat !== undefined).length;
   const kartText = await sida.textContent("#kartnot");
   kontroll(kartText.includes(String(medPos)), `${namn}: kartan visar fel antal (${kartText}, väntade ${medPos})`);
   kontroll(await sida.isVisible("#karta"), `${namn}: kartan visas inte`);
-  if (medPos) kontroll((await sida.locator(".leaflet-marker-icon").count()) > 0, `${namn}: inga prickar på kartan`);
-  await sida.click("#visa-lista");
-  kontroll(await sida.isHidden("#karta"), `${namn}: kartan döljs inte i listläget`);
+  kontroll((await sida.locator(".annons").count()) === data.annonser.length, `${namn}: listan försvinner när kartan laddas`);
+  if (medPos) {
+    kontroll((await sida.locator(".leaflet-marker-icon").count()) > 0, `${namn}: inga prickar på kartan`);
+    // "Visa på kartan" öppnar en popup; "Visa i listan" i popupen hittar tillbaka.
+    await sida.locator(".visapakarta").first().click();
+    await sida.waitForSelector(".leaflet-popup", { timeout: 5000 }).catch(() => {});
+    kontroll(await sida.isVisible(".leaflet-popup"), `${namn}: "Visa på kartan" öppnar ingen popup`);
+    await sida.check("#utsnitt");
+    const iUtsnitt = await sida.locator(".annons").count();
+    kontroll(iUtsnitt > 0 && iUtsnitt <= medPos, `${namn}: utsnittsfiltret ger ${iUtsnitt} annonser`);
+    await sida.uncheck("#utsnitt");
+    kontroll((await sida.locator(".annons").count()) === data.annonser.length, `${namn}: utsnittsfiltret släpper inte`);
+  }
+  if (namn === "mobil") {
+    await sida.click("#vaxla-karta");
+    kontroll(await sida.isHidden("#karta"), `${namn}: kartan går inte att dölja`);
+    await sida.click("#vaxla-karta");
+    kontroll(await sida.isVisible("#karta"), `${namn}: kartan kommer inte tillbaka`);
+  }
 
   const bredd = await sida.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
   kontroll(bredd <= 1, `${namn}: sidan scrollar i sidled (${bredd}px)`);

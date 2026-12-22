@@ -50,46 +50,80 @@ function filtrera() {
   return lista;
 }
 
+const harPos = (a) => a.lat !== null && a.lat !== undefined;
+
+// Första dagen med daglig spårning: annonser som fanns då är äldre än så, men hur gamla vet vi inte.
+const SPARNING_START = "2026-12-22";
+
+function alder(iso) {
+  if (iso <= SPARNING_START) return `Fanns redan ${datum(SPARNING_START)}`;
+  const d = dagarSedan(iso);
+  if (d <= 0) return "Här sedan i dag";
+  if (d === 1) return "Här sedan i går";
+  return `Här i ${d} dagar`;
+}
+
 function annonsHtml(a) {
   const url = safeUrl(a.url);
   const titel = esc(a.adress || "Adress saknas");
   const plats = [a.omrade, a.ort].filter(Boolean).map(esc).join(", ") || "Ort saknas";
   const vard = a.hyresvard ? esc(a.hyresvard) : "Hyresvärd saknas";
-  const etiketter = [`<span class="etikett">${esc(TYPNAMN[a.typ] || a.typ)}</span>`];
-  if (a.forst_sedd && dagarSedan(a.forst_sedd) <= 2) etiketter.unshift('<span class="etikett ny">Ny</span>');
+  const etiketter = [];
+  if (a.forst_sedd && a.forst_sedd > SPARNING_START && dagarSedan(a.forst_sedd) <= 2) etiketter.push('<span class="etikett ny">Ny</span>');
+  if (a.forst_sedd) etiketter.push(`<span class="etikett alder" title="Första gången annonsen hittades här: ${esc(datum(a.forst_sedd))}">${esc(alder(a.forst_sedd))}</span>`);
+  etiketter.push(`<span class="etikett">${esc(TYPNAMN[a.typ] || a.typ)}</span>`);
   etiketter.push(`<span class="etikett">via ${esc(a.kallor[0].namn)}</span>`);
+  if (harPos(a)) etiketter.push(`<button type="button" class="visapakarta" data-id="${esc(a.id)}">Visa på kartan</button>`);
   const fler = a.kallor.slice(1).map((k) => {
     const u = safeUrl(k.url);
     return u ? `<a href="${esc(u)}" rel="noopener" target="_blank">${esc(k.namn)}</a>` : esc(k.namn);
   });
-  return `<li class="annons">
-    <h2>${url ? `<a href="${esc(url)}" rel="noopener" target="_blank">${titel}</a>` : titel}</h2>
+  const hyra = a.hyra === null || a.hyra === undefined
+    ? `<span class="hyra saknas">Hyra saknas</span>`
+    : `<span class="hyra">${tal(a.hyra)} <small>kr/mån</small></span>`;
+  return `<li class="annons" data-id="${esc(a.id)}">
+    <div class="rad1">
+      <h2>${url ? `<a href="${esc(url)}" rel="noopener" target="_blank">${titel}</a>` : titel}</h2>
+      ${hyra}
+    </div>
     <p class="plats">${plats} · ${vard}</p>
     <ul class="fakta">
-      <li><b>Hyra:</b> ${eller(a.hyra, (v) => tal(v) + " kr/mån")}</li>
-      <li><b>Rum:</b> ${eller(a.rum, (v) => tal(v))}</li>
-      <li><b>Yta:</b> ${eller(a.yta, (v) => tal(v) + " m²")}</li>
-      <li><b>Inflytt:</b> ${eller(a.inflytt, datum)}</li>
-      <li><b>Sista ansökan:</b> ${eller(a.sista_ansokan, datum)}</li>
+      <li>${eller(a.rum, (v) => tal(v) + " rum")}${a.rum === null || a.rum === undefined ? " <span>(rum)</span>" : ""}</li>
+      <li>${eller(a.yta, (v) => tal(v) + " m²")}${a.yta === null || a.yta === undefined ? " <span>(yta)</span>" : ""}</li>
+      <li><span>Inflytt</span> ${eller(a.inflytt, datum)}</li>
+      <li><span>Sista ansökan</span> ${eller(a.sista_ansokan, datum)}</li>
     </ul>
     <div class="etiketter">${etiketter.join("")}</div>
     ${fler.length ? `<p class="fler-kallor">Finns även hos ${fler.join(", ")}</p>` : ""}
   </li>`;
 }
 
-let kartlage = false;
 let karta = null;
 let kartlager = null;
+let markorer = new Map();   // annons-id -> Leaflet-markör
+let senastFiltrerad = [];
+
+function iUtsnitt(a) {
+  return karta && harPos(a) && karta.getBounds().contains([a.lat, a.lon]);
+}
+
+function visaLista() {
+  let lista = senastFiltrerad;
+  const utsnitt = $("#utsnitt").checked && karta;
+  if (utsnitt) lista = lista.filter(iUtsnitt);
+  $("#antal").innerHTML = utsnitt
+    ? `<b>${lista.length}</b> i kartans utsnitt (av ${senastFiltrerad.length} som matchar)`
+    : `<b>${lista.length}</b> av ${data.annonser.length} lediga lägenheter`;
+  $("#annonser").innerHTML = lista.map(annonsHtml).join("");
+}
 
 function visaAnnonser() {
-  const lista = filtrera();
-  $("#antal").textContent = `${lista.length} av ${data.annonser.length} lediga lägenheter`;
-  if (kartlage) {
-    $("#annonser").innerHTML = "";
-    ritaKarta(lista);
-  } else {
-    $("#annonser").innerHTML = lista.map(annonsHtml).join("");
-  }
+  const f = Object.fromEntries(new FormData($("#filter")));
+  const aktiva = ["typ", "rum", "hyra", "yta_min", "yta_max"].filter((k) => f[k]).length + (f.var !== "kommun" ? 1 : 0);
+  $("#fler-filter").textContent = aktiva ? `Filter (${aktiva})` : "Filter";
+  senastFiltrerad = filtrera();
+  ritaKarta(senastFiltrerad);
+  visaLista();
 }
 
 function laddaSkript(src) {
@@ -107,7 +141,6 @@ function laddaCss(href) {
 }
 
 async function forberedKarta() {
-  if (karta) return;
   ["lib/leaflet.css", "lib/MarkerCluster.css", "lib/MarkerCluster.Default.css"].forEach(laddaCss);
   await laddaSkript("lib/leaflet.js");
   await laddaSkript("lib/leaflet.markercluster.js");
@@ -116,6 +149,13 @@ async function forberedKarta() {
     maxZoom: 19,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-bidragsgivare',
   }).addTo(karta);
+  karta.on("moveend", () => { if ($("#utsnitt").checked) visaLista(); });
+  karta.on("popupopen", (e) => {
+    e.popup.getElement().addEventListener("click", (h) => {
+      const b = h.target.closest("[data-visa]");
+      if (b) visaIListan(b.dataset.visa);
+    });
+  });
 }
 
 function kartRad(a) {
@@ -123,52 +163,69 @@ function kartRad(a) {
   const titel = esc(a.adress || "Adress saknas");
   const fakta = [eller(a.hyra, (v) => tal(v) + " kr"), eller(a.rum, (v) => tal(v) + " rum"), eller(a.yta, (v) => tal(v) + " m²")].join(" · ");
   return `<li>${url ? `<a href="${esc(url)}" rel="noopener" target="_blank">${titel}</a>` : titel}<br>
-    <small>${fakta}<br>${esc(a.hyresvard || "Hyresvärd saknas")} · ${esc(TYPNAMN[a.typ] || a.typ)}</small></li>`;
+    <small>${fakta}<br>${esc(a.hyresvard || "Hyresvärd saknas")} · ${esc(TYPNAMN[a.typ] || a.typ)}</small><br>
+    <button type="button" data-visa="${esc(a.id)}">Visa i listan</button></li>`;
 }
+
+const kortHyra = (n) => (n >= 10000 ? (n / 1000).toLocaleString("sv-SE", { maximumFractionDigits: 1 }) + "k" : tal(n));
 
 function ritaKarta(lista) {
   if (!karta) return;
   if (kartlager) karta.removeLayer(kartlager);
-  kartlager = L.markerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: 45 });
+  markorer = new Map();
+  kartlager = L.markerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: 40 });
   const perPlats = new Map();
   for (const a of lista) {
-    if (a.lat === null || a.lat === undefined) continue;
+    if (!harPos(a)) continue;
     const k = `${a.lat},${a.lon}`;
     if (!perPlats.has(k)) perPlats.set(k, []);
     perPlats.get(k).push(a);
   }
   for (const grupp of perPlats.values()) {
     const n = grupp.length;
-    const storlek = n > 9 ? 30 : 24;
-    const ikon = L.divIcon({ className: "", html: `<div class="prick" style="width:${storlek}px;height:${storlek}px">${n}</div>`, iconSize: [storlek, storlek] });
-    L.marker([grupp[0].lat, grupp[0].lon], { icon: ikon, title: grupp[0].adress || "" })
-      .bindPopup(`<ul class="kartlista">${grupp.map(kartRad).join("")}</ul>`, { maxWidth: 280 })
+    const etikett = n > 1 ? `${n} st` : (grupp[0].hyra ? `${kortHyra(grupp[0].hyra)} kr` : "?");
+    const ikon = L.divIcon({ className: "", html: `<span class="markor${n > 1 ? " grupp" : ""}">${etikett}</span>`, iconSize: [0, 0] });
+    const m = L.marker([grupp[0].lat, grupp[0].lon], { icon: ikon, title: grupp[0].adress || "", riseOnHover: true })
+      .bindPopup(`<ul class="kartlista">${grupp.map(kartRad).join("")}</ul>`, { maxWidth: 280, offset: [0, -24] })
       .addTo(kartlager);
+    for (const a of grupp) markorer.set(a.id, m);
   }
   karta.addLayer(kartlager);
   const medPos = [...perPlats.values()].reduce((s, g) => s + g.length, 0);
-  $("#kartnot").hidden = false;
   $("#kartnot").textContent = medPos === lista.length
     ? `Alla ${medPos} visas på kartan.`
-    : `${medPos} av ${lista.length} visas på kartan. ${lista.length - medPos} saknar exakt position och finns bara i listan.`;
+    : `${medPos} av ${lista.length} visas på kartan – resten saknar exakt position.`;
 }
 
-async function bytVy(tillKarta) {
-  kartlage = tillKarta;
-  $("#visa-lista").setAttribute("aria-pressed", String(!tillKarta));
-  $("#visa-karta").setAttribute("aria-pressed", String(tillKarta));
-  $("#karta").hidden = !tillKarta;
-  $("#kartnot").hidden = !tillKarta;
-  if (tillKarta) {
-    try {
-      await forberedKarta();
-      karta.invalidateSize();
-    } catch {
-      $("#kartnot").hidden = false;
-      $("#kartnot").textContent = "Kartan kunde inte laddas.";
-    }
-  }
-  visaAnnonser();
+function markera(id, pa) {
+  const m = markorer.get(id);
+  const el = m && m.getElement && m.getElement();
+  if (!el) return;
+  el.classList.toggle("lyft", pa);
+  el.querySelector(".markor")?.classList.toggle("aktiv", pa);
+}
+
+function visaPaKartan(id) {
+  const m = markorer.get(id);
+  if (!m) return;
+  if ($("#kartkolumn").hidden) vaxlaKarta();
+  $("#karta").scrollIntoView({ behavior: "smooth", block: "nearest" });
+  kartlager.zoomToShowLayer(m, () => m.openPopup());
+}
+
+function visaIListan(id) {
+  const li = [...document.querySelectorAll(".annons")].find((x) => x.dataset.id === id);
+  if (!li) return;
+  li.scrollIntoView({ behavior: "smooth", block: "center" });
+  li.classList.remove("blink"); void li.offsetWidth; li.classList.add("blink");
+}
+
+function vaxlaKarta() {
+  const kol = $("#kartkolumn");
+  kol.hidden = !kol.hidden;
+  $("#vaxla-karta").textContent = kol.hidden ? "Visa karta" : "Dölj karta";
+  $("#vaxla-karta").setAttribute("aria-expanded", String(!kol.hidden));
+  if (!kol.hidden && karta) karta.invalidateSize();
 }
 
 function visaKallor() {
@@ -239,11 +296,25 @@ async function start() {
     : "Inte uppdaterad än.";
   $("#filter").addEventListener("input", visaAnnonser);
   $("#filter").addEventListener("submit", (e) => e.preventDefault());
-  $("#visa-lista").addEventListener("click", () => bytVy(false));
-  $("#visa-karta").addEventListener("click", () => bytVy(true));
+  $("#vaxla-karta").addEventListener("click", vaxlaKarta);
+  $("#fler-filter").addEventListener("click", () => {
+    const oppen = $("#filter").classList.toggle("oppen");
+    $("#fler-filter").setAttribute("aria-expanded", String(oppen));
+  });
+  $("#utsnitt").addEventListener("change", visaLista);
+  const lista = $("#annonser");
+  lista.addEventListener("mouseover", (e) => { const li = e.target.closest(".annons"); if (li) markera(li.dataset.id, true); });
+  lista.addEventListener("mouseout", (e) => { const li = e.target.closest(".annons"); if (li) markera(li.dataset.id, false); });
+  lista.addEventListener("click", (e) => { const b = e.target.closest(".visapakarta"); if (b) visaPaKartan(b.dataset.id); });
   window.addEventListener("hashchange", visaVy);
   visaKallor();
   visaAnnonser();
   visaVy();
+  try {
+    await forberedKarta();
+    visaAnnonser();
+  } catch {
+    $("#kartnot").textContent = "Kartan kunde inte laddas.";
+  }
 }
 start();
