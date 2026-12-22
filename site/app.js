@@ -77,10 +77,98 @@ function annonsHtml(a) {
   </li>`;
 }
 
+let kartlage = false;
+let karta = null;
+let kartlager = null;
+
 function visaAnnonser() {
   const lista = filtrera();
   $("#antal").textContent = `${lista.length} av ${data.annonser.length} lediga lägenheter`;
-  $("#annonser").innerHTML = lista.map(annonsHtml).join("");
+  if (kartlage) {
+    $("#annonser").innerHTML = "";
+    ritaKarta(lista);
+  } else {
+    $("#annonser").innerHTML = lista.map(annonsHtml).join("");
+  }
+}
+
+function laddaSkript(src) {
+  return new Promise((ok, fel) => {
+    const s = document.createElement("script");
+    s.src = src; s.onload = ok; s.onerror = fel;
+    document.head.appendChild(s);
+  });
+}
+
+function laddaCss(href) {
+  const l = document.createElement("link");
+  l.rel = "stylesheet"; l.href = href;
+  document.head.appendChild(l);
+}
+
+async function forberedKarta() {
+  if (karta) return;
+  ["lib/leaflet.css", "lib/MarkerCluster.css", "lib/MarkerCluster.Default.css"].forEach(laddaCss);
+  await laddaSkript("lib/leaflet.js");
+  await laddaSkript("lib/leaflet.markercluster.js");
+  karta = L.map("karta", { scrollWheelZoom: true }).setView([56.88, 14.81], 11);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-bidragsgivare',
+  }).addTo(karta);
+}
+
+function kartRad(a) {
+  const url = safeUrl(a.url);
+  const titel = esc(a.adress || "Adress saknas");
+  const fakta = [eller(a.hyra, (v) => tal(v) + " kr"), eller(a.rum, (v) => tal(v) + " rum"), eller(a.yta, (v) => tal(v) + " m²")].join(" · ");
+  return `<li>${url ? `<a href="${esc(url)}" rel="noopener" target="_blank">${titel}</a>` : titel}<br>
+    <small>${fakta}<br>${esc(a.hyresvard || "Hyresvärd saknas")} · ${esc(TYPNAMN[a.typ] || a.typ)}</small></li>`;
+}
+
+function ritaKarta(lista) {
+  if (!karta) return;
+  if (kartlager) karta.removeLayer(kartlager);
+  kartlager = L.markerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: 45 });
+  const perPlats = new Map();
+  for (const a of lista) {
+    if (a.lat === null || a.lat === undefined) continue;
+    const k = `${a.lat},${a.lon}`;
+    if (!perPlats.has(k)) perPlats.set(k, []);
+    perPlats.get(k).push(a);
+  }
+  for (const grupp of perPlats.values()) {
+    const n = grupp.length;
+    const storlek = n > 9 ? 30 : 24;
+    const ikon = L.divIcon({ className: "", html: `<div class="prick" style="width:${storlek}px;height:${storlek}px">${n}</div>`, iconSize: [storlek, storlek] });
+    L.marker([grupp[0].lat, grupp[0].lon], { icon: ikon, title: grupp[0].adress || "" })
+      .bindPopup(`<ul class="kartlista">${grupp.map(kartRad).join("")}</ul>`, { maxWidth: 280 })
+      .addTo(kartlager);
+  }
+  karta.addLayer(kartlager);
+  const medPos = [...perPlats.values()].reduce((s, g) => s + g.length, 0);
+  $("#kartnot").hidden = false;
+  $("#kartnot").textContent = medPos === lista.length
+    ? `Alla ${medPos} visas på kartan.`
+    : `${medPos} av ${lista.length} visas på kartan. ${lista.length - medPos} saknar exakt position och finns bara i listan.`;
+}
+
+async function bytVy(tillKarta) {
+  kartlage = tillKarta;
+  $("#visa-lista").setAttribute("aria-pressed", String(!tillKarta));
+  $("#visa-karta").setAttribute("aria-pressed", String(tillKarta));
+  $("#karta").hidden = !tillKarta;
+  $("#kartnot").hidden = !tillKarta;
+  if (tillKarta) {
+    try {
+      await forberedKarta();
+      karta.invalidateSize();
+    } catch {
+      $("#kartnot").hidden = false;
+      $("#kartnot").textContent = "Kartan kunde inte laddas.";
+    }
+  }
+  visaAnnonser();
 }
 
 function visaKallor() {
@@ -151,6 +239,8 @@ async function start() {
     : "Inte uppdaterad än.";
   $("#filter").addEventListener("input", visaAnnonser);
   $("#filter").addEventListener("submit", (e) => e.preventDefault());
+  $("#visa-lista").addEventListener("click", () => bytVy(false));
+  $("#visa-karta").addEventListener("click", () => bytVy(true));
   window.addEventListener("hashchange", visaVy);
   visaKallor();
   visaAnnonser();

@@ -27,6 +27,8 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Hämta från alla källor (fel i en källa stoppar inte de andra)
         run: python -m vaxjo.hamta
+      - name: Kartpositioner (OpenStreetMap, bara nya adresser, fel stoppar inte körningen)
+        run: python -m vaxjo.geokod || true
       - name: Slå ihop
         run: python -m vaxjo.sla_ihop
       - name: Spara data i repot

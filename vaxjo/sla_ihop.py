@@ -16,6 +16,7 @@ import yaml
 
 from .hamta import DATA, ROT, las_config, las_json, nu, skriv_json
 from .modell import FALT
+from .geokod import nyckel as nyckel_for_plats
 
 
 def adressnyckel(a: dict) -> tuple[str, str] | None:
@@ -31,6 +32,15 @@ def tillampa_rattelser(annonser: list[dict], rattelser: dict) -> None:
         for falt, varde in (per_id.get(a["id"]) or {}).items():
             if falt in FALT and falt not in ("id", "kalla"):
                 a[falt] = varde
+
+
+def fyll_position(annonser: list[dict], geokod: dict) -> None:
+    """Lägger in kartposition från geokodningen där källan inte har någon (se vaxjo/geokod.py)."""
+    for a in annonser:
+        if a.get("lat") is None:
+            pos = geokod.get(nyckel_for_plats(a.get("adress"), a.get("ort"))) or {}
+            if pos.get("lat") is not None:
+                a["lat"], a["lon"] = pos["lat"], pos["lon"]
 
 
 def sla_ihop(cfg: dict, kalldata: dict[str, list[dict]], forra: dict, idag: str) -> list[dict]:
@@ -75,6 +85,7 @@ def main() -> int:
     cfg = las_config()
     status = las_json(DATA / "status.json", {})
     rattelser = yaml.safe_load((ROT / "config" / "rattelser.yaml").read_text(encoding="utf-8"))
+    geokod = las_json(DATA / "cache" / "geokod.json", {})
     kalldata = {}
     for k in cfg["kallor"]:
         if not k.get("aktiv", True):
@@ -84,6 +95,7 @@ def main() -> int:
             continue
         annonser = fil["annonser"]
         tillampa_rattelser(annonser, rattelser)
+        fyll_position(annonser, geokod)
         kalldata[k["id"]] = annonser
 
     forra = las_json(DATA / "annonser.json", {})
@@ -97,7 +109,8 @@ def main() -> int:
             "fel": bool(st.get("fel")),
         })
     skriv_json(DATA / "annonser.json", {"uppdaterad": nu(), "kallor": kallor, "annonser": annonser})
-    print(f"{len(annonser)} annonser efter ihopslagning")
+    med_pos = sum(a.get("lat") is not None for a in annonser)
+    print(f"{len(annonser)} annonser efter ihopslagning, {med_pos} med kartposition")
     return 0
 
 

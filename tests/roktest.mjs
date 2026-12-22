@@ -30,6 +30,8 @@ const browser = await chromium.launch();
 for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 } }], ["mobil", devices["iPhone 13"]]]) {
   const ctx = await browser.newContext({ ...kontext, locale: "sv-SE" });
   const sida = await ctx.newPage();
+  // Kartbilder hämtas inte i testet (snällt mot OpenStreetMap och oberoende av nätet).
+  await sida.route("https://tile.openstreetmap.org/**", (r) => r.fulfill({ status: 204, body: "" }));
   const konsol = [];
   sida.on("pageerror", (e) => konsol.push(e.message));
   sida.on("console", (m) => m.type() === "error" && konsol.push(m.text()));
@@ -57,6 +59,16 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
     await sida.fill("input[name=yta_min]", "");
     await sida.fill("input[name=yta_max]", "");
   }
+
+  await sida.click("#visa-karta");
+  await sida.waitForFunction(() => document.querySelector("#kartnot").textContent.length > 0);
+  const medPos = data.annonser.filter((a) => a.lat !== null && a.lat !== undefined).length;
+  const kartText = await sida.textContent("#kartnot");
+  kontroll(kartText.includes(String(medPos)), `${namn}: kartan visar fel antal (${kartText}, väntade ${medPos})`);
+  kontroll(await sida.isVisible("#karta"), `${namn}: kartan visas inte`);
+  if (medPos) kontroll((await sida.locator(".leaflet-marker-icon").count()) > 0, `${namn}: inga prickar på kartan`);
+  await sida.click("#visa-lista");
+  kontroll(await sida.isHidden("#karta"), `${namn}: kartan döljs inte i listläget`);
 
   const bredd = await sida.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
   kontroll(bredd <= 1, `${namn}: sidan scrollar i sidled (${bredd}px)`);

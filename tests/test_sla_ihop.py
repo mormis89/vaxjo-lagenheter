@@ -53,3 +53,20 @@ def test_rattelser():
     a = [an("a", 1, ort=None)]
     tillampa_rattelser(a, {"annonser": {"a:1": {"ort": "Braås", "id": "fel"}}})
     assert a[0]["ort"] == "Braås" and a[0]["id"] == "a:1"
+
+
+def test_position_fran_geokodning():
+    from vaxjo.geokod import godkand, husnummer, nyckel
+    from vaxjo.sla_ihop import fyll_position
+    omrade = {"min_lat": 56.5, "max_lat": 57.3, "min_lng": 14.2, "max_lng": 15.4}
+    assert husnummer("Vikaholmsallen 2 B") == ("2", "b") and husnummer("Storgatan") is None
+    svar = {"lat": "56.83", "lon": "14.79", "address": {"house_number": "2B"}}
+    assert godkand(svar, "Vikaholmsallen 2 B", omrade)
+    assert godkand({**svar, "address": {"house_number": "2"}}, "Vikaholmsallen 2 B", omrade)   # samma hus
+    assert not godkand({**svar, "address": {"house_number": "2C"}}, "Vikaholmsallen 2 B", omrade)  # annan uppgång
+    assert not godkand({**svar, "address": {}}, "Vikaholmsallen 2 B", omrade)   # bara gatan: ingen gissning
+    assert not godkand({**svar, "lat": "59.3"}, "Vikaholmsallen 2 B", omrade)   # utanför kommunen
+    a = [{"adress": "Vikaholmsallen 2 B", "ort": "Växjö", "lat": None, "lon": None},
+         {"adress": "Okänd väg 1", "ort": "Växjö", "lat": None, "lon": None}]
+    fyll_position(a, {nyckel("Vikaholmsallen  2 B", "VÄXJÖ"): {"lat": 56.83, "lon": 14.79}})
+    assert (a[0]["lat"], a[0]["lon"]) == (56.83, 14.79) and a[1]["lat"] is None

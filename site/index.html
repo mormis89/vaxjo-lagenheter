@@ -52,7 +52,13 @@
           </select>
         </label>
       </form>
+      <div class="vyval" role="group" aria-label="Visa som">
+        <button type="button" id="visa-lista" aria-pressed="true">Lista</button>
+        <button type="button" id="visa-karta" aria-pressed="false">Karta</button>
+      </div>
       <p class="antal" id="antal" aria-live="polite"></p>
+      <div id="karta" class="karta" hidden></div>
+      <p class="kartnot" id="kartnot" hidden></p>
       <ul class="annonser" id="annonser"></ul>
     </section>
 

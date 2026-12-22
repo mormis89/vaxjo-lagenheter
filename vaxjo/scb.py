@@ -60,7 +60,8 @@ def valj_arbetsstallen(ae: list[dict], naringsgrenar: set[str], aktiva: set[str]
 
 
 def bygg_vardar(ae: list[dict], je_per_nr: dict[str, dict], jurformer: dict[str, str],
-                reklam: dict[str, str], uteslut_jurform: set[str], handrattat: dict) -> list[dict]:
+                reklam: dict[str, str], uteslut_jurform: set[str], handrattat: dict,
+                anstallda: dict[str, str] | None = None) -> list[dict]:
     vardar: dict[str, dict] = {}
     for a in ae:
         je = je_per_nr.get(a["peOrgNr"])
@@ -74,8 +75,15 @@ def bygg_vardar(ae: list[dict], je_per_nr: dict[str, dict], jurformer: dict[str,
             "namn": (je.get("namn") or "").strip() or None,
             "juridisk_form": jurformer.get(str(je.get("jurform"))) or None,
             "adresser": [],
+            "benamningar": [],
+            # Storleksklass för antal anställda (t.ex. "0 anställda"). Säger hur sannolikt det är
+            # att bolaget sköter uthyrningen själv; enfastighetsbolag har ofta 0 och en förvaltare.
+            "anstallda": (anstallda or {}).get(str(je.get("anstKl"))) or None,
             "reklamsparr": None,
         })
+        ben = " ".join((a.get("ben") or "").split())
+        if ben and ben.casefold() != (v["namn"] or "").casefold() and ben not in v["benamningar"]:
+            v["benamningar"].append(ben)
         bel = a.get("belagenhetsadress") or {}
         adress = ", ".join(x for x in (bel.get("bGatuAdress"), bel.get("bPostOrt")) if x)
         if adress and adress not in v["adresser"]:
@@ -148,6 +156,7 @@ def main() -> int:
     print(f"Tillåtna juridiska former: {sorted(jurformer[k] for k in tillatna)}")
     reklam = klartexter(scb.get("/kodtabeller/reklamsparrtypkoder"))
     aestat = klartexter(scb.get("/kodtabeller/aestatkoder"))
+    anstallda = klartexter(scb.get("/kodtabeller/anstklkoder"))
     aktiva = {k for k, t in aestat.items() if t.strip().casefold() == cfg["aktiv_status"].casefold()}
     if not aktiva:
         print(f"Hittade ingen arbetsställestatus {cfg['aktiv_status']!r}: {aestat}", file=sys.stderr)
@@ -161,7 +170,8 @@ def main() -> int:
     je_per_nr = {}
     for nr in sorted({a["peOrgNr"] for a in ae}):
         je_per_nr[nr] = scb.get(f"/juridiskaenheter/{nr}")
-    vardar = bygg_vardar(ae, je_per_nr, jurformer, reklam, uteslut, handrattat)
+    vardar = bygg_vardar(ae, je_per_nr, jurformer, reklam, uteslut, handrattat, anstallda)
+    print(f"Anställda: {dict(Counter(v['anstallda'] for v in vardar))}")
     bortvalda = Counter(jurformer.get(str(j.get("jurform")), "okänd") for j in je_per_nr.values()
                         if str(j.get("jurform")) in uteslut)
     print(f"Bortvalda juridiska former (antal enheter): {dict(bortvalda)}")
@@ -170,7 +180,9 @@ def main() -> int:
     nya = [v for v in vardar if v["orgnr"] not in forra and not v["granskad"]]
     skriv_json(DATA / "vardar.json", {"uppdaterad": nu(), "kalla": KALLA, "vardar": vardar})
     (DATA / "nya_vardar.md").write_text(
-        "".join(f"- {v['namn']} ({v['orgnr']}) – {'; '.join(v['adresser'])}\n" for v in nya), encoding="utf-8")
+        "".join(f"- {v['namn']} ({v['orgnr']}, {v['anstallda'] or 'anställda okänt'})"
+                f"{' – ' + ', '.join(v['benamningar']) if v['benamningar'] else ''} – {'; '.join(v['adresser'])}\n"
+                for v in nya), encoding="utf-8")
     print(f"{len(vardar)} hyresvärdar ({len(nya)} nya, ej granskade). {scb.klient.anrop} anrop.")
     return 0
 

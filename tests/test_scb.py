@@ -42,6 +42,15 @@ def test_urval_och_bolag():
     assert v["reklamsparr"] == "Har frånsagt sig reklam"
     assert v["webbplats"] == "https://example.se" and v["granskad"] is True
     assert "tel" not in v and "epost" not in v
+    assert v["anstallda"] is None and v["benamningar"] == []
+
+
+def test_anstallda_och_benamning():
+    je = {"165560000001": {"orgNr": "5560000001", "namn": "X AB", "jurform": "49", "reklamSparrTyp": 2, "anstKl": "1"}}
+    a = {**ae("165560000001"), "ben": "Xhem  Uthyrning"}
+    v = bygg_vardar([a, ae("165560000001")], je, {"49": "Övriga aktiebolag"}, {"2": "Tar emot reklam"}, set(), {},
+                    {"1": "1-4 anställda"})[0]
+    assert v["anstallda"] == "1-4 anställda" and v["benamningar"] == ["Xhem Uthyrning"]
 
 
 def test_tar_emot_reklam_ar_ingen_sparr():
