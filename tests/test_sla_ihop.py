@@ -87,10 +87,29 @@ def test_gatulage():
     assert not behover_uppslag({"lat": 1, "precision": "hus", "datum": "2026-01-01"}, idag)
     assert not behover_uppslag({"lat": 1, "datum": "2026-01-01"}, idag)                     # gammal exakt post
     assert behover_uppslag({"lat": None, "datum": "2027-01-09"}, idag)                     # före gatuläget
-    assert not behover_uppslag({"lat": 1, "precision": "gata", "datum": "2027-01-01"}, idag)
-    assert behover_uppslag({"lat": 1, "precision": "gata", "datum": "2026-12-01"}, idag)   # försök exakt igen
+    assert not behover_uppslag({"lat": 1, "precision": "gata", "datum": "2027-01-01", "v": 2}, idag)
+    assert behover_uppslag({"lat": 1, "precision": "gata", "datum": "2026-12-01", "v": 2}, idag)   # försök exakt igen
+    assert behover_uppslag({"lat": 1, "precision": "gata", "datum": "2027-01-09"}, idag)   # kommunen ej provad
     a = [{"adress": "Nydalavägen 24 B", "ort": "Växjö", "lat": None, "lon": None},
          {"adress": "X 1", "ort": "Växjö", "lat": 56.9, "lon": 14.8},
          {"adress": "Okänd 1", "ort": "Växjö", "lat": None, "lon": None}]
     fyll_position(a, {nyckel("Nydalavägen 24 B", "Växjö"): {"lat": 56.88, "lon": 14.8, "precision": "gata"}})
     assert [x["lage"] for x in a] == ["gata", "hus", None] and a[0]["lat"] == 56.88
+
+
+def test_kommunens_adresspunkter():
+    from vaxjo.geokod import valj_kommunpunkt
+    hus = [{"bokstav": "A", "ort": "Växjö", "lat": 56.89845, "lon": 14.79023},
+           {"bokstav": "B", "ort": "Växjö", "lat": 56.89845, "lon": 14.79049}]
+    assert valj_kommunpunkt(hus, "Nydalavägen 24 B", "Växjö")["lon"] == 14.79049        # rätt uppgång
+    assert valj_kommunpunkt(hus, "Nydalavägen 24B", "Öjaby")["lon"] == 14.79049         # en ort: ortnamnet spelar ingen roll
+    assert valj_kommunpunkt(hus, "Nydalavägen 24 C", "Växjö") is None                    # uppgång finns inte
+    mitt = valj_kommunpunkt(hus, "Nydalavägen 24", "Växjö")                              # inget A/B: husets mitt
+    assert mitt["lon"] == 14.79036 and mitt["precision"] == "hus" and mitt["kalla"] == "Växjö kommun"
+    utan = [{"bokstav": None, "ort": "Rottne", "lat": 57.02, "lon": 14.89}]
+    assert valj_kommunpunkt(utan, "Kopparvägen 4 B", "Rottne")["lat"] == 57.02           # huset utan bokstav
+    tva = [{"bokstav": None, "ort": "Braås", "lat": 57.06, "lon": 15.05}, {"bokstav": None, "ort": "Växjö", "lat": 56.9, "lon": 14.8}]
+    assert valj_kommunpunkt(tva, "Storgatan 1", "Braås")["lat"] == 57.06                 # samma gata på två orter
+    assert valj_kommunpunkt(tva, "Storgatan 1", "Gemla") is None
+    isar = [{"bokstav": None, "ort": "Växjö", "lat": 56.90, "lon": 14.80}, {"bokstav": None, "ort": "Växjö", "lat": 56.95, "lon": 14.80}]
+    assert valj_kommunpunkt(isar, "Långgatan 1", "Växjö") is None                       # för långt isär

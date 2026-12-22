@@ -147,7 +147,7 @@ async function forberedKarta() {
   karta = L.map("karta", { scrollWheelZoom: true }).setView([56.88, 14.81], 11);
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-bidragsgivare',
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-bidragsgivare · adresser: Växjö kommun',
   }).addTo(karta);
   karta.on("moveend", () => { if ($("#utsnitt").checked) visaLista(); });
   karta.on("popupopen", (e) => {

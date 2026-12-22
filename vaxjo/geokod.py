@@ -1,9 +1,11 @@
-"""Steg 1b: slå upp kartposition för annonser som saknar koordinater.
+"""Steg 1b: slå upp kartposition för annonser som saknar koordinater. Svaren cachas i data/cache/geokod.json.
 
-Använder OpenStreetMaps Nominatim (gratis, högst 1 anrop/s, svaren cachas i data/cache/geokod.json).
-Bara träffar där OpenStreetMap har exakt samma husnummer och som ligger inom kommunen godtas.
-Hittas bara gatan lämnas positionen tom – vi placerar aldrig ut en gissning.
-Misslyckade uppslag provas igen efter 30 dagar (OpenStreetMap fylls på hela tiden).
+Ordning:
+1. Växjö kommuns adresspunkter (kommunens öppna kartserver, samma källa som OpenAddresses använder):
+   exakt gata + husnummer (+ uppgång). Precision "hus".
+2. OpenStreetMap (Nominatim, högst 1 anrop/s): exakt husnummer. Precision "hus".
+3. OpenStreetMap: bara gatan, om den heter exakt likadant. Precision "gata" – visas som ungefärligt läge.
+Allt utom exakt hus provas igen efter 30 dagar.
 """
 from __future__ import annotations
 
@@ -15,6 +17,8 @@ from .hamta import DATA, las_config, las_json, skriv_json
 from .natverk import Klient
 
 NOMINATIM = "https://nominatim.openstreetmap.org/search"
+KOMMUN_ADRESSER = "https://gis1.vaxjo.se/arcgis/rest/services/Kartgenerering/Grundkarta/MapServer/100/query"
+CACHE_VERSION = 2   # 2 = kommunens adresspunkter provade
 FORNYA_EFTER = timedelta(days=30)
 MAX_PER_KORNING = 400   # ~7 minuter; resten tas nästa dag
 CACHE = DATA / "cache" / "geokod.json"
@@ -63,8 +67,58 @@ def godkand_gata(svar: dict, gata: str, omrade: dict) -> bool:
     return omrade["min_lat"] <= lat <= omrade["max_lat"] and omrade["min_lng"] <= lon <= omrade["max_lng"]
 
 
-def sla_upp(klient: Klient, adress: str, ort: str, omrade: dict) -> dict | None:
-    """Exakt husnummer i första hand. Annars gatans läge, märkt precision 'gata' (ungefärligt)."""
+def valj_kommunpunkt(traffar: list[dict], adress: str, ort: str) -> dict | None:
+    """traffar: [{'bokstav': 'B'|None, 'ort': 'Växjö', 'lat':…, 'lon':…}] för samma gata + nummer.
+    Uppgång i annonsen: samma uppgång, annars huset utan bokstav. Ingen uppgång i annonsen: huset utan
+    bokstav, annars mitten av husets uppgångar om de ligger nära varandra (< ~100 m)."""
+    nr = husnummer(adress)
+    if not nr or not traffar:
+        return None
+    orter = {t["ort"].casefold() for t in traffar if t.get("ort")}
+    if len(orter) > 1:  # samma gatunamn på flera orter: kräv rätt ort
+        traffar = [t for t in traffar if (t.get("ort") or "").casefold() == (ort or "").casefold()]
+        if not traffar:
+            return None
+    bokstav = nr[1]
+    if bokstav:
+        val = [t for t in traffar if (t.get("bokstav") or "").lower() == bokstav] or \
+              [t for t in traffar if not t.get("bokstav")]
+    else:
+        val = [t for t in traffar if not t.get("bokstav")] or traffar
+    if not val:
+        return None
+    lat = sum(t["lat"] for t in val) / len(val)
+    lon = sum(t["lon"] for t in val) / len(val)
+    if max(abs(t["lat"] - lat) for t in val) > 0.001 or max(abs(t["lon"] - lon) for t in val) > 0.0015:
+        return None  # uppgångarna ligger för långt isär för att vara ett hus
+    return {"lat": round(lat, 6), "lon": round(lon, 6), "kalla": "Växjö kommun", "precision": "hus"}
+
+
+def sla_upp_kommun(klient: Klient, adress: str, ort: str) -> dict | None:
+    gata, nr = gatunamn(adress), husnummer(adress)
+    if not gata or not nr:
+        return None
+    where = (f"UPPER(STREETNAME)=UPPER('{gata.replace(chr(39), chr(39) * 2)}') "
+             f"AND DESIGNATIONNUMBER='{nr[0]}'")
+    svar = klient.json(KOMMUN_ADRESSER, params={
+        "where": where, "outFields": "DESIGNATIONNUMBERLETTER,CITY", "outSR": 4326, "f": "json",
+    })
+    if svar.get("error"):
+        raise RuntimeError(f"Kommunens adresstjänst: {svar['error'].get('message')}")
+    traffar = [{"bokstav": f["attributes"].get("DESIGNATIONNUMBERLETTER"), "ort": f["attributes"].get("CITY"),
+                "lat": f["geometry"]["y"], "lon": f["geometry"]["x"]} for f in svar.get("features", [])]
+    return valj_kommunpunkt(traffar, adress, ort)
+
+
+def sla_upp(klient: Klient, adress: str, ort: str, omrade: dict, kommun: Klient | None = None) -> dict | None:
+    """Kommunens adresspunkter, sedan exakt husnummer i OpenStreetMap, sist gatans läge (precision 'gata')."""
+    if kommun is not None:
+        try:
+            pos = sla_upp_kommun(kommun, adress, ort)
+            if pos:
+                return pos
+        except Exception as e:  # noqa: BLE001 – kommunens tjänst nere: fortsätt med OpenStreetMap
+            print(f"{adress}, {ort}: kommunen: {e}", file=sys.stderr)
     pos = sla_upp_hus(klient, adress, ort, omrade)
     if pos:
         return pos
@@ -98,7 +152,7 @@ def behover_uppslag(post: dict, idag: date) -> bool:
     Poster från före gatuläget (utan 'precision') och utan position provas direkt."""
     if post.get("lat") is not None and post.get("precision", "hus") == "hus":
         return False
-    if post.get("lat") is None and "precision" not in post:
+    if post.get("v") != CACHE_VERSION:
         return True
     return idag - date.fromisoformat(post["datum"]) >= FORNYA_EFTER
 
@@ -123,17 +177,20 @@ def main() -> int:
             att_gora[n] = (a["adress"], a["ort"])
     klient = Klient(paus=1.1, forsok=2)
     klient.session.headers["User-Agent"] = ANVANDARAGENT
+    kommun = Klient(paus=0.3, forsok=2)
+    kommun.session.headers["User-Agent"] = ANVANDARAGENT
     hittade = pa_gata = 0
     for i, (n, (adress, ort)) in enumerate(list(att_gora.items())[:MAX_PER_KORNING]):
         try:
-            pos = sla_upp(klient, adress, ort, omrade)
+            pos = sla_upp(klient, adress, ort, omrade, kommun)
         except Exception as e:  # noqa: BLE001 – ett fel stoppar inte körningen
             print(f"{adress}, {ort}: {e}", file=sys.stderr)
             continue
         gammal = cache.get(n) or {}
         if pos is None and gammal.get("lat") is not None:
             pos = {k: gammal[k] for k in ("lat", "lon", "kalla", "precision") if k in gammal}  # behåll gatuläget
-        cache[n] = {**(pos or {"lat": None, "lon": None, "precision": None}), "datum": idag.isoformat()}
+        cache[n] = {**(pos or {"lat": None, "lon": None, "precision": None}), "datum": idag.isoformat(),
+                    "v": CACHE_VERSION}
         hittade += bool(pos and pos.get("precision") == "hus")
         pa_gata += bool(pos and pos.get("precision") == "gata")
         if i % 25 == 24:
