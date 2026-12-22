@@ -44,10 +44,11 @@ a { color: var(--accent); }
   grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
   background: var(--yta); border: 1px solid var(--linje); border-radius: 8px; padding: 12px;
 }
-.filter label { display: flex; flex-direction: column; font-size: .85rem; color: var(--svag); gap: 4px; }
+.filter label { min-width: 0; display: flex; flex-direction: column; font-size: .85rem; color: var(--svag); gap: 4px; }
 .filter input, .filter select {
   font: inherit; color: var(--text); background: var(--bakgrund);
   border: 1px solid var(--linje); border-radius: 6px; padding: 7px 8px; min-height: 40px;
+  width: 100%; box-sizing: border-box;
 }
 
 .annonser, .vardar, #kallor { list-style: none; padding: 0; margin: 0; }
@@ -75,6 +76,6 @@ a { color: var(--accent); }
 
 @media (max-width: 520px) {
   h1 { font-size: 1.25rem; }
-  .filter { grid-template-columns: 1fr 1fr; }
+  .filter { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .filter label:first-child { grid-column: 1 / -1; }
 }

@@ -50,15 +50,35 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
     kontroll((await sida.locator(".annons").count()) === data.annonser.filter((a) => a.hyra !== null && a.hyra <= 1).length,
       `${namn}: hyresfiltret räknar fel`);
     await sida.fill("input[name=hyra]", "");
+    await sida.fill("input[name=yta_min]", "60");
+    await sida.fill("input[name=yta_max]", "80");
+    kontroll((await sida.locator(".annons").count()) === data.annonser.filter((a) => a.yta !== null && a.yta >= 60 && a.yta <= 80).length,
+      `${namn}: ytfiltret räknar fel`);
+    await sida.fill("input[name=yta_min]", "");
+    await sida.fill("input[name=yta_max]", "");
   }
 
   const bredd = await sida.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
   kontroll(bredd <= 1, `${namn}: sidan scrollar i sidled (${bredd}px)`);
+  const utanfor = await sida.evaluate(() => {
+    const ram = document.querySelector("#filter").getBoundingClientRect();
+    return [...document.querySelectorAll("#filter input, #filter select")].filter((e) => e.getBoundingClientRect().right > ram.right + 1).length;
+  });
+  kontroll(utanfor === 0, `${namn}: ${utanfor} filterfält sticker ut utanför formuläret`);
 
   await sida.click("#flik-vardar");
   await sida.waitForFunction(() => document.querySelector("#vardar-antal").textContent.length > 0);
   kontroll(await sida.isVisible("#vy-vardar"), `${namn}: värdfliken visas inte`);
   kontroll(await sida.isHidden("#vy-lagenheter"), `${namn}: lägenhetslistan döljs inte på värdfliken`);
+  const vardlank = sida.locator("[data-vard]").first();
+  if (await vardlank.count()) {
+    const vard = await vardlank.getAttribute("data-vard");
+    await vardlank.click();
+    await sida.waitForFunction(() => !document.querySelector("#vy-lagenheter").hidden);
+    const visade = await sida.locator(".annons").count();
+    kontroll(visade > 0 && visade === data.annonser.filter((a) => [a.adress, a.omrade, a.ort, a.hyresvard, ...a.kallor.map((k) => k.namn)]
+      .join(" ").toLowerCase().includes(vard.toLowerCase())).length, `${namn}: länken från värden till annonserna fungerar inte`);
+  }
 
   kontroll(konsol.length === 0, `${namn}: fel i konsolen: ${konsol.join(" | ")}`);
   await ctx.close();

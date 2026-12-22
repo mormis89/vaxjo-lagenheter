@@ -32,6 +32,8 @@ function filtrera() {
     // Saknas uppgiften visas annonsen inte när man filtrerar på den (null räknas annars som 0).
     if (f.rum && (a.rum === null || a.rum < Number(f.rum))) return false;
     if (f.hyra && (a.hyra === null || a.hyra > Number(f.hyra))) return false;
+    if (f.yta_min && (a.yta === null || a.yta < Number(f.yta_min))) return false;
+    if (f.yta_max && (a.yta === null || a.yta > Number(f.yta_max))) return false;
     if (sok) {
       const t = [a.adress, a.omrade, a.ort, a.hyresvard, ...a.kallor.map((k) => k.namn)].join(" ").toLowerCase();
       if (!t.includes(sok)) return false;
@@ -95,22 +97,31 @@ async function laddaVardar() {
     vardar = svar.ok ? await svar.json() : { vardar: [] };
   } catch { vardar = { vardar: [] }; }
   const v = vardar.vardar || [];
-  $("#vardar-antal").textContent = v.length ? `${v.length} hyresbolag` : "Listan är inte hämtad än.";
+  $("#vardar-antal").textContent = v.length ? `${v.length} hyresvärdar` : "Listan är inte byggd än.";
   $("#vardar").innerHTML = v.map((x) => {
     const webb = safeUrl(x.webbplats);
-    const kalla = data.kallor.find((k) => k.id === x.annonskalla);
+    const antal = x.annonser
+      ? `<a class="etikett ny" href="#lagenheter" data-vard="${esc(x.namn)}">${x.annonser} lediga</a>`
+      : '<span class="etikett">Inget ledigt just nu</span>';
+    const via = x.kallor.length && !webb ? `<span class="etikett">Annonserar via ${x.kallor.map(esc).join(", ")}</span>` : "";
     return `<li class="vard">
-      <h2>${esc(x.namn || "Namn saknas")}</h2>
-      <p class="adress">${x.adresser.length ? x.adresser.map(esc).join(" · ") : "Adress saknas"} · ${esc(x.orgnr)}</p>
+      <h2>${webb ? `<a href="${esc(webb)}" rel="noopener" target="_blank">${esc(x.namn)}</a>` : esc(x.namn)}</h2>
       <div class="etiketter">
-        ${kalla ? `<span class="etikett ny">Annonser hämtas (${esc(kalla.namn)})</span>` : ""}
-        ${webb ? `<a class="etikett" href="${esc(webb)}" rel="noopener" target="_blank">Webbplats</a>` : ""}
-        ${x.reklamsparr ? `<span class="etikett sparr" title="Bolaget har frånsagt sig reklam">${esc(x.reklamsparr)}</span>` : ""}
+        ${antal}${via}
+        ${x.reklamsparr ? `<span class="etikett sparr" title="Uppgift från SCB">${esc(x.reklamsparr)}</span>` : ""}
       </div>
       ${x.anteckning ? `<p class="fler-kallor">${esc(x.anteckning)}</p>` : ""}
     </li>`;
   }).join("");
-  $("#vardar-kalla").textContent = vardar.kalla ? `Källa: ${vardar.kalla}${vardar.uppdaterad ? ", hämtad " + datum(vardar.uppdaterad.slice(0, 10)) : ""}.` : "";
+  $("#vardar").addEventListener("click", (e) => {
+    const l = e.target.closest("[data-vard]");
+    if (!l) return;
+    const form = $("#filter");
+    form.reset();
+    form.elements.sok.value = l.dataset.vard;
+    visaAnnonser();
+  });
+  $("#vardar-kalla").textContent = vardar.kalla ? `Bolag från ${vardar.kalla}${vardar.uppdaterad ? ", hämtad " + datum(vardar.uppdaterad.slice(0, 10)) : ""}.` : "";
 }
 
 function visaVy() {

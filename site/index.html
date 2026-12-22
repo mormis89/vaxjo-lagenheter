@@ -41,6 +41,8 @@
         </label>
         <label>Minst rum <input type="number" name="rum" min="1" max="8" step="1" inputmode="numeric"></label>
         <label>Högst hyra <input type="number" name="hyra" min="0" step="500" inputmode="numeric" placeholder="kr/mån"></label>
+        <label>Minst yta <input type="number" name="yta_min" min="0" step="5" inputmode="numeric" placeholder="m²"></label>
+        <label>Högst yta <input type="number" name="yta_max" min="0" step="5" inputmode="numeric" placeholder="m²"></label>
         <label>Sortera
           <select name="sortera">
             <option value="nyast">Nyast först</option>
@@ -55,8 +57,8 @@
     </section>
 
     <section id="vy-vardar" aria-labelledby="flik-vardar" hidden>
-      <p>Hyresbolag i Växjö kommun enligt SCB:s företagsregister (näringsgren: uthyrning av egna bostäder).
-        Bolag vars annonser redan hämtas är markerade. Övriga kontaktar du via deras webbplats.</p>
+      <p>Hyresvärdar i Växjö kommun som har lediga lägenheter här eller en egen webbplats.
+        Fler hittas via SCB:s företagsregister och läggs till när vi har kontrollerat var de annonserar.</p>
       <p class="antal" id="vardar-antal"></p>
       <ul class="vardar" id="vardar"></ul>
       <p class="kalla" id="vardar-kalla"></p>

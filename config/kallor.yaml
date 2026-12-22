@@ -16,6 +16,7 @@ standard:
 kallor:
   - id: vidingehem
     namn: Vidingehem (Boplats Växjö)
+    webbplats: https://www.vidingehem.se
     hyresvard: Vidingehem
     plattform: momentum
     aktiv: true
@@ -30,6 +31,7 @@ kallor:
 
   - id: k2a
     namn: K2A
+    webbplats: https://k2a.se
     hyresvard: K2A
     plattform: momentum
     aktiv: true
@@ -41,6 +43,7 @@ kallor:
 
   - id: heimstaden
     namn: Heimstaden
+    webbplats: https://heimstaden.com/se/
     hyresvard: Heimstaden
     plattform: heimstaden
     aktiv: true
@@ -48,6 +51,7 @@ kallor:
 
   - id: brinova
     namn: Brinova
+    webbplats: https://www.brinova.se
     hyresvard: Brinova
     plattform: ledigt
     aktiv: true
@@ -56,6 +60,7 @@ kallor:
 
   - id: cafastigheter
     namn: CA Fastigheter
+    webbplats: https://cafastigheter.se
     hyresvard: CA Fastigheter
     plattform: ledigt
     aktiv: true
@@ -64,6 +69,7 @@ kallor:
 
   - id: victoriahem
     namn: Victoriahem
+    webbplats: https://www.victoriahem.se
     hyresvard: Victoriahem
     plattform: ledigt
     aktiv: true
@@ -72,6 +78,7 @@ kallor:
 
   - id: sveafastigheter
     namn: Sveafastigheter
+    webbplats: https://www.sveafastigheter.se
     hyresvard: Sveafastigheter
     plattform: ledigt
     aktiv: true
@@ -81,6 +88,7 @@ kallor:
   # Bevakas: listorna var tomma vid kartläggningen 2026-12-22.
   - id: nivika
     namn: Nivika
+    webbplats: https://nivika.se
     hyresvard: Nivika
     plattform: ledigt
     aktiv: true
@@ -90,6 +98,7 @@ kallor:
 
   - id: m2gruppen
     namn: M2 Gruppen
+    webbplats: https://www.m2gruppen.se
     hyresvard: M2 Gruppen
     plattform: ledigt
     aktiv: true
@@ -99,6 +108,7 @@ kallor:
 
   - id: kfastigheter
     namn: K-Fastigheter
+    webbplats: https://www.k-fastigheter.se
     hyresvard: K-Fastigheter
     plattform: ledigt
     aktiv: true
@@ -112,12 +122,16 @@ kallor:
     plattform: homeq
     aktiv: true
     kommun: Växjö
-    # Bolag vars namn inte innehåller "AB", "Fastighet" o.d. men som är kända bolag (inte privatpersoner).
-    kanda_bolag: [Lansa, NeoBo]
+    # Kända bolag (inte privatpersoner) vars namn inte innehåller "AB", "Fastighet" o.d.,
+    # med webbplats för hyresvärdsfliken.
+    kanda_bolag:
+      Lansa: https://www.lansa.se
+      NeoBo: https://www.neobo.se
     omrade: {min_lat: 56.55, min_lng: 14.25, max_lat: 57.25, max_lng: 15.35}
 
   - id: sbs
     namn: SBS Student
+    webbplats: https://sbsstudent.se
     hyresvard: SBS Student
     plattform: sbs
     aktiv: true
@@ -125,6 +139,7 @@ kallor:
 
   - id: famera
     namn: Famera
+    webbplats: https://famera.se
     hyresvard: Famera
     plattform: famera
     aktiv: true
@@ -134,6 +149,7 @@ kallor:
 
   - id: nordiccare
     namn: Nordic Care
+    webbplats: https://www.nordiccare.se
     hyresvard: Nordic Care
     plattform: nordiccare
     aktiv: true
@@ -143,6 +159,7 @@ kallor:
 
   - id: rappe
     namn: Rappe Fastigheter
+    webbplats: https://rappefastigheter.com
     hyresvard: Rappe Fastigheter
     plattform: rappe
     aktiv: true

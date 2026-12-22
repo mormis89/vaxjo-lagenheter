@@ -24,10 +24,10 @@
   webbplats: https://www.nivika.se
   annonskalla: nivika
 "556712-4432":
-  webbplats: https://rappefastigheter.se
+  webbplats: https://rappefastigheter.com
   annonskalla: rappe
 "556793-5761":
-  webbplats: https://rappefastigheter.se
+  webbplats: https://rappefastigheter.com
   annonskalla: rappe
 "556738-5652":
   webbplats: https://famera.se
@@ -39,6 +39,6 @@
   webbplats: https://www.nordiccare.se
   annonskalla: nordiccare
 "559048-2740":
-  webbplats: https://joshus.se
+  webbplats: null   # joshus.se har bara lägenheter i Hovmantorp (Lessebo kommun)
   annonskalla: null
   anteckning: egen lista med lediga objekt, men bara i Hovmantorp och inte uppdaterad sedan 2021 (kontrollerat 2026-12-22)
