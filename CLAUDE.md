@@ -34,6 +34,7 @@ npm ci && node tests/roktest.mjs       # röktest av _site/
 ```
 
 ## Regler
+- Inget får kosta pengar: inga betaltjänster, inga betalda API-anrop (inte heller via Composio, Google Maps e.d.), inga konton med kortkrav.
 - Driften får aldrig bero på AI, en lokal dator eller tillfälliga filer. Allt beständigt ligger i repot; nycklar i GitHub Secrets.
 - Ett fel i en källa får inte stoppa andra eller radera data: förra resultatet behålls. Tomt svar från en tidigare full källa godtas först efter 3 körningar i rad (utom `tom_ok`).
 - Var snäll mot källorna: paus mellan anrop, respektera Retry-After, cacha detaljsidor och hämta bara nya.
