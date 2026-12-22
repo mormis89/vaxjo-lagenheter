@@ -82,7 +82,7 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
     kontroll((await sida.locator(".leaflet-marker-icon").count()) > 0, `${namn}: inga prickar på kartan`);
     // "Visa på kartan" öppnar en popup; "Visa i listan" i popupen hittar tillbaka.
     await sida.locator(".visapakarta").first().click();
-    await sida.waitForSelector(".leaflet-popup", { timeout: 5000 }).catch(() => {});
+    await sida.waitForSelector(".leaflet-popup", { timeout: 15000 }).catch(() => {});
     kontroll(await sida.isVisible(".leaflet-popup"), `${namn}: "Visa på kartan" öppnar ingen popup`);
     await sida.check("#utsnitt");
     const iUtsnitt = await sida.locator(".annons").count();

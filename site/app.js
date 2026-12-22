@@ -211,6 +211,8 @@ function visaPaKartan(id) {
   if ($("#kartkolumn").hidden) vaxlaKarta();
   $("#karta").scrollIntoView({ behavior: "smooth", block: "nearest" });
   kartlager.zoomToShowLayer(m, () => m.openPopup());
+  // Hinner kartanimationen inte klart (långsam enhet) försöker vi en gång till.
+  setTimeout(() => { if (!m.isPopupOpen()) kartlager.zoomToShowLayer(m, () => m.openPopup()); }, 1500);
 }
 
 function visaIListan(id) {
