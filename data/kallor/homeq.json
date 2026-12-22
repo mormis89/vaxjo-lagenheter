@@ -1,6 +1,25 @@
 {
- "hamtad": "2026-12-22T15:01:41+00:00",
+ "hamtad": "2026-12-22T17:56:26+00:00",
  "annonser": [
+  {
+   "id": "homeq:301421",
+   "kalla": "homeq",
+   "hyresvard": "NeoBo",
+   "typ": "bostad",
+   "adress": "Kungsvägen 112A",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 1.0,
+   "yta": 37.0,
+   "hyra": 5350,
+   "inflytt": "2027-03-01",
+   "sista_ansokan": null,
+   "url": "https://www.homeq.se/lagenhet/301421-1rum-växjö-kronobergs-län-kungsvägen-112a",
+   "lat": 56.8974283,
+   "lon": 14.8031001,
+   "privat": null
+  },
   {
    "id": "homeq:301360",
    "kalla": "homeq",

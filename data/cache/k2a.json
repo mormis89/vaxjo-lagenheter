@@ -863,12 +863,6 @@
   "lgh_nr": "1103",
   "sista_ansokan": "2026-12-27"
  },
- "vvWQRHdjW6hxqX6b9FMp79vH": {
-  "adress": "Dragonvägen 3",
-  "ort": "Örebro",
-  "lgh_nr": "1113",
-  "sista_ansokan": "2026-12-27"
- },
  "bRJR77yDHKKMvrKggbqwY8mm": {
   "adress": "Hejaregatan 11 B",
   "ort": "Växjö",
@@ -1091,12 +1085,6 @@
   "lgh_nr": "1013",
   "sista_ansokan": "2026-12-27"
  },
- "MYqCgckYWBJGqBMJQX6bBvPx": {
-  "adress": "Tybblegatan 108 C",
-  "ort": "Örebro",
-  "lgh_nr": "1204",
-  "sista_ansokan": "2026-12-27"
- },
  "k9rrXyxYCxqGpjxpw6xRpr9q": {
   "adress": "Rotgränd 5",
   "ort": "Umeå",
@@ -1215,12 +1203,6 @@
   "adress": "Gripengatan 13 01",
   "ort": "Järfälla",
   "lgh_nr": "1502",
-  "sista_ansokan": "2026-12-26"
- },
- "gqKQJwxHGXbxhQdjVYgbkMh7": {
-  "adress": "Grönborgsgatan 18",
-  "ort": "Sundsvall",
-  "lgh_nr": "1118",
   "sista_ansokan": "2026-12-26"
  },
  "DvMJ7dyV8j6kJKmtMhRcK4vj": {
@@ -1577,12 +1559,6 @@
   "lgh_nr": "1208",
   "sista_ansokan": "2026-12-24"
  },
- "kPfYMjm7qHYhHrCvVJqtb7qG": {
-  "adress": "Stenhammarsvägen 25",
-  "ort": "Gävle",
-  "lgh_nr": "1106",
-  "sista_ansokan": "2026-12-24"
- },
  "cMRgpkck7H7p4rQBvck9WT46": {
   "adress": "Gyrogatan 5",
   "ort": "Örebro",
@@ -1817,12 +1793,6 @@
   "lgh_nr": null,
   "sista_ansokan": "2026-12-23"
  },
- "RWvBWbfK8JQBxJKGRypRV4tv": {
-  "adress": "Ångermannagatan 1 C",
-  "ort": "Vällingby",
-  "lgh_nr": "1003",
-  "sista_ansokan": "2026-12-23"
- },
  "JgyQD46ykxWwTxyBdHBTYcKV": {
   "adress": "Åkermanskulle 4",
   "ort": "Gävle",
@@ -1851,6 +1821,12 @@
   "adress": "Havsfrugatan 7",
   "ort": "Västerås",
   "lgh_nr": "1005",
+  "sista_ansokan": "2026-12-28"
+ },
+ "vtppHQDBWBxyKyPJtByjyXYM": {
+  "adress": "Ångermannagatan 1 B",
+  "ort": "Vällingby",
+  "lgh_nr": "1010",
   "sista_ansokan": "2026-12-28"
  }
 }

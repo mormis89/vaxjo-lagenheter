@@ -2206,5 +2206,13 @@
   "precision": "gata",
   "datum": "2026-12-22",
   "v": 2
+ },
+ "hemvägen|växjö": {
+  "lat": 56.880782,
+  "lon": 14.826133,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-22",
+  "v": 2
  }
 }

@@ -1,11 +1,11 @@
 {
- "uppdaterad": "2026-12-22T15:04:00+00:00",
+ "uppdaterad": "2026-12-22T17:56:58+00:00",
  "kallor": [
   {
    "id": "vidingehem",
    "namn": "Vidingehem (Boplats Växjö)",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T15:00:55+00:00",
+   "senast_lyckad": "2026-12-22T17:55:40+00:00",
    "antal": 304,
    "fel": false
   },
@@ -13,7 +13,7 @@
    "id": "k2a",
    "namn": "K2A",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T15:01:01+00:00",
+   "senast_lyckad": "2026-12-22T17:55:47+00:00",
    "antal": 24,
    "fel": false
   },
@@ -21,7 +21,7 @@
    "id": "heimstaden",
    "namn": "Heimstaden",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T15:01:03+00:00",
+   "senast_lyckad": "2026-12-22T17:55:49+00:00",
    "antal": 22,
    "fel": false
   },
@@ -29,7 +29,7 @@
    "id": "brinova",
    "namn": "Brinova",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T15:01:08+00:00",
+   "senast_lyckad": "2026-12-22T17:55:54+00:00",
    "antal": 24,
    "fel": false
   },
@@ -37,7 +37,7 @@
    "id": "cafastigheter",
    "namn": "CA Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T15:01:15+00:00",
+   "senast_lyckad": "2026-12-22T17:56:01+00:00",
    "antal": 10,
    "fel": false
   },
@@ -45,7 +45,7 @@
    "id": "victoriahem",
    "namn": "Victoriahem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T15:01:21+00:00",
+   "senast_lyckad": "2026-12-22T17:56:07+00:00",
    "antal": 13,
    "fel": false
   },
@@ -61,7 +61,7 @@
    "id": "nivika",
    "namn": "Nivika",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T15:01:24+00:00",
+   "senast_lyckad": "2026-12-22T17:56:10+00:00",
    "antal": 0,
    "fel": false
   },
@@ -69,7 +69,7 @@
    "id": "m2gruppen",
    "namn": "M2 Gruppen",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T15:01:27+00:00",
+   "senast_lyckad": "2026-12-22T17:56:13+00:00",
    "antal": 0,
    "fel": false
   },
@@ -77,7 +77,7 @@
    "id": "kfastigheter",
    "namn": "K-Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T15:01:35+00:00",
+   "senast_lyckad": "2026-12-22T17:56:21+00:00",
    "antal": 0,
    "fel": false
   },
@@ -85,23 +85,23 @@
    "id": "homeq",
    "namn": "HomeQ",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T15:01:41+00:00",
-   "antal": 66,
+   "senast_lyckad": "2026-12-22T17:56:26+00:00",
+   "antal": 67,
    "fel": false
   },
   {
    "id": "qasa",
    "namn": "Qasa",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T15:01:43+00:00",
-   "antal": 68,
+   "senast_lyckad": "2026-12-22T17:56:31+00:00",
+   "antal": 65,
    "fel": false
   },
   {
    "id": "sbs",
    "namn": "SBS Student",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T15:01:57+00:00",
+   "senast_lyckad": "2026-12-22T17:56:44+00:00",
    "antal": 6,
    "fel": false
   },
@@ -109,7 +109,7 @@
    "id": "famera",
    "namn": "Famera",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T15:01:57+00:00",
+   "senast_lyckad": "2026-12-22T17:56:45+00:00",
    "antal": 7,
    "fel": false
   },
@@ -117,7 +117,7 @@
    "id": "nordiccare",
    "namn": "Nordic Care",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T15:02:03+00:00",
+   "senast_lyckad": "2026-12-22T17:56:49+00:00",
    "antal": 2,
    "fel": false
   },
@@ -125,7 +125,7 @@
    "id": "batten",
    "namn": "Batten Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T15:02:05+00:00",
+   "senast_lyckad": "2026-12-22T17:56:51+00:00",
    "antal": 11,
    "fel": false
   },
@@ -133,7 +133,7 @@
    "id": "varendshem",
    "namn": "Värendshem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T15:02:06+00:00",
+   "senast_lyckad": "2026-12-22T17:56:52+00:00",
    "antal": 5,
    "fel": false
   },
@@ -141,7 +141,7 @@
    "id": "rappe",
    "namn": "Rappe Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T15:02:10+00:00",
+   "senast_lyckad": "2026-12-22T17:56:57+00:00",
    "antal": 5,
    "fel": false
   }
@@ -10605,6 +10605,36 @@
    "tatort": true
   },
   {
+   "id": "qasa:1532963",
+   "kalla": "qasa",
+   "hyresvard": null,
+   "typ": "bostad",
+   "adress": "Hemvägen",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 2.0,
+   "yta": 55.0,
+   "hyra": 6513,
+   "inflytt": null,
+   "sista_ansokan": null,
+   "url": "https://qasa.com/se/sv/home/1532963",
+   "lat": 56.880782,
+   "lon": 14.826133,
+   "privat": true,
+   "lage": "gata",
+   "kallor": [
+    {
+     "kalla": "qasa",
+     "namn": "Qasa",
+     "url": "https://qasa.com/se/sv/home/1532963"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-22",
+   "tatort": true
+  },
+  {
    "id": "qasa:1529550",
    "kalla": "qasa",
    "hyresvard": null,
@@ -10935,6 +10965,36 @@
    "tatort": true
   },
   {
+   "id": "qasa:1525553",
+   "kalla": "qasa",
+   "hyresvard": null,
+   "typ": "bostad",
+   "adress": "Storgatan",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 1.0,
+   "yta": 30.0,
+   "hyra": 6900,
+   "inflytt": "2027-01-01",
+   "sista_ansokan": null,
+   "url": "https://qasa.com/se/sv/home/1525553",
+   "lat": 56.878955,
+   "lon": 14.797322,
+   "privat": true,
+   "lage": "gata",
+   "kallor": [
+    {
+     "kalla": "qasa",
+     "namn": "Qasa",
+     "url": "https://qasa.com/se/sv/home/1525553"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-22",
+   "tatort": true
+  },
+  {
    "id": "qasa:1525433",
    "kalla": "qasa",
    "hyresvard": null,
@@ -11085,6 +11145,36 @@
    "tatort": false
   },
   {
+   "id": "qasa:1523590",
+   "kalla": "qasa",
+   "hyresvard": null,
+   "typ": "bostad",
+   "adress": "Tingsrydsvägen",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 3.0,
+   "yta": 45.0,
+   "hyra": 7000,
+   "inflytt": "2027-01-01",
+   "sista_ansokan": null,
+   "url": "https://qasa.com/se/sv/home/1523590",
+   "lat": 56.851833,
+   "lon": 14.851366,
+   "privat": true,
+   "lage": "gata",
+   "kallor": [
+    {
+     "kalla": "qasa",
+     "namn": "Qasa",
+     "url": "https://qasa.com/se/sv/home/1523590"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-22",
+   "tatort": true
+  },
+  {
    "id": "qasa:1523046",
    "kalla": "qasa",
    "hyresvard": null,
@@ -11168,36 +11258,6 @@
      "kalla": "qasa",
      "namn": "Qasa",
      "url": "https://qasa.com/se/sv/home/1522088"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-22",
-   "tatort": true
-  },
-  {
-   "id": "qasa:1521864",
-   "kalla": "qasa",
-   "hyresvard": null,
-   "typ": "bostad",
-   "adress": "Norra Doktorsgatan",
-   "omrade": null,
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 1.0,
-   "yta": 22.0,
-   "hyra": 6700,
-   "inflytt": "2027-01-01",
-   "sista_ansokan": null,
-   "url": "https://qasa.com/se/sv/home/1521864",
-   "lat": 56.882253,
-   "lon": 14.793897,
-   "privat": true,
-   "lage": "gata",
-   "kallor": [
-    {
-     "kalla": "qasa",
-     "namn": "Qasa",
-     "url": "https://qasa.com/se/sv/home/1521864"
     }
    ],
    "andra_id": [],
@@ -11888,36 +11948,6 @@
      "kalla": "qasa",
      "namn": "Qasa",
      "url": "https://qasa.com/se/sv/home/1470478"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-22",
-   "tatort": true
-  },
-  {
-   "id": "qasa:1463835",
-   "kalla": "qasa",
-   "hyresvard": null,
-   "typ": "bostad",
-   "adress": "Liedbergsgatan",
-   "omrade": null,
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 1.0,
-   "yta": 32.0,
-   "hyra": 6190,
-   "inflytt": null,
-   "sista_ansokan": null,
-   "url": "https://qasa.com/se/sv/home/1463835",
-   "lat": 56.887934,
-   "lon": 14.79994,
-   "privat": true,
-   "lage": "gata",
-   "kallor": [
-    {
-     "kalla": "qasa",
-     "namn": "Qasa",
-     "url": "https://qasa.com/se/sv/home/1463835"
     }
    ],
    "andra_id": [],
@@ -13388,6 +13418,36 @@
      "kalla": "homeq",
      "namn": "HomeQ",
      "url": "https://www.homeq.se/lagenhet/94123-1rum-växjö-kronobergs-län-vintervägen-2-b"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-22",
+   "tatort": true
+  },
+  {
+   "id": "homeq:301421",
+   "kalla": "homeq",
+   "hyresvard": "NeoBo",
+   "typ": "bostad",
+   "adress": "Kungsvägen 112A",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 1.0,
+   "yta": 37.0,
+   "hyra": 5350,
+   "inflytt": "2027-03-01",
+   "sista_ansokan": null,
+   "url": "https://www.homeq.se/lagenhet/301421-1rum-växjö-kronobergs-län-kungsvägen-112a",
+   "lat": 56.8974283,
+   "lon": 14.8031001,
+   "privat": null,
+   "lage": "hus",
+   "kallor": [
+    {
+     "kalla": "homeq",
+     "namn": "HomeQ",
+     "url": "https://www.homeq.se/lagenhet/301421-1rum-växjö-kronobergs-län-kungsvägen-112a"
     }
    ],
    "andra_id": [],
