@@ -1,0 +1,114 @@
+[
+ {
+  "_id": "15dc79b2-33d4-41d3-8b73-5f572a60d3ad",
+  "address": "Storgatan 10B, Lgh 1201",
+  "area": "Vislanda",
+  "city": "Alvesta",
+  "livingArea": 62,
+  "moveInDate": {
+   "type": "negotiable"
+  },
+  "priceOption": {
+   "price": 5100,
+   "priceDisplayOption": "price"
+  },
+  "propertyFeatures": [
+   {
+    "_key": "d4f4f147fc5f",
+    "feature": "bathroom"
+   },
+   {
+    "_key": "79f7e8cbb4f8",
+    "feature": "parking"
+   },
+   {
+    "_key": "983d4e8fb3f8",
+    "feature": "balcony"
+   }
+  ],
+  "rooms": 2,
+  "slug": {
+   "_type": "slug",
+   "current": "storgatan-10b-lgh-1201"
+  }
+ },
+ {
+  "_id": "182de285-5739-4477-a0eb-4c9ebf108e1b",
+  "address": "Källstigen 8A",
+  "area": "Östra",
+  "city": "Alvesta",
+  "livingArea": 75,
+  "moveInDate": {
+   "date": "2025-05-01",
+   "type": "date"
+  },
+  "priceOption": {
+   "price": 6399,
+   "priceDisplayOption": "price"
+  },
+  "propertyFeatures": [
+   {
+    "_key": "15f9e6447f12",
+    "feature": "washing_machine"
+   },
+   {
+    "_key": "50697ae15cac",
+    "feature": "patio"
+   },
+   {
+    "_key": "7c98ed259d95",
+    "feature": "internet"
+   },
+   {
+    "_key": "581a64d653d3",
+    "feature": "dryer"
+   },
+   {
+    "_key": "a36d595b6b6b",
+    "feature": "bathroom"
+   }
+  ],
+  "rooms": 2,
+  "slug": {
+   "_type": "slug",
+   "current": "kaellstigen-8a"
+  }
+ },
+ {
+  "_id": "1bfb5f93-de1c-4a01-b212-eb68004a7651",
+  "address": "Storgatan 8, 34250 Vislanda",
+  "area": "Vislanda",
+  "city": "Alvesta",
+  "livingArea": 78,
+  "moveInDate": {
+   "type": "negotiable"
+  },
+  "priceOption": {
+   "price": 6900,
+   "priceDisplayOption": "price"
+  },
+  "propertyFeatures": [
+   {
+    "_key": "d4f4f147fc5f",
+    "feature": "bathroom"
+   },
+   {
+    "_key": "79f7e8cbb4f8",
+    "feature": "parking"
+   },
+   {
+    "_key": "983d4e8fb3f8",
+    "feature": "balcony"
+   },
+   {
+    "_key": "f1fec100055a",
+    "feature": "dishwasher"
+   }
+  ],
+  "rooms": 3,
+  "slug": {
+   "_type": "slug",
+   "current": "storgatan-8-34250-vislanda"
+  }
+ }
+]

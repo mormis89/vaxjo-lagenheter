@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import re
+from urllib.parse import quote, urljoin
 
 from bs4 import BeautifulSoup
 
@@ -309,3 +310,136 @@ def tolka_hyreshuset(html_text: str, kalla: dict) -> list[dict]:
 
 def hamta_hyreshuset(klient, kalla, cache, i_kommunen):
     return [a for a in tolka_hyreshuset(klient.text(kalla["lista"]), kalla) if i_kommunen(a["ort"])]
+
+
+# ---------- HSB (kommunens hyresrättssida; ett kort per ledig lägenhet) ----------
+HSB_TYPER = {"senior*": "senior", "senior": "senior", "ungdom": "ungdom"}
+
+
+def tolka_hsb(html_text: str, kalla: dict) -> list[dict]:
+    soup = BeautifulSoup(html_text, "html.parser")
+    lista = soup.select_one("#show-rentals")
+    if lista is None:
+        raise RuntimeError("HSB: hittade inte annonslistan – sidan har nog gjorts om")
+    ut = []
+    for kort in lista.select(".apartment-block"):
+        detaljer = kort.select_one(".apartment-block__details")
+        rubrik = detaljer.select_one("h4")
+        lank = rubrik.find_parent("a")["href"]
+        plats = rensa(detaljer.select_one(".apartment-block__details-location").get_text())   # "Växjö, Hov"
+        rad = rensa(detaljer.get_text(" "))                    # "… 2 rok | 58,0 kvm | Vån 2 | Hyra 10 107 kr …"
+        m_yta = re.search(r"(\d+(?:[.,]\d+)?)\s*kvm", rad)
+        m_hyra = re.search(r"Hyra\s+(\d[\d ]*)\s*kr", rad)
+        inflytt = detaljer.select_one(".apartment-block__details-movedate")
+        sista = kort.select_one(".apartment-block__showtimes")
+        banner = kort.select_one(".apartment-block__banner")
+        har = {rensa(k.get_text()).lower() for k in kort.select(".apartment-block__details-keyworditem")}
+        ort, _, omrade = plats.partition(",")
+        ut.append(annons(
+            id=f"{kalla['id']}:{lank.split('/fastigheter/')[-1].strip('/').replace('/', '-')}", kalla=kalla["id"],
+            hyresvard=kalla["hyresvard"],
+            typ=HSB_TYPER.get(rensa(banner.get_text()).lower() if banner else "", "bostad"),
+            adress=rensa(rubrik.get_text()), ort=ort.strip() or None, omrade=omrade.strip() or None,
+            rum=rum(rad), yta=tal(m_yta.group(1)) if m_yta else None,
+            hyra=heltal(m_hyra.group(1)) if m_hyra else None,
+            inflytt=iso_datum(inflytt.get_text() if inflytt else None),
+            sista_ansokan=iso_datum(sista.get_text() if sista else None),
+            balkong="balkong" in har or None, uteplats="uteplats" in har or None,
+            url=urljoin(kalla["lista"], lank),
+        ))
+    return ut
+
+
+def hamta_hsb(klient, kalla, cache, i_kommunen):
+    return [a for a in tolka_hsb(klient.text(kalla["lista"]), kalla) if i_kommunen(a["ort"])]
+
+
+# ---------- Evedalum (öppet Sanity-API bakom evedalum.se) ----------
+EVEDALUM_API = "https://vohg1uga.api.sanity.io/v2024-01-01/data/query/production"
+EVEDALUM_FRAGA = ('*[_type=="property" && propertyType=="residence" && availability!="rented"]'
+                  '{_id,address,area,city,livingArea,rooms,priceOption,moveInDate,slug,propertyFeatures}')
+
+
+def tolka_evedalum(poster: list[dict], kalla: dict) -> list[dict]:
+    ut = []
+    for p in poster:
+        adress, _, lgh = rensa(p.get("address")).partition(", Lgh ")
+        pris = p.get("priceOption") or {}
+        har = {f.get("feature") for f in p.get("propertyFeatures") or []}
+        ut.append(annons(
+            id=f"{kalla['id']}:{p['_id']}", kalla=kalla["id"], hyresvard=kalla["hyresvard"], typ="bostad",
+            adress=adress or None, lgh_nr=lgh or None, ort=rensa(p.get("city")) or None,
+            omrade=rensa(p.get("area")) or None, rum=tal(p.get("rooms")), yta=tal(p.get("livingArea")),
+            hyra=heltal(pris.get("price")) if pris.get("priceDisplayOption") == "price" else None,
+            inflytt=iso_datum((p.get("moveInDate") or {}).get("date")),
+            balkong="balcony" in har or None, uteplats="patio" in har or None,
+            url=f"{kalla['webbplats']}/sv/property/{quote((p.get('slug') or {}).get('current', ''))}",
+        ))
+    return ut
+
+
+def hamta_evedalum(klient, kalla, cache, i_kommunen):
+    poster = klient.json(EVEDALUM_API, params={"query": EVEDALUM_FRAGA})["result"]
+    return [a for a in tolka_evedalum(poster, kalla) if i_kommunen(a["ort"])]
+
+
+# ---------- Axcell (en sida med grupper per fastighet, i flera städer) ----------
+def tolka_axcell(html_text: str, kalla: dict) -> list[dict]:
+    grupper = BeautifulSoup(html_text, "html.parser").select("div.group_skal")
+    if not grupper:
+        raise RuntimeError("Axcell: hittade inga fastigheter – sidan har nog gjorts om")
+    ut = []
+    for grupp in grupper:
+        stad = grupp.select_one(".city_name")
+        for rad in grupp.select(".product_wrapper"):
+            namn = rensa(rad.select_one(".prod_name").get_text())        # "Köpmansgatan 7, 1104"
+            adress, _, lgh = namn.partition(", ")
+            text = rensa(rad.get_text(" "))
+            mer = rad.find_next_sibling("div", class_="more_info22")
+            m_yta = re.search(r"(\d+(?:[.,]\d+)?)\s*kvm", text)
+            m_hyra = re.search(r"Hyra:\s*(\d[\d ]*)\s*kr", text)
+            m_till = re.search(r"Tillträde:\s*(\d{4}-\d{2}-\d{2}|\d{1,2} \w+,? \d{4})",
+                               rensa(mer.get_text(" ")) if mer else "")
+            ut.append(annons(
+                id=f"{kalla['id']}:{re.sub(chr(92) + 'W+', '-', namn.lower()).strip('-')}", kalla=kalla["id"],
+                hyresvard=kalla["hyresvard"], typ="bostad", adress=adress or None,
+                lgh_nr=lgh if lgh.isdigit() else None, ort=rensa(stad.get_text()) if stad else None,
+                rum=rum(text), yta=tal(m_yta.group(1)) if m_yta else None,
+                hyra=heltal(m_hyra.group(1)) if m_hyra else None,
+                inflytt=iso_datum(m_till.group(1) if m_till else None), url=kalla["lista"],
+            ))
+    return ut
+
+
+def hamta_axcell(klient, kalla, cache, i_kommunen):
+    return [a for a in tolka_axcell(klient.text(kalla["lista"]), kalla) if i_kommunen(a["ort"])]
+
+
+# ---------- Haglinds (egen sida; bostäderna har ett eget avsnitt, bara centrala Växjö) ----------
+def tolka_haglinds(html_text: str, kalla: dict) -> list[dict]:
+    avsnitt = BeautifulSoup(html_text, "html.parser").select_one("section#bostad")
+    if avsnitt is None:
+        raise RuntimeError("Haglinds: hittade inte bostadsavsnittet – sidan har nog gjorts om")
+    ut = []
+    for kort in avsnitt.select('a[href^="/objekt/"]'):
+        falt = {rensa(dt.get_text()).lower(): rensa(dt.find_next_sibling("dd").get_text(" "))
+                for dt in kort.select("dt") if dt.find_next_sibling("dd")}
+        ut.append(annons(
+            id=f"{kalla['id']}:{kort['href'].rstrip('/').rsplit('/', 1)[-1]}", kalla=kalla["id"],
+            hyresvard=kalla["hyresvard"], typ="bostad", adress=rensa(kort.select_one("h3").get_text()),
+            ort="Växjö", yta=tal(falt.get("yta")), url=urljoin(kalla["lista"], kort["href"]),
+        ))
+    return ut
+
+
+def hamta_haglinds(klient, kalla, cache, i_kommunen):
+    return [a for a in tolka_haglinds(klient.text(kalla["lista"]), kalla) if i_kommunen(a["ort"])]
+
+
+# ---------- Bevakning: sidor utan något exempel på hur en annons ser ut ----------
+def hamta_bevakning(klient, kalla, cache, i_kommunen):
+    """Ger inga annonser. Försvinner texten om att inget är ledigt blir det ett fel, och därmed ett larm."""
+    if kalla["tomt_nar"] not in rensa(BeautifulSoup(klient.text(kalla["lista"]), "html.parser").get_text(" ")):
+        raise RuntimeError(f"{kalla['namn']} kan ha lagt upp något ledigt – titta på {kalla['lista']} "
+                           "och skriv en tolkare")
+    return []

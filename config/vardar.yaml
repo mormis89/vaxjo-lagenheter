@@ -53,8 +53,7 @@
   anteckning: Kv Sjöspegeln, Bredvik
 "556966-2454":
   webbplats: https://www.evedalum.se
-  annonskalla: null
-  anteckning: egen annonssida (tom 2026-12); lägenheter i Lammhult har synts via HomeQ
+  annonskalla: evedalum
 "559386-8507":
   webbplats: https://gbjbostad.se/hyra-bostad/
   annonskalla: null
@@ -69,22 +68,6 @@
   annonskalla: sundberg
 
 # Värdar utan bolagspost i SCB-listan (nyckel = "egen:<kort namn>", kräver `namn`).
-"egen:axcell":
-  namn: Axcell
-  webbplats: https://axcell.se/catalog/groups/lagenheter
-  anteckning: egen sida med fastigheter i centrala Växjö, lediga lägenheter anges inte alltid – gör intresseanmälan
-"egen:edberg":
-  namn: Edberg Fastigheter
-  webbplats: https://edbergfastigheter.se/lagenheter
-  anteckning: egen sida för lediga lägenheter (inget ledigt 2026-12-23)
-"egen:haglinds":
-  namn: Haglinds Fastighetsförvaltning AB
-  webbplats: https://haglinds.se/sok-ledigt
-  anteckning: egen sida för lediga bostäder, centrum
-"egen:hsb":
-  namn: HSB
-  webbplats: https://www.hsb.se/sok-bostad/sok-hyresratter/kronoberg/vaxjo/
-  anteckning: ingen kö; inget ledigt i Växjö 2026-12-23
 "egen:riksbyggen":
   namn: Riksbyggen
   webbplats: https://www.riksbyggen.se/hyresratter/

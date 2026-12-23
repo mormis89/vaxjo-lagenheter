@@ -251,3 +251,49 @@ def test_hyreshuset():
     assert {a["ort"] for a in ut} == {"Växjö", "Karlskrona"}
     with pytest.raises(RuntimeError):
         smasidor.tolka_hyreshuset("<h4>Något annat</h4>", kalla(lista="x"))
+
+
+def test_hsb():
+    k = kalla(lista="https://www.hsb.se/sok-bostad/sok-hyresratter/kronoberg/vaxjo/")
+    ut = smasidor.tolka_hsb(las("hsb.html"), k)   # kort från Borås: inget var ledigt i Växjö
+    a = ut[0]
+    ar_annons(a)
+    assert len(ut) == 2 and a["url"].startswith("https://www.hsb.se/sok-bostad/")
+    assert (a["adress"], a["ort"], a["rum"], a["yta"], a["hyra"]) == ("Döbelnsgatan 105", "Borås", 2, 58, 10107)
+    assert (a["inflytt"], a["sista_ansokan"], a["balkong"]) == ("2027-03-01", "2026-12-27", True)
+    assert smasidor.tolka_hsb('<div id="show-rentals"></div>', k) == []
+    with pytest.raises(RuntimeError):
+        smasidor.tolka_hsb("<p>ny sida</p>", k)
+
+
+def test_evedalum():
+    ut = smasidor.tolka_evedalum(las("evedalum.json"), kalla(webbplats="https://www.evedalum.se"))
+    a = ut[0]
+    ar_annons(a)
+    assert (a["adress"], a["lgh_nr"], a["ort"], a["hyra"], a["balkong"]) == (
+        "Storgatan 10B", "1201", "Alvesta", 5100, True)
+
+
+def test_axcell():
+    ut = smasidor.tolka_axcell(las("axcell.html"), kalla(lista="https://axcell.se/l"))
+    a = ut[0]
+    ar_annons(a)
+    assert (a["adress"], a["lgh_nr"], a["ort"], a["rum"], a["yta"], a["hyra"]) == (
+        "Köpmansgatan 7", "1104", "Värnamo", 4, None, 11085)
+
+
+def test_haglinds():
+    ut = smasidor.tolka_haglinds(las("haglinds.html"), kalla(lista="https://haglinds.se/sok-ledigt/"))
+    ar_annons(ut[0])
+    assert ut[0]["adress"] == "Bäckgatan/storgatan" and ut[0]["yta"] == 175
+    assert smasidor.tolka_haglinds('<section id="bostad"><p>Inga</p></section>', kalla(lista="x")) == []
+
+
+def test_bevakning():
+    class K:
+        def __init__(self, t): self.t = t
+        def text(self, url): return self.t
+    k = {"namn": "Edberg", "lista": "x", "tomt_nar": "inga lediga"}
+    assert smasidor.hamta_bevakning(K("<p>Just nu har vi inga lediga</p>"), k, {}, None) == []
+    with pytest.raises(RuntimeError):
+        smasidor.hamta_bevakning(K("<p>Ledig tvåa</p>"), k, {}, None)

@@ -39,6 +39,11 @@ PLATTFORMAR = {
     "cartagena": smasidor.hamta_cartagena,
     "sundberg": smasidor.hamta_sundberg,
     "hogia": hogia.hamta,
+    "hsb": smasidor.hamta_hsb,
+    "evedalum": smasidor.hamta_evedalum,
+    "axcell": smasidor.hamta_axcell,
+    "haglinds": smasidor.hamta_haglinds,
+    "bevakning": smasidor.hamta_bevakning,
     "hyreshuset": smasidor.hamta_hyreshuset,
 }
 

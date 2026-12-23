@@ -245,3 +245,48 @@ kallor:
     aktiv: true
     lista: https://www.hyreshuset.net/
     tom_ok: true
+
+  - id: hsb
+    namn: HSB
+    webbplats: https://www.hsb.se
+    hyresvard: HSB
+    plattform: hsb
+    aktiv: true
+    lista: https://www.hsb.se/sok-bostad/sok-hyresratter/kronoberg/vaxjo/
+    tom_ok: true
+
+  - id: evedalum
+    namn: Evedalum
+    webbplats: https://www.evedalum.se
+    hyresvard: Evedalum
+    plattform: evedalum
+    aktiv: true
+    tom_ok: true
+
+  - id: axcell
+    namn: Axcell
+    webbplats: https://axcell.se
+    hyresvard: Axcell
+    plattform: axcell
+    aktiv: true
+    lista: https://axcell.se/catalog/groups/lagenheter
+    tom_ok: true
+
+  - id: haglinds
+    namn: Haglinds
+    webbplats: https://haglinds.se
+    hyresvard: Haglinds Fastighetsförvaltning AB
+    plattform: haglinds
+    aktiv: true
+    lista: https://haglinds.se/sok-ledigt/
+    tom_ok: true
+
+  - id: edberg
+    namn: Edberg Fastigheter
+    webbplats: https://edbergfastigheter.se
+    hyresvard: Edberg Fastigheter
+    plattform: bevakning
+    aktiv: true
+    lista: https://edbergfastigheter.se/lagenheter
+    tomt_nar: Just nu har vi inga lediga lägenheter
+    tom_ok: true
