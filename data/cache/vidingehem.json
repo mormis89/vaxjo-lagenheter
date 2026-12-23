@@ -2422,5 +2422,61 @@
   "ort": "Växjö",
   "lgh_nr": "1104",
   "sista_ansokan": "2026-12-26"
+ },
+ "gRwQMw88wWhRbQYv7CCbv7xw": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Frövägen 17 C",
+  "ort": "Växjö",
+  "lgh_nr": "1001",
+  "sista_ansokan": "2026-12-28"
+ },
+ "cJJfr9qWjMKKw9RbByDcGbvx": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Vintervägen 6 C",
+  "ort": "Växjö",
+  "lgh_nr": "1203",
+  "sista_ansokan": "2026-12-28"
+ },
+ "GXm8PXmHmxgDcGpBgXPXyDb4": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Skogsnäsvägen 1 B",
+  "ort": "Växjö",
+  "lgh_nr": "1201",
+  "sista_ansokan": "2026-12-28"
+ },
+ "FDbPvwCpBpBFyrjJp9HjhyQp": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Framtidsvägen 7 A",
+  "ort": "Växjö",
+  "lgh_nr": "1509",
+  "sista_ansokan": "2026-12-26"
+ },
+ "wjt7WFPMDkydFWmkcCtHbGmv": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Stallvägen 42 B",
+  "ort": "Växjö",
+  "lgh_nr": "1309",
+  "sista_ansokan": "2026-12-26"
+ },
+ "J8xBCxWYqpPyvKhFDkGvcMhW": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Framtidsvägen 4",
+  "ort": "Växjö",
+  "lgh_nr": "1213",
+  "sista_ansokan": "2026-12-26"
+ },
+ "vckWdxkYKkjcvBFFdYTYXPd7": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "P G Vejdes väg 24 A",
+  "ort": "Växjö",
+  "lgh_nr": "1103",
+  "sista_ansokan": "2026-12-26"
  }
 }

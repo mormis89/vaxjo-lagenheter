@@ -1,0 +1,26 @@
+{
+ "hamtad": "2026-12-23T07:43:13+00:00",
+ "annonser": [
+  {
+   "id": "sundberg:lgh-1101-kungsgatan",
+   "kalla": "sundberg",
+   "hyresvard": "Sundberg Fastigheter",
+   "typ": "bostad",
+   "adress": "Kungsgatan 15A",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": "1101",
+   "rum": 1.0,
+   "yta": 18.0,
+   "hyra": 4790,
+   "inflytt": "2026-12-01",
+   "sista_ansokan": null,
+   "url": "https://www.jesab.se/lediga-objekt#lgh-1101-kungsgatan",
+   "lat": null,
+   "lon": null,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
+  }
+ ]
+}

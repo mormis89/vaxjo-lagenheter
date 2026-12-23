@@ -2238,5 +2238,133 @@
   "precision": "hus",
   "datum": "2026-12-23",
   "v": 2
+ },
+ "frövägen 17 c|växjö": {
+  "lat": 56.874957,
+  "lon": 14.833144,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-23",
+  "v": 2
+ },
+ "skogsnäsvägen 1 b|växjö": {
+  "lat": 56.891663,
+  "lon": 14.790475,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-23",
+  "v": 2
+ },
+ "framtidsvägen 4|växjö": {
+  "lat": 56.855482,
+  "lon": 14.824437,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-23",
+  "v": 2
+ },
+ "p g vejdes väg 24 a|växjö": {
+  "lat": 56.853041,
+  "lon": 14.823452,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-23",
+  "v": 2
+ },
+ "stallvägen 32|växjö": {
+  "lat": 56.852763,
+  "lon": 14.835611,
+  "kalla": "OpenStreetMap",
+  "precision": "hus",
+  "datum": "2026-12-23",
+  "v": 2
+ },
+ "stallvägen 30|växjö": {
+  "lat": 56.852619,
+  "lon": 14.835038,
+  "kalla": "OpenStreetMap",
+  "precision": "hus",
+  "datum": "2026-12-23",
+  "v": 2
+ },
+ "stallvägen 28|växjö": {
+  "lat": 56.851457,
+  "lon": 14.836875,
+  "kalla": "OpenStreetMap",
+  "precision": "hus",
+  "datum": "2026-12-23",
+  "v": 2
+ },
+ "stallvägen 26|växjö": {
+  "lat": 56.851932,
+  "lon": 14.836071,
+  "kalla": "OpenStreetMap",
+  "precision": "hus",
+  "datum": "2026-12-23",
+  "v": 2
+ },
+ "stallvägen 24|växjö": {
+  "lat": 56.851292,
+  "lon": 14.836243,
+  "kalla": "OpenStreetMap",
+  "precision": "hus",
+  "datum": "2026-12-23",
+  "v": 2
+ },
+ "stallvägen 22|växjö": {
+  "lat": 56.851239,
+  "lon": 14.835615,
+  "kalla": "OpenStreetMap",
+  "precision": "hus",
+  "datum": "2026-12-23",
+  "v": 2
+ },
+ "stallvägen 20|växjö": {
+  "lat": 56.851911,
+  "lon": 14.835353,
+  "kalla": "OpenStreetMap",
+  "precision": "hus",
+  "datum": "2026-12-23",
+  "v": 2
+ },
+ "södra järnvägsgatan 26f|växjö": {
+  "lat": 56.875262,
+  "lon": 14.789144,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-23",
+  "v": 2
+ },
+ "södra järnvägsgatan 26b|växjö": {
+  "lat": 56.875397,
+  "lon": 14.789471,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-23",
+  "v": 2
+ },
+ "apotekare reinholdsväg 18|växjö": {
+  "lat": 56.843672,
+  "lon": 14.821406,
+  "kalla": "OpenStreetMap",
+  "precision": "hus",
+  "datum": "2026-12-23",
+  "v": 2
+ },
+ "apotekare reinholdsväg 20|växjö": {
+  "lat": 56.843837,
+  "lon": 14.822196,
+  "kalla": "OpenStreetMap",
+  "precision": "hus",
+  "datum": "2026-12-23",
+  "v": 2
+ },
+ "kungsgatan 15a|växjö": {
+  "lat": 56.880082,
+  "lon": 14.808767,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-23",
+  "v": 2
  }
 }
