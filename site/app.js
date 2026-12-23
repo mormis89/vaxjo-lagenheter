@@ -45,9 +45,9 @@ function filtrera() {
     if (f.rum_min && (a.rum === null || a.rum < Number(f.rum_min))) return false;
     if (f.rum_max && (a.rum === null || a.rum > Number(f.rum_max))) return false;
     if (f.avstand && (!harPos(a) || avstand(a) > Number(f.avstand))) return false;
-    if (f.hyra && (a.hyra === null || a.hyra > Number(f.hyra))) return false;
-    if (f.yta_min && (a.yta === null || a.yta < Number(f.yta_min))) return false;
-    if (f.yta_max && (a.yta === null || a.yta > Number(f.yta_max))) return false;
+    if (Number(f.hyra) > 0 && (a.hyra === null || a.hyra > Number(f.hyra))) return false;
+    if (Number(f.yta_min) > 0 && (a.yta === null || a.yta < Number(f.yta_min))) return false;
+    if (Number(f.yta_max) > 0 && (a.yta === null || a.yta > Number(f.yta_max))) return false;
     if (sok) {
       const t = [a.adress, a.omrade, a.ort, a.hyresvard, ...a.kallor.map((k) => k.namn)].join(" ").toLowerCase();
       if (!t.includes(sok)) return false;
@@ -352,8 +352,20 @@ function visaVy() {
 // Sifferrutorna: noll betyder "inget filter", och mushjulet stegar värdet i den ruta man klickat i.
 function sifferrutor() {
   for (const ruta of document.querySelectorAll("#filter input[type=number]")) {
+    const tomNoll = () => {
+      if (ruta.value !== "0") return false;
+      ruta.value = "";
+      return true;
+    };
     // Pilar och mushjul ger händelser utan inputType; det man skriver själv rörs inte.
-    ruta.addEventListener("input", (e) => { if (!e.inputType && ruta.value === "0") ruta.value = ""; });
+    ruta.addEventListener("input", (e) => { if (!e.inputType) tomNoll(); });
+    // Står rutan redan på 0 ändrar pilen ner ingenting och ingen input-händelse kommer.
+    for (const typ of ["click", "change"]) {
+      ruta.addEventListener(typ, () => { if (tomNoll()) ruta.dispatchEvent(new Event("input", { bubbles: true })); });
+    }
+    ruta.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowDown" && tomNoll()) { e.preventDefault(); ruta.dispatchEvent(new Event("input", { bubbles: true })); }
+    });
     let rullat = 0;
     ruta.addEventListener("wheel", (e) => {
       // Bara i en vald ruta, så att man inte ändrar filtret av misstag när man skrollar sidan.

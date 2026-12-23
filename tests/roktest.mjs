@@ -68,6 +68,21 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
     kontroll((await sida.locator(".annons").count()) === data.annonser.length, `${namn}: noll filtrerar fortfarande`);
     await sida.press("input[name=hyra]", "ArrowDown");
     kontroll((await sida.inputValue("input[name=hyra]")) === "", `${namn}: pil ner i tom ruta ger ett värde`);
+    // Rutan står redan på 0 (skrivet för hand): 0 filtrerar inget, och pil ner tömmer den.
+    for (const ruta of ["hyra", "yta_min", "yta_max"]) {
+      const s = `input[name=${ruta}]`;
+      await sida.fill(s, "0");
+      kontroll((await sida.locator(".annons").count()) === data.annonser.length, `${namn}: 0 i ${ruta} filtrerar`);
+      await sida.press(s, "ArrowDown");
+      kontroll((await sida.inputValue(s)) === "", `${namn}: pil ner på 0 tömmer inte ${ruta}`);
+      if (namn === "dator") {
+        await sida.fill(s, "0");
+        const box = await sida.locator(s).boundingBox();
+        await sida.mouse.move(box.x + 30, box.y + 20);
+        await sida.mouse.click(box.x + box.width - 14, box.y + box.height * 0.67);
+        kontroll((await sida.inputValue(s)) === "", `${namn}: rutans nedpil på 0 tömmer inte ${ruta}`);
+      }
+    }
     if (namn === "dator") {
       await sida.click("input[name=hyra]");
       await sida.hover("input[name=hyra]");
