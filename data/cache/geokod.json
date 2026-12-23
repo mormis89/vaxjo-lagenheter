@@ -2382,5 +2382,29 @@
   "precision": "hus",
   "datum": "2026-12-23",
   "v": 2
+ },
+ "klintesvägen 4 k|ingelstad": {
+  "lat": 56.747636,
+  "lon": 14.919504,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-23",
+  "v": 2
+ },
+ "kårevägen 7 b|furuby": {
+  "lat": 56.854444,
+  "lon": 15.031769,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-23",
+  "v": 2
+ },
+ "herrgårdsgatan 15 b|lammhult": {
+  "lat": 57.172412,
+  "lon": 14.587239,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-23",
+  "v": 2
  }
 }

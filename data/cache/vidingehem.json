@@ -2486,5 +2486,29 @@
   "ort": "Växjö",
   "lgh_nr": "1203",
   "sista_ansokan": "2026-12-28"
+ },
+ "49x9bHfJt7d4qh6FPgFyTqQR": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Klintesvägen 4 K",
+  "ort": "Ingelstad",
+  "lgh_nr": null,
+  "sista_ansokan": "2026-12-28"
+ },
+ "FHtydfJRCRvX99tGtJ8rqyK7": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Kårevägen 7 B",
+  "ort": "Furuby",
+  "lgh_nr": null,
+  "sista_ansokan": "2026-12-28"
+ },
+ "qW9V7WqCBfHyTfwQtQJ7BfJ6": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Herrgårdsgatan 15 B",
+  "ort": "Lammhult",
+  "lgh_nr": "1101",
+  "sista_ansokan": "2026-12-28"
  }
 }

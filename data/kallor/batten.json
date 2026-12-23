@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-23T09:01:52+00:00",
+ "hamtad": "2026-12-23T11:54:39+00:00",
  "annonser": [
   {
    "id": "batten:519",
@@ -203,27 +203,6 @@
    "yta": 38.0,
    "hyra": 7194,
    "inflytt": "2027-01-01",
-   "sista_ansokan": null,
-   "url": "https://battenfastigheter.se/lagenheter/lediga-lagenheter/",
-   "lat": null,
-   "lon": null,
-   "privat": null,
-   "balkong": null,
-   "uteplats": null
-  },
-  {
-   "id": "batten:486",
-   "kalla": "batten",
-   "hyresvard": "Batten Fastigheter",
-   "typ": "bostad",
-   "adress": "Skogsuddevägen 18A",
-   "omrade": null,
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 1.0,
-   "yta": 35.0,
-   "hyra": 6236,
-   "inflytt": "2027-02-01",
    "sista_ansokan": null,
    "url": "https://battenfastigheter.se/lagenheter/lediga-lagenheter/",
    "lat": null,
