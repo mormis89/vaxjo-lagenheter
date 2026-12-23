@@ -37,7 +37,6 @@ function filtrera() {
   const f = Object.fromEntries(new FormData($("#filter")));
   const sok = f.sok.trim().toLowerCase();
   let lista = data.annonser.filter((a) => {
-    if (a.privat && !f.privat) return false;
     if (f.utemiljo && !(a.balkong || a.uteplats)) return false;
     if (f.var === "tatort" && !a.tatort) return false;
     if (f.var === "ovriga" && a.tatort) return false;
@@ -68,16 +67,8 @@ function filtrera() {
 
 const harPos = (a) => a.lat !== null && a.lat !== undefined;
 
-// Första dagen med daglig spårning: annonser som fanns då är äldre än så, men hur gamla vet vi inte.
+// Första dagen med daglig spårning: annonser från den dagen märks aldrig "Ny".
 const SPARNING_START = "2026-12-22";
-
-function alder(iso) {
-  if (iso <= SPARNING_START) return `Fanns redan ${datum(SPARNING_START)}`;
-  const d = dagarSedan(iso);
-  if (d <= 0) return "Här sedan i dag";
-  if (d === 1) return "Här sedan i går";
-  return `Här i ${d} dagar`;
-}
 
 function annonsHtml(a) {
   const url = safeUrl(a.url);
@@ -86,7 +77,7 @@ function annonsHtml(a) {
   const vard = a.hyresvard ? esc(a.hyresvard) : a.privat ? "Privat uthyrare" : "Hyresvärd saknas";
   const etiketter = [];
   if (a.forst_sedd && a.forst_sedd > SPARNING_START && dagarSedan(a.forst_sedd) <= 2) etiketter.push('<span class="etikett ny">Ny</span>');
-  if (a.forst_sedd) etiketter.push(`<span class="etikett alder" title="Första gången annonsen hittades här: ${esc(datum(a.forst_sedd))}">${esc(alder(a.forst_sedd))}</span>`);
+  if (a.forst_sedd) etiketter.push(`<span class="etikett alder" title="Dagen då annonsen först kom in på den här sidan">Tillagd ${esc(datum(a.forst_sedd))}</span>`);
   etiketter.push(`<span class="etikett">${esc(TYPNAMN[a.typ] || a.typ)}</span>`);
   if (a.privat) etiketter.push('<span class="etikett privat" title="Uthyraren är inte registrerad som bolag hos Qasa. Kan vara en privatperson (ofta andrahand eller tidsbegränsat) eller ett mindre bolag.">Privat uthyrare</span>');
   etiketter.push(`<span class="etikett">via ${esc(a.kallor[0].namn)}</span>`);
@@ -112,6 +103,8 @@ function annonsHtml(a) {
       <li>${eller(a.yta, (v) => tal(v) + " m²")}${a.yta === null || a.yta === undefined ? " <span>(yta)</span>" : ""}</li>
       <li>${tillCentrum}</li>
       ${a.balkong ? "<li>Balkong</li>" : ""}${a.uteplats ? "<li>Uteplats</li>" : ""}
+    </ul>
+    <ul class="fakta datum">
       <li><span>Inflytt</span> ${eller(a.inflytt, datum)}</li>
       <li><span>Sista ansökan</span> ${eller(a.sista_ansokan, datum)}</li>
     </ul>
@@ -135,14 +128,13 @@ function visaLista() {
   if (utsnitt) lista = lista.filter(iUtsnitt);
   $("#antal").innerHTML = utsnitt
     ? `<b>${lista.length}</b> i kartans utsnitt (av ${senastFiltrerad.length} som matchar)`
-    : `<b>${lista.length}</b> av ${data.annonser.filter((a) => !a.privat || $("#filter [name=privat]").checked).length} lediga lägenheter`;
+    : `<b>${lista.length}</b> av ${data.annonser.length} lediga lägenheter`;
   $("#annonser").innerHTML = lista.map(annonsHtml).join("");
 }
 
 function visaAnnonser() {
   const f = Object.fromEntries(new FormData($("#filter")));
-  const aktiva = ["typ", "rum_min", "rum_max", "hyra", "yta_min", "yta_max", "avstand", "utemiljo"].filter((k) => f[k]).length
-    + (f.var !== "kommun" ? 1 : 0) + (f.privat ? 0 : 1);
+  const aktiva = ["typ", "rum_min", "rum_max", "hyra", "yta_min", "yta_max", "avstand", "utemiljo"].filter((k) => f[k]).length + (f.var !== "kommun" ? 1 : 0);
   $("#fler-filter").textContent = aktiva ? `Filter (${aktiva})` : "Filter";
   senastFiltrerad = filtrera();
   ritaKarta(senastFiltrerad);
@@ -226,9 +218,12 @@ function ritaKarta(lista) {
 
 function markera(id, pa) {
   const m = markorer.get(id);
-  const el = m && m.getElement && m.getElement();
+  if (!m || !kartlager) return;
+  // Utzoomat ligger lägenheten i en klunga med en siffra: lys upp den i stället.
+  const el = (kartlager.getVisibleParent(m) || m).getElement?.();
   if (!el) return;
   el.classList.toggle("lyft", pa);
+  el.classList.toggle("aktiv-klunga", pa && el.classList.contains("marker-cluster"));
   el.querySelector(".markor")?.classList.toggle("aktiv", pa);
 }
 

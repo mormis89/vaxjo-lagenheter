@@ -22,10 +22,9 @@ const server = createServer(async (req, res) => {
 await new Promise((ok) => server.listen(0, "127.0.0.1", ok));
 const url = `http://127.0.0.1:${server.address().port}/`;
 const allaData = JSON.parse(await readFile(join(ROT, "data", "annonser.json"), "utf8"));
-// Privata uthyrare (Qasa) visas från början och kan stängas av.
+// Privata uthyrare (Qasa) visas alltid, märkta med en etikett.
 const data = allaData;
-const bolag = data.annonser.filter((a) => !a.privat);
-const antalPrivata = data.annonser.length - bolag.length;
+const antalPrivata = data.annonser.filter((a) => a.privat).length;
 
 const fel = [];
 const kontroll = (villkor, text) => { if (!villkor) fel.push(text); };
@@ -51,12 +50,7 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
   kontroll(antal === data.annonser.length, `${namn}: visar ${antal} annonser, datafilen har ${data.annonser.length}`);
   kontroll(/\d+ av \d+/.test(await sida.textContent("#antal")), `${namn}: antalstexten saknas`);
   if (antalPrivata) {
-    kontroll(await sida.isChecked("input[name=privat]"), `${namn}: privata uthyrare är inte på från början`);
     kontroll((await sida.locator(".etikett.privat").count()) === antalPrivata, `${namn}: privata saknar etikett`);
-    await sida.uncheck("input[name=privat]");
-    kontroll((await sida.locator(".annons").count()) === bolag.length, `${namn}: privata uthyrare går inte att dölja`);
-    await sida.check("input[name=privat]");
-    kontroll((await sida.locator(".annons").count()) === data.annonser.length, `${namn}: privata uthyrare kommer inte tillbaka`);
   }
 
   if (data.annonser.length) {
@@ -114,6 +108,17 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
     await sida.locator(".visapakarta").first().click();
     await sida.waitForSelector(".leaflet-popup", { timeout: 15000 }).catch(() => {});
     kontroll(await sida.isVisible(".leaflet-popup"), `${namn}: "Visa på kartan" öppnar ingen popup`);
+    // Utzoomat: att hålla över en lägenhet i en klunga lyser upp siffran.
+    await sida.evaluate(() => { karta.closePopup(); karta.setView([56.88, 14.81], 9, { animate: false }); });
+    const iKlunga = await sida.evaluate(() => [...markorer].find(([, m]) => {
+      const p = kartlager.getVisibleParent(m);
+      return p && p !== m && p.getElement() && karta.getBounds().contains(p.getLatLng());
+    })?.[0]);
+    if (iKlunga) {
+      await sida.locator(`.annons[data-id="${iKlunga}"] .plats`).hover();
+      kontroll((await sida.locator(".aktiv-klunga").count()) === 1, `${namn}: klungan lyser inte när man håller över en lägenhet`);
+      await sida.mouse.move(0, 0);
+    }
     await sida.check("#utsnitt");
     const iUtsnitt = await sida.locator(".annons").count();
     kontroll(iUtsnitt > 0 && iUtsnitt <= medPos, `${namn}: utsnittsfiltret ger ${iUtsnitt} annonser`);
