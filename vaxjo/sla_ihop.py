@@ -3,6 +3,8 @@
 Regler:
 - Dubbletter slås bara ihop vid samma objekt-ID, eller exakt samma adress och
   lägenhetsnummer hos olika källor. Vi gissar aldrig.
+- Undantag för källor med `dubblett_mot` (Hyreshuset mot HomeQ): samma gata och
+  nummer, rum och yta, och den andra annonsen har hyra.
 - En annons försvinner när dess källa har hämtats utan den, eller när sista
   ansökningsdag har passerat. Fallerar en källa ligger förra resultatet kvar.
 """
@@ -24,6 +26,14 @@ def adressnyckel(a: dict) -> tuple[str, str] | None:
         return None
     adress = re.sub(r"[\s\-.,]", "", a["adress"].casefold())
     return adress, re.sub(r"\D", "", str(a["lgh_nr"])) or str(a["lgh_nr"])
+
+
+def lagenhetsnyckel(a: dict) -> tuple | None:
+    """Gata + nummer (utan portbokstav), rum och yta. För källor som saknar port och lägenhetsnummer."""
+    m = re.match(r"\s*(.+?)\s*(\d+)\s*[a-z]?\s*$", (a.get("adress") or "").casefold())
+    if not m or a.get("rum") is None or a.get("yta") is None:
+        return None
+    return m[1], m[2], (a.get("ort") or "").casefold(), a["rum"], a["yta"]
 
 
 def tillampa_rattelser(annonser: list[dict], rattelser: dict) -> None:
@@ -53,6 +63,8 @@ def sla_ihop(cfg: dict, kalldata: dict[str, list[dict]], forra: dict, idag: str)
     forra_per_id = {a["id"]: a for a in forra.get("annonser", [])}
     ordning = [k["id"] for k in cfg["kallor"]]
     namn = {k["id"]: k["namn"] for k in cfg["kallor"]}
+    mot = {k["id"]: k["dubblett_mot"] for k in cfg["kallor"] if k.get("dubblett_mot")}
+    parade: set[str] = set()   # en annons kan bara vara dubblett till en annan
 
     ut: list[dict] = []
     per_nyckel: dict[tuple, dict] = {}
@@ -66,8 +78,16 @@ def sla_ihop(cfg: dict, kalldata: dict[str, list[dict]], forra: dict, idag: str)
                 continue
             lank = {"kalla": kid, "namn": namn[kid], "url": a.get("url")}
             nyckel = adressnyckel(a)
-            if nyckel and nyckel in per_nyckel and per_nyckel[nyckel]["kalla"] != kid:
-                huvud = per_nyckel[nyckel]
+            huvud = per_nyckel.get(nyckel) if nyckel else None
+            if huvud and huvud["kalla"] == kid:
+                huvud = None
+            if not huvud and kid in mot and lagenhetsnyckel(a):
+                # Den andra annonsen måste ha hyra. Vid minsta tvekan visas båda.
+                huvud = next((b for b in ut if b["kalla"] == mot[kid] and b["id"] not in parade
+                              and b.get("hyra") is not None and lagenhetsnyckel(b) == lagenhetsnyckel(a)), None)
+                if huvud:
+                    parade.add(huvud["id"])
+            if huvud:
                 huvud["kallor"].append(lank)
                 huvud["andra_id"].append(a["id"])
                 for falt in FALT:  # fyll bara i det som saknas

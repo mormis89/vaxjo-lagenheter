@@ -44,7 +44,7 @@ npm ci && node tests/roktest.mjs       # röktest av _site/
 - Driften får aldrig bero på AI, en lokal dator eller tillfälliga filer. Allt beständigt ligger i repot; nycklar i GitHub Secrets.
 - Ett fel i en källa får inte stoppa andra eller radera data: förra resultatet behålls. Tomt svar från en tidigare full källa godtas först efter 3 körningar i rad (utom `tom_ok`).
 - Var snäll mot källorna: paus mellan anrop, respektera Retry-After, cacha detaljsidor och hämta bara nya.
-- Slå bara ihop dubbletter vid samma objekt-ID eller exakt adress + lägenhetsnummer. Gissa aldrig.
+- Slå bara ihop dubbletter vid samma objekt-ID eller exakt adress + lägenhetsnummer. Gissa aldrig. Undantag (koordinatorns val 2026-12-23, lätt att ta bort: `dubblett_mot` i `kallor.yaml`): Hyreshuset göms mot en HomeQ-annons med samma gata, nummer, rum och yta som har hyra; en mot en, och vid tvekan visas båda.
 - Saknas en uppgift: `null` i data, "saknas" på sajten. Uppskatta aldrig. Undantag: kartläge på gatan, alltid tydligt märkt som ungefärligt.
 - Lagra inga personuppgifter (inga namn, e-post eller telefon från annonser; Rappes inläggstext sparas inte).
 - Ny källa på känd plattform = en post i `config/kallor.yaml`. Ny plattform = ny tolkare + fixture + test.

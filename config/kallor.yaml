@@ -242,6 +242,7 @@ kallor:
     webbplats: https://www.hyreshuset.net
     hyresvard: Hyreshuset
     plattform: hyreshuset
+    dubblett_mot: homeq   # samma lägenheter ligger ofta på HomeQ (ska stå efter homeq i listan)
     aktiv: true
     lista: https://www.hyreshuset.net/
     tom_ok: true

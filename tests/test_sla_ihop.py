@@ -134,3 +134,17 @@ def test_tackning():
     assert "Beckers AB | 2" in text and "NeoBo" not in text and "Lansa |" not in text
     assert kanda == {"NeoBo", "Beckers AB", "Lansa"}
     assert rapport(Counter({"NeoBo": 1}), kanda, set())[0] == ""
+
+
+def test_dubblett_mot_annan_kalla():
+    cfg = {"tatort": "Växjö", "kallor": [{"id": "a", "namn": "A"}, {"id": "b", "namn": "B", "dubblett_mot": "a"}]}
+    g = dict(ort="Växjö", rum=4, yta=89)
+    data = {
+        "a": [an("a", 1, adress="Londonvägen 1F", hyra=10000, **g)],
+        "b": [an("b", 1, adress="Londonvägen 1", **g), an("b", 2, adress="Londonvägen 1", **g),
+              an("b", 3, adress="Londonvägen 1", ort="Växjö", rum=2, yta=62)],
+    }
+    ut = sla_ihop(cfg, data, {}, "2026-12-23")
+    assert sorted(a["id"] for a in ut) == ["a:1", "b:2", "b:3"]   # en mot en, övriga visas
+    data["a"][0]["hyra"] = None
+    assert len(sla_ihop(cfg, data, {}, "2026-12-23")) == 4   # utan hyra: visa båda
