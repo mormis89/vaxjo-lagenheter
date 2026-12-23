@@ -34,7 +34,6 @@ function avstand(a) {
 }
 const km = (d) => (d < 1 ? `${Math.max(1, Math.round(d * 10)) * 100} m` : `${d.toLocaleString("sv-SE", { maximumFractionDigits: 1 })} km`);
 
-// Om en annons passar filtret. Används av både lägenhetslistan och hyresvärdsfliken.
 function passar(a, f) {
   if (f.utemiljo && !(a.balkong || a.uteplats)) return false;
   if (f.var === "tatort" && !a.tatort) return false;
@@ -265,76 +264,14 @@ function visaKallor() {
 // Samma regel som i vaxjo/bygg.py: "JOT Fastigheter AB" och "JOT Fastigheter" är samma värd.
 const vardnyckel = (namn) => namn.toLowerCase().replace(/(^|\s)(ab|aktiebolag|aktiebolaget|\(publ\)|publ)(?=\s|$)/g, " ").split(/\s+/).filter(Boolean).join(" ");
 
-function spann(lista, falt) {
-  const v = lista.map((a) => a[falt]).filter((n) => n !== null && n !== undefined);
-  return v.length ? [Math.min(...v), Math.max(...v)] : null;
-}
-
-const sparrHtml = (x) => (x.reklamsparr ? `<p class="etiketter"><span class="etikett sparr" title="Uppgift från SCB">${esc(x.reklamsparr)}</span></p>` : "");
-
-// Avståndet till värdens närmaste lediga lägenhet (null när ingen har position).
-function narmast(lista) {
-  const med = lista.filter(harPos);
-  return med.length ? med.reduce((b, a) => (avstand(a) < avstand(b) ? a : b)) : null;
-}
-
-function vardkortHtml(x, lista) {
-  const rum = spann(lista, "rum");
-  const hyra = spann(lista, "hyra");
-  const fakta = [
-    rum && `${rum[0] === rum[1] ? tal(rum[0]) : `${tal(rum[0])}–${tal(rum[1])}`} rum`,
-    hyra && `från ${tal(hyra[0])}\u00a0kr`,
-    lista.length && lista.every((a) => a.typ === "student") && "endast student",
-  ].filter(Boolean).join(" · ");
-  const nara = narmast(lista);
-  const webb = safeUrl(x.webbplats);
-  return `<li>
-    <h3>${esc(x.namn)}</h3>
-    <p class="vardfakta">${fakta || SAKNAS}${nara ? `<br>${lista.length > 1 ? "närmast centrum: " : "till centrum: "}${nara.lage === "gata" ? "ca " : ""}${km(avstand(nara)).replace(" ", "\u00a0")}` : ""}</p>
-    ${sparrHtml(x)}
-    <div class="vardlankar">
-      <a class="lediga" href="#lagenheter" data-vard="${esc(x.namn)}">${lista.length} ${lista.length === 1 ? "ledig" : "lediga"}</a>
-      ${webb ? `<a class="webb" href="${esc(webb)}" rel="noopener" target="_blank" aria-label="${esc(x.namn)}, webbplats">Webbplats ↗</a>`
-        : x.kallor.length ? `<span>Via ${x.kallor.map(esc).join(", ")}</span>` : ""}
-    </div>
-  </li>`;
-}
-
 function vardradHtml(x) {
   const webb = safeUrl(x.webbplats);
-  const text = x.anteckning ? esc(x.anteckning[0].toUpperCase() + x.anteckning.slice(1)) : "";
+  const antal = `${x.annonser} ${x.annonser === 1 ? "ledig" : "lediga"}`;
   return `<li>
-    <h3>${webb ? `<a href="${esc(webb)}" rel="noopener" target="_blank">${esc(x.namn)} ↗</a>` : esc(x.namn)}</h3>
-    ${text ? `<p>${text}</p>` : ""}${sparrHtml(x)}
+    <span>${webb ? `<a class="webb" href="${esc(webb)}" rel="noopener" target="_blank">${esc(x.namn)} ↗</a>` : esc(x.namn)}
+      ${x.reklamsparr ? `<small class="sparr" title="Uppgift från SCB">${esc(x.reklamsparr)}</small>` : ""}</span>
+    ${x.annonser ? `<a class="vardantal" href="#lagenheter" data-vard="${esc(x.namn)}" aria-label="${antal} hos ${esc(x.namn)}">${antal}</a>` : ""}
   </li>`;
-}
-
-function visaVardar() {
-  const f = Object.fromEntries(new FormData($("#vardfilter")));
-  const perVard = new Map();
-  for (const a of data.annonser) {
-    if (!a.hyresvard || !passar(a, f)) continue;
-    const k = vardnyckel(a.hyresvard);
-    if (!perVard.has(k)) perVard.set(k, []);
-    perVard.get(k).push(a);
-  }
-  const v = vardar.vardar || [];
-  const alla = v.filter((x) => x.annonser);
-  const avst = (l) => { const n = narmast(l); return n ? avstand(n) : Infinity; };
-  const lagst = (l) => spann(l, "hyra")?.[0] ?? Infinity;
-  // Infinity - Infinity blir NaN, därför "|| 0". Vid lika avgör namnet.
-  const ordning = {
-    antal: (a, b) => b.lista.length - a.lista.length,
-    hyra: (a, b) => lagst(a.lista) - lagst(b.lista),
-    avstand: (a, b) => avst(a.lista) - avst(b.lista),
-    namn: () => 0,
-  }[f.sortera];
-  const har = alla.map((x) => ({ x, lista: perVard.get(vardnyckel(x.namn)) || [] })).filter((r) => r.lista.length)
-    .sort((a, b) => (ordning(a, b) || 0) || a.x.namn.localeCompare(b.x.namn, "sv"));
-  $("#vardar-har").hidden = !alla.length;
-  $("#antal-har").textContent = har.length === alla.length ? alla.length : `${har.length} av ${alla.length} värdar`;
-  $("#vardar-inget").hidden = har.length > 0;
-  $("#vardar").innerHTML = har.map((r) => vardkortHtml(r.x, r.lista)).join("");
 }
 
 async function laddaVardar() {
@@ -344,22 +281,20 @@ async function laddaVardar() {
     vardar = svar.ok ? await svar.json() : { vardar: [] };
   } catch { vardar = { vardar: [] }; }
   const v = vardar.vardar || [];
+  const har = v.filter((x) => x.annonser);   // redan sorterade: flest lediga först
   const utan = v.filter((x) => !x.annonser);
   $("#vardar-tom").hidden = v.length > 0;
+  $("#vardar-antal").innerHTML = v.length ? `<b>${har.length}</b> hyresvärdar har lediga lägenheter` : "";
+  $("#vardar").innerHTML = har.map(vardradHtml).join("");
   $("#vardar-utan").hidden = !utan.length;
   $("#antal-utan").textContent = utan.length;
   $("#vardrader").innerHTML = utan.map(vardradHtml).join("");
-  visaVardar();
-  $("#vardfilter").addEventListener("input", visaVardar);
-  $("#vardfilter").addEventListener("submit", (e) => e.preventDefault());
-  // Knappen "x lediga" visar just de lägenheterna: värdens namn och samma filter följer med.
   $("#vardar").addEventListener("click", (e) => {
     const l = e.target.closest("[data-vard]");
     if (!l) return;
     const form = $("#filter");
     form.reset();
     form.elements.sok.value = l.dataset.vard;
-    for (const falt of ["typ", "rum_min", "hyra"]) form.elements[falt].value = $("#vardfilter").elements[falt].value;
     $("#utsnitt").checked = false;
     visaAnnonser();
     window.scrollTo(0, 0);
@@ -367,8 +302,9 @@ async function laddaVardar() {
   $("#vardar-kalla").textContent = vardar.kalla ? `Bolag från ${vardar.kalla}${vardar.uppdaterad ? ", hämtad " + datum(vardar.uppdaterad.slice(0, 10)) : ""}.` : "";
 }
 
-// Tips om hyresvärdar. Sajten har ingen server: tipset blir ett förifyllt GitHub-ärende eller kopieras.
-const TIPS_URL = "https://github.com/mormis89/vaxjo-lagenheter/issues/new";
+// Tips om hyresvärdar går till ägarens Google-formulär (fältnumren kommer från formulärets publika sida).
+const TIPS_URL = "https://docs.google.com/forms/d/e/1FAIpQLSeRXZEuB1IDX-ZGO3G1aoR2sMmlY88-dLs0_R4IcZRWJD2I0A/formResponse";
+const TIPS_FALT = { namn: "entry.392248265", lank: "entry.1215987864" };
 
 function tipsruta() {
   const ruta = $("#tips");
@@ -383,21 +319,20 @@ function tipsruta() {
     status.textContent = finns.length ? `Finns redan här: ${finns.map((x) => x.namn).join(", ")}` : "";
   });
   form.addEventListener("submit", async (e) => {
-    const val = e.submitter?.value || "github";
-    if (val === "stang") return;   // method="dialog" stänger rutan
+    if (e.submitter?.value === "stang") return;   // method="dialog" stänger rutan
     e.preventDefault();
-    const titel = `Tips om hyresvärd: ${falt("namn")}`;
-    const text = [`Hyresvärd: ${falt("namn")}`, falt("lank") && `Länk: ${falt("lank")}`, falt("text")].filter(Boolean).join("\n\n");
-    if (val === "github") {
-      window.open(`${TIPS_URL}?${new URLSearchParams({ title: titel, body: text })}`, "_blank", "noopener");
-      ruta.close();
-      form.reset();
-      return;
-    }
+    if (!falt("namn")) { status.textContent = "Skriv hyresvärdens namn."; return; }
+    const knapp = form.querySelector(".primar");
+    const svar = new URLSearchParams(Object.entries(TIPS_FALT).map(([n, id]) => [id, falt(n)]));
+    knapp.disabled = true;
     try {
-      await navigator.clipboard.writeText(text);
-      status.textContent = "Tipset är kopierat.";
-    } catch { status.textContent = "Det gick inte att kopiera. Markera texten och kopiera själv."; }
+      // Google tillåter inte att sajten läser svaret (no-cors), så bara nätfel upptäcks här.
+      await fetch(TIPS_URL, { method: "POST", mode: "no-cors", body: svar });
+      form.reset();
+      status.textContent = "Tack! Tipset är skickat.";
+    } catch {
+      status.textContent = "Det gick inte att skicka. Prova formuläret via länken nedan.";
+    } finally { knapp.disabled = false; }
   });
 }
 
@@ -417,7 +352,7 @@ function visaVy() {
 
 // Sifferrutorna: noll betyder "inget filter", och mushjulet stegar värdet i den ruta man klickat i.
 function sifferrutor() {
-  for (const ruta of document.querySelectorAll("#filter input[type=number], #vardfilter input[type=number]")) {
+  for (const ruta of document.querySelectorAll("#filter input[type=number]")) {
     const tomNoll = () => {
       if (ruta.value !== "0") return false;
       ruta.value = "";

@@ -199,34 +199,27 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
   kontroll(utanfor === 0, `${namn}: ${utanfor} filterfält sticker ut utanför formuläret`);
 
   await sida.click("#flik-vardar");
-  await sida.waitForFunction(() => ["#vardar-har", "#vardar-utan", "#vardar-tom"].some((s) => !document.querySelector(s).hidden));
+  await sida.waitForFunction(() => document.querySelector("#vardar li") || !document.querySelector("#vardar-tom").hidden);
   kontroll(await sida.isVisible("#vy-vardar"), `${namn}: värdfliken visas inte`);
   kontroll(await sida.isHidden("#vy-lagenheter"), `${namn}: lägenhetslistan döljs inte på värdfliken`);
-  kontroll((await sida.locator("#vardar > li").count()) === vardar.filter((v) => v.annonser).length, `${namn}: fel antal värdkort`);
+  kontroll((await sida.locator("#vardar > li").count()) === vardar.filter((v) => v.annonser).length, `${namn}: fel antal värdar med ledigt`);
   kontroll((await sida.locator("#vardrader > li").count()) === vardar.filter((v) => !v.annonser).length, `${namn}: fel antal värdar utan annonser`);
-  kontroll((await sida.locator("#vardar .saknas").count()) === 0 || data.annonser.some((a) => a.hyra === null && a.rum === null), `${namn}: värdkort saknar storlek och hyra`);
   const vardbredd = await sida.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
   kontroll(vardbredd <= 1, `${namn}: värdfliken scrollar i sidled (${vardbredd}px)`);
 
-  // Filter och sortering på värdfliken: varje kort ska stämma med datafilen.
-  const summa = async () => (await sida.locator("#vardar .lediga").allTextContents()).reduce((n, t) => n + parseInt(t, 10), 0);
-  await sida.selectOption("#vardfilter [name=rum_min]", "2");
-  await sida.fill("#vardfilter [name=hyra]", "8000");
-  const passande = data.annonser.filter((a) => a.hyresvard && a.rum !== null && a.rum >= 2 && a.hyra !== null && a.hyra <= 8000);
-  kontroll((await summa()) === passande.length, `${namn}: värdfiltret räknar fel (${await summa()} mot ${passande.length})`);
-  await sida.selectOption("#vardfilter [name=sortera]", "namn");
-  const namnlista = await sida.locator("#vardar h3").allTextContents();
-  kontroll(namnlista.join("|") === namnlista.slice().sort((a, b) => a.localeCompare(b, "sv")).join("|"), `${namn}: värdarna sorteras inte på namn`);
-
-  // Tipsrutan: känner igen värdar som finns och öppnar ett förifyllt ärende (inget skickas i testet).
+  // Tipsrutan: känner igen värdar som finns och skickar rätt fält till formuläret (stoppas här, inget skickas i testet).
+  let skickat = null;
+  await sida.route("https://docs.google.com/**", (r) => { skickat = new URLSearchParams(r.request().postData()); return r.fulfill({ status: 200, body: "" }); });
   await sida.click("#tipsa");
   await sida.fill("#tipsform [name=namn]", vardar[0].namn);
   kontroll((await sida.textContent("#tips-finns")).includes(vardar[0].namn), `${namn}: tipsrutan känner inte igen en värd som finns`);
-  await sida.evaluate(() => { window.open = (u) => { window.oppnad = u; }; });
   await sida.fill("#tipsform [name=namn]", "Å & Ö Bostäder");
-  await sida.click("#tipsform button[value=github]");
-  const oppnad = new URL(await sida.evaluate(() => window.oppnad));
-  kontroll(oppnad.hostname === "github.com" && oppnad.searchParams.get("title") === "Tips om hyresvärd: Å & Ö Bostäder", `${namn}: fel länk från tipsrutan`);
+  await sida.fill("#tipsform [name=lank]", "https://example.se");
+  await sida.click("#tipsform button[value=skicka]");
+  await sida.waitForFunction(() => document.querySelector("#tips-finns").textContent.includes("skickat"), null, { timeout: 5000 })
+    .catch(() => fel.push(`${namn}: tipset bekräftas inte`));
+  kontroll(skickat?.get("entry.392248265") === "Å & Ö Bostäder" && skickat?.get("entry.1215987864") === "https://example.se", `${namn}: fel uppgifter till formuläret`);
+  await sida.click("#tipsform button[value=stang]");
   kontroll(await sida.isHidden("#tips"), `${namn}: tipsrutan stängs inte`);
 
   const vardlank = sida.locator("[data-vard]").first();
@@ -235,7 +228,7 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
     await vardlank.click();
     await sida.waitForFunction(() => !document.querySelector("#vy-lagenheter").hidden);
     const visade = await sida.locator(".annons").count();
-    kontroll(visade > 0 && visade === passande.filter((a) => [a.adress, a.omrade, a.ort, a.hyresvard, ...a.kallor.map((k) => k.namn)]
+    kontroll(visade > 0 && visade === data.annonser.filter((a) => [a.adress, a.omrade, a.ort, a.hyresvard, ...a.kallor.map((k) => k.namn)]
       .join(" ").toLowerCase().includes(vard.toLowerCase())).length, `${namn}: länken från värden till annonserna fungerar inte`);
   }
 
