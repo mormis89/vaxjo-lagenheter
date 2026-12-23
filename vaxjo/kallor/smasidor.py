@@ -1,4 +1,4 @@
-"""Mindre källor med egna sidor: SBS Student, Famera, Rappe Fastigheter."""
+"""Mindre källor med egna sidor: SBS Student, Famera, Rappe Fastigheter m.fl."""
 from __future__ import annotations
 
 import re
@@ -221,3 +221,51 @@ def hamta_rappe(klient, kalla, cache, i_kommunen):
         f"{bas}/posts?tags={tagg}&categories={','.join(map(str, kat))}&per_page=50&_fields=id,link,title,content"
     )
     return [a for a in tolka_rappe(inlagg, kalla) if i_kommunen(a["ort"])]
+
+
+# ---------- CartagenaHem (en sida med en tabell per ledig lägenhet; bara Växjö) ----------
+def tolka_cartagena(html_text: str, kalla: dict) -> list[dict]:
+    ut = {}
+    for kort in BeautifulSoup(html_text, "html.parser").select("section.available-apartments .block"):
+        rubrik = kort.select_one("h4")
+        falt = {}
+        for rad in kort.select("tr"):
+            celler = [rensa(td.get_text(" ")) for td in rad.select("td")]
+            if len(celler) == 2:
+                falt[celler[0].lower()] = celler[1]
+        if not rubrik or "hyra" not in falt:
+            continue
+        adress = re.sub(r"(\d+) ?([a-zA-Z])$", lambda m: m[1] + m[2].upper(), rensa(rubrik.get_text()))
+        nyckel = re.sub(r"\W+", "-", f"{adress} {falt.get('våning', '')} {falt.get('rum', '')}".lower()).strip("-")
+        ut[nyckel] = annons(
+            id=f"{kalla['id']}:{nyckel}", kalla=kalla["id"], hyresvard=kalla["hyresvard"], typ="bostad",
+            adress=adress, ort="Växjö", rum=rum(falt.get("rum")), yta=tal(falt.get("boarea")),
+            hyra=heltal(falt.get("hyra")), inflytt=iso_datum(falt.get("tillträde")), url=kalla["lista"],
+        )
+    return list(ut.values())
+
+
+def hamta_cartagena(klient, kalla, cache, i_kommunen):
+    return [a for a in tolka_cartagena(klient.text(kalla["lista"]), kalla) if i_kommunen(a["ort"])]
+
+
+# ---------- Sundberg Fastigheter (egen sida, en artikel per ledigt objekt; bara Växjö city) ----------
+def tolka_sundberg(html_text: str, kalla: dict) -> list[dict]:
+    ut = []
+    for kort in BeautifulSoup(html_text, "html.parser").select('article.object[id^="lgh-"]'):
+        falt = {rensa(dt.get_text()).lower(): rensa(dt.find_next_sibling("dd").get_text(" "))
+                for dt in kort.select("dt") if dt.find_next_sibling("dd")}
+        adress, _, lgh = falt.get("adress", "").partition(", lgh ")
+        storlek = falt.get("storlek", "")          # "1 RoK, 18 kvm"
+        m_yta = re.search(r"(\d+(?:[.,]\d+)?)\s*kvm", storlek)
+        ut.append(annons(
+            id=f"{kalla['id']}:{kort['id']}", kalla=kalla["id"], hyresvard=kalla["hyresvard"], typ="bostad",
+            adress=adress or None, ort="Växjö", lgh_nr=lgh or None, rum=rum(storlek),
+            yta=tal(m_yta.group(1)) if m_yta else None, hyra=heltal(falt.get("hyra")),
+            inflytt=iso_datum(falt.get("inflytt")), url=f"{kalla['lista']}#{kort['id']}",
+        ))
+    return ut
+
+
+def hamta_sundberg(klient, kalla, cache, i_kommunen):
+    return [a for a in tolka_sundberg(klient.text(kalla["lista"]), kalla) if i_kommunen(a["ort"])]

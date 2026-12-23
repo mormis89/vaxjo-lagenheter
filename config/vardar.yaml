@@ -59,3 +59,46 @@
   webbplats: https://gbjbostad.se/hyra-bostad/
   annonskalla: null
   anteckning: Egen annonslista (Vikaholm, Viktor Rydbergsgatan m.fl.) bakom robotspärr – hämtas inte automatiskt, se webbplatsen
+
+# Hittade 2026-12-23 via lagenhet.se, hyrabostad.se och lagenheter24.se.
+"556574-5089":
+  webbplats: https://stubor.se
+  annonskalla: stubor
+"916524-9294":
+  webbplats: https://www.jesab.se
+  annonskalla: sundberg
+
+# Värdar utan bolagspost i SCB-listan (nyckel = "egen:<kort namn>", kräver `namn`).
+"egen:axcell":
+  namn: Axcell
+  webbplats: https://axcell.se/catalog/groups/lagenheter
+  anteckning: egen sida med fastigheter i centrala Växjö, lediga lägenheter anges inte alltid – gör intresseanmälan
+"egen:edberg":
+  namn: Edberg Fastigheter
+  webbplats: https://edbergfastigheter.se/lagenheter
+  anteckning: egen sida för lediga lägenheter (inget ledigt 2026-12-23)
+"egen:haglinds":
+  namn: Haglinds Fastighetsförvaltning AB
+  webbplats: https://haglinds.se/sok-ledigt
+  anteckning: egen sida för lediga bostäder, centrum
+"egen:hsb":
+  namn: HSB
+  webbplats: https://www.hsb.se/sok-bostad/sok-hyresratter/kronoberg/vaxjo/
+  anteckning: ingen kö; inget ledigt i Växjö 2026-12-23
+"egen:hyreshuset":
+  namn: Hyreshuset
+  webbplats: https://www.hyreshuset.net
+  anteckning: lediga lägenheter beskrivs på startsidan (Teleborg m.fl.)
+"egen:riksbyggen":
+  namn: Riksbyggen
+  webbplats: https://www.riksbyggen.se/hyresratter/
+  anteckning: hyresrätter i Vikaholm
+"egen:stenlyckebo":
+  namn: Stenlyckebo Fastigheter
+  webbplats: https://stenlyckebo.se/intresseanm%C3%A4lan/
+  anteckning: Hovshaga; anger bara att det finns lediga, inte vilka – gör intresseanmälan
+"egen:tjgruppen":
+  namn: TJ Gruppen
+  webbplats: https://tjgruppen.se/intresseanmalan
+  anteckning: ingen annonslista, intresseanmälan
+

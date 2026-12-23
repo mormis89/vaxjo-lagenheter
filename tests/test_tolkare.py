@@ -204,3 +204,36 @@ def test_balkong_och_uteplats():
     assert ledigt.tolka_detalj('<div data-cy="object-property-balkong-nej"></div>')["balkong"] is None
     assert homeq.tolka_detalj({"object_ad": {"x": {"has_balcony": False, "has_patio": True}}}) == {
         "balkong": None, "uteplats": True}
+
+
+def test_hogia():
+    from vaxjo.kallor import hogia
+    poster = las("hogia.json")
+    i_kommunen = lambda ort: ort == "Växjö"
+    ut = hogia.tolka(poster, kalla(bas="https://bostad.example.se", ort="Växjö"), i_kommunen)
+    ar_annons(ut[0])
+    a = ut[0]
+    assert (a["adress"], a["lgh_nr"], a["typ"], a["hyra"], a["yta"]) == ("Stallvägen 32", "S3203", "student", 3443, 15)
+    assert a["inflytt"] == "2027-04-01" and a["url"].startswith("https://bostad.example.se/bostad/p/")
+    # Värd i flera städer: bara annonser märkta med en ort i kommunen.
+    assert hogia.tolka(poster, kalla(bas="x", ort_i_taggar=True), i_kommunen) == []
+    det = hogia.tolka_detalj({"featureTranslations": [[{"languageCode": "sv", "text": "Balkong"}]]})
+    assert det == {"balkong": True, "uteplats": None}
+
+
+def test_cartagena():
+    ut = smasidor.tolka_cartagena(las("cartagena.html"), kalla(lista="https://cartagenahem.se/l/"))
+    assert len(ut) == 5 and len({a["id"] for a in ut}) == 5
+    a = ut[0]
+    ar_annons(a)
+    assert (a["adress"], a["rum"], a["yta"], a["hyra"], a["inflytt"]) == (
+        "Södra Järnvägsgatan 26F", 2, 66.2, 9972, "2027-03-01")
+
+
+def test_sundberg():
+    ut = smasidor.tolka_sundberg(las("sundberg.html"), kalla(lista="https://www.jesab.se/lediga-objekt"))
+    assert len(ut) == 1   # kontorslokalen hoppas över
+    a = ut[0]
+    ar_annons(a)
+    assert (a["adress"], a["lgh_nr"], a["rum"], a["yta"], a["hyra"], a["inflytt"]) == (
+        "Kungsgatan 15A", "1101", 1, 18, 4790, "2026-12-01")

@@ -60,7 +60,10 @@ def nabara_vardar(cfg: dict, annonser: list[dict], scb: dict, handrattat: dict) 
             if k["namn"] not in v["kallor"]:
                 v["kallor"].append(k["namn"])
 
-    for s in scb.get("vardar", []):
+    # Värdar som inte finns i SCB-listan läggs in för hand (nyckel "egen:…" med namn).
+    egna = [{"orgnr": nyckel, "namn": v["namn"]} for nyckel, v in handrattat.items() if nyckel.startswith("egen:")]
+
+    for s in scb.get("vardar", []) + egna:
         s = tillampa_handrattning(dict(s), handrattat)
         k = kallor.get(s.get("annonskalla") or "", {})
         # Bolag kopplat till en källa med egen värd (Vidingehem AB → Vidingehem) slås ihop med den.
@@ -69,7 +72,7 @@ def nabara_vardar(cfg: dict, annonser: list[dict], scb: dict, handrattat: dict) 
         if nyckel not in ut and not s.get("webbplats"):
             continue  # inte nåbar: ingen webbplats och inga annonser
         v = post(namn)
-        v["fran_scb"] = True
+        v["fran_scb"] = v["fran_scb"] or not s["orgnr"].startswith("egen:")
         v["webbplats"] = v["webbplats"] or s.get("webbplats")
         v["anteckning"] = v["anteckning"] or s.get("anteckning")
         v["reklamsparr"] = v["reklamsparr"] or s.get("reklamsparr")

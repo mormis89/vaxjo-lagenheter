@@ -1,0 +1,111 @@
+[
+ {
+  "requirementsProfile": {
+   "icon": {
+    "id": "77c41fca-bda8-4163-9973-db6edec19140",
+    "className": "la la-graduation-cap"
+   },
+   "tag": [
+    {
+     "languageCode": "en",
+     "text": "Student apt",
+     "culture": "en-GB"
+    },
+    {
+     "languageCode": "sv",
+     "text": "Studentlägenhet",
+     "culture": "sv-SE"
+    }
+   ]
+  },
+  "id": "79ed06ad-4c0a-49a7-88b9-4c4df6885957",
+  "header": "Stallvägen 32 lgh S3203",
+  "numberOfRooms": 1,
+  "floorIndex": 3,
+  "squareMeters": 15,
+  "monthlyRent": {
+   "currencyCode": "SEK",
+   "amount": 3443.0
+  },
+  "vacantFrom": {
+   "year": 2027,
+   "month": 4,
+   "day": 1
+  },
+  "searchTags": [
+   "Furnished/möblerat Campus"
+  ],
+  "category": 0
+ },
+ {
+  "requirementsProfile": {
+   "icon": {
+    "id": "77c41fca-bda8-4163-9973-db6edec19140",
+    "className": "la la-graduation-cap"
+   },
+   "tag": [
+    {
+     "languageCode": "en",
+     "text": "Student apt",
+     "culture": "en-GB"
+    },
+    {
+     "languageCode": "sv",
+     "text": "Studentlägenhet",
+     "culture": "sv-SE"
+    }
+   ]
+  },
+  "id": "d49a6740-f10b-4c02-ad0b-25bc58272d07",
+  "header": "Stallvägen 30 lgh S3006",
+  "numberOfRooms": 1,
+  "floorIndex": 4,
+  "squareMeters": 15,
+  "monthlyRent": {
+   "currencyCode": "SEK",
+   "amount": 3443.0
+  },
+  "vacantFrom": {
+   "year": 2027,
+   "month": 7,
+   "day": 1
+  },
+  "searchTags": [
+   "Furnished/möblerat Campus"
+  ],
+  "category": 0
+ },
+ {
+  "requirementsProfile": {
+   "icon": {
+    "id": "5f240e1d-1837-4d64-96bd-544728b66fb9",
+    "className": "la la-home"
+   },
+   "tag": [
+    {
+     "languageCode": "sv",
+     "text": "Hyresrätt",
+     "culture": "sv-SE"
+    }
+   ]
+  },
+  "id": "58021725-2d4a-4c5e-80bd-3c18322129ce",
+  "header": "Stenbocksgatan 20 lgh 1202",
+  "numberOfRooms": 3,
+  "floorIndex": 2,
+  "squareMeters": 98,
+  "monthlyRent": {
+   "currencyCode": "SEK",
+   "amount": 11380.0
+  },
+  "vacantFrom": {
+   "year": 2026,
+   "month": 7,
+   "day": 15
+  },
+  "searchTags": [
+   "Simrishamn"
+  ],
+  "category": 0
+ }
+]

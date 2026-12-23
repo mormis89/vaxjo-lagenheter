@@ -18,7 +18,7 @@ from pathlib import Path
 
 import yaml
 
-from .kallor import heimstaden, homeq, qasa, ledigt, momentum, smasidor
+from .kallor import heimstaden, hogia, homeq, qasa, ledigt, momentum, smasidor
 from .natverk import Klient
 
 ROT = Path(__file__).resolve().parent.parent
@@ -36,6 +36,9 @@ PLATTFORMAR = {
     "nordiccare": smasidor.hamta_nordiccare,
     "batten": smasidor.hamta_batten,
     "varendshem": smasidor.hamta_varendshem,
+    "cartagena": smasidor.hamta_cartagena,
+    "sundberg": smasidor.hamta_sundberg,
+    "hogia": hogia.hamta,
 }
 
 

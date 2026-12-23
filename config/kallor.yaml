@@ -197,3 +197,42 @@ kallor:
     kategorier: [lagenheter, hus-pa-landet]
     endast_kommun: true   # värden har bara bostäder i kommunen; ort kan saknas i texten
     tom_ok: true
+
+  # Hogia Bostadsportal: samma öppna API för flera värdar.
+  - id: stubor
+    namn: Stubor
+    webbplats: https://stubor.se
+    hyresvard: Stubor
+    plattform: hogia
+    aktiv: true
+    bas: https://bostad.stubor.se
+    ort: Växjö   # bara bostäder på campus i Växjö
+    tom_ok: true
+
+  - id: thulehus
+    namn: ThuleHus (Hjalmar Petri)
+    webbplats: https://thulehus.se
+    hyresvard: ThuleHus
+    plattform: hogia
+    aktiv: true
+    bas: https://bostad.thulehus.se
+    ort_i_taggar: true   # finns i flera städer; bara annonser märkta med en ort i kommunen
+    tom_ok: true
+
+  - id: cartagenahem
+    namn: CartagenaHem
+    webbplats: https://cartagenahem.se
+    hyresvard: CartagenaHem
+    plattform: cartagena
+    aktiv: true
+    lista: https://cartagenahem.se/bli-hyresgast/lediga-hyreslagenheter-vaxjo/
+    tom_ok: true
+
+  - id: sundberg
+    namn: Sundberg Fastigheter
+    webbplats: https://www.jesab.se
+    hyresvard: Sundberg Fastigheter
+    plattform: sundberg
+    aktiv: true
+    lista: https://www.jesab.se/lediga-objekt
+    tom_ok: true
