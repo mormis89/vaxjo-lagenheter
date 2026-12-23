@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-23T08:04:32+00:00",
+ "hamtad": "2026-12-23T08:10:21+00:00",
  "annonser": [
   {
    "id": "homeq:301421",
@@ -291,27 +291,6 @@
    "url": "https://www.homeq.se/lagenhet/300092-3rum-växjö-kronobergs-län-kringelvägen-10a",
    "lat": 56.9000174,
    "lon": 14.8030167,
-   "privat": null,
-   "balkong": true,
-   "uteplats": null
-  },
-  {
-   "id": "homeq:299961",
-   "kalla": "homeq",
-   "hyresvard": "GBJ Bostad",
-   "typ": "bostad",
-   "adress": "Vikaholmsallen 4A",
-   "omrade": null,
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 2.0,
-   "yta": 53.3,
-   "hyra": 7595,
-   "inflytt": "2027-03-01",
-   "sista_ansokan": null,
-   "url": "https://www.homeq.se/lagenhet/299961-2rum-växjö-kronobergs-län-vikaholmsallen-4a",
-   "lat": 56.8369907,
-   "lon": 14.7993459,
    "privat": null,
    "balkong": true,
    "uteplats": null
