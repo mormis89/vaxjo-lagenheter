@@ -1,4 +1,47 @@
 {
- "hamtad": "2026-12-23T11:54:38+00:00",
- "annonser": []
+ "hamtad": "2026-12-23T15:04:46+00:00",
+ "annonser": [
+  {
+   "id": "thulehus:e3d1a572-f63e-4351-8910-0e323d72d182",
+   "kalla": "thulehus",
+   "hyresvard": "ThuleHus",
+   "typ": "bostad",
+   "adress": "Nygatan 19 B",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": "1202",
+   "rum": 2.0,
+   "yta": 48.0,
+   "hyra": 5443,
+   "inflytt": "2027-04-01",
+   "sista_ansokan": null,
+   "url": "https://bostad.thulehus.se/bostad/p/e3d1a572-f63e-4351-8910-0e323d72d182",
+   "lat": null,
+   "lon": null,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
+  },
+  {
+   "id": "thulehus:19e1f28d-8c63-43cc-b81e-b0f041e5a857",
+   "kalla": "thulehus",
+   "hyresvard": "ThuleHus",
+   "typ": "bostad",
+   "adress": "Nygatan 19 B",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": "1205",
+   "rum": 2.0,
+   "yta": 47.0,
+   "hyra": 5342,
+   "inflytt": "2027-04-01",
+   "sista_ansokan": null,
+   "url": "https://bostad.thulehus.se/bostad/p/19e1f28d-8c63-43cc-b81e-b0f041e5a857",
+   "lat": null,
+   "lon": null,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
+  }
+ ]
 }

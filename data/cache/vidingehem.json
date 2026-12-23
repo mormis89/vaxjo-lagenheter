@@ -2510,5 +2510,29 @@
   "ort": "Lammhult",
   "lgh_nr": "1101",
   "sista_ansokan": "2026-12-28"
+ },
+ "p9DxGjVbtwFqdk4Pfh8Qbcy9": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Furutåvägen 43 E",
+  "ort": "Växjö",
+  "lgh_nr": "1202",
+  "sista_ansokan": "2026-12-28"
+ },
+ "4BfWXYjCJjyYH4XK4wqKtGXy": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Uranusvägen 1C",
+  "ort": "Växjö",
+  "lgh_nr": "1201",
+  "sista_ansokan": "2026-12-28"
+ },
+ "FxW4FvjHyyjR4mWvrHKjKM4j": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Smedsvängen 11 ",
+  "ort": "Växjö",
+  "lgh_nr": "1502",
+  "sista_ansokan": "2026-12-28"
  }
 }

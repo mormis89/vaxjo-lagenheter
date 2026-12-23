@@ -847,14 +847,6 @@
   "lgh_nr": "1008",
   "sista_ansokan": "2026-12-28"
  },
- "VxQbqWQ7JRTFQCjHX6dQxjtc": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Stallvägen 18 B",
-  "ort": "Växjö",
-  "lgh_nr": "1107",
-  "sista_ansokan": "2026-12-28"
- },
  "mGrMYD69yxGRtbqqdKDyBK4m": {
   "balkong": null,
   "uteplats": null,
@@ -1037,14 +1029,6 @@
   "adress": "Universitetsgatan 18 C",
   "ort": "Karlstad",
   "lgh_nr": "1206",
-  "sista_ansokan": "2026-12-27"
- },
- "hr4RmPrchW67R4qmPwpKqCrm": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Tybblegatan 94 D",
-  "ort": "Örebro",
-  "lgh_nr": "1101",
   "sista_ansokan": "2026-12-27"
  },
  "9DxRDtyx6XGGhp86PG7QRVF7": {
@@ -1445,14 +1429,6 @@
   "adress": "Geogränd 7",
   "ort": "Luleå",
   "lgh_nr": "1316",
-  "sista_ansokan": "2026-12-26"
- },
- "xFHMpPmVPWWMrP6Kj7TMXMvt": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Sidvallsgatan 4",
-  "ort": "Sundsvall",
-  "lgh_nr": "1220",
   "sista_ansokan": "2026-12-26"
  },
  "DxV6vdvkq4cjt9Ft8RxXjkhK": {
@@ -2119,14 +2095,6 @@
   "lgh_nr": "1107",
   "sista_ansokan": "2026-12-23"
  },
- "JxJjTp6MdCjwgKpgW8bWMyjX": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Tybblegatan 106 A",
-  "ort": "Örebro",
-  "lgh_nr": "1007",
-  "sista_ansokan": "2026-12-28"
- },
  "RWKCKPVwCJ6m6YdRCPjRjKpK": {
   "balkong": null,
   "uteplats": null,
@@ -2413,6 +2381,30 @@
   "adress": "Stenhammarsvägen 19",
   "ort": "Gävle",
   "lgh_nr": "1005",
+  "sista_ansokan": "2026-12-29"
+ },
+ "d6gbdRxc74mpbTvC4TCCjDbH": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Forntidsgatan 5",
+  "ort": "Västerås",
+  "lgh_nr": "1405",
+  "sista_ansokan": "2026-12-29"
+ },
+ "brDWqmcjmcqKwTypxcwVKmFP": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Paradisgatan 5",
+  "ort": "Linköping",
+  "lgh_nr": "1303",
+  "sista_ansokan": "2026-12-29"
+ },
+ "7JTxDHmBYWWQGFq7qtKMyxPg": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Dragonvägen 7",
+  "ort": "Örebro",
+  "lgh_nr": "1018",
   "sista_ansokan": "2026-12-29"
  }
 }

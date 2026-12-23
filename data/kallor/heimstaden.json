@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-23T11:54:39+00:00",
+ "hamtad": "2026-12-23T15:04:45+00:00",
  "annonser": [
   {
    "id": "heimstaden:1036100-1004",
@@ -275,27 +275,6 @@
    "uteplats": null
   },
   {
-   "id": "heimstaden:1042180-1006",
-   "kalla": "heimstaden",
-   "hyresvard": "Heimstaden",
-   "typ": "student",
-   "adress": "Stallvägen 9",
-   "omrade": "Teleborg",
-   "ort": "Växjö",
-   "lgh_nr": "1006",
-   "rum": 1.0,
-   "yta": 26.0,
-   "hyra": 5915,
-   "inflytt": "2027-02-01",
-   "sista_ansokan": null,
-   "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-26m²-1042180-1006/",
-   "lat": 56.8512,
-   "lon": 14.825731,
-   "privat": null,
-   "balkong": null,
-   "uteplats": null
-  },
-  {
    "id": "heimstaden:1042200-1001",
    "kalla": "heimstaden",
    "hyresvard": "Heimstaden",
@@ -305,11 +284,11 @@
    "ort": "Växjö",
    "lgh_nr": "1001",
    "rum": 2.0,
-   "yta": 42.0,
+   "yta": 41.0,
    "hyra": 8556,
    "inflytt": "2027-02-01",
    "sista_ansokan": null,
-   "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-42m²-1042200-1001/",
+   "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-41m²-1042200-1001/",
    "lat": 56.851402,
    "lon": 14.827398,
    "privat": null,

@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-22T13:51:13+00:00",
+ "hamtad": "2026-12-23T15:06:25+00:00",
  "annonser": [
   {
    "id": "sveafastigheter:8832701-58A-1301",
@@ -17,7 +17,10 @@
    "sista_ansokan": null,
    "url": "https://minasidor.sveafastigheter.se/ledigt/detalj/id/8832701-58A-1301",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "sveafastigheter:8820501-19E-1406",
@@ -35,7 +38,10 @@
    "sista_ansokan": null,
    "url": "https://minasidor.sveafastigheter.se/ledigt/detalj/id/8820501-19E-1406",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "sveafastigheter:8820501-21D-1108",
@@ -53,7 +59,10 @@
    "sista_ansokan": null,
    "url": "https://minasidor.sveafastigheter.se/ledigt/detalj/id/8820501-21D-1108",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "sveafastigheter:8820501-21D-1403",
@@ -71,7 +80,10 @@
    "sista_ansokan": null,
    "url": "https://minasidor.sveafastigheter.se/ledigt/detalj/id/8820501-21D-1403",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "sveafastigheter:8832701-56A-1102",
@@ -89,7 +101,10 @@
    "sista_ansokan": null,
    "url": "https://minasidor.sveafastigheter.se/ledigt/detalj/id/8832701-56A-1102",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "sveafastigheter:8820501-21D-1405",
@@ -107,7 +122,10 @@
    "sista_ansokan": null,
    "url": "https://minasidor.sveafastigheter.se/ledigt/detalj/id/8820501-21D-1405",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "sveafastigheter:8820501-19E-1305",
@@ -125,7 +143,10 @@
    "sista_ansokan": null,
    "url": "https://minasidor.sveafastigheter.se/ledigt/detalj/id/8820501-19E-1305",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "sveafastigheter:8820501-21D-1506",
@@ -143,7 +164,10 @@
    "sista_ansokan": null,
    "url": "https://minasidor.sveafastigheter.se/ledigt/detalj/id/8820501-21D-1506",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "sveafastigheter:8832701-77B-1201",
@@ -161,7 +185,10 @@
    "sista_ansokan": null,
    "url": "https://minasidor.sveafastigheter.se/ledigt/detalj/id/8832701-77B-1201",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "sveafastigheter:8820501-19E-1102",
@@ -179,7 +206,10 @@
    "sista_ansokan": null,
    "url": "https://minasidor.sveafastigheter.se/ledigt/detalj/id/8820501-19E-1102",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "sveafastigheter:8820501-21G-1005",
@@ -197,7 +227,10 @@
    "sista_ansokan": null,
    "url": "https://minasidor.sveafastigheter.se/ledigt/detalj/id/8820501-21G-1005",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "sveafastigheter:8832701-58B-1102",
@@ -215,7 +248,10 @@
    "sista_ansokan": null,
    "url": "https://minasidor.sveafastigheter.se/ledigt/detalj/id/8832701-58B-1102",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   },
   {
    "id": "sveafastigheter:8820501-21F-1004",
@@ -233,7 +269,10 @@
    "sista_ansokan": null,
    "url": "https://minasidor.sveafastigheter.se/ledigt/detalj/id/8820501-21F-1004",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
   }
  ]
 }

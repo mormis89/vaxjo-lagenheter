@@ -2406,5 +2406,13 @@
   "precision": "hus",
   "datum": "2026-12-23",
   "v": 2
+ },
+ "nygatan 19 b|växjö": {
+  "lat": 56.880353,
+  "lon": 14.806742,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-23",
+  "v": 2
  }
 }

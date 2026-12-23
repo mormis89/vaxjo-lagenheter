@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-23T11:55:08+00:00",
+ "hamtad": "2026-12-23T15:05:02+00:00",
  "annonser": [
   {
    "id": "k2a:xMFkjGCTrKT8QbdtRJByjkd4",
@@ -331,27 +331,6 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2026-12-23",
    "url": "https://minasidor.k2a.se/market/KBvv4jwRFvFgjb9xmJ8pHhvp/9cgVWWmqHdkQCTHy7KhVQ7D9",
-   "lat": null,
-   "lon": null,
-   "privat": null,
-   "balkong": null,
-   "uteplats": null
-  },
-  {
-   "id": "k2a:VxQbqWQ7JRTFQCjHX6dQxjtc",
-   "kalla": "k2a",
-   "hyresvard": "K2A",
-   "typ": "student",
-   "adress": "Stallvägen 18 B",
-   "omrade": null,
-   "ort": "Växjö",
-   "lgh_nr": "1107",
-   "rum": 1.0,
-   "yta": 22.0,
-   "hyra": 4198,
-   "inflytt": "2027-04-01",
-   "sista_ansokan": "2026-12-28",
-   "url": "https://minasidor.k2a.se/market/KBvv4jwRFvFgjb9xmJ8pHhvp/VxQbqWQ7JRTFQCjHX6dQxjtc",
    "lat": null,
    "lon": null,
    "privat": null,
