@@ -22,8 +22,8 @@ function safeUrl(u) {
   try { const x = new URL(u); return x.protocol === "https:" || x.protocol === "http:" ? x.href : null; } catch { return null; }
 }
 
-// Fågelvägen till Stortorget. Saknar annonsen position finns inget avstånd.
-const CENTRUM = [56.8785, 14.8093];
+// Fågelvägen till Speakers Corner, Storgatan 22 (ägarens val av mittpunkt). Saknar annonsen position finns inget avstånd.
+const CENTRUM = [56.87895, 14.8046];
 function avstand(a) {
   if (!harPos(a)) return null;
   const rad = Math.PI / 180;
@@ -91,7 +91,7 @@ function annonsHtml(a) {
     : `<span class="hyra">${tal(a.hyra)} <small>kr/mån</small></span>`;
   const d = avstand(a);
   const tillCentrum = d === null ? `${SAKNAS} <span>(avstånd)</span>`
-    : `<span class="avstand" title="Fågelvägen till Stortorget${a.lage === "gata" ? ", ungefärligt eftersom bara gatan är känd" : ""}">${a.lage === "gata" ? "ca " : ""}${km(d)} <span>till centrum</span></span>`;
+    : `<span class="avstand" title="Fågelvägen till Speakers Corner, Storgatan 20–24${a.lage === "gata" ? ", ungefärligt eftersom bara gatan är känd" : ""}">${a.lage === "gata" ? "ca " : ""}${km(d)} <span>till centrum</span></span>`;
   return `<li class="annons" data-id="${esc(a.id)}">
     <div class="rad1">
       <h2>${url ? `<a href="${esc(url)}" rel="noopener" target="_blank">${titel}</a>` : titel}</h2>
