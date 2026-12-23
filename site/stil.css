@@ -121,6 +121,29 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
 /* Hyresvärdar: kort för dem som har ledigt, enkla rader för övriga */
 .grupprubrik { font: 600 1.3rem var(--serif); margin: 26px 0 12px; }
 .grupprubrik span { font: 400 .95rem var(--sans); color: var(--svag); margin-left: 4px; }
+.vardtopp { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px 16px; padding: 12px 0; border-bottom: 1px solid var(--linje); }
+.vardfilter { flex: 1 1 560px; display: grid; grid-template-columns: repeat(4, minmax(0, 200px)); gap: 8px 12px; }
+.vardfilter label, .tips label { min-width: 0; display: flex; flex-direction: column; gap: 4px;
+  font-size: .72rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--svag); }
+.vardfilter input, .vardfilter select, .tips input, .tips textarea {
+  font: 400 1rem var(--sans); letter-spacing: 0; text-transform: none; color: var(--black); background: var(--kort);
+  border: 1px solid var(--linje); border-radius: 4px; padding: 7px 9px; min-height: 40px; width: 100%; }
+.vardfilter :is(input, select):focus, .tips :is(input, textarea):focus { outline: 2px solid var(--lingon); outline-offset: -1px; border-color: transparent; }
+.tipsknapp, .tips-knappar button { font: 600 .9rem var(--sans); color: var(--gran); background: none; border: 1px solid var(--gran);
+  border-radius: 4px; padding: 0 14px; min-height: 40px; cursor: pointer; }
+.tipsknapp:hover, .tips-knappar button:hover { background: var(--gran); color: #fff; }
+.tips { width: min(480px, calc(100vw - 28px)); color: var(--black); background: var(--papper); border: 1px solid var(--avskiljare);
+  border-radius: 4px; padding: 20px; }
+.tips::backdrop { background: rgba(29, 28, 25, .5); }
+.tips h2 { font: 600 1.3rem var(--serif); margin: 0; }
+.tips p { margin: 4px 0 14px; }
+.tips label { font-size: .9rem; letter-spacing: 0; text-transform: none; color: var(--black); margin-top: 12px; }
+.tips textarea { resize: vertical; }
+.tips .tips-finns { color: var(--gran); font-weight: 600; font-size: .9rem; margin: 6px 0 0; }
+.tips .tips-not { color: var(--svag); font-size: .86rem; margin: 14px 0; }
+.tips-knappar { display: flex; flex-wrap: wrap; gap: 8px; }
+.tips-knappar button.lediga { color: #fff; background: var(--lingon); border-color: var(--lingon); }
+.tips-knappar button.lediga:hover { background: #86241b; }
 .vardkort, .vardrader { list-style: none; margin: 0; padding: 0; }
 .vardkort { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 12px; }
 .vardkort li { background: var(--kort); border: 1px solid var(--linje); border-radius: 4px; padding: 14px 16px 12px;
@@ -205,6 +228,8 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
   .kartknapp { display: inline-block; font: 600 .85rem var(--sans); color: var(--gran); background: none;
     border: 1px solid var(--linje); border-radius: 4px; padding: 6px 10px; min-height: 36px; cursor: pointer; }
   .annons { margin: 0 -14px; padding-left: 14px; padding-right: 14px; }
+  .vardfilter { flex-basis: 100%; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tipsknapp { width: 100%; }
   .vardkort { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .vardkort li { padding: 11px; }
   .vardlankar { flex-direction: column; align-items: flex-start; gap: 4px; }

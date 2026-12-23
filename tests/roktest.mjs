@@ -42,7 +42,7 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
   await sida.goto(url);
   await sida.waitForFunction(() => !document.querySelector("#uppdaterad").textContent.includes("Laddar"));
   if (namn === "mobil") {
-    kontroll(await sida.isHidden("input[name=hyra]"), `${namn}: filtren är inte ihopfällda`);
+    kontroll(await sida.isHidden("#filter input[name=hyra]"), `${namn}: filtren är inte ihopfällda`);
     await sida.click("#fler-filter");
   }
 
@@ -56,14 +56,14 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
 
   if (data.annonser.length) {
     kontroll(await sida.isHidden("#rensa"), `${namn}: "Rensa filter" syns utan filter`);
-    await sida.selectOption("select[name=sortera]", "hyra");
-    await sida.fill("input[name=hyra]", "1");
+    await sida.selectOption("#filter select[name=sortera]", "hyra");
+    await sida.fill("#filter input[name=hyra]", "1");
     await sida.click("#rensa");
-    kontroll((await sida.locator(".annons").count()) === data.annonser.length && (await sida.inputValue("input[name=hyra]")) === "",
+    kontroll((await sida.locator(".annons").count()) === data.annonser.length && (await sida.inputValue("#filter input[name=hyra]")) === "",
       `${namn}: "Rensa filter" rensar inte`);
-    kontroll((await sida.inputValue("select[name=sortera]")) === "hyra", `${namn}: "Rensa filter" ändrar sorteringen`);
+    kontroll((await sida.inputValue("#filter select[name=sortera]")) === "hyra", `${namn}: "Rensa filter" ändrar sorteringen`);
     kontroll(await sida.isHidden("#rensa"), `${namn}: "Rensa filter" göms inte efteråt`);
-    await sida.selectOption("select[name=sortera]", "nyast");
+    await sida.selectOption("#filter select[name=sortera]", "nyast");
     const idag = new Date().toLocaleDateString("sv-SE");
     kontroll((await sida.locator(".annons .alder", { hasText: "Tillagd idag" }).count())
       === data.annonser.filter((a) => a.forst_sedd === idag).length, `${namn}: "Tillagd idag" räknar fel`);
@@ -71,18 +71,18 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
     const tatort = await sida.locator(".annons").count();
     kontroll(tatort === data.annonser.filter((a) => a.tatort).length, `${namn}: tätortsfiltret räknar fel`);
     await sida.selectOption("select[name=var]", "kommun");
-    await sida.fill("input[name=hyra]", "1");
+    await sida.fill("#filter input[name=hyra]", "1");
     kontroll((await sida.locator(".annons").count()) === data.annonser.filter((a) => a.hyra !== null && a.hyra <= 1).length,
       `${namn}: hyresfiltret räknar fel`);
-    await sida.fill("input[name=hyra]", "500");
-    await sida.press("input[name=hyra]", "ArrowDown");
-    kontroll((await sida.inputValue("input[name=hyra]")) === "", `${namn}: pil ner till noll tömmer inte hyran`);
+    await sida.fill("#filter input[name=hyra]", "500");
+    await sida.press("#filter input[name=hyra]", "ArrowDown");
+    kontroll((await sida.inputValue("#filter input[name=hyra]")) === "", `${namn}: pil ner till noll tömmer inte hyran`);
     kontroll((await sida.locator(".annons").count()) === data.annonser.length, `${namn}: noll filtrerar fortfarande`);
-    await sida.press("input[name=hyra]", "ArrowDown");
-    kontroll((await sida.inputValue("input[name=hyra]")) === "", `${namn}: pil ner i tom ruta ger ett värde`);
+    await sida.press("#filter input[name=hyra]", "ArrowDown");
+    kontroll((await sida.inputValue("#filter input[name=hyra]")) === "", `${namn}: pil ner i tom ruta ger ett värde`);
     // Rutan står redan på 0 (skrivet för hand): 0 filtrerar inget, och pil ner tömmer den.
     for (const ruta of ["hyra", "yta_min", "yta_max"]) {
-      const s = `input[name=${ruta}]`;
+      const s = `#filter input[name=${ruta}]`;
       await sida.fill(s, "0");
       kontroll((await sida.locator(".annons").count()) === data.annonser.length, `${namn}: 0 i ${ruta} filtrerar`);
       await sida.press(s, "ArrowDown");
@@ -96,36 +96,36 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
       }
     }
     if (namn === "dator") {
-      await sida.click("input[name=hyra]");
-      await sida.hover("input[name=hyra]");
+      await sida.click("#filter input[name=hyra]");
+      await sida.hover("#filter input[name=hyra]");
       await sida.mouse.wheel(0, -100);
-      await sida.waitForFunction(() => document.querySelector("input[name=hyra]").value === "500", null, { timeout: 3000 })
+      await sida.waitForFunction(() => document.querySelector("#filter input[name=hyra]").value === "500", null, { timeout: 3000 })
         .catch(() => fel.push(`${namn}: mushjulet ändrar inte hyran`));
       await sida.mouse.wheel(0, 100);
-      await sida.waitForFunction(() => document.querySelector("input[name=hyra]").value === "", null, { timeout: 3000 })
+      await sida.waitForFunction(() => document.querySelector("#filter input[name=hyra]").value === "", null, { timeout: 3000 })
         .catch(() => fel.push(`${namn}: mushjulet tar inte bort hyresfiltret`));
     }
-    await sida.fill("input[name=hyra]", "");
+    await sida.fill("#filter input[name=hyra]", "");
     await sida.fill("input[name=yta_min]", "60");
     await sida.fill("input[name=yta_max]", "80");
     kontroll((await sida.locator(".annons").count()) === data.annonser.filter((a) => a.yta !== null && a.yta >= 60 && a.yta <= 80).length,
       `${namn}: ytfiltret räknar fel`);
     await sida.fill("input[name=yta_min]", "");
     await sida.fill("input[name=yta_max]", "");
-    await sida.selectOption("select[name=rum_min]", "2");
+    await sida.selectOption("#filter select[name=rum_min]", "2");
     await sida.selectOption("select[name=rum_max]", "3");
     kontroll((await sida.locator(".annons").count()) === data.annonser.filter((a) => a.rum !== null && a.rum >= 2 && a.rum <= 3).length,
       `${namn}: rumsfiltret räknar fel`);
-    await sida.selectOption("select[name=rum_min]", "");
+    await sida.selectOption("#filter select[name=rum_min]", "");
     await sida.selectOption("select[name=rum_max]", "");
     await sida.selectOption("select[name=avstand]", "2");
     const nara = await sida.locator(".annons").count();
     kontroll(nara > 0 && nara < data.annonser.length, `${namn}: avståndsfiltret ger ${nara} annonser`);
     await sida.selectOption("select[name=avstand]", "");
-    await sida.selectOption("select[name=sortera]", "avstand");
+    await sida.selectOption("#filter select[name=sortera]", "avstand");
     const forsta = await sida.locator(".annons .avstand").first().textContent();
     kontroll(/^(ca )?\d+ m /.test(forsta), `${namn}: närmast centrum hamnar inte först (${forsta})`);
-    await sida.selectOption("select[name=sortera]", "nyast");
+    await sida.selectOption("#filter select[name=sortera]", "nyast");
     await sida.click("#ovrigt summary");
     await sida.check("input[name=utemiljo]");
     kontroll((await sida.textContent("#ovrigt-val")) === "1 valt", `${namn}: Övrigt visar inte antalet val`);
@@ -207,13 +207,35 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
   kontroll((await sida.locator("#vardar .saknas").count()) === 0 || data.annonser.some((a) => a.hyra === null && a.rum === null), `${namn}: värdkort saknar storlek och hyra`);
   const vardbredd = await sida.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
   kontroll(vardbredd <= 1, `${namn}: värdfliken scrollar i sidled (${vardbredd}px)`);
+
+  // Filter och sortering på värdfliken: varje kort ska stämma med datafilen.
+  const summa = async () => (await sida.locator("#vardar .lediga").allTextContents()).reduce((n, t) => n + parseInt(t, 10), 0);
+  await sida.selectOption("#vardfilter [name=rum_min]", "2");
+  await sida.fill("#vardfilter [name=hyra]", "8000");
+  const passande = data.annonser.filter((a) => a.hyresvard && a.rum !== null && a.rum >= 2 && a.hyra !== null && a.hyra <= 8000);
+  kontroll((await summa()) === passande.length, `${namn}: värdfiltret räknar fel (${await summa()} mot ${passande.length})`);
+  await sida.selectOption("#vardfilter [name=sortera]", "namn");
+  const namnlista = await sida.locator("#vardar h3").allTextContents();
+  kontroll(namnlista.join("|") === namnlista.slice().sort((a, b) => a.localeCompare(b, "sv")).join("|"), `${namn}: värdarna sorteras inte på namn`);
+
+  // Tipsrutan: känner igen värdar som finns och öppnar ett förifyllt ärende (inget skickas i testet).
+  await sida.click("#tipsa");
+  await sida.fill("#tipsform [name=namn]", vardar[0].namn);
+  kontroll((await sida.textContent("#tips-finns")).includes(vardar[0].namn), `${namn}: tipsrutan känner inte igen en värd som finns`);
+  await sida.evaluate(() => { window.open = (u) => { window.oppnad = u; }; });
+  await sida.fill("#tipsform [name=namn]", "Å & Ö Bostäder");
+  await sida.click("#tipsform button[value=github]");
+  const oppnad = new URL(await sida.evaluate(() => window.oppnad));
+  kontroll(oppnad.hostname === "github.com" && oppnad.searchParams.get("title") === "Tips om hyresvärd: Å & Ö Bostäder", `${namn}: fel länk från tipsrutan`);
+  kontroll(await sida.isHidden("#tips"), `${namn}: tipsrutan stängs inte`);
+
   const vardlank = sida.locator("[data-vard]").first();
   if (await vardlank.count()) {
     const vard = await vardlank.getAttribute("data-vard");
     await vardlank.click();
     await sida.waitForFunction(() => !document.querySelector("#vy-lagenheter").hidden);
     const visade = await sida.locator(".annons").count();
-    kontroll(visade > 0 && visade === data.annonser.filter((a) => [a.adress, a.omrade, a.ort, a.hyresvard, ...a.kallor.map((k) => k.namn)]
+    kontroll(visade > 0 && visade === passande.filter((a) => [a.adress, a.omrade, a.ort, a.hyresvard, ...a.kallor.map((k) => k.namn)]
       .join(" ").toLowerCase().includes(vard.toLowerCase())).length, `${namn}: länken från värden till annonserna fungerar inte`);
   }
 

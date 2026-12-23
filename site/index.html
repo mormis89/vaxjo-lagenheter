@@ -110,9 +110,41 @@
 
     <section id="vy-vardar" aria-labelledby="flik-vardar" hidden>
       <p class="antal" id="vardar-tom" hidden>Listan kunde inte visas just nu.</p>
+      <div class="vardtopp">
+        <form class="vardfilter" id="vardfilter" aria-label="Filtrera hyresvärdar">
+          <label>Boendetyp
+            <select name="typ">
+              <option value="">Alla</option>
+              <option value="bostad">Vanlig bostad</option>
+              <option value="student">Student</option>
+              <option value="ungdom">Ungdom</option>
+              <option value="senior">Senior</option>
+              <option value="poangfritt">Poängfritt</option>
+              <option value="trygghet">Trygghetsboende</option>
+            </select>
+          </label>
+          <label>Rum från
+            <select name="rum_min">
+              <option value="">Alla</option>
+              <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+            </select>
+          </label>
+          <label>Maxhyra <input type="number" name="hyra" min="0" step="500" inputmode="numeric" placeholder="kr/mån"></label>
+          <label>Sortera efter
+            <select name="sortera">
+              <option value="antal">Flest lediga</option>
+              <option value="hyra">Lägsta hyra</option>
+              <option value="avstand">Närmast centrum</option>
+              <option value="namn">Namn</option>
+            </select>
+          </label>
+        </form>
+        <button type="button" class="tipsknapp" id="tipsa">Tipsa om en hyresvärd</button>
+      </div>
       <div id="vardar-har" hidden>
-        <h2 class="grupprubrik">Har lediga lägenheter <span id="antal-har"></span></h2>
+        <h2 class="grupprubrik">Har lediga lägenheter <span id="antal-har" aria-live="polite"></span></h2>
         <ul class="vardkort" id="vardar"></ul>
+        <p class="antal" id="vardar-inget" hidden>Ingen hyresvärd har något ledigt som passar. Prova en högre maxhyra eller färre rum.</p>
       </div>
       <div id="vardar-utan" hidden>
         <h2 class="grupprubrik">Inga annonser här just nu <span id="antal-utan"></span></h2>
@@ -121,6 +153,24 @@
       <p class="kalla" id="vardar-kalla"></p>
     </section>
   </main>
+
+  <dialog class="tips" id="tips" aria-labelledby="tips-rubrik">
+    <form id="tipsform" method="dialog">
+      <h2 id="tips-rubrik">Tipsa om en hyresvärd</h2>
+      <p>Saknas någon som hyr ut lägenheter i Växjö kommun?</p>
+      <label>Hyresvärdens namn <input type="text" name="namn" required maxlength="100" autocomplete="off"></label>
+      <p class="tips-finns" id="tips-finns" role="status"></p>
+      <label>Webbplats eller länk (om du vet) <input type="text" name="lank" maxlength="300" autocomplete="off" inputmode="url"></label>
+      <label>Något mer vi bör veta? <textarea name="text" rows="2" maxlength="800"></textarea></label>
+      <p class="tips-not">Tipset blir ett öppet ärende på GitHub som alla kan läsa, så skriv inga privata uppgifter. Du behöver ett konto där.
+        Har du inget kan du kopiera tipset och skicka det till den som visade dig sidan.</p>
+      <div class="tips-knappar">
+        <button type="submit" value="github" class="lediga">Skicka via GitHub</button>
+        <button type="submit" value="kopiera">Kopiera tipset</button>
+        <button type="submit" value="stang" formnovalidate>Stäng</button>
+      </div>
+    </form>
+  </dialog>
 
   <footer class="sidfot">
     <details>

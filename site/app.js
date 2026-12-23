@@ -34,27 +34,26 @@ function avstand(a) {
 }
 const km = (d) => (d < 1 ? `${Math.max(1, Math.round(d * 10)) * 100} m` : `${d.toLocaleString("sv-SE", { maximumFractionDigits: 1 })} km`);
 
+// Om en annons passar filtret. Används av både lägenhetslistan och hyresvärdsfliken.
+function passar(a, f) {
+  if (f.utemiljo && !(a.balkong || a.uteplats)) return false;
+  if (f.var === "tatort" && !a.tatort) return false;
+  if (f.var === "ovriga" && a.tatort) return false;
+  if (f.typ && a.typ !== f.typ) return false;
+  // Saknas uppgiften visas annonsen inte när man filtrerar på den (null räknas annars som 0).
+  if (f.rum_min && (a.rum === null || a.rum < Number(f.rum_min))) return false;
+  if (f.rum_max && (a.rum === null || a.rum > Number(f.rum_max))) return false;
+  if (f.avstand && (!harPos(a) || avstand(a) > Number(f.avstand))) return false;
+  if (Number(f.hyra) > 0 && (a.hyra === null || a.hyra > Number(f.hyra))) return false;
+  if (Number(f.yta_min) > 0 && (a.yta === null || a.yta < Number(f.yta_min))) return false;
+  if (Number(f.yta_max) > 0 && (a.yta === null || a.yta > Number(f.yta_max))) return false;
+  const sok = (f.sok || "").trim().toLowerCase();
+  return !sok || [a.adress, a.omrade, a.ort, a.hyresvard, ...a.kallor.map((k) => k.namn)].join(" ").toLowerCase().includes(sok);
+}
+
 function filtrera() {
   const f = Object.fromEntries(new FormData($("#filter")));
-  const sok = f.sok.trim().toLowerCase();
-  let lista = data.annonser.filter((a) => {
-    if (f.utemiljo && !(a.balkong || a.uteplats)) return false;
-    if (f.var === "tatort" && !a.tatort) return false;
-    if (f.var === "ovriga" && a.tatort) return false;
-    if (f.typ && a.typ !== f.typ) return false;
-    // Saknas uppgiften visas annonsen inte när man filtrerar på den (null räknas annars som 0).
-    if (f.rum_min && (a.rum === null || a.rum < Number(f.rum_min))) return false;
-    if (f.rum_max && (a.rum === null || a.rum > Number(f.rum_max))) return false;
-    if (f.avstand && (!harPos(a) || avstand(a) > Number(f.avstand))) return false;
-    if (Number(f.hyra) > 0 && (a.hyra === null || a.hyra > Number(f.hyra))) return false;
-    if (Number(f.yta_min) > 0 && (a.yta === null || a.yta < Number(f.yta_min))) return false;
-    if (Number(f.yta_max) > 0 && (a.yta === null || a.yta > Number(f.yta_max))) return false;
-    if (sok) {
-      const t = [a.adress, a.omrade, a.ort, a.hyresvard, ...a.kallor.map((k) => k.namn)].join(" ").toLowerCase();
-      if (!t.includes(sok)) return false;
-    }
-    return true;
-  });
+  let lista = data.annonser.filter((a) => passar(a, f));
   const nyckel = {
     nyast: (a, b) => (b.forst_sedd || "").localeCompare(a.forst_sedd || ""),
     hyra: (a, b) => (a.hyra ?? Infinity) - (b.hyra ?? Infinity),
@@ -273,6 +272,12 @@ function spann(lista, falt) {
 
 const sparrHtml = (x) => (x.reklamsparr ? `<p class="etiketter"><span class="etikett sparr" title="Uppgift från SCB">${esc(x.reklamsparr)}</span></p>` : "");
 
+// Avståndet till värdens närmaste lediga lägenhet (null när ingen har position).
+function narmast(lista) {
+  const med = lista.filter(harPos);
+  return med.length ? med.reduce((b, a) => (avstand(a) < avstand(b) ? a : b)) : null;
+}
+
 function vardkortHtml(x, lista) {
   const rum = spann(lista, "rum");
   const hyra = spann(lista, "hyra");
@@ -281,13 +286,14 @@ function vardkortHtml(x, lista) {
     hyra && `från ${tal(hyra[0])}\u00a0kr`,
     lista.length && lista.every((a) => a.typ === "student") && "endast student",
   ].filter(Boolean).join(" · ");
+  const nara = narmast(lista);
   const webb = safeUrl(x.webbplats);
   return `<li>
     <h3>${esc(x.namn)}</h3>
-    <p class="vardfakta">${fakta || SAKNAS}</p>
+    <p class="vardfakta">${fakta || SAKNAS}${nara ? `<br>${lista.length > 1 ? "närmast centrum: " : "till centrum: "}${nara.lage === "gata" ? "ca " : ""}${km(avstand(nara)).replace(" ", "\u00a0")}` : ""}</p>
     ${sparrHtml(x)}
     <div class="vardlankar">
-      <a class="lediga" href="#lagenheter" data-vard="${esc(x.namn)}">${x.annonser} ${x.annonser === 1 ? "ledig" : "lediga"}</a>
+      <a class="lediga" href="#lagenheter" data-vard="${esc(x.namn)}">${lista.length} ${lista.length === 1 ? "ledig" : "lediga"}</a>
       ${webb ? `<a class="webb" href="${esc(webb)}" rel="noopener" target="_blank" aria-label="${esc(x.namn)}, webbplats">Webbplats ↗</a>`
         : x.kallor.length ? `<span>Via ${x.kallor.map(esc).join(", ")}</span>` : ""}
     </div>
@@ -303,6 +309,34 @@ function vardradHtml(x) {
   </li>`;
 }
 
+function visaVardar() {
+  const f = Object.fromEntries(new FormData($("#vardfilter")));
+  const perVard = new Map();
+  for (const a of data.annonser) {
+    if (!a.hyresvard || !passar(a, f)) continue;
+    const k = vardnyckel(a.hyresvard);
+    if (!perVard.has(k)) perVard.set(k, []);
+    perVard.get(k).push(a);
+  }
+  const v = vardar.vardar || [];
+  const alla = v.filter((x) => x.annonser);
+  const avst = (l) => { const n = narmast(l); return n ? avstand(n) : Infinity; };
+  const lagst = (l) => spann(l, "hyra")?.[0] ?? Infinity;
+  // Infinity - Infinity blir NaN, därför "|| 0". Vid lika avgör namnet.
+  const ordning = {
+    antal: (a, b) => b.lista.length - a.lista.length,
+    hyra: (a, b) => lagst(a.lista) - lagst(b.lista),
+    avstand: (a, b) => avst(a.lista) - avst(b.lista),
+    namn: () => 0,
+  }[f.sortera];
+  const har = alla.map((x) => ({ x, lista: perVard.get(vardnyckel(x.namn)) || [] })).filter((r) => r.lista.length)
+    .sort((a, b) => (ordning(a, b) || 0) || a.x.namn.localeCompare(b.x.namn, "sv"));
+  $("#vardar-har").hidden = !alla.length;
+  $("#antal-har").textContent = har.length === alla.length ? alla.length : `${har.length} av ${alla.length} värdar`;
+  $("#vardar-inget").hidden = har.length > 0;
+  $("#vardar").innerHTML = har.map((r) => vardkortHtml(r.x, r.lista)).join("");
+}
+
 async function laddaVardar() {
   if (vardar) return;
   try {
@@ -310,31 +344,61 @@ async function laddaVardar() {
     vardar = svar.ok ? await svar.json() : { vardar: [] };
   } catch { vardar = { vardar: [] }; }
   const v = vardar.vardar || [];
-  const perVard = new Map();
-  for (const a of data.annonser) {
-    if (!a.hyresvard) continue;
-    const k = vardnyckel(a.hyresvard);
-    if (!perVard.has(k)) perVard.set(k, []);
-    perVard.get(k).push(a);
-  }
-  const har = v.filter((x) => x.annonser);
   const utan = v.filter((x) => !x.annonser);
   $("#vardar-tom").hidden = v.length > 0;
-  $("#vardar-har").hidden = !har.length;
   $("#vardar-utan").hidden = !utan.length;
-  $("#antal-har").textContent = har.length;
   $("#antal-utan").textContent = utan.length;
-  $("#vardar").innerHTML = har.map((x) => vardkortHtml(x, perVard.get(vardnyckel(x.namn)) || [])).join("");
   $("#vardrader").innerHTML = utan.map(vardradHtml).join("");
+  visaVardar();
+  $("#vardfilter").addEventListener("input", visaVardar);
+  $("#vardfilter").addEventListener("submit", (e) => e.preventDefault());
+  // Knappen "x lediga" visar just de lägenheterna: värdens namn och samma filter följer med.
   $("#vardar").addEventListener("click", (e) => {
     const l = e.target.closest("[data-vard]");
     if (!l) return;
     const form = $("#filter");
     form.reset();
     form.elements.sok.value = l.dataset.vard;
+    for (const falt of ["typ", "rum_min", "hyra"]) form.elements[falt].value = $("#vardfilter").elements[falt].value;
+    $("#utsnitt").checked = false;
     visaAnnonser();
+    window.scrollTo(0, 0);
   });
   $("#vardar-kalla").textContent = vardar.kalla ? `Bolag från ${vardar.kalla}${vardar.uppdaterad ? ", hämtad " + datum(vardar.uppdaterad.slice(0, 10)) : ""}.` : "";
+}
+
+// Tips om hyresvärdar. Sajten har ingen server: tipset blir ett förifyllt GitHub-ärende eller kopieras.
+const TIPS_URL = "https://github.com/mormis89/vaxjo-lagenheter/issues/new";
+
+function tipsruta() {
+  const ruta = $("#tips");
+  const form = $("#tipsform");
+  const falt = (n) => form.elements[n].value.trim();
+  const status = $("#tips-finns");
+  $("#tipsa").addEventListener("click", () => { status.textContent = ""; ruta.showModal(); });
+  // Säg till direkt om värden redan finns på sajten.
+  form.elements.namn.addEventListener("input", () => {
+    const sok = vardnyckel(falt("namn"));
+    const finns = sok.length < 3 ? [] : (vardar?.vardar || []).filter((x) => vardnyckel(x.namn).includes(sok)).slice(0, 3);
+    status.textContent = finns.length ? `Finns redan här: ${finns.map((x) => x.namn).join(", ")}` : "";
+  });
+  form.addEventListener("submit", async (e) => {
+    const val = e.submitter?.value || "github";
+    if (val === "stang") return;   // method="dialog" stänger rutan
+    e.preventDefault();
+    const titel = `Tips om hyresvärd: ${falt("namn")}`;
+    const text = [`Hyresvärd: ${falt("namn")}`, falt("lank") && `Länk: ${falt("lank")}`, falt("text")].filter(Boolean).join("\n\n");
+    if (val === "github") {
+      window.open(`${TIPS_URL}?${new URLSearchParams({ title: titel, body: text })}`, "_blank", "noopener");
+      ruta.close();
+      form.reset();
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(text);
+      status.textContent = "Tipset är kopierat.";
+    } catch { status.textContent = "Det gick inte att kopiera. Markera texten och kopiera själv."; }
+  });
 }
 
 function visaVy() {
@@ -353,7 +417,7 @@ function visaVy() {
 
 // Sifferrutorna: noll betyder "inget filter", och mushjulet stegar värdet i den ruta man klickat i.
 function sifferrutor() {
-  for (const ruta of document.querySelectorAll("#filter input[type=number]")) {
+  for (const ruta of document.querySelectorAll("#filter input[type=number], #vardfilter input[type=number]")) {
     const tomNoll = () => {
       if (ruta.value !== "0") return false;
       ruta.value = "";
@@ -394,6 +458,7 @@ async function start() {
     ? `Senast uppdaterad ${new Date(data.uppdaterad).toLocaleString("sv-SE", { dateStyle: "medium", timeStyle: "short" })}`
     : "Inte uppdaterad än.";
   sifferrutor();
+  tipsruta();
   $("#filter").addEventListener("input", visaAnnonser);
   $("#filter").addEventListener("submit", (e) => e.preventDefault());
   $("#vaxla-karta").addEventListener("click", vaxlaKarta);
