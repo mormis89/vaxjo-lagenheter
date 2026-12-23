@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-23T17:55:55+00:00",
+ "hamtad": "2026-12-23T20:55:07+00:00",
  "annonser": [
   {
    "id": "heimstaden:1036100-1004",
@@ -275,6 +275,27 @@
    "uteplats": null
   },
   {
+   "id": "heimstaden:1042110-1203",
+   "kalla": "heimstaden",
+   "hyresvard": "Heimstaden",
+   "typ": "student",
+   "adress": "Idet 2",
+   "omrade": "Teleborg",
+   "ort": "Växjö",
+   "lgh_nr": "1203",
+   "rum": 1.0,
+   "yta": 25.0,
+   "hyra": 4470,
+   "inflytt": "2027-02-01",
+   "sista_ansokan": null,
+   "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-25m²-1042110-1203/",
+   "lat": 56.8517508,
+   "lon": 14.8238627,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
+  },
+  {
    "id": "heimstaden:1042200-1001",
    "kalla": "heimstaden",
    "hyresvard": "Heimstaden",
@@ -375,6 +396,27 @@
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-33m²-1042250-1206/",
    "lat": 56.85184,
    "lon": 14.82601,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null
+  },
+  {
+   "id": "heimstaden:1042150-1102",
+   "kalla": "heimstaden",
+   "hyresvard": "Heimstaden",
+   "typ": "student",
+   "adress": "Stallvägen 3",
+   "omrade": "Teleborg",
+   "ort": "Växjö",
+   "lgh_nr": "1102",
+   "rum": 1.0,
+   "yta": 26.0,
+   "hyra": 4006,
+   "inflytt": "2027-03-01",
+   "sista_ansokan": null,
+   "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-26m²-1042150-1102/",
+   "lat": 56.8518396,
+   "lon": 14.8248765,
    "privat": null,
    "balkong": null,
    "uteplats": null

@@ -271,14 +271,6 @@
   "lgh_nr": "1303",
   "sista_ansokan": "2026-12-27"
  },
- "wrmBJ8Yrhwf64TRFb7WmyHXH": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Sandbrogatan 1 A",
-  "ort": "Enköping",
-  "lgh_nr": "1501",
-  "sista_ansokan": "2026-12-27"
- },
  "WRwyybWYrdwmtKgpwQDQJf8k": {
   "balkong": null,
   "uteplats": null,
@@ -1279,14 +1271,6 @@
   "lgh_nr": "1001",
   "sista_ansokan": "2026-12-27"
  },
- "tyTmY8yk4fkTRgK9bgvJ7gWk": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Dragonvägen 5",
-  "ort": "Örebro",
-  "lgh_nr": "1014",
-  "sista_ansokan": "2026-12-27"
- },
  "cjFHjFHkVRMhPRCcJTBccKJp": {
   "balkong": null,
   "uteplats": null,
@@ -1413,14 +1397,6 @@
   "adress": "Geogränd 7",
   "ort": "Luleå",
   "lgh_nr": "1316",
-  "sista_ansokan": "2026-12-26"
- },
- "DxV6vdvkq4cjt9Ft8RxXjkhK": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Rotgränd 5",
-  "ort": "Umeå",
-  "lgh_nr": "1016",
   "sista_ansokan": "2026-12-26"
  },
  "CtCbXhQQktjmdcYGFMfxXbP9": {
@@ -2367,20 +2343,20 @@
   "lgh_nr": "1405",
   "sista_ansokan": "2026-12-29"
  },
- "brDWqmcjmcqKwTypxcwVKmFP": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Paradisgatan 5",
-  "ort": "Linköping",
-  "lgh_nr": "1303",
-  "sista_ansokan": "2026-12-29"
- },
  "7JTxDHmBYWWQGFq7qtKMyxPg": {
   "balkong": null,
   "uteplats": null,
   "adress": "Dragonvägen 7",
   "ort": "Örebro",
   "lgh_nr": "1018",
+  "sista_ansokan": "2026-12-29"
+ },
+ "Gt8F8469FGFPgwx6FcJpM7CQ": {
+  "balkong": null,
+  "uteplats": true,
+  "adress": "Termikgatan 33",
+  "ort": "Örebro",
+  "lgh_nr": "1002",
   "sista_ansokan": "2026-12-29"
  }
 }
