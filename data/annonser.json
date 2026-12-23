@@ -1,11 +1,11 @@
 {
- "uppdaterad": "2026-12-23T08:16:14+00:00",
+ "uppdaterad": "2026-12-23T08:20:31+00:00",
  "kallor": [
   {
    "id": "vidingehem",
    "namn": "Vidingehem (Boplats Växjö)",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:15:55+00:00",
+   "senast_lyckad": "2026-12-23T08:20:08+00:00",
    "antal": 309,
    "fel": false
   },
@@ -13,7 +13,7 @@
    "id": "k2a",
    "namn": "K2A",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:16:00+00:00",
+   "senast_lyckad": "2026-12-23T08:20:13+00:00",
    "antal": 24,
    "fel": false
   },
@@ -21,7 +21,7 @@
    "id": "heimstaden",
    "namn": "Heimstaden",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:15:49+00:00",
+   "senast_lyckad": "2026-12-23T08:20:01+00:00",
    "antal": 22,
    "fel": false
   },
@@ -29,7 +29,7 @@
    "id": "brinova",
    "namn": "Brinova",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:15:51+00:00",
+   "senast_lyckad": "2026-12-23T08:20:03+00:00",
    "antal": 23,
    "fel": false
   },
@@ -37,7 +37,7 @@
    "id": "cafastigheter",
    "namn": "CA Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:15:58+00:00",
+   "senast_lyckad": "2026-12-23T08:20:12+00:00",
    "antal": 10,
    "fel": false
   },
@@ -45,7 +45,7 @@
    "id": "victoriahem",
    "namn": "Victoriahem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:16:02+00:00",
+   "senast_lyckad": "2026-12-23T08:20:17+00:00",
    "antal": 13,
    "fel": false
   },
@@ -61,7 +61,7 @@
    "id": "nivika",
    "namn": "Nivika",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:16:04+00:00",
+   "senast_lyckad": "2026-12-23T08:20:20+00:00",
    "antal": 0,
    "fel": false
   },
@@ -69,7 +69,7 @@
    "id": "m2gruppen",
    "namn": "M2 Gruppen",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:16:06+00:00",
+   "senast_lyckad": "2026-12-23T08:20:22+00:00",
    "antal": 0,
    "fel": false
   },
@@ -77,7 +77,7 @@
    "id": "kfastigheter",
    "namn": "K-Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:16:14+00:00",
+   "senast_lyckad": "2026-12-23T08:20:30+00:00",
    "antal": 0,
    "fel": false
   },
@@ -85,7 +85,7 @@
    "id": "homeq",
    "namn": "HomeQ",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:15:52+00:00",
+   "senast_lyckad": "2026-12-23T08:20:04+00:00",
    "antal": 66,
    "fel": false
   },
@@ -93,15 +93,15 @@
    "id": "qasa",
    "namn": "Qasa",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:15:49+00:00",
-   "antal": 62,
+   "senast_lyckad": "2026-12-23T08:20:01+00:00",
+   "antal": 63,
    "fel": false
   },
   {
    "id": "sbs",
    "namn": "SBS Student",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:15:59+00:00",
+   "senast_lyckad": "2026-12-23T08:20:12+00:00",
    "antal": 6,
    "fel": false
   },
@@ -109,7 +109,7 @@
    "id": "famera",
    "namn": "Famera",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:15:48+00:00",
+   "senast_lyckad": "2026-12-23T08:19:59+00:00",
    "antal": 7,
    "fel": false
   },
@@ -117,7 +117,7 @@
    "id": "nordiccare",
    "namn": "Nordic Care",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:15:50+00:00",
+   "senast_lyckad": "2026-12-23T08:20:05+00:00",
    "antal": 2,
    "fel": false
   },
@@ -125,7 +125,7 @@
    "id": "batten",
    "namn": "Batten Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:15:50+00:00",
+   "senast_lyckad": "2026-12-23T08:20:01+00:00",
    "antal": 11,
    "fel": false
   },
@@ -133,7 +133,7 @@
    "id": "varendshem",
    "namn": "Värendshem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:15:48+00:00",
+   "senast_lyckad": "2026-12-23T08:19:59+00:00",
    "antal": 5,
    "fel": false
   },
@@ -141,15 +141,15 @@
    "id": "rappe",
    "namn": "Rappe Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:10:19+00:00",
+   "senast_lyckad": "2026-12-23T08:20:03+00:00",
    "antal": 5,
-   "fel": true
+   "fel": false
   },
   {
    "id": "stubor",
    "namn": "Stubor",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:15:48+00:00",
+   "senast_lyckad": "2026-12-23T08:19:59+00:00",
    "antal": 100,
    "fel": false
   },
@@ -157,7 +157,7 @@
    "id": "thulehus",
    "namn": "ThuleHus (Hjalmar Petri)",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:15:48+00:00",
+   "senast_lyckad": "2026-12-23T08:20:00+00:00",
    "antal": 0,
    "fel": false
   },
@@ -165,7 +165,7 @@
    "id": "cartagenahem",
    "namn": "CartagenaHem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:15:48+00:00",
+   "senast_lyckad": "2026-12-23T08:20:00+00:00",
    "antal": 5,
    "fel": false
   },
@@ -173,15 +173,15 @@
    "id": "sundberg",
    "namn": "Sundberg Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:15:48+00:00",
-   "antal": 0,
+   "senast_lyckad": "2026-12-23T08:19:59+00:00",
+   "antal": 1,
    "fel": false
   },
   {
    "id": "hyreshuset",
    "namn": "Hyreshuset",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:15:51+00:00",
+   "senast_lyckad": "2026-12-23T08:20:02+00:00",
    "antal": 4,
    "fel": false
   },
@@ -189,7 +189,7 @@
    "id": "hsb",
    "namn": "HSB",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:15:48+00:00",
+   "senast_lyckad": "2026-12-23T08:19:59+00:00",
    "antal": 0,
    "fel": false
   },
@@ -197,7 +197,7 @@
    "id": "evedalum",
    "namn": "Evedalum",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:15:47+00:00",
+   "senast_lyckad": "2026-12-23T08:19:59+00:00",
    "antal": 0,
    "fel": false
   },
@@ -205,7 +205,7 @@
    "id": "axcell",
    "namn": "Axcell",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:15:49+00:00",
+   "senast_lyckad": "2026-12-23T08:20:00+00:00",
    "antal": 0,
    "fel": false
   },
@@ -213,7 +213,7 @@
    "id": "haglinds",
    "namn": "Haglinds",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:15:48+00:00",
+   "senast_lyckad": "2026-12-23T08:19:59+00:00",
    "antal": 0,
    "fel": false
   },
@@ -221,14 +221,14 @@
    "id": "edberg",
    "namn": "Edberg Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-23T08:15:49+00:00",
+   "senast_lyckad": "2026-12-23T08:20:00+00:00",
    "antal": 0,
    "fel": false
   },
   {
    "id": "gbj",
    "namn": "GBJ Bostad",
-   "aktiv": true,
+   "aktiv": false,
    "senast_lyckad": null,
    "antal": null,
    "fel": true
@@ -778,6 +778,38 @@
    "andra_id": [],
    "forst_sedd": "2026-12-23",
    "tatort": false
+  },
+  {
+   "id": "sundberg:lgh-1101-kungsgatan",
+   "kalla": "sundberg",
+   "hyresvard": "Sundberg Fastigheter",
+   "typ": "bostad",
+   "adress": "Kungsgatan 15A",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": "1101",
+   "rum": 1.0,
+   "yta": 18.0,
+   "hyra": 4790,
+   "inflytt": "2026-12-01",
+   "sista_ansokan": null,
+   "url": "https://www.jesab.se/lediga-objekt#lgh-1101-kungsgatan",
+   "lat": 56.880082,
+   "lon": 14.808767,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null,
+   "lage": "hus",
+   "kallor": [
+    {
+     "kalla": "sundberg",
+     "namn": "Sundberg Fastigheter",
+     "url": "https://www.jesab.se/lediga-objekt#lgh-1101-kungsgatan"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-23",
+   "tatort": true
   },
   {
    "id": "stubor:ffc0f2c3-1bfa-430d-881d-48ac55e23cb5",
@@ -3980,22 +4012,22 @@
    "tatort": true
   },
   {
-   "id": "qasa:1528334",
+   "id": "qasa:1525553",
    "kalla": "qasa",
    "hyresvard": null,
    "typ": "bostad",
-   "adress": "Bäckgatan",
+   "adress": "Storgatan",
    "omrade": null,
    "ort": "Växjö",
    "lgh_nr": null,
    "rum": 1.0,
    "yta": 30.0,
-   "hyra": 6200,
-   "inflytt": null,
+   "hyra": 6900,
+   "inflytt": "2027-01-01",
    "sista_ansokan": null,
-   "url": "https://qasa.com/se/sv/home/1528334",
-   "lat": 56.880684,
-   "lon": 14.805441,
+   "url": "https://qasa.com/se/sv/home/1525553",
+   "lat": 56.878955,
+   "lon": 14.797322,
    "privat": true,
    "balkong": null,
    "uteplats": null,
@@ -4004,7 +4036,7 @@
     {
      "kalla": "qasa",
      "namn": "Qasa",
-     "url": "https://qasa.com/se/sv/home/1528334"
+     "url": "https://qasa.com/se/sv/home/1525553"
     }
    ],
    "andra_id": [],
@@ -4108,38 +4140,6 @@
    "tatort": true
   },
   {
-   "id": "qasa:1517477",
-   "kalla": "qasa",
-   "hyresvard": null,
-   "typ": "bostad",
-   "adress": "Södra Järnvägsgatan",
-   "omrade": null,
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 3.0,
-   "yta": 68.0,
-   "hyra": 10440,
-   "inflytt": null,
-   "sista_ansokan": null,
-   "url": "https://qasa.com/se/sv/home/1517477",
-   "lat": 56.87609,
-   "lon": 14.798381,
-   "privat": true,
-   "balkong": true,
-   "uteplats": null,
-   "lage": "gata",
-   "kallor": [
-    {
-     "kalla": "qasa",
-     "namn": "Qasa",
-     "url": "https://qasa.com/se/sv/home/1517477"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-23",
-   "tatort": true
-  },
-  {
    "id": "qasa:1488762",
    "kalla": "qasa",
    "hyresvard": null,
@@ -4229,134 +4229,6 @@
      "kalla": "qasa",
      "namn": "Qasa",
      "url": "https://qasa.com/se/sv/home/1457842"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-23",
-   "tatort": true
-  },
-  {
-   "id": "qasa:1261605",
-   "kalla": "qasa",
-   "hyresvard": null,
-   "typ": "bostad",
-   "adress": "Kvarnhagsgatan",
-   "omrade": null,
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 3.0,
-   "yta": 85.0,
-   "hyra": 8900,
-   "inflytt": null,
-   "sista_ansokan": null,
-   "url": "https://qasa.com/se/sv/home/1261605",
-   "lat": 56.874992,
-   "lon": 14.821768,
-   "privat": true,
-   "balkong": true,
-   "uteplats": true,
-   "lage": "gata",
-   "kallor": [
-    {
-     "kalla": "qasa",
-     "namn": "Qasa",
-     "url": "https://qasa.com/se/sv/home/1261605"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-23",
-   "tatort": true
-  },
-  {
-   "id": "hyreshuset:londonvägen-1-4-89",
-   "kalla": "hyreshuset",
-   "hyresvard": "Hyreshuset",
-   "typ": "bostad",
-   "adress": "Londonvägen 1",
-   "omrade": "Teleborg",
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 4.0,
-   "yta": 89.0,
-   "hyra": null,
-   "inflytt": null,
-   "sista_ansokan": null,
-   "url": "https://www.hyreshuset.net/",
-   "lat": 56.853055,
-   "lon": 14.803196,
-   "privat": null,
-   "balkong": null,
-   "uteplats": null,
-   "lage": "hus",
-   "kallor": [
-    {
-     "kalla": "hyreshuset",
-     "namn": "Hyreshuset",
-     "url": "https://www.hyreshuset.net/"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-23",
-   "tatort": true
-  },
-  {
-   "id": "hyreshuset:londonvägen-1-3-80",
-   "kalla": "hyreshuset",
-   "hyresvard": "Hyreshuset",
-   "typ": "bostad",
-   "adress": "Londonvägen 1",
-   "omrade": "Teleborg",
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 3.0,
-   "yta": 80.0,
-   "hyra": null,
-   "inflytt": null,
-   "sista_ansokan": null,
-   "url": "https://www.hyreshuset.net/",
-   "lat": 56.853055,
-   "lon": 14.803196,
-   "privat": null,
-   "balkong": null,
-   "uteplats": null,
-   "lage": "hus",
-   "kallor": [
-    {
-     "kalla": "hyreshuset",
-     "namn": "Hyreshuset",
-     "url": "https://www.hyreshuset.net/"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-23",
-   "tatort": true
-  },
-  {
-   "id": "hyreshuset:londonvägen-1-3-74",
-   "kalla": "hyreshuset",
-   "hyresvard": "Hyreshuset",
-   "typ": "bostad",
-   "adress": "Londonvägen 1",
-   "omrade": "Teleborg",
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 3.0,
-   "yta": 74.0,
-   "hyra": null,
-   "inflytt": null,
-   "sista_ansokan": null,
-   "url": "https://www.hyreshuset.net/",
-   "lat": 56.853055,
-   "lon": 14.803196,
-   "privat": null,
-   "balkong": null,
-   "uteplats": null,
-   "lage": "hus",
-   "kallor": [
-    {
-     "kalla": "hyreshuset",
-     "namn": "Hyreshuset",
-     "url": "https://www.hyreshuset.net/"
     }
    ],
    "andra_id": [],
@@ -18730,7 +18602,7 @@
    "hyresvard": "Pure Housing",
    "typ": "bostad",
    "adress": "Londonvägen 1D",
-   "omrade": null,
+   "omrade": "Teleborg",
    "ort": "Växjö",
    "lgh_nr": null,
    "rum": 3.0,
@@ -18750,9 +18622,16 @@
      "kalla": "homeq",
      "namn": "HomeQ",
      "url": "https://www.homeq.se/lagenhet/294203-3rum-växjö-kronobergs-län-londonvägen-1d"
+    },
+    {
+     "kalla": "hyreshuset",
+     "namn": "Hyreshuset",
+     "url": "https://www.hyreshuset.net/"
     }
    ],
-   "andra_id": [],
+   "andra_id": [
+    "hyreshuset:londonvägen-1-3-74"
+   ],
    "forst_sedd": "2026-12-22",
    "tatort": true
   },
@@ -18762,7 +18641,7 @@
    "hyresvard": "Pure Housing",
    "typ": "bostad",
    "adress": "Londonvägen 1F",
-   "omrade": null,
+   "omrade": "Teleborg",
    "ort": "Växjö",
    "lgh_nr": null,
    "rum": 4.0,
@@ -18782,9 +18661,16 @@
      "kalla": "homeq",
      "namn": "HomeQ",
      "url": "https://www.homeq.se/lagenhet/294202-4rum-växjö-kronobergs-län-londonvägen-1f"
+    },
+    {
+     "kalla": "hyreshuset",
+     "namn": "Hyreshuset",
+     "url": "https://www.hyreshuset.net/"
     }
    ],
-   "andra_id": [],
+   "andra_id": [
+    "hyreshuset:londonvägen-1-4-89"
+   ],
    "forst_sedd": "2026-12-22",
    "tatort": true
   },
@@ -18794,7 +18680,7 @@
    "hyresvard": "Pure Housing",
    "typ": "bostad",
    "adress": "Londonvägen 1F",
-   "omrade": null,
+   "omrade": "Teleborg",
    "ort": "Växjö",
    "lgh_nr": null,
    "rum": 3.0,
@@ -18814,9 +18700,16 @@
      "kalla": "homeq",
      "namn": "HomeQ",
      "url": "https://www.homeq.se/lagenhet/294201-3rum-växjö-kronobergs-län-londonvägen-1f"
+    },
+    {
+     "kalla": "hyreshuset",
+     "namn": "Hyreshuset",
+     "url": "https://www.hyreshuset.net/"
     }
    ],
-   "andra_id": [],
+   "andra_id": [
+    "hyreshuset:londonvägen-1-3-80"
+   ],
    "forst_sedd": "2026-12-22",
    "tatort": true
   },
