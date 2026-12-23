@@ -3,7 +3,7 @@
 Svenska i gränssnitt, kod och svar. Privat bruk.
 
 ## Status (2026-12-22)
-- 22 källor i `config/kallor.yaml` (~630 förstahandsannonser + ~60 från privatkonton på Qasa). Qasa: bolagens förstahandsannonser finns redan via HomeQ och hoppas över; övriga Qasa-annonser tas med och märks `privat` när kontot inte är ett bolagskonto (där finns både privatpersoner och bolag som Beckers Fastigheter). De visas alltid, märkta "Privat uthyrare" (ägarens beslut 2026-12-23). Inga namn sparas för privatkonton.
+- 23 källor i `config/kallor.yaml` (~630 förstahandsannonser + ~60 från privatkonton på Qasa). Qasa: bolagens förstahandsannonser finns redan via HomeQ och hoppas över; övriga Qasa-annonser tas med och märks `privat` när kontot inte är ett bolagskonto (där finns både privatpersoner och bolag som Beckers Fastigheter). De visas alltid, märkta "Privat uthyrare" (ägarens beslut 2026-12-23). Inga namn sparas för privatkonton.
 - Jämfört 2026-12-22 med Kvalsters 100 senaste annonser: alla bolagskällor där fanns redan hos oss; enda luckan var Qasas privatkonton (nu med). HomeQ-nyproduktion (typ `project`) hämtas per projekt. GBJ Bostad har egen lista bakom robotspärr: kringgås inte, länkas från värdfliken.
 - Hämtning var tredje timme dagtid (06:17–21:17 vintertid, ägarens beslut 2026-12-22) och publicering på GitHub Pages via Actions. Tunga källor kan ha `min_timmar` i `kallor.yaml` (Sveafastigheter: 24 h, ~50 sidor per hämtning) så att de inte belastas oftare. ~55 anrop per körning utöver det. Plattformarna hämtas samtidigt, men källor på samma plattform en i taget: de delar server (Vidingehem och K2A hos Momentum, de med `ledigt` hos Vitec). Dela aldrig upp hämtningen på flera GitHub-jobb.
 - Jämfört 2026-12-23 med lagenhet.se, hyrabostad.se och lagenheter24.se (ägarens begäran): saknades Stubor (~100 studentbostäder), CartagenaHem, Sundberg och ThuleHus/Hjalmar Petri (nu egna källor; Stubor och ThuleHus via Hogia Bostadsportal). Värdar utan hämtbar lista (HSB, Axcell, Stenlyckebo, TJ Gruppen m.fl.) står som `egen:`-poster i `config/vardar.yaml`. Delade rum tas fortfarande inte med.
@@ -20,7 +20,7 @@ Svenska i gränssnitt, kod och svar. Privat bruk.
 - `vaxjo/geokod.py` – steg 1b, kartposition: Växjö kommuns adresspunkter → OpenStreetMap exakt husnummer → gatans läge (`precision: gata`). Cache `data/cache/geokod.json` (`v` = cacheversion).
 - `vaxjo/sla_ihop.py` – steg 2, slår ihop → `data/annonser.json` (sajtens enda datafil för annonser)
 - `vaxjo/bygg.py` – steg 3, kopierar `site/` + datafiler till `_site/` och lägger in `config/vardar.yaml` i värdlistan
-- `vaxjo/kallor/` – en tolkare per plattform: `momentum` (Vidingehem, K2A), `ledigt` (CA, Brinova, Victoriahem, Sveafastigheter, Nivika, M2, K-Fastigheter), `heimstaden`, `homeq`, `qasa` (öppet GraphQL-API), `hogia` (Stubor, ThuleHus), `smasidor` (SBS, Famera, Rappe, Nordic Care, Batten, Värendshem, CartagenaHem, Sundberg)
+- `vaxjo/kallor/` – en tolkare per plattform: `momentum` (Vidingehem, K2A), `ledigt` (CA, Brinova, Victoriahem, Sveafastigheter, Nivika, M2, K-Fastigheter), `heimstaden`, `homeq`, `qasa` (öppet GraphQL-API), `hogia` (Stubor, ThuleHus), `smasidor` (SBS, Famera, Rappe, Nordic Care, Batten, Värendshem, CartagenaHem, Sundberg, Hyreshuset)
 - `vaxjo/modell.py` – annonsformatet (`FALT`, inkl. `privat`) och tolkhjälp. `vaxjo/natverk.py` – snäll HTTP-klient.
 - `vaxjo/scb.py` – hyresvärdar ur SCB:s företagsregister → `data/vardar.json`, `data/nya_vardar.md`
 - `vaxjo/larm.py`, `vaxjo/lankkoll.py` – larmtexter till GitHub-issues

@@ -236,3 +236,12 @@ kallor:
     aktiv: true
     lista: https://www.jesab.se/lediga-objekt
     tom_ok: true
+
+  - id: hyreshuset
+    namn: Hyreshuset
+    webbplats: https://www.hyreshuset.net
+    hyresvard: Hyreshuset
+    plattform: hyreshuset
+    aktiv: true
+    lista: https://www.hyreshuset.net/
+    tom_ok: true

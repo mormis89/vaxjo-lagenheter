@@ -2,6 +2,8 @@
 import json
 from pathlib import Path
 
+import pytest
+
 from vaxjo.kallor import heimstaden, homeq, ledigt, momentum, smasidor
 from vaxjo.modell import FALT
 
@@ -237,3 +239,15 @@ def test_sundberg():
     ar_annons(a)
     assert (a["adress"], a["lgh_nr"], a["rum"], a["yta"], a["hyra"], a["inflytt"]) == (
         "Kungsgatan 15A", "1101", 1, 18, 4790, "2026-12-01")
+
+
+def test_hyreshuset():
+    ut = smasidor.tolka_hyreshuset(las("hyreshuset.html"), kalla(lista="https://www.hyreshuset.net/"))
+    vaxjo = [a for a in ut if a["ort"] == "Växjö"]
+    assert [(a["adress"], a["rum"], a["yta"]) for a in vaxjo] == [
+        ("Londonvägen 1", 4, 89), ("Londonvägen 1", 3, 80), ("Londonvägen 1", 3, 74), ("Londonvägen 1", 2, 62)]
+    ar_annons(vaxjo[0])
+    assert vaxjo[0]["omrade"] == "Teleborg" and vaxjo[0]["hyra"] is None and vaxjo[0]["balkong"] is None
+    assert {a["ort"] for a in ut} == {"Växjö", "Karlskrona"}
+    with pytest.raises(RuntimeError):
+        smasidor.tolka_hyreshuset("<h4>Något annat</h4>", kalla(lista="x"))

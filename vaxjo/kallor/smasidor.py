@@ -269,3 +269,43 @@ def tolka_sundberg(html_text: str, kalla: dict) -> list[dict]:
 
 def hamta_sundberg(klient, kalla, cache, i_kommunen):
     return [a for a in tolka_sundberg(klient.text(kalla["lista"]), kalla) if i_kommunen(a["ort"])]
+
+
+# ---------- Hyreshuset (startsidan: en rubrik per hus och en rad "4a på 89 kvm • …") ----------
+HUS = re.compile(r"^(.+?)\s+[-–]\s+(.+?\s\d+\s?[A-Za-z]?)(?:\s*,\s*(.+))?$")   # "VÄXJÖ - LONDONVÄGEN 1, TELEBORG"
+STORLEK = re.compile(r"(\d+(?:,5)?)\s*:?a\s+på\s+(\d+(?:[.,]\d+)?)\s*kvm", re.I)
+
+
+def tolka_hyreshuset(html_text: str, kalla: dict) -> list[dict]:
+    """Bara storleksraden läses. Hyra och inflytt står i löptext och lämnas tomma."""
+    ut, hus = {}, 0
+    for rubrik in BeautifulSoup(html_text, "html.parser").select("h4"):
+        m = HUS.match(rensa(rubrik.get_text()))
+        if not m:
+            continue
+        hus += 1
+        ort, adress, omrade = (d.title() if d else None for d in m.groups())
+        for el in rubrik.find_all_next(["p", "h4"]):
+            if el.name == "h4":
+                break
+            storlekar = STORLEK.findall(rensa(el.get_text(" ")))
+            if not storlekar:
+                continue
+            for antal, yta in storlekar:
+                nyckel = bas = re.sub(r"\W+", "-", f"{adress} {antal} {yta}".lower())
+                n = 1
+                while nyckel in ut:
+                    n += 1
+                    nyckel = f"{bas}-{n}"
+                ut[nyckel] = annons(
+                    id=f"{kalla['id']}:{nyckel}", kalla=kalla["id"], hyresvard=kalla["hyresvard"], typ="bostad",
+                    adress=adress, omrade=omrade, ort=ort, rum=tal(antal), yta=tal(yta), url=kalla["lista"],
+                )
+            break
+    if not hus:
+        raise RuntimeError("Hyreshuset: hittade inga husrubriker – sidan har nog gjorts om")
+    return list(ut.values())
+
+
+def hamta_hyreshuset(klient, kalla, cache, i_kommunen):
+    return [a for a in tolka_hyreshuset(klient.text(kalla["lista"]), kalla) if i_kommunen(a["ort"])]
