@@ -6,7 +6,7 @@ import { extname, join, normalize } from "node:path";
 import { chromium, devices } from "playwright";
 
 const ROT = join(process.cwd(), "_site");
-const TYPER = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript", ".json": "application/json" };
+const TYPER = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript", ".json": "application/json", ".svg": "image/svg+xml" };
 
 const server = createServer(async (req, res) => {
   const sokvag = normalize(decodeURIComponent(new URL(req.url, "http://x").pathname)).replace(/^(\.\.[/\\])+/, "");
@@ -55,6 +55,18 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
   }
 
   if (data.annonser.length) {
+    kontroll(await sida.isHidden("#rensa"), `${namn}: "Rensa filter" syns utan filter`);
+    await sida.selectOption("select[name=sortera]", "hyra");
+    await sida.fill("input[name=hyra]", "1");
+    await sida.click("#rensa");
+    kontroll((await sida.locator(".annons").count()) === data.annonser.length && (await sida.inputValue("input[name=hyra]")) === "",
+      `${namn}: "Rensa filter" rensar inte`);
+    kontroll((await sida.inputValue("select[name=sortera]")) === "hyra", `${namn}: "Rensa filter" ändrar sorteringen`);
+    kontroll(await sida.isHidden("#rensa"), `${namn}: "Rensa filter" göms inte efteråt`);
+    await sida.selectOption("select[name=sortera]", "nyast");
+    const idag = new Date().toLocaleDateString("sv-SE");
+    kontroll((await sida.locator(".annons .alder", { hasText: "Tillagd idag" }).count())
+      === data.annonser.filter((a) => a.forst_sedd === idag).length, `${namn}: "Tillagd idag" räknar fel`);
     await sida.selectOption("select[name=var]", "tatort");
     const tatort = await sida.locator(".annons").count();
     kontroll(tatort === data.annonser.filter((a) => a.tatort).length, `${namn}: tätortsfiltret räknar fel`);

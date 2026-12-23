@@ -16,6 +16,7 @@ function esc(v) {
 const tal = (n) => n.toLocaleString("sv-SE");
 const datum = (iso) => new Date(iso + (iso.length === 10 ? "T12:00:00" : "")).toLocaleDateString("sv-SE", { day: "numeric", month: "short", year: "numeric" });
 const eller = (v, f) => (v === null || v === undefined || v === "" ? SAKNAS : f(v));
+const idag = () => new Date().toLocaleDateString("sv-SE");   // ÅÅÅÅ-MM-DD i besökarens tid
 const dagarSedan = (iso) => Math.floor((Date.now() - new Date(iso + "T00:00:00")) / 86400000);
 
 function safeUrl(u) {
@@ -77,7 +78,7 @@ function annonsHtml(a) {
   const vard = a.hyresvard ? esc(a.hyresvard) : a.privat ? "Privat uthyrare" : "Hyresvärd saknas";
   const etiketter = [];
   if (a.forst_sedd && a.forst_sedd > SPARNING_START && dagarSedan(a.forst_sedd) <= 2) etiketter.push('<span class="etikett ny">Ny</span>');
-  if (a.forst_sedd) etiketter.push(`<span class="etikett alder" title="Dagen då annonsen först kom in på den här sidan">Tillagd ${esc(datum(a.forst_sedd))}</span>`);
+  if (a.forst_sedd) etiketter.push(`<span class="etikett alder" title="Dagen då annonsen först kom in på den här sidan">Tillagd ${a.forst_sedd === idag() ? "idag" : esc(datum(a.forst_sedd))}</span>`);
   etiketter.push(`<span class="etikett">${esc(TYPNAMN[a.typ] || a.typ)}</span>`);
   if (a.privat) etiketter.push('<span class="etikett privat" title="Uthyraren är inte registrerad som bolag hos Qasa. Kan vara en privatperson (ofta andrahand eller tidsbegränsat) eller ett mindre bolag.">Privat uthyrare</span>');
   etiketter.push(`<span class="etikett">via ${esc(a.kallor[0].namn)}</span>`);
@@ -136,6 +137,7 @@ function visaAnnonser() {
   const f = Object.fromEntries(new FormData($("#filter")));
   const aktiva = ["typ", "rum_min", "rum_max", "hyra", "yta_min", "yta_max", "avstand", "utemiljo"].filter((k) => f[k]).length + (f.var !== "kommun" ? 1 : 0);
   $("#fler-filter").textContent = aktiva ? `Filter (${aktiva})` : "Filter";
+  $("#rensa").hidden = !aktiva && !f.sok;
   const ovriga = document.querySelectorAll("#ovrigt input:checked").length;
   $("#ovrigt-val").textContent = ovriga ? `${ovriga} ${ovriga === 1 ? "valt" : "valda"}` : "Inget valt";
   senastFiltrerad = filtrera();
@@ -400,6 +402,13 @@ async function start() {
     $("#fler-filter").setAttribute("aria-expanded", String(oppen));
   });
   $("#utsnitt").addEventListener("change", visaLista);
+  $("#rensa").addEventListener("click", () => {
+    const form = $("#filter");
+    const sortera = form.elements.sortera.value;   // sorteringen är inget filter
+    form.reset();
+    form.elements.sortera.value = sortera;
+    visaAnnonser();
+  });
   // Rullgardinen "Övrigt" stängs vid klick utanför och med Esc.
   document.addEventListener("click", (e) => { if (!e.target.closest("#ovrigt")) $("#ovrigt").open = false; });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") $("#ovrigt").open = false; });
