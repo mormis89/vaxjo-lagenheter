@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-23T15:04:55+00:00",
+ "hamtad": "2026-12-23T17:56:02+00:00",
  "annonser": [
   {
    "id": "vidingehem:p9DxGjVbtwFqdk4Pfh8Qbcy9",
@@ -672,27 +672,6 @@
    "privat": null,
    "balkong": null,
    "uteplats": null
-  },
-  {
-   "id": "vidingehem:HqCWpJH7pqm8jr4WxKHCqyRH",
-   "kalla": "vidingehem",
-   "hyresvard": "Vidingehem",
-   "typ": "bostad",
-   "adress": "Ejdervägen 21 A",
-   "omrade": null,
-   "ort": "Lammhult",
-   "lgh_nr": null,
-   "rum": 3.0,
-   "yta": 76.0,
-   "hyra": 7360,
-   "inflytt": "2027-07-01",
-   "sista_ansokan": "2026-12-27",
-   "url": "https://minasidor.vidingehem.se/market/residential/HqCWpJH7pqm8jr4WxKHCqyRH",
-   "lat": null,
-   "lon": null,
-   "privat": null,
-   "balkong": null,
-   "uteplats": true
   },
   {
    "id": "vidingehem:cTpmGgBMPBvVbXKhrDjdqcHd",

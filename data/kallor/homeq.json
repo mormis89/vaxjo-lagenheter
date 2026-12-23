@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-23T15:04:48+00:00",
+ "hamtad": "2026-12-23T17:55:58+00:00",
  "annonser": [
   {
    "id": "homeq:301421",
@@ -399,27 +399,6 @@
    "privat": null,
    "balkong": true,
    "uteplats": null
-  },
-  {
-   "id": "homeq:299171",
-   "kalla": "homeq",
-   "hyresvard": null,
-   "typ": "bostad",
-   "adress": "VÄXJÖVÄGEN 18",
-   "omrade": null,
-   "ort": "Lammhult",
-   "lgh_nr": null,
-   "rum": 4.0,
-   "yta": 90.0,
-   "hyra": 6900,
-   "inflytt": null,
-   "sista_ansokan": null,
-   "url": "https://www.homeq.se/lagenhet/299171-4rum-lammhult-kronobergs-län-växjövägen-18",
-   "lat": 57.167,
-   "lon": 14.5878,
-   "privat": null,
-   "balkong": true,
-   "uteplats": true
   },
   {
    "id": "homeq:287889",
