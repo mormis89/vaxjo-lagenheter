@@ -106,11 +106,16 @@
       </div>
     </section>
 
-    <section id="vy-vardar" class="smal" aria-labelledby="flik-vardar" hidden>
-      <p class="ingress">Hyresvärdar i Växjö kommun som har lediga lägenheter här eller en egen webbplats.
-        Fler hittas via SCB:s företagsregister och läggs till när vi har kontrollerat var de annonserar.</p>
-      <p class="antal" id="vardar-antal"></p>
-      <ul class="vardar" id="vardar"></ul>
+    <section id="vy-vardar" aria-labelledby="flik-vardar" hidden>
+      <p class="antal" id="vardar-tom" hidden>Listan kunde inte visas just nu.</p>
+      <div id="vardar-har" hidden>
+        <h2 class="grupprubrik">Har lediga lägenheter <span id="antal-har"></span></h2>
+        <ul class="vardkort" id="vardar"></ul>
+      </div>
+      <div id="vardar-utan" hidden>
+        <h2 class="grupprubrik">Inga annonser här just nu <span id="antal-utan"></span></h2>
+        <ul class="vardrader" id="vardrader"></ul>
+      </div>
       <p class="kalla" id="vardar-kalla"></p>
     </section>
   </main>

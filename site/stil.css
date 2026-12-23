@@ -37,7 +37,6 @@ h1 span { font-weight: 400; font-style: italic; color: var(--svag); }
 .flikar a[aria-current="page"] { color: var(--black); border-bottom-color: var(--lingon); }
 
 main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
-.smal { max-width: 760px; }
 
 /* Filter */
 .filter {
@@ -86,7 +85,7 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
 .leaflet-tile-pane { filter: saturate(.55) sepia(.12) contrast(.95); }
 
 /* Annonser: rader, inte kort */
-.annonser, .vardar, #kallor { list-style: none; padding: 0; margin: 0; }
+.annonser, #kallor { list-style: none; padding: 0; margin: 0; }
 .annons { padding: 14px 10px 14px 12px; margin: 0 -10px 0 -12px; border-bottom: 2px solid var(--avskiljare);
   border-left: 3px solid transparent; transition: background .12s; }
 .alder { color: var(--svag); font-weight: 500; }
@@ -115,10 +114,27 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
 .visapakarta:hover { text-decoration: underline; }
 .fler-kallor { font-size: .85rem; color: var(--svag); margin: 6px 0 0; }
 
-/* Hyresvärdar */
-.ingress { font: 1.1rem/1.5 var(--serif); margin: 20px 0 8px; }
-.vard { padding: 14px 0; border-bottom: 1px solid var(--linje); }
-.vard h2 { font: 600 1.15rem var(--serif); margin: 0 0 4px; }
+/* Hyresvärdar: kort för dem som har ledigt, enkla rader för övriga */
+.grupprubrik { font: 600 1.3rem var(--serif); margin: 26px 0 12px; }
+.grupprubrik span { font: 400 .95rem var(--sans); color: var(--svag); margin-left: 4px; }
+.vardkort, .vardrader { list-style: none; margin: 0; padding: 0; }
+.vardkort { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 12px; }
+.vardkort li { background: var(--kort); border: 1px solid var(--linje); border-radius: 4px; padding: 14px 16px 12px;
+  display: flex; flex-direction: column; min-width: 0; }
+.vardkort h3 { font: 600 1.15rem/1.25 var(--serif); margin: 0; overflow-wrap: break-word; hyphens: auto; }
+.vardfakta { color: var(--svag); font-size: .92rem; margin: 3px 0 12px; }
+.vardlankar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-top: auto;
+  font-size: .9rem; color: var(--svag); }
+.lediga { font-weight: 600; color: #fff; background: var(--lingon); padding: 6px 10px; border-radius: 3px; text-decoration: none; }
+.lediga:hover { background: #86241b; }
+.webb { color: var(--gran); padding: 6px 0; }
+.vardrader { columns: 3 280px; column-gap: 32px; }
+.vardrader li { break-inside: avoid; padding: 9px 0; border-top: 1px solid var(--linje); }
+.vardrader h3 { font: 600 1rem var(--sans); margin: 0; }
+.vardrader a { color: var(--black); text-decoration: none; }
+.vardrader a:hover { color: var(--lingon); text-decoration: underline; }
+.vardrader p { margin: 2px 0 0; color: var(--svag); font-size: .86rem; }
+#vardar-kalla { margin-top: 24px; }
 
 /* Kartmarkörer */
 .markor { display: inline-block; transform: translate(-50%, -100%); white-space: nowrap;
@@ -185,6 +201,9 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
   .kartknapp { display: inline-block; font: 600 .85rem var(--sans); color: var(--gran); background: none;
     border: 1px solid var(--linje); border-radius: 4px; padding: 6px 10px; min-height: 36px; cursor: pointer; }
   .annons { margin: 0 -14px; padding-left: 14px; padding-right: 14px; }
+  .vardkort { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .vardkort li { padding: 11px; }
+  .vardlankar { flex-direction: column; align-items: flex-start; gap: 4px; }
 }
 
 /* Till toppen */

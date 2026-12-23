@@ -261,6 +261,46 @@ function visaKallor() {
   }).join("");
 }
 
+// Samma regel som i vaxjo/bygg.py: "JOT Fastigheter AB" och "JOT Fastigheter" är samma värd.
+const vardnyckel = (namn) => namn.toLowerCase().replace(/(^|\s)(ab|aktiebolag|aktiebolaget|\(publ\)|publ)(?=\s|$)/g, " ").split(/\s+/).filter(Boolean).join(" ");
+
+function spann(lista, falt) {
+  const v = lista.map((a) => a[falt]).filter((n) => n !== null && n !== undefined);
+  return v.length ? [Math.min(...v), Math.max(...v)] : null;
+}
+
+const sparrHtml = (x) => (x.reklamsparr ? `<p class="etiketter"><span class="etikett sparr" title="Uppgift från SCB">${esc(x.reklamsparr)}</span></p>` : "");
+
+function vardkortHtml(x, lista) {
+  const rum = spann(lista, "rum");
+  const hyra = spann(lista, "hyra");
+  const fakta = [
+    rum && `${rum[0] === rum[1] ? tal(rum[0]) : `${tal(rum[0])}–${tal(rum[1])}`} rum`,
+    hyra && `från ${tal(hyra[0])}\u00a0kr`,
+    lista.length && lista.every((a) => a.typ === "student") && "endast student",
+  ].filter(Boolean).join(" · ");
+  const webb = safeUrl(x.webbplats);
+  return `<li>
+    <h3>${esc(x.namn)}</h3>
+    <p class="vardfakta">${fakta || SAKNAS}</p>
+    ${sparrHtml(x)}
+    <div class="vardlankar">
+      <a class="lediga" href="#lagenheter" data-vard="${esc(x.namn)}">${x.annonser} ${x.annonser === 1 ? "ledig" : "lediga"}</a>
+      ${webb ? `<a class="webb" href="${esc(webb)}" rel="noopener" target="_blank" aria-label="${esc(x.namn)}, webbplats">Webbplats ↗</a>`
+        : x.kallor.length ? `<span>Via ${x.kallor.map(esc).join(", ")}</span>` : ""}
+    </div>
+  </li>`;
+}
+
+function vardradHtml(x) {
+  const webb = safeUrl(x.webbplats);
+  const text = x.anteckning ? esc(x.anteckning[0].toUpperCase() + x.anteckning.slice(1)) : "";
+  return `<li>
+    <h3>${webb ? `<a href="${esc(webb)}" rel="noopener" target="_blank">${esc(x.namn)} ↗</a>` : esc(x.namn)}</h3>
+    ${text ? `<p>${text}</p>` : ""}${sparrHtml(x)}
+  </li>`;
+}
+
 async function laddaVardar() {
   if (vardar) return;
   try {
@@ -268,22 +308,22 @@ async function laddaVardar() {
     vardar = svar.ok ? await svar.json() : { vardar: [] };
   } catch { vardar = { vardar: [] }; }
   const v = vardar.vardar || [];
-  $("#vardar-antal").textContent = v.length ? `${v.length} hyresvärdar` : "Listan är inte byggd än.";
-  $("#vardar").innerHTML = v.map((x) => {
-    const webb = safeUrl(x.webbplats);
-    const antal = x.annonser
-      ? `<a class="etikett ny" href="#lagenheter" data-vard="${esc(x.namn)}">${x.annonser} lediga</a>`
-      : '<span class="etikett">Inget ledigt just nu</span>';
-    const via = x.kallor.length && !webb ? `<span class="etikett">Annonserar via ${x.kallor.map(esc).join(", ")}</span>` : "";
-    return `<li class="vard">
-      <h2>${webb ? `<a href="${esc(webb)}" rel="noopener" target="_blank">${esc(x.namn)}</a>` : esc(x.namn)}</h2>
-      <div class="etiketter">
-        ${antal}${via}
-        ${x.reklamsparr ? `<span class="etikett sparr" title="Uppgift från SCB">${esc(x.reklamsparr)}</span>` : ""}
-      </div>
-      ${x.anteckning ? `<p class="fler-kallor">${esc(x.anteckning)}</p>` : ""}
-    </li>`;
-  }).join("");
+  const perVard = new Map();
+  for (const a of data.annonser) {
+    if (!a.hyresvard) continue;
+    const k = vardnyckel(a.hyresvard);
+    if (!perVard.has(k)) perVard.set(k, []);
+    perVard.get(k).push(a);
+  }
+  const har = v.filter((x) => x.annonser);
+  const utan = v.filter((x) => !x.annonser);
+  $("#vardar-tom").hidden = v.length > 0;
+  $("#vardar-har").hidden = !har.length;
+  $("#vardar-utan").hidden = !utan.length;
+  $("#antal-har").textContent = har.length;
+  $("#antal-utan").textContent = utan.length;
+  $("#vardar").innerHTML = har.map((x) => vardkortHtml(x, perVard.get(vardnyckel(x.namn)) || [])).join("");
+  $("#vardrader").innerHTML = utan.map(vardradHtml).join("");
   $("#vardar").addEventListener("click", (e) => {
     const l = e.target.closest("[data-vard]");
     if (!l) return;

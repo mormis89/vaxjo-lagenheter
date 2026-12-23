@@ -24,6 +24,7 @@ const url = `http://127.0.0.1:${server.address().port}/`;
 const allaData = JSON.parse(await readFile(join(ROT, "data", "annonser.json"), "utf8"));
 // Privata uthyrare (Qasa) visas alltid, märkta med en etikett.
 const data = allaData;
+const { vardar } = JSON.parse(await readFile(join(ROT, "data", "vardar.json"), "utf8"));
 const antalPrivata = data.annonser.filter((a) => a.privat).length;
 
 const fel = [];
@@ -171,9 +172,14 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
   kontroll(utanfor === 0, `${namn}: ${utanfor} filterfält sticker ut utanför formuläret`);
 
   await sida.click("#flik-vardar");
-  await sida.waitForFunction(() => document.querySelector("#vardar-antal").textContent.length > 0);
+  await sida.waitForFunction(() => ["#vardar-har", "#vardar-utan", "#vardar-tom"].some((s) => !document.querySelector(s).hidden));
   kontroll(await sida.isVisible("#vy-vardar"), `${namn}: värdfliken visas inte`);
   kontroll(await sida.isHidden("#vy-lagenheter"), `${namn}: lägenhetslistan döljs inte på värdfliken`);
+  kontroll((await sida.locator("#vardar > li").count()) === vardar.filter((v) => v.annonser).length, `${namn}: fel antal värdkort`);
+  kontroll((await sida.locator("#vardrader > li").count()) === vardar.filter((v) => !v.annonser).length, `${namn}: fel antal värdar utan annonser`);
+  kontroll((await sida.locator("#vardar .saknas").count()) === 0 || data.annonser.some((a) => a.hyra === null && a.rum === null), `${namn}: värdkort saknar storlek och hyra`);
+  const vardbredd = await sida.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+  kontroll(vardbredd <= 1, `${namn}: värdfliken scrollar i sidled (${vardbredd}px)`);
   const vardlank = sida.locator("[data-vard]").first();
   if (await vardlank.count()) {
     const vard = await vardlank.getAttribute("data-vard");
