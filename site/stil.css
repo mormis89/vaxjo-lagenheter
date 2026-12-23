@@ -133,11 +133,16 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
 .markor.grupp.ungefar { color: var(--gran); outline-color: var(--gran); }
 .markor.grupp.ungefar::after { border-top-color: var(--gran); }
 .ungefar-text { color: #6a655b; font-style: italic; }
-.markor.aktiv { background: var(--black); z-index: 1000; transform: translate(-50%, -100%) scale(1.15); }
-.markor.aktiv::after { border-top-color: var(--black); }
+/* Hovring: större, mörkare ton av samma färg, vit ram och alltid vit text. */
+.markor.aktiv.aktiv { --aktiv: #86241b; background: var(--aktiv); color: #fff; outline: 2px solid #fff; outline-offset: 0;
+  box-shadow: 0 3px 10px rgba(0,0,0,.4); z-index: 1000; transform: translate(-50%, -100%) scale(1.15); }
+.markor.grupp.aktiv.aktiv { --aktiv: #1b3d31; }
+.markor.aktiv.aktiv::after { border-top-color: var(--aktiv); }
+.markor.ungefar.aktiv.aktiv { outline: 2px dashed #fff; outline-offset: -2px; }
 .leaflet-marker-icon.lyft { z-index: 10000 !important; }
-.marker-cluster.aktiv-klunga { background: rgba(179, 55, 43, .45) !important; }
-.marker-cluster.aktiv-klunga div { background: var(--black) !important; transform: scale(1.3); }
+.marker-cluster.aktiv-klunga.aktiv-klunga { background: rgba(179, 55, 43, .35) !important; }
+.marker-cluster.aktiv-klunga.aktiv-klunga div { background: var(--lingon) !important; box-shadow: 0 0 0 2px #fff, 0 3px 10px rgba(0,0,0,.4);
+  transform: scale(1.25); }
 .marker-cluster-small, .marker-cluster-medium, .marker-cluster-large { background: rgba(46, 90, 76, .25) !important; }
 .marker-cluster-small div, .marker-cluster-medium div, .marker-cluster-large div {
   background: var(--gran) !important; color: #fff; font: 600 12px var(--sans); }
