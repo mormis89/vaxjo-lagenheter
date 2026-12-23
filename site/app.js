@@ -309,6 +309,25 @@ function visaVy() {
   }
 }
 
+// Sifferrutorna: noll betyder "inget filter", och mushjulet stegar värdet i den ruta man klickat i.
+function sifferrutor() {
+  for (const ruta of document.querySelectorAll("#filter input[type=number]")) {
+    // Pilar och mushjul ger händelser utan inputType; det man skriver själv rörs inte.
+    ruta.addEventListener("input", (e) => { if (!e.inputType && ruta.value === "0") ruta.value = ""; });
+    let rullat = 0;
+    ruta.addEventListener("wheel", (e) => {
+      // Bara i en vald ruta, så att man inte ändrar filtret av misstag när man skrollar sidan.
+      if (document.activeElement !== ruta || e.ctrlKey) return;
+      e.preventDefault();
+      rullat += e.deltaMode ? e.deltaY * 40 : e.deltaY;
+      if (Math.abs(rullat) < 50) return;   // styrplattor skickar många små steg
+      if (rullat < 0) ruta.stepUp(); else ruta.stepDown();
+      rullat = 0;
+      ruta.dispatchEvent(new Event("input", { bubbles: true }));
+    }, { passive: false });
+  }
+}
+
 async function start() {
   try {
     const svar = await fetch("data/annonser.json", { cache: "no-cache" });
@@ -320,6 +339,7 @@ async function start() {
   $("#uppdaterad").textContent = data.uppdaterad
     ? `Senast uppdaterad ${new Date(data.uppdaterad).toLocaleString("sv-SE", { dateStyle: "medium", timeStyle: "short" })}`
     : "Inte uppdaterad än.";
+  sifferrutor();
   $("#filter").addEventListener("input", visaAnnonser);
   $("#filter").addEventListener("submit", (e) => e.preventDefault());
   $("#vaxla-karta").addEventListener("click", vaxlaKarta);

@@ -61,6 +61,22 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
     await sida.fill("input[name=hyra]", "1");
     kontroll((await sida.locator(".annons").count()) === data.annonser.filter((a) => a.hyra !== null && a.hyra <= 1).length,
       `${namn}: hyresfiltret räknar fel`);
+    await sida.fill("input[name=hyra]", "500");
+    await sida.press("input[name=hyra]", "ArrowDown");
+    kontroll((await sida.inputValue("input[name=hyra]")) === "", `${namn}: pil ner till noll tömmer inte hyran`);
+    kontroll((await sida.locator(".annons").count()) === data.annonser.length, `${namn}: noll filtrerar fortfarande`);
+    await sida.press("input[name=hyra]", "ArrowDown");
+    kontroll((await sida.inputValue("input[name=hyra]")) === "", `${namn}: pil ner i tom ruta ger ett värde`);
+    if (namn === "dator") {
+      await sida.click("input[name=hyra]");
+      await sida.hover("input[name=hyra]");
+      await sida.mouse.wheel(0, -100);
+      await sida.waitForFunction(() => document.querySelector("input[name=hyra]").value === "500", null, { timeout: 3000 })
+        .catch(() => fel.push(`${namn}: mushjulet ändrar inte hyran`));
+      await sida.mouse.wheel(0, 100);
+      await sida.waitForFunction(() => document.querySelector("input[name=hyra]").value === "", null, { timeout: 3000 })
+        .catch(() => fel.push(`${namn}: mushjulet tar inte bort hyresfiltret`));
+    }
     await sida.fill("input[name=hyra]", "");
     await sida.fill("input[name=yta_min]", "60");
     await sida.fill("input[name=yta_max]", "80");
