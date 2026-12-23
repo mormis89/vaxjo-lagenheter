@@ -297,7 +297,7 @@ kallor:
     webbplats: https://gbjbostad.se/hyra-bostad/
     hyresvard: GBJ Bostad
     plattform: gbj
-    aktiv: true
+    aktiv: false   # 2026-12-23: GitHub Actions får en spärrsida i stället för listan. Vi går inte runt den.
     lista: https://gbjbostad.se/hyra-bostad/
     paus_sekunder: 3
     tom_ok: true
