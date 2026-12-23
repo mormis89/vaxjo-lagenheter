@@ -2326,5 +2326,21 @@
   "ort": "Umeå",
   "lgh_nr": "1228",
   "sista_ansokan": "2026-12-29"
+ },
+ "PCg6y8kV4pBXYRrTtQdh9Jtq": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Tybblegatan 92 A",
+  "ort": "Örebro",
+  "lgh_nr": "1007",
+  "sista_ansokan": "2026-12-29"
+ },
+ "9fxbB8xv94RcYjyYMQbrbCwR": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Kungsbäcksvägen 46 c",
+  "ort": "Gävle",
+  "lgh_nr": "1006",
+  "sista_ansokan": "2026-12-29"
  }
 }
