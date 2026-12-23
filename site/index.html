@@ -138,13 +138,30 @@
     </form>
   </dialog>
 
+  <dialog class="tips" id="kontakt" aria-labelledby="kontakt-rubrik">
+    <form id="kontaktform" method="dialog">
+      <h2 id="kontakt-rubrik">För hyresvärdar</h2>
+      <p>Är något fel, eller vill du att dina annonser tas bort från sajten? Skriv här.</p>
+      <label>Hyresvärdens namn <input type="text" name="namn" required maxlength="100" autocomplete="organization"></label>
+      <label>Vad ska rättas eller tas bort? <textarea name="arende" required maxlength="1000" rows="4"></textarea></label>
+      <label>E-post eller telefon (om du vill ha svar) <input type="text" name="svarsvag" maxlength="150" autocomplete="email"></label>
+      <p class="tips-finns" id="kontakt-status" role="status"></p>
+      <p class="tips-not">Meddelandet går till den som driver sajten via ett Google-formulär och visas inte här. Kontaktuppgiften används bara för att svara dig.</p>
+      <div class="tips-knappar">
+        <button type="submit" value="skicka" class="primar">Skicka</button>
+        <button type="submit" value="stang" formnovalidate>Stäng</button>
+      </div>
+    </form>
+  </dialog>
+
   <footer class="sidfot">
     <details>
       <summary>Källor och status</summary>
       <ul id="kallor"></ul>
     </details>
-    <p>Privat sajt. Uppgifterna hämtas automatiskt och kan vara fel – kontrollera alltid hos hyresvärden.
+    <p>Sajten är gratis, drivs av en privatperson och har ingen koppling till hyresvärdarna. Uppgifterna hämtas automatiskt och kan vara fel – kontrollera alltid hos hyresvärden.
       Saknas en uppgift i annonsen står det "saknas".</p>
+    <p>Hyr du ut och vill rätta något eller få dina annonser borttagna? <button type="button" class="textknapp" id="kontakta">Hör av dig här</button></p>
   </footer>
   <button type="button" class="till-toppen" id="till-toppen" hidden>↑ Till toppen</button>
   <script src="app.js" defer></script>

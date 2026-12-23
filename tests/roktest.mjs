@@ -222,6 +222,18 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
   await sida.click("#tipsform button[value=stang]");
   kontroll(await sida.isHidden("#tips"), `${namn}: tipsrutan stängs inte`);
 
+  // Kontakt för hyresvärdar i sidfoten: samma formulär, märkt som rättelse.
+  await sida.click("#kontakta");
+  await sida.fill("#kontaktform [name=namn]", "Å & Ö Bostäder");
+  await sida.fill("#kontaktform [name=arende]", "Fel hyra\npå Storgatan 1");
+  await sida.fill("#kontaktform [name=svarsvag]", "info@example.se");
+  await sida.click("#kontaktform button[value=skicka]");
+  await sida.waitForFunction(() => document.querySelector("#kontakt-status").textContent.includes("skickat"), null, { timeout: 5000 })
+    .catch(() => fel.push(`${namn}: meddelandet från hyresvärd bekräftas inte`));
+  kontroll(skickat?.get("entry.1215987864") === "RÄTTELSE/BORTTAGNING: Fel hyra på Storgatan 1 | Svara till: info@example.se", `${namn}: fel uppgifter i meddelandet från hyresvärd`);
+  await sida.click("#kontaktform button[value=stang]");
+  kontroll(await sida.isHidden("#kontakt"), `${namn}: kontaktrutan stängs inte`);
+
   const vardlank = sida.locator("[data-vard]").first();
   if (await vardlank.count()) {
     const vard = await vardlank.getAttribute("data-vard");

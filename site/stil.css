@@ -131,10 +131,11 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
 .vardutan { margin-top: 22px; }
 .vardutan summary { cursor: pointer; color: var(--svag); padding: 8px 0; }
 .tips label { min-width: 0; display: flex; flex-direction: column; gap: 4px; font-weight: 600; }
-.tips input {
+.tips textarea { resize: vertical; }
+.tips input, .tips textarea {
   font: 400 1rem var(--sans); color: var(--black); background: var(--kort);
   border: 1px solid var(--linje); border-radius: 4px; padding: 7px 9px; min-height: 40px; width: 100%; }
-.tips input:focus { outline: 2px solid var(--lingon); outline-offset: -1px; border-color: transparent; }
+.tips input:focus, .tips textarea:focus { outline: 2px solid var(--lingon); outline-offset: -1px; border-color: transparent; }
 .tipsknapp, .tips-knappar button { font: 600 .9rem var(--sans); color: var(--gran); background: none; border: 1px solid var(--gran);
   border-radius: 4px; padding: 0 14px; min-height: 40px; cursor: pointer; }
 .tipsknapp:hover, .tips-knappar button:hover { background: var(--gran); color: #fff; }
@@ -149,6 +150,7 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
 .tips-knappar { display: flex; flex-wrap: wrap; gap: 8px; }
 .tips-knappar .primar { color: #fff; background: var(--lingon); border-color: var(--lingon); }
 .tips-knappar .primar:hover { background: #86241b; }
+.textknapp { font: inherit; color: var(--gran); background: none; border: 0; padding: 6px 0; text-decoration: underline; cursor: pointer; }
 #vardar-kalla { margin-top: 24px; }
 
 /* Kartmarkörer */

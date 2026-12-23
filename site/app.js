@@ -306,6 +306,34 @@ async function laddaVardar() {
 const TIPS_URL = "https://docs.google.com/forms/d/e/1FAIpQLSeRXZEuB1IDX-ZGO3G1aoR2sMmlY88-dLs0_R4IcZRWJD2I0A/formResponse";
 const TIPS_FALT = { namn: "entry.392248265", lank: "entry.1215987864" };
 
+// Google tillåter inte att sajten läser svaret (no-cors), så bara nätfel upptäcks här.
+const skickaFormular = (uppgifter) => fetch(TIPS_URL, { method: "POST", mode: "no-cors",
+  body: new URLSearchParams(Object.entries(TIPS_FALT).map(([n, id]) => [id, uppgifter[n]])) });
+
+// Rättelser och borttagning går till samma formulär som tipsen, märkta "RÄTTELSE/BORTTAGNING" i länkfältet.
+function kontaktruta() {
+  const ruta = $("#kontakt");
+  const form = $("#kontaktform");
+  const falt = (n) => form.elements[n].value.trim();
+  const status = $("#kontakt-status");
+  $("#kontakta").addEventListener("click", () => { status.textContent = ""; ruta.showModal(); });
+  form.addEventListener("submit", async (e) => {
+    if (e.submitter?.value === "stang") return;
+    e.preventDefault();
+    if (!falt("namn") || !falt("arende")) { status.textContent = "Fyll i namn och vad det gäller."; return; }
+    const knapp = form.querySelector(".primar");
+    knapp.disabled = true;
+    try {
+      await skickaFormular({ namn: falt("namn"),
+        lank: `RÄTTELSE/BORTTAGNING: ${falt("arende").replace(/\s+/g, " ")} | Svara till: ${falt("svarsvag") || "inget svar önskas"}` });
+      form.reset();
+      status.textContent = "Tack! Meddelandet är skickat.";
+    } catch {
+      status.textContent = "Det gick inte att skicka. Försök igen om en stund.";
+    } finally { knapp.disabled = false; }
+  });
+}
+
 function tipsruta() {
   const ruta = $("#tips");
   const form = $("#tipsform");
@@ -323,11 +351,9 @@ function tipsruta() {
     e.preventDefault();
     if (!falt("namn")) { status.textContent = "Skriv hyresvärdens namn."; return; }
     const knapp = form.querySelector(".primar");
-    const svar = new URLSearchParams(Object.entries(TIPS_FALT).map(([n, id]) => [id, falt(n)]));
     knapp.disabled = true;
     try {
-      // Google tillåter inte att sajten läser svaret (no-cors), så bara nätfel upptäcks här.
-      await fetch(TIPS_URL, { method: "POST", mode: "no-cors", body: svar });
+      await skickaFormular({ namn: falt("namn"), lank: falt("lank") });
       form.reset();
       status.textContent = "Tack! Tipset är skickat.";
     } catch {
@@ -394,6 +420,7 @@ async function start() {
     : "Inte uppdaterad än.";
   sifferrutor();
   tipsruta();
+  kontaktruta();
   $("#filter").addEventListener("input", visaAnnonser);
   $("#filter").addEventListener("submit", (e) => e.preventDefault());
   $("#vaxla-karta").addEventListener("click", vaxlaKarta);
