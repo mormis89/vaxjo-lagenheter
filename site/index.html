@@ -78,12 +78,19 @@
             <option value="sista">Sista ansökningsdag</option>
           </select>
         </label>
-        <label class="kryss" title="Visar bara annonser där hyresvärden har angett det"><input type="checkbox" name="utemiljo"> Balkong eller uteplats</label>
+        <div class="ovrigt"><span>Övrigt</span>
+          <details id="ovrigt">
+            <summary id="ovrigt-val">Inget valt</summary>
+            <div class="val">
+              <label class="kryss" title="Visar bara annonser där hyresvärden har angett det"><input type="checkbox" name="utemiljo"> Balkong eller uteplats</label>
+            </div>
+          </details>
+        </div>
       </form>
 
       <div class="arbetsyta">
         <div class="kartkolumn" id="kartkolumn">
-          <label class="utsnitt"><input type="checkbox" id="utsnitt"> Lista bara det som syns på kartan</label>
+          <label class="utsnitt"><input type="checkbox" id="utsnitt"> <span>Lista bara det som syns på kartan <small>(listan ändras när du zoomar och flyttar kartan)</small></span></label>
           <div id="karta" class="karta" role="region" aria-label="Karta över lediga lägenheter"></div>
           <div class="kartrad">
             <p class="kartnot" id="kartnot"></p>

@@ -82,10 +82,14 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
     const forsta = await sida.locator(".annons .avstand").first().textContent();
     kontroll(/^(ca )?\d+ m /.test(forsta), `${namn}: närmast centrum hamnar inte först (${forsta})`);
     await sida.selectOption("select[name=sortera]", "nyast");
+    await sida.click("#ovrigt summary");
     await sida.check("input[name=utemiljo]");
+    kontroll((await sida.textContent("#ovrigt-val")) === "1 valt", `${namn}: Övrigt visar inte antalet val`);
     kontroll((await sida.locator(".annons").count()) === data.annonser.filter((a) => a.balkong || a.uteplats).length,
       `${namn}: balkongfiltret räknar fel`);
     await sida.uncheck("input[name=utemiljo]");
+    await sida.click("#antal");
+    kontroll(await sida.isHidden("input[name=utemiljo]"), `${namn}: Övrigt stängs inte vid klick utanför`);
   }
 
   if (namn === "dator") {

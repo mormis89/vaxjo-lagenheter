@@ -136,6 +136,8 @@ function visaAnnonser() {
   const f = Object.fromEntries(new FormData($("#filter")));
   const aktiva = ["typ", "rum_min", "rum_max", "hyra", "yta_min", "yta_max", "avstand", "utemiljo"].filter((k) => f[k]).length + (f.var !== "kommun" ? 1 : 0);
   $("#fler-filter").textContent = aktiva ? `Filter (${aktiva})` : "Filter";
+  const ovriga = document.querySelectorAll("#ovrigt input:checked").length;
+  $("#ovrigt-val").textContent = ovriga ? `${ovriga} ${ovriga === 1 ? "valt" : "valda"}` : "Inget valt";
   senastFiltrerad = filtrera();
   ritaKarta(senastFiltrerad);
   visaLista();
@@ -326,6 +328,9 @@ async function start() {
     $("#fler-filter").setAttribute("aria-expanded", String(oppen));
   });
   $("#utsnitt").addEventListener("change", visaLista);
+  // Rullgardinen "Övrigt" stängs vid klick utanför och med Esc.
+  document.addEventListener("click", (e) => { if (!e.target.closest("#ovrigt")) $("#ovrigt").open = false; });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") $("#ovrigt").open = false; });
   new ResizeObserver(() => {
     document.documentElement.style.setProperty("--filterhojd", `${$("#filter").offsetHeight}px`);
     if (karta) karta.invalidateSize();

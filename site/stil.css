@@ -47,13 +47,21 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
   position: sticky; top: 0; z-index: 1050; background: var(--papper); margin: 0 -20px; padding-left: 20px; padding-right: 20px;
 }
 .sokfalt { grid-column: span 2; }
-.filter label { min-width: 0; display: flex; flex-direction: column; gap: 4px;
+.filter label, .ovrigt { min-width: 0; display: flex; flex-direction: column; gap: 4px;
   font-size: .72rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--svag); }
 .filter input, .filter select {
   font: 400 1rem var(--sans); letter-spacing: 0; text-transform: none; color: var(--black); background: var(--kort);
   border: 1px solid var(--linje); border-radius: 4px; padding: 7px 9px; min-height: 40px; width: 100%;
 }
-.filter .kryss { align-self: end; min-height: 40px; flex-direction: row; align-items: center; gap: 8px;
+.ovrigt details { position: relative; font: 400 1rem var(--sans); letter-spacing: 0; text-transform: none; color: var(--black); }
+.ovrigt summary { background: var(--kort); border: 1px solid var(--linje); border-radius: 4px; padding: 7px 9px; min-height: 40px;
+  display: flex; align-items: center; justify-content: space-between; gap: 8px; cursor: pointer; list-style: none; }
+.ovrigt summary::-webkit-details-marker { display: none; }
+.ovrigt summary::after { content: "▾"; color: var(--svag); }
+.ovrigt summary:focus-visible { outline: 2px solid var(--lingon); outline-offset: -1px; }
+.ovrigt .val { position: absolute; z-index: 10; top: calc(100% + 4px); right: 0; min-width: 100%; width: max-content;
+  background: var(--kort); border: 1px solid var(--linje); border-radius: 4px; padding: 4px 12px; box-shadow: 0 4px 14px rgba(0,0,0,.15); }
+.filter .kryss { min-height: 40px; flex-direction: row; align-items: center; gap: 8px;
   font-size: .9rem; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--black); cursor: pointer; }
 .filter .kryss input { width: auto; min-height: 0; accent-color: var(--gran); }
 .etikett.privat { background: #f3e7c9; color: #5c4510; }
@@ -66,7 +74,8 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
 .kartrad { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 8px 0 12px; }
 .utsnitt { font-size: .95rem; font-weight: 500; display: flex; align-items: center; gap: 8px; cursor: pointer;
   background: var(--kort); border: 1px solid var(--linje); border-radius: 4px; padding: 0 12px; min-height: 40px; margin-bottom: 8px; }
-.utsnitt input { accent-color: var(--lingon); width: 17px; height: 17px; margin: 0; }
+.utsnitt small { font-weight: 400; color: var(--svag); }
+.utsnitt input { flex: none; accent-color: var(--lingon); width: 17px; height: 17px; margin: 0; }
 .kartnot { font-size: .85rem; color: var(--svag); margin: 0; }
 .listkolumn { order: 2; min-width: 0; }
 .annons, #karta { scroll-margin-top: calc(var(--filterhojd, 0px) + 8px); }
@@ -153,7 +162,9 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
   .filter { grid-template-columns: minmax(0, 1fr) auto; margin: 0 -14px; padding: 10px 14px; }
   .filter.oppen { max-height: 75vh; overflow-y: auto; }
   .filter.oppen { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-  .filter:not(.oppen) label:not(.sokfalt) { display: none; }
+  .filter:not(.oppen) label:not(.sokfalt), .filter:not(.oppen) .ovrigt { display: none; }
+  .ovrigt .val { position: static; width: auto; margin-top: 4px; box-shadow: none; }
+  .utsnitt { padding-top: 6px; padding-bottom: 6px; }
   .sokfalt { grid-column: auto; }
   .filter:not(.oppen) .sokfalt, .filter.oppen .sokfalt { grid-column: 1; }
   .uppdaterad { margin-bottom: 8px; }
