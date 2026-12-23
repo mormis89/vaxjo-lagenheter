@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-22T20:56:34+00:00",
+ "hamtad": "2026-12-23T05:58:41+00:00",
  "annonser": [
   {
    "id": "brinova:35110040",
@@ -461,27 +461,6 @@
    "lon": null,
    "privat": null,
    "balkong": true,
-   "uteplats": null
-  },
-  {
-   "id": "brinova:35610068",
-   "kalla": "brinova",
-   "hyresvard": "Brinova",
-   "typ": "bostad",
-   "adress": "Rotundan 5",
-   "omrade": "Centrum",
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 2.0,
-   "yta": 64.0,
-   "hyra": 10537,
-   "inflytt": "2027-03-01",
-   "sista_ansokan": "2026-12-29",
-   "url": "https://marknad.brinova.se/ledigt/detalj/id/35610068",
-   "lat": null,
-   "lon": null,
-   "privat": null,
-   "balkong": null,
    "uteplats": null
   },
   {

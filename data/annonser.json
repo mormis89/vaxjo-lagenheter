@@ -1,19 +1,19 @@
 {
- "uppdaterad": "2026-12-22T20:56:57+00:00",
+ "uppdaterad": "2026-12-23T05:59:12+00:00",
  "kallor": [
   {
    "id": "vidingehem",
    "namn": "Vidingehem (Boplats Växjö)",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T20:56:38+00:00",
-   "antal": 304,
+   "senast_lyckad": "2026-12-23T05:58:57+00:00",
+   "antal": 301,
    "fel": false
   },
   {
    "id": "k2a",
    "namn": "K2A",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T20:56:43+00:00",
+   "senast_lyckad": "2026-12-23T05:59:03+00:00",
    "antal": 24,
    "fel": false
   },
@@ -21,7 +21,7 @@
    "id": "heimstaden",
    "namn": "Heimstaden",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T20:56:32+00:00",
+   "senast_lyckad": "2026-12-23T05:58:39+00:00",
    "antal": 22,
    "fel": false
   },
@@ -29,15 +29,15 @@
    "id": "brinova",
    "namn": "Brinova",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T20:56:34+00:00",
-   "antal": 24,
+   "senast_lyckad": "2026-12-23T05:58:41+00:00",
+   "antal": 23,
    "fel": false
   },
   {
    "id": "cafastigheter",
    "namn": "CA Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T20:56:41+00:00",
+   "senast_lyckad": "2026-12-23T05:58:49+00:00",
    "antal": 10,
    "fel": false
   },
@@ -45,7 +45,7 @@
    "id": "victoriahem",
    "namn": "Victoriahem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T20:56:45+00:00",
+   "senast_lyckad": "2026-12-23T05:58:54+00:00",
    "antal": 13,
    "fel": false
   },
@@ -61,7 +61,7 @@
    "id": "nivika",
    "namn": "Nivika",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T20:56:47+00:00",
+   "senast_lyckad": "2026-12-23T05:58:57+00:00",
    "antal": 0,
    "fel": false
   },
@@ -69,7 +69,7 @@
    "id": "m2gruppen",
    "namn": "M2 Gruppen",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T20:56:50+00:00",
+   "senast_lyckad": "2026-12-23T05:58:59+00:00",
    "antal": 0,
    "fel": false
   },
@@ -77,7 +77,7 @@
    "id": "kfastigheter",
    "namn": "K-Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T20:56:57+00:00",
+   "senast_lyckad": "2026-12-23T05:59:08+00:00",
    "antal": 0,
    "fel": false
   },
@@ -85,7 +85,7 @@
    "id": "homeq",
    "namn": "HomeQ",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T20:56:35+00:00",
+   "senast_lyckad": "2026-12-23T05:58:42+00:00",
    "antal": 67,
    "fel": false
   },
@@ -93,15 +93,15 @@
    "id": "qasa",
    "namn": "Qasa",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T20:56:33+00:00",
-   "antal": 64,
+   "senast_lyckad": "2026-12-23T05:58:39+00:00",
+   "antal": 63,
    "fel": false
   },
   {
    "id": "sbs",
    "namn": "SBS Student",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T20:56:42+00:00",
+   "senast_lyckad": "2026-12-23T05:58:52+00:00",
    "antal": 6,
    "fel": false
   },
@@ -109,7 +109,7 @@
    "id": "famera",
    "namn": "Famera",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T20:56:31+00:00",
+   "senast_lyckad": "2026-12-23T05:58:37+00:00",
    "antal": 7,
    "fel": false
   },
@@ -117,7 +117,7 @@
    "id": "nordiccare",
    "namn": "Nordic Care",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T20:56:35+00:00",
+   "senast_lyckad": "2026-12-23T05:58:42+00:00",
    "antal": 2,
    "fel": false
   },
@@ -125,7 +125,7 @@
    "id": "batten",
    "namn": "Batten Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T20:56:32+00:00",
+   "senast_lyckad": "2026-12-23T05:58:39+00:00",
    "antal": 11,
    "fel": false
   },
@@ -133,7 +133,7 @@
    "id": "varendshem",
    "namn": "Värendshem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T20:56:31+00:00",
+   "senast_lyckad": "2026-12-23T05:58:38+00:00",
    "antal": 5,
    "fel": false
   },
@@ -141,12 +141,300 @@
    "id": "rappe",
    "namn": "Rappe Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-22T20:56:35+00:00",
+   "senast_lyckad": "2026-12-23T05:58:41+00:00",
    "antal": 5,
    "fel": false
   }
  ],
  "annonser": [
+  {
+   "id": "vidingehem:drVrPGrbw8wq9dwbHhfyyf7w",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "bostad",
+   "adress": "Nydalavägen 6 A",
+   "omrade": "Araby",
+   "ort": "Växjö",
+   "lgh_nr": "1201",
+   "rum": 4.0,
+   "yta": 95.4,
+   "hyra": 11457,
+   "inflytt": "2027-05-01",
+   "sista_ansokan": "2026-12-28",
+   "url": "https://minasidor.vidingehem.se/market/residential/drVrPGrbw8wq9dwbHhfyyf7w",
+   "lat": 56.897482,
+   "lon": 14.788233,
+   "privat": null,
+   "balkong": true,
+   "uteplats": null,
+   "lage": "hus",
+   "kallor": [
+    {
+     "kalla": "vidingehem",
+     "namn": "Vidingehem (Boplats Växjö)",
+     "url": "https://minasidor.vidingehem.se/market/residential/drVrPGrbw8wq9dwbHhfyyf7w"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-23",
+   "tatort": true
+  },
+  {
+   "id": "vidingehem:d4xq8DbFxMHGqtcvVt6kJ44k",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "bostad",
+   "adress": "Hjalmar Petris väg 2",
+   "omrade": "Araby",
+   "ort": "Växjö",
+   "lgh_nr": "1601",
+   "rum": 3.0,
+   "yta": 78.5,
+   "hyra": 10457,
+   "inflytt": "2026-11-01",
+   "sista_ansokan": "2026-12-28",
+   "url": "https://minasidor.vidingehem.se/market/residential/d4xq8DbFxMHGqtcvVt6kJ44k",
+   "lat": 56.89684,
+   "lon": 14.790938,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null,
+   "lage": "hus",
+   "kallor": [
+    {
+     "kalla": "vidingehem",
+     "namn": "Vidingehem (Boplats Växjö)",
+     "url": "https://minasidor.vidingehem.se/market/residential/d4xq8DbFxMHGqtcvVt6kJ44k"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-23",
+   "tatort": true
+  },
+  {
+   "id": "vidingehem:cVHd4rDwkH7f4Dw9byQjVcQd",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "bostad",
+   "adress": "Torstens väg 8",
+   "omrade": null,
+   "ort": "Rottne",
+   "lgh_nr": "1003",
+   "rum": 2.0,
+   "yta": 65.0,
+   "hyra": 7141,
+   "inflytt": "2027-02-01",
+   "sista_ansokan": "2026-12-28",
+   "url": "https://minasidor.vidingehem.se/market/residential/cVHd4rDwkH7f4Dw9byQjVcQd",
+   "lat": 57.022566,
+   "lon": 14.893556,
+   "privat": null,
+   "balkong": true,
+   "uteplats": null,
+   "lage": "hus",
+   "kallor": [
+    {
+     "kalla": "vidingehem",
+     "namn": "Vidingehem (Boplats Växjö)",
+     "url": "https://minasidor.vidingehem.se/market/residential/cVHd4rDwkH7f4Dw9byQjVcQd"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-23",
+   "tatort": false
+  },
+  {
+   "id": "vidingehem:XHhrwPWTKM787YvGyWqv6Tyf",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "student",
+   "adress": "Georg Lückligs väg 10 A",
+   "omrade": "Campus",
+   "ort": "Växjö",
+   "lgh_nr": "1104",
+   "rum": 1.0,
+   "yta": 24.6,
+   "hyra": 4425,
+   "inflytt": "2027-03-01",
+   "sista_ansokan": "2026-12-26",
+   "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/XHhrwPWTKM787YvGyWqv6Tyf",
+   "lat": 56.852878,
+   "lon": 14.831444,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null,
+   "lage": "hus",
+   "kallor": [
+    {
+     "kalla": "vidingehem",
+     "namn": "Vidingehem (Boplats Växjö)",
+     "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/XHhrwPWTKM787YvGyWqv6Tyf"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-23",
+   "tatort": true
+  },
+  {
+   "id": "vidingehem:XDdHVDHhHq4gThBvqJjW7TJC",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "poangfritt",
+   "adress": "Uranusvägen 1A",
+   "omrade": "Östra Lugnet",
+   "ort": "Växjö",
+   "lgh_nr": "1104",
+   "rum": 2.0,
+   "yta": 64.0,
+   "hyra": 10446,
+   "inflytt": "2027-02-01",
+   "sista_ansokan": "2026-12-27",
+   "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/XDdHVDHhHq4gThBvqJjW7TJC",
+   "lat": 56.918316,
+   "lon": 14.814055,
+   "privat": null,
+   "balkong": true,
+   "uteplats": null,
+   "lage": "hus",
+   "kallor": [
+    {
+     "kalla": "vidingehem",
+     "namn": "Vidingehem (Boplats Växjö)",
+     "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/XDdHVDHhHq4gThBvqJjW7TJC"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-23",
+   "tatort": true
+  },
+  {
+   "id": "vidingehem:QVVjMK6ktxVjKH4GBrDymGrW",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "poangfritt",
+   "adress": "Hjalmar Petris väg 12 A",
+   "omrade": "Araby",
+   "ort": "Växjö",
+   "lgh_nr": "1201",
+   "rum": 3.0,
+   "yta": 79.2,
+   "hyra": 9583,
+   "inflytt": "2027-04-01",
+   "sista_ansokan": "2026-12-27",
+   "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/QVVjMK6ktxVjKH4GBrDymGrW",
+   "lat": 56.896932,
+   "lon": 14.788002,
+   "privat": null,
+   "balkong": true,
+   "uteplats": null,
+   "lage": "hus",
+   "kallor": [
+    {
+     "kalla": "vidingehem",
+     "namn": "Vidingehem (Boplats Växjö)",
+     "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/QVVjMK6ktxVjKH4GBrDymGrW"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-23",
+   "tatort": true
+  },
+  {
+   "id": "vidingehem:CymTBMpjwqMgFf8wJdqBjyX7",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "bostad",
+   "adress": "Sandviksvägen 36 A",
+   "omrade": "Öster",
+   "ort": "Växjö",
+   "lgh_nr": "1202",
+   "rum": 3.0,
+   "yta": 75.5,
+   "hyra": 8734,
+   "inflytt": "2027-03-01",
+   "sista_ansokan": "2026-12-28",
+   "url": "https://minasidor.vidingehem.se/market/residential/CymTBMpjwqMgFf8wJdqBjyX7",
+   "lat": 56.872899,
+   "lon": 14.835182,
+   "privat": null,
+   "balkong": true,
+   "uteplats": null,
+   "lage": "hus",
+   "kallor": [
+    {
+     "kalla": "vidingehem",
+     "namn": "Vidingehem (Boplats Växjö)",
+     "url": "https://minasidor.vidingehem.se/market/residential/CymTBMpjwqMgFf8wJdqBjyX7"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-23",
+   "tatort": true
+  },
+  {
+   "id": "vidingehem:Bc8FY9pyPF6qpyyJRjgmRwgh",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "bostad",
+   "adress": "Ejdervägen 23 A",
+   "omrade": null,
+   "ort": "Lammhult",
+   "lgh_nr": null,
+   "rum": 2.0,
+   "yta": 61.0,
+   "hyra": 5788,
+   "inflytt": "2027-01-01",
+   "sista_ansokan": "2026-12-28",
+   "url": "https://minasidor.vidingehem.se/market/residential/Bc8FY9pyPF6qpyyJRjgmRwgh",
+   "lat": 57.173401,
+   "lon": 14.591926,
+   "privat": null,
+   "balkong": null,
+   "uteplats": true,
+   "lage": "gata",
+   "kallor": [
+    {
+     "kalla": "vidingehem",
+     "namn": "Vidingehem (Boplats Växjö)",
+     "url": "https://minasidor.vidingehem.se/market/residential/Bc8FY9pyPF6qpyyJRjgmRwgh"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-23",
+   "tatort": false
+  },
+  {
+   "id": "vidingehem:4kKMyBWhqRvwxfGMbmBkKrvH",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "bostad",
+   "adress": "Billavägen 1 B",
+   "omrade": null,
+   "ort": "Åryd",
+   "lgh_nr": "1102",
+   "rum": 1.0,
+   "yta": 26.0,
+   "hyra": 3753,
+   "inflytt": "2027-03-01",
+   "sista_ansokan": "2026-12-28",
+   "url": "https://minasidor.vidingehem.se/market/residential/4kKMyBWhqRvwxfGMbmBkKrvH",
+   "lat": 56.826588,
+   "lon": 14.977845,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null,
+   "lage": "gata",
+   "kallor": [
+    {
+     "kalla": "vidingehem",
+     "namn": "Vidingehem (Boplats Växjö)",
+     "url": "https://minasidor.vidingehem.se/market/residential/4kKMyBWhqRvwxfGMbmBkKrvH"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-23",
+   "tatort": false
+  },
   {
    "id": "vidingehem:ywdk9vxfDPHHtTkxgbPGVKMY",
    "kalla": "vidingehem",
@@ -530,38 +818,6 @@
    "andra_id": [],
    "forst_sedd": "2026-12-22",
    "tatort": false
-  },
-  {
-   "id": "vidingehem:xywCMVjhcGB4wr8GPKTrHjR7",
-   "kalla": "vidingehem",
-   "hyresvard": "Vidingehem",
-   "typ": "bostad",
-   "adress": "Frövägen 12",
-   "omrade": "Öster",
-   "ort": "Växjö",
-   "lgh_nr": "1403",
-   "rum": 3.0,
-   "yta": 74.0,
-   "hyra": 9458,
-   "inflytt": "2027-02-01",
-   "sista_ansokan": "2026-12-23",
-   "url": "https://minasidor.vidingehem.se/market/residential/xywCMVjhcGB4wr8GPKTrHjR7",
-   "lat": 56.873886,
-   "lon": 14.831581,
-   "privat": null,
-   "balkong": true,
-   "uteplats": null,
-   "lage": "hus",
-   "kallor": [
-    {
-     "kalla": "vidingehem",
-     "namn": "Vidingehem (Boplats Växjö)",
-     "url": "https://minasidor.vidingehem.se/market/residential/xywCMVjhcGB4wr8GPKTrHjR7"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-22",
-   "tatort": true
   },
   {
    "id": "vidingehem:xwYjcpDttVYBr8YrBmBhJFqR",
@@ -2036,38 +2292,6 @@
    "tatort": true
   },
   {
-   "id": "vidingehem:qBXXKcMcwpFhcd8B7GHdyr8T",
-   "kalla": "vidingehem",
-   "hyresvard": "Vidingehem",
-   "typ": "student",
-   "adress": "Framtidsvägen 7 C",
-   "omrade": "Campus",
-   "ort": "Växjö",
-   "lgh_nr": "1202",
-   "rum": 1.0,
-   "yta": 27.4,
-   "hyra": 5962,
-   "inflytt": "2027-02-01",
-   "sista_ansokan": "2026-12-23",
-   "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/qBXXKcMcwpFhcd8B7GHdyr8T",
-   "lat": 56.857178,
-   "lon": 14.822446,
-   "privat": null,
-   "balkong": null,
-   "uteplats": null,
-   "lage": "hus",
-   "kallor": [
-    {
-     "kalla": "vidingehem",
-     "namn": "Vidingehem (Boplats Växjö)",
-     "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/qBXXKcMcwpFhcd8B7GHdyr8T"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-22",
-   "tatort": true
-  },
-  {
    "id": "vidingehem:q8B9mFYpVWcYqmhgtW8cJbMG",
    "kalla": "vidingehem",
    "hyresvard": "Vidingehem",
@@ -2349,38 +2573,6 @@
      "kalla": "vidingehem",
      "namn": "Vidingehem (Boplats Växjö)",
      "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/pCqxTvyYTCWv8YDkGDkJQtWf"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-22",
-   "tatort": true
-  },
-  {
-   "id": "vidingehem:p9DxGjVbtwFqdk4Pfh8Qbcy9",
-   "kalla": "vidingehem",
-   "hyresvard": "Vidingehem",
-   "typ": "bostad",
-   "adress": "Furutåvägen 43 E",
-   "omrade": "Teleborg",
-   "ort": "Växjö",
-   "lgh_nr": "1202",
-   "rum": 2.0,
-   "yta": 49.3,
-   "hyra": 8625,
-   "inflytt": "2027-03-01",
-   "sista_ansokan": "2026-12-23",
-   "url": "https://minasidor.vidingehem.se/market/residential/p9DxGjVbtwFqdk4Pfh8Qbcy9",
-   "lat": 56.8537,
-   "lon": 14.810483,
-   "privat": null,
-   "balkong": true,
-   "uteplats": null,
-   "lage": "hus",
-   "kallor": [
-    {
-     "kalla": "vidingehem",
-     "namn": "Vidingehem (Boplats Växjö)",
-     "url": "https://minasidor.vidingehem.se/market/residential/p9DxGjVbtwFqdk4Pfh8Qbcy9"
     }
    ],
    "andra_id": [],
@@ -3764,38 +3956,6 @@
    "tatort": true
   },
   {
-   "id": "vidingehem:gXPrgvCmTFFbGvCy7hqM6wW4",
-   "kalla": "vidingehem",
-   "hyresvard": "Vidingehem",
-   "typ": "student",
-   "adress": "P G Vejdes väg 14",
-   "omrade": "Campus",
-   "ort": "Växjö",
-   "lgh_nr": "1102",
-   "rum": 1.0,
-   "yta": 20.0,
-   "hyra": 3856,
-   "inflytt": "2027-03-01",
-   "sista_ansokan": "2026-12-23",
-   "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/gXPrgvCmTFFbGvCy7hqM6wW4",
-   "lat": 56.853627,
-   "lon": 14.825023,
-   "privat": null,
-   "balkong": null,
-   "uteplats": null,
-   "lage": "hus",
-   "kallor": [
-    {
-     "kalla": "vidingehem",
-     "namn": "Vidingehem (Boplats Växjö)",
-     "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/gXPrgvCmTFFbGvCy7hqM6wW4"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-22",
-   "tatort": true
-  },
-  {
    "id": "vidingehem:gFcM44P7hdFJvw9BmPmcvjGT",
    "kalla": "vidingehem",
    "hyresvard": "Vidingehem",
@@ -4404,38 +4564,6 @@
    "tatort": false
   },
   {
-   "id": "vidingehem:ccmm7F6KqH7KdCbckb9mwrWT",
-   "kalla": "vidingehem",
-   "hyresvard": "Vidingehem",
-   "typ": "ungdom",
-   "adress": "Billavägen 1 B",
-   "omrade": null,
-   "ort": "Åryd",
-   "lgh_nr": "1103",
-   "rum": 1.0,
-   "yta": 26.0,
-   "hyra": 3753,
-   "inflytt": "2027-02-01",
-   "sista_ansokan": "2026-12-23",
-   "url": "https://minasidor.vidingehem.se/market/KPJGYD7TJGMjXRVJCmbmtb7d/ccmm7F6KqH7KdCbckb9mwrWT",
-   "lat": 56.826588,
-   "lon": 14.977845,
-   "privat": null,
-   "balkong": null,
-   "uteplats": null,
-   "lage": "gata",
-   "kallor": [
-    {
-     "kalla": "vidingehem",
-     "namn": "Vidingehem (Boplats Växjö)",
-     "url": "https://minasidor.vidingehem.se/market/KPJGYD7TJGMjXRVJCmbmtb7d/ccmm7F6KqH7KdCbckb9mwrWT"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-22",
-   "tatort": false
-  },
-  {
    "id": "vidingehem:cXy9fmjpxGwyxHJHBpQvjYqB",
    "kalla": "vidingehem",
    "hyresvard": "Vidingehem",
@@ -4820,38 +4948,6 @@
    "tatort": true
   },
   {
-   "id": "vidingehem:bBC99gfXyYdm8gGjYFVHcgKy",
-   "kalla": "vidingehem",
-   "hyresvard": "Vidingehem",
-   "typ": "student",
-   "adress": "P G Vejdes väg 18 A",
-   "omrade": "Campus",
-   "ort": "Växjö",
-   "lgh_nr": "1005",
-   "rum": 2.0,
-   "yta": 63.7,
-   "hyra": 7917,
-   "inflytt": "2027-02-01",
-   "sista_ansokan": "2026-12-23",
-   "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/bBC99gfXyYdm8gGjYFVHcgKy",
-   "lat": 56.853296,
-   "lon": 14.825144,
-   "privat": null,
-   "balkong": null,
-   "uteplats": null,
-   "lage": "hus",
-   "kallor": [
-    {
-     "kalla": "vidingehem",
-     "namn": "Vidingehem (Boplats Växjö)",
-     "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/bBC99gfXyYdm8gGjYFVHcgKy"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-22",
-   "tatort": true
-  },
-  {
    "id": "vidingehem:b9WTVcDFGyy9DWFm4g7Bwxqr",
    "kalla": "vidingehem",
    "hyresvard": "Vidingehem",
@@ -4941,38 +5037,6 @@
      "kalla": "vidingehem",
      "namn": "Vidingehem (Boplats Växjö)",
      "url": "https://minasidor.vidingehem.se/market/residential/YkdjRq4TmRHqkbH78J6kjBHr"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-22",
-   "tatort": true
-  },
-  {
-   "id": "vidingehem:YhtpcjhFYp9k6q8cT8BMKw9w",
-   "kalla": "vidingehem",
-   "hyresvard": "Vidingehem",
-   "typ": "bostad",
-   "adress": "Sigfridsvägen 37",
-   "omrade": "Öster",
-   "ort": "Växjö",
-   "lgh_nr": "1703",
-   "rum": 1.0,
-   "yta": 47.5,
-   "hyra": 8817,
-   "inflytt": "2027-03-01",
-   "sista_ansokan": "2026-12-23",
-   "url": "https://minasidor.vidingehem.se/market/residential/YhtpcjhFYp9k6q8cT8BMKw9w",
-   "lat": 56.87065,
-   "lon": 14.820523,
-   "privat": null,
-   "balkong": true,
-   "uteplats": null,
-   "lage": "hus",
-   "kallor": [
-    {
-     "kalla": "vidingehem",
-     "namn": "Vidingehem (Boplats Växjö)",
-     "url": "https://minasidor.vidingehem.se/market/residential/YhtpcjhFYp9k6q8cT8BMKw9w"
     }
    ],
    "andra_id": [],
@@ -5901,38 +5965,6 @@
      "kalla": "vidingehem",
      "namn": "Vidingehem (Boplats Växjö)",
      "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/Vd7RCVF6t6dBvk7fXjgHq79m"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-22",
-   "tatort": true
-  },
-  {
-   "id": "vidingehem:VYtFk4DxPvkGCgVYRwbHJKVY",
-   "kalla": "vidingehem",
-   "hyresvard": "Vidingehem",
-   "typ": "bostad",
-   "adress": "Serafimervägen 3B",
-   "omrade": "Öster",
-   "ort": "Växjö",
-   "lgh_nr": "1202",
-   "rum": 3.0,
-   "yta": 75.2,
-   "hyra": 12147,
-   "inflytt": "2027-03-01",
-   "sista_ansokan": "2026-12-23",
-   "url": "https://minasidor.vidingehem.se/market/residential/VYtFk4DxPvkGCgVYRwbHJKVY",
-   "lat": 56.865711,
-   "lon": 14.820596,
-   "privat": null,
-   "balkong": true,
-   "uteplats": null,
-   "lage": "hus",
-   "kallor": [
-    {
-     "kalla": "vidingehem",
-     "namn": "Vidingehem (Boplats Växjö)",
-     "url": "https://minasidor.vidingehem.se/market/residential/VYtFk4DxPvkGCgVYRwbHJKVY"
     }
    ],
    "andra_id": [],
@@ -7188,38 +7220,6 @@
    "tatort": true
   },
   {
-   "id": "vidingehem:KYtrvrgpJYqCbjYprWjwxP9j",
-   "kalla": "vidingehem",
-   "hyresvard": "Vidingehem",
-   "typ": "bostad",
-   "adress": "Nydalavägen 68",
-   "omrade": "Araby",
-   "ort": "Växjö",
-   "lgh_nr": "1301",
-   "rum": 3.0,
-   "yta": 70.6,
-   "hyra": 9351,
-   "inflytt": "2027-03-01",
-   "sista_ansokan": "2026-12-23",
-   "url": "https://minasidor.vidingehem.se/market/residential/KYtrvrgpJYqCbjYprWjwxP9j",
-   "lat": 56.897338,
-   "lon": 14.791913,
-   "privat": null,
-   "balkong": true,
-   "uteplats": null,
-   "lage": "hus",
-   "kallor": [
-    {
-     "kalla": "vidingehem",
-     "namn": "Vidingehem (Boplats Växjö)",
-     "url": "https://minasidor.vidingehem.se/market/residential/KYtrvrgpJYqCbjYprWjwxP9j"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-22",
-   "tatort": true
-  },
-  {
    "id": "vidingehem:KYphqB6qmxhmgmfckm9pbVMQ",
    "kalla": "vidingehem",
    "hyresvard": "Vidingehem",
@@ -7277,38 +7277,6 @@
      "kalla": "vidingehem",
      "namn": "Vidingehem (Boplats Växjö)",
      "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/KQcfHywfggK476MGBqDk9mhV"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-22",
-   "tatort": false
-  },
-  {
-   "id": "vidingehem:KKwmhJjxkFpX4kvXHgjbRdtr",
-   "kalla": "vidingehem",
-   "hyresvard": "Vidingehem",
-   "typ": "bostad",
-   "adress": "Fägrevägen 3 G",
-   "omrade": null,
-   "ort": "Furuby",
-   "lgh_nr": null,
-   "rum": 2.0,
-   "yta": 60.7,
-   "hyra": 6761,
-   "inflytt": "2027-04-01",
-   "sista_ansokan": "2026-12-23",
-   "url": "https://minasidor.vidingehem.se/market/residential/KKwmhJjxkFpX4kvXHgjbRdtr",
-   "lat": 56.855522,
-   "lon": 15.031878,
-   "privat": null,
-   "balkong": null,
-   "uteplats": null,
-   "lage": "hus",
-   "kallor": [
-    {
-     "kalla": "vidingehem",
-     "namn": "Vidingehem (Boplats Växjö)",
-     "url": "https://minasidor.vidingehem.se/market/residential/KKwmhJjxkFpX4kvXHgjbRdtr"
     }
    ],
    "andra_id": [],
@@ -7988,38 +7956,6 @@
    "tatort": true
   },
   {
-   "id": "vidingehem:FC7vMxHFhxgyyRXFCBKdHbKV",
-   "kalla": "vidingehem",
-   "hyresvard": "Vidingehem",
-   "typ": "poangfritt",
-   "adress": "Billavägen 15 D",
-   "omrade": null,
-   "ort": "Åryd",
-   "lgh_nr": null,
-   "rum": 2.0,
-   "yta": 60.7,
-   "hyra": 6701,
-   "inflytt": "2027-03-01",
-   "sista_ansokan": "2026-12-23",
-   "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/FC7vMxHFhxgyyRXFCBKdHbKV",
-   "lat": 56.826588,
-   "lon": 14.977845,
-   "privat": null,
-   "balkong": null,
-   "uteplats": null,
-   "lage": "gata",
-   "kallor": [
-    {
-     "kalla": "vidingehem",
-     "namn": "Vidingehem (Boplats Växjö)",
-     "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/FC7vMxHFhxgyyRXFCBKdHbKV"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-22",
-   "tatort": false
-  },
-  {
    "id": "vidingehem:DWgKTVjM7H9RY6DDMtXYmfcb",
    "kalla": "vidingehem",
    "hyresvard": "Vidingehem",
@@ -8461,38 +8397,6 @@
      "kalla": "vidingehem",
      "namn": "Vidingehem (Boplats Växjö)",
      "url": "https://minasidor.vidingehem.se/market/residential/BQyMmXg7yV6vvhCv4jGHt7kC"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-22",
-   "tatort": true
-  },
-  {
-   "id": "vidingehem:BGKyY7y4GJWc9hCvcBpPHkjy",
-   "kalla": "vidingehem",
-   "hyresvard": "Vidingehem",
-   "typ": "student",
-   "adress": "Framtidsvägen 7 B",
-   "omrade": "Campus",
-   "ort": "Växjö",
-   "lgh_nr": "1606",
-   "rum": 1.0,
-   "yta": 27.4,
-   "hyra": 5962,
-   "inflytt": "2027-04-01",
-   "sista_ansokan": "2026-12-23",
-   "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/BGKyY7y4GJWc9hCvcBpPHkjy",
-   "lat": 56.857515,
-   "lon": 14.822378,
-   "privat": null,
-   "balkong": null,
-   "uteplats": null,
-   "lage": "hus",
-   "kallor": [
-    {
-     "kalla": "vidingehem",
-     "namn": "Vidingehem (Boplats Växjö)",
-     "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/BGKyY7y4GJWc9hCvcBpPHkjy"
     }
    ],
    "andra_id": [],
@@ -9983,7 +9887,7 @@
    "rum": 2.0,
    "yta": 41.0,
    "hyra": 6812,
-   "inflytt": "2027-01-02",
+   "inflytt": "2027-04-01",
    "sista_ansokan": null,
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-022-80644",
    "lat": 56.89398,
@@ -10205,7 +10109,7 @@
    "ort": "Växjö",
    "lgh_nr": null,
    "rum": 3.0,
-   "yta": 77.0,
+   "yta": 78.0,
    "hyra": 8504,
    "inflytt": "2027-04-01",
    "sista_ansokan": null,
@@ -11288,7 +11192,7 @@
    "rum": 2.0,
    "yta": 55.0,
    "hyra": 6513,
-   "inflytt": null,
+   "inflytt": "2027-02-01",
    "sista_ansokan": null,
    "url": "https://qasa.com/se/sv/home/1532963",
    "lat": 56.880782,
@@ -11853,38 +11757,6 @@
    "tatort": false
   },
   {
-   "id": "qasa:1523590",
-   "kalla": "qasa",
-   "hyresvard": null,
-   "typ": "bostad",
-   "adress": "Tingsrydsvägen",
-   "omrade": null,
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 3.0,
-   "yta": 45.0,
-   "hyra": 7000,
-   "inflytt": "2027-01-01",
-   "sista_ansokan": null,
-   "url": "https://qasa.com/se/sv/home/1523590",
-   "lat": 56.851833,
-   "lon": 14.851366,
-   "privat": true,
-   "balkong": true,
-   "uteplats": null,
-   "lage": "gata",
-   "kallor": [
-    {
-     "kalla": "qasa",
-     "namn": "Qasa",
-     "url": "https://qasa.com/se/sv/home/1523590"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-22",
-   "tatort": true
-  },
-  {
    "id": "qasa:1523046",
    "kalla": "qasa",
    "hyresvard": null,
@@ -11974,38 +11846,6 @@
      "kalla": "qasa",
      "namn": "Qasa",
      "url": "https://qasa.com/se/sv/home/1522088"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-22",
-   "tatort": true
-  },
-  {
-   "id": "qasa:1521864",
-   "kalla": "qasa",
-   "hyresvard": null,
-   "typ": "bostad",
-   "adress": "Norra Doktorsgatan",
-   "omrade": null,
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 1.0,
-   "yta": 22.0,
-   "hyra": 6700,
-   "inflytt": "2027-01-01",
-   "sista_ansokan": null,
-   "url": "https://qasa.com/se/sv/home/1521864",
-   "lat": 56.882253,
-   "lon": 14.793897,
-   "privat": true,
-   "balkong": null,
-   "uteplats": true,
-   "lage": "gata",
-   "kallor": [
-    {
-     "kalla": "qasa",
-     "namn": "Qasa",
-     "url": "https://qasa.com/se/sv/home/1521864"
     }
    ],
    "andra_id": [],
@@ -12653,38 +12493,6 @@
    "tatort": true
   },
   {
-   "id": "qasa:1471531",
-   "kalla": "qasa",
-   "hyresvard": null,
-   "typ": "bostad",
-   "adress": "Axel Ohlssons gata",
-   "omrade": null,
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 2.0,
-   "yta": 55.0,
-   "hyra": 8800,
-   "inflytt": null,
-   "sista_ansokan": null,
-   "url": "https://qasa.com/se/sv/home/1471531",
-   "lat": 56.83704,
-   "lon": 14.815323,
-   "privat": true,
-   "balkong": null,
-   "uteplats": true,
-   "lage": "gata",
-   "kallor": [
-    {
-     "kalla": "qasa",
-     "namn": "Qasa",
-     "url": "https://qasa.com/se/sv/home/1471531"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-22",
-   "tatort": true
-  },
-  {
    "id": "qasa:1470478",
    "kalla": "qasa",
    "hyresvard": null,
@@ -12774,38 +12582,6 @@
      "kalla": "qasa",
      "namn": "Qasa",
      "url": "https://qasa.com/se/sv/home/1462597"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-22",
-   "tatort": true
-  },
-  {
-   "id": "qasa:1457842",
-   "kalla": "qasa",
-   "hyresvard": null,
-   "typ": "bostad",
-   "adress": "Segerstadsvägen",
-   "omrade": null,
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 2.0,
-   "yta": 65.0,
-   "hyra": 9000,
-   "inflytt": null,
-   "sista_ansokan": null,
-   "url": "https://qasa.com/se/sv/home/1457842",
-   "lat": 56.909017,
-   "lon": 14.800068,
-   "privat": true,
-   "balkong": true,
-   "uteplats": null,
-   "lage": "gata",
-   "kallor": [
-    {
-     "kalla": "qasa",
-     "namn": "Qasa",
-     "url": "https://qasa.com/se/sv/home/1457842"
     }
    ],
    "andra_id": [],
@@ -16502,11 +16278,11 @@
    "ort": "Växjö",
    "lgh_nr": "1001",
    "rum": 2.0,
-   "yta": 41.0,
+   "yta": 42.0,
    "hyra": 8556,
    "inflytt": "2027-02-01",
    "sista_ansokan": null,
-   "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-41m²-1042200-1001/",
+   "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-42m²-1042200-1001/",
    "lat": 56.851402,
    "lon": 14.827398,
    "privat": null,
@@ -16517,7 +16293,7 @@
     {
      "kalla": "heimstaden",
      "namn": "Heimstaden",
-     "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-41m²-1042200-1001/"
+     "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-42m²-1042200-1001/"
     }
    ],
    "andra_id": [],
@@ -17510,38 +17286,6 @@
      "kalla": "brinova",
      "namn": "Brinova",
      "url": "https://marknad.brinova.se/ledigt/detalj/id/35810002"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-22",
-   "tatort": true
-  },
-  {
-   "id": "brinova:35610068",
-   "kalla": "brinova",
-   "hyresvard": "Brinova",
-   "typ": "bostad",
-   "adress": "Rotundan 5",
-   "omrade": "Centrum",
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 2.0,
-   "yta": 64.0,
-   "hyra": 10537,
-   "inflytt": "2027-03-01",
-   "sista_ansokan": "2026-12-29",
-   "url": "https://marknad.brinova.se/ledigt/detalj/id/35610068",
-   "lat": 56.887006,
-   "lon": 14.794684,
-   "privat": null,
-   "balkong": null,
-   "uteplats": null,
-   "lage": "hus",
-   "kallor": [
-    {
-     "kalla": "brinova",
-     "namn": "Brinova",
-     "url": "https://marknad.brinova.se/ledigt/detalj/id/35610068"
     }
    ],
    "andra_id": [],
