@@ -290,3 +290,14 @@ kallor:
     lista: https://edbergfastigheter.se/lagenheter
     tomt_nar: Just nu har vi inga lediga lägenheter
     tom_ok: true
+
+  # Ska stå efter homeq: annonser som länkar till HomeQ har samma ID och visas bara en gång.
+  - id: gbj
+    namn: GBJ Bostad
+    webbplats: https://gbjbostad.se/hyra-bostad/
+    hyresvard: GBJ Bostad
+    plattform: gbj
+    aktiv: true
+    lista: https://gbjbostad.se/hyra-bostad/
+    paus_sekunder: 3
+    tom_ok: true

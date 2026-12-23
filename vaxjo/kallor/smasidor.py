@@ -443,3 +443,53 @@ def hamta_bevakning(klient, kalla, cache, i_kommunen):
         raise RuntimeError(f"{kalla['namn']} kan ha lagt upp något ledigt – titta på {kalla['lista']} "
                            "och skriv en tolkare")
     return []
+
+
+# ---------- GBJ Bostad (egen lista; varje annons länkar till samma annons på HomeQ) ----------
+def tolka_gbj(html_text: str) -> list[dict]:
+    """Listsidan: ett kort per annons. Saknas träffraden är det en annan sida (t.ex. en robotspärr)."""
+    if "Din sökning gav" not in html_text:
+        raise RuntimeError("GBJ: fick inte annonslistan (spärr eller ny sida) – vi går inte runt spärrar")
+    ut = []
+    for lank in BeautifulSoup(html_text, "html.parser").select("a.card-wrapper"):
+        status, ort, rubrik = (lank.select_one(v) for v in (".card-meta", ".meta-place", "h3"))
+        if not (status and ort and rubrik) or "ledig hyresrätt" not in rensa(status.get_text()).lower():
+            continue
+        adress, _, lgh = rensa(rubrik.get_text()).rsplit(",", 1)[0].partition(" lgh ")
+        nar = lank.select_one(".when")
+        ut.append({"url": lank["href"], "adress": adress.strip(" ,"), "lgh_nr": lgh or None,
+                   "ort": rensa(ort.get_text()), "inflytt": iso_datum(nar.get_text() if nar else None)})
+    return ut
+
+
+def gbj_detalj(html_text: str) -> dict:
+    soup = BeautifulSoup(html_text, "html.parser")
+    text = rensa(soup.get_text(" "))
+    antal_bostader = re.search(r"Antal bostäder:\s*(\d+)", text)
+    m_rum = re.search(r"Antal rum:\s*(\d+(?:[.,]5)?)", text)
+    m_yta = re.search(r"Boarea:\s*(\d+(?:[.,]\d+)?)\s*kvm", text)
+    m_hyra = re.search(r"Hyra(?: från)?:\s*(\d[\d ]*)\s*kr", text)
+    homeq = next((m[1] for a in soup.select("a[href]")
+                  if (m := re.search(r"homeq\.se/lagenhet/(\d+)", a["href"]))), None)
+    en = bool(antal_bostader and antal_bostader[1] == "1")   # annars gäller "från"-uppgifterna flera
+    return {"homeq": homeq, "rum": tal(m_rum[1]) if m_rum and en else None,
+            "yta": tal(m_yta[1]) if m_yta and en else None,
+            "hyra": heltal(m_hyra[1]) if m_hyra and en else None}
+
+
+def hamta_gbj(klient, kalla, cache, i_kommunen):
+    ut = []
+    for p in tolka_gbj(klient.text(kalla["lista"])):
+        if not i_kommunen(p["ort"]):
+            continue
+        if p["url"] not in cache:
+            cache[p["url"]] = gbj_detalj(klient.text(p["url"]))
+        d = cache[p["url"]]
+        # Länkar annonsen till HomeQ får den samma objekt-ID som därifrån, och visas då bara en gång.
+        oid = f"homeq:{d['homeq']}" if d["homeq"] else f"{kalla['id']}:{p['url'].rstrip('/').rsplit('/', 1)[-1]}"
+        ut.append(annons(
+            id=oid, kalla=kalla["id"], hyresvard=kalla["hyresvard"], typ="bostad", adress=p["adress"],
+            lgh_nr=p["lgh_nr"], ort=p["ort"], inflytt=p["inflytt"], rum=d["rum"], yta=d["yta"],
+            hyra=d["hyra"], url=p["url"],
+        ))
+    return ut

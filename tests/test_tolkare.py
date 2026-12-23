@@ -297,3 +297,14 @@ def test_bevakning():
     assert smasidor.hamta_bevakning(K("<p>Just nu har vi inga lediga</p>"), k, {}, None) == []
     with pytest.raises(RuntimeError):
         smasidor.hamta_bevakning(K("<p>Ledig tvåa</p>"), k, {}, None)
+
+
+def test_gbj():
+    ut = smasidor.tolka_gbj(las("gbj.html"))
+    assert len(ut) == 11
+    a = next(p for p in ut if "Rydberg" in p["adress"])
+    assert (a["adress"], a["lgh_nr"], a["ort"], a["inflytt"]) == ("Viktor Rydbergsgatan 11", "0902", "Växjö", "2026-07-01")
+    d = smasidor.gbj_detalj(las("gbj_detalj.html"))
+    assert d == {"homeq": "264206", "rum": 1, "yta": 27.5, "hyra": 3856}
+    with pytest.raises(RuntimeError):
+        smasidor.tolka_gbj("<html>verifierar att du är en människa</html>")
