@@ -1,6 +1,27 @@
 {
- "hamtad": "2026-12-23T07:43:29+00:00",
+ "hamtad": "2026-12-23T08:04:37+00:00",
  "annonser": [
+  {
+   "id": "vidingehem:tvWd9cFTy9pbBBJH7HD7TckH",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "bostad",
+   "adress": "Furutåvägen 35A",
+   "omrade": "Teleborg",
+   "ort": "Växjö",
+   "lgh_nr": "1203",
+   "rum": 2.0,
+   "yta": 64.4,
+   "hyra": 6843,
+   "inflytt": "2027-01-01",
+   "sista_ansokan": "2026-12-28",
+   "url": "https://minasidor.vidingehem.se/market/residential/tvWd9cFTy9pbBBJH7HD7TckH",
+   "lat": null,
+   "lon": null,
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
+  },
   {
    "id": "vidingehem:gRwQMw88wWhRbQYv7CCbv7xw",
    "kalla": "vidingehem",

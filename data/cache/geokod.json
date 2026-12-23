@@ -2366,5 +2366,21 @@
   "precision": "hus",
   "datum": "2026-12-23",
   "v": 2
+ },
+ "furutåvägen 35a|växjö": {
+  "lat": 56.852322,
+  "lon": 14.814325,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-23",
+  "v": 2
+ },
+ "londonvägen 1|växjö": {
+  "lat": 56.853055,
+  "lon": 14.803196,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-23",
+  "v": 2
  }
 }
