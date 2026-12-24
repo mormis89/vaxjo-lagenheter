@@ -126,3 +126,8 @@
   webbplats: https://tjgruppen.se/intresseanmalan
   anteckning: ingen annonslista, intresseanmälan
 
+# 2026-12-24: samma fyra annonser på egna sidan som via HomeQ, så ingen egen källa.
+"egen:mjbostad":
+  namn: MJ Bostad
+  webbplats: https://mjbostad.se
+  annonskalla: homeq
