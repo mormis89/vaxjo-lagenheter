@@ -45,6 +45,21 @@ def tolka_detalj(d: dict) -> dict:
     }
 
 
+def okanda_typer(klient, kalla: dict) -> dict[str, int]:
+    """Annonstyper hos värden som varken hämtas (`typer`) eller medvetet hoppas över (`andra_typer`)."""
+    minasidor = kalla["minasidor"].rstrip("/")
+    inst = klient.json(f"{minasidor}/assets/app-settings.json")
+    svar = klient.json(f"{inst['apiBaseUrl'].rstrip('/')}/v2/market/objects?limit=5000",
+                       headers={"x-api-key": inst["xApiKey"]})
+    kanda = set(kalla["typer"]) | set(kalla.get("andra_typer", []))
+    ut: dict[str, int] = {}
+    for o in svar.get("items", []):
+        if o.get("type") not in kanda:
+            namn = f"{o.get('type')} ({o.get('queueTypeDisplayName') or o.get('rentalObjectType') or 'okänt namn'})"
+            ut[namn] = ut.get(namn, 0) + 1
+    return ut
+
+
 def hamta(klient, kalla: dict, cache: dict, i_kommunen) -> list[dict]:
     minasidor = kalla["minasidor"].rstrip("/")
     inst = klient.json(f"{minasidor}/assets/app-settings.json")

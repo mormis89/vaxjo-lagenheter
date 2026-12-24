@@ -59,6 +59,13 @@ def fyll_position(annonser: list[dict], geokod: dict) -> None:
             a["lage"] = None
 
 
+def rakna_utgangna(st: dict, annonser: list[dict], idag: str) -> None:
+    """Döljs många annonser som källan fortfarande visar är det oftast vårt datum som är fel (larm.py)."""
+    antal = sum(bool(a.get("sista_ansokan")) and a["sista_ansokan"] < idag for a in annonser)
+    st["utgangna"] = antal
+    st["utgangna_i_rad"] = st.get("utgangna_i_rad", 0) + 1 if antal >= max(3, len(annonser) * 0.15) else 0
+
+
 MINNE_DAGAR = 60
 
 
@@ -144,6 +151,9 @@ def main() -> int:
 
     forra = las_json(DATA / "annonser.json", {})
     dag = dagens_datum()
+    for kid, lista in kalldata.items():
+        rakna_utgangna(status.setdefault(kid, {}), lista, dag)
+    skriv_json(DATA / "status.json", status)
     minne = las_json(DATA / "cache" / "forst_sedd.json", {})
     annonser = sla_ihop(cfg, kalldata, forra, dag, minne)
     skriv_json(DATA / "cache" / "forst_sedd.json", minns_forst_sedd(minne, annonser, dag))

@@ -59,6 +59,8 @@ def hamta(klient, kalla: dict, cache: dict, i_kommunen) -> list[dict]:
         if not data["items"] or len(poster) >= data["totalResults"] or sida >= 20:
             break
         sida += 1
+    if len({p["id"] for p in poster}) < data["totalResults"]:
+        klient.varna(f"Fick {len(poster)} av {data['totalResults']} annonser")
     ut = tolka(poster, kalla, i_kommunen)
     for a in ut:
         pid = a["id"].split(":", 1)[1]

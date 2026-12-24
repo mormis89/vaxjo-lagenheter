@@ -42,13 +42,19 @@ def tolka_lista(html_text: str) -> list[dict]:
 
 def tolka_detalj(html_text: str) -> dict:
     text = rensa(BeautifulSoup(html_text, "html.parser").get_text(" "))
-    m = re.search(r"Publicerad till\s+(\d{4}-\d{2}-\d{2})", text)
+    m = re.search(r"(?:Publicerad till|Sista anmälningsdag)\s+(\d{4}-\d{2}-\d{2})", text)
     har = set(re.findall(r'data-cy="object-property-([\w-]+)"', html_text))
     return {
         "sista_ansokan": m.group(1) if m else None,
         "balkong": bool(har & {"balkong", "balkong-ja", "inglasad-balkong"}) or None,
         "uteplats": bool(har & {"uteplats", "uteplats-ja"}) or None,
     }
+
+
+def antal_traffar(html_text: str) -> int | None:
+    """Sidans egen räknare ("23 Träffar"). Saknas helt hos värdar som inte har något ute (Nivika)."""
+    m = re.search(r"\b(\d+)\s+Träff(?:ar)?\b", BeautifulSoup(html_text, "html.parser").get_text(" "))
+    return int(m[1]) if m else None
 
 
 def hitta_ortfilter(html_text: str, ort: str) -> str | None:
@@ -68,16 +74,28 @@ def hamta(klient, kalla: dict, cache: dict, i_kommunen) -> list[dict]:
     filt = hitta_ortfilter(klient.text(f"{bas}{sokvag}?filter=1"), kalla.get("ortfilter", "Växjö"))
     lista = f"{bas}{filt}&" if filt else f"{bas}{sokvag}?"
     sett: dict[str, dict] = {}
+    traffar = None
     max_sidor = kalla.get("max_sidor", 40)
     for sida in range(1, max_sidor + 1):
-        poster = tolka_lista(klient.text(f"{lista}view=gallery&page={sida}"))
+        html_text = klient.text(f"{lista}view=gallery&page={sida}")
+        poster = tolka_lista(html_text)
+        if sida == 1:
+            traffar = antal_traffar(html_text)
+            if traffar is None and (poster or "Lediga l" not in html_text):
+                klient.varna("Hittar inte antalet träffar på listsidan")
         nya = [p for p in poster if p["objekt_id"] not in sett]
         if not nya:
             break
         for p in nya:
             sett[p["objekt_id"]] = p
+        if traffar and len(sett) >= traffar:
+            break
     else:
         raise RuntimeError(f"Nådde max_sidor ({max_sidor}) utan att listan tog slut")
+    if traffar and not sett:
+        raise RuntimeError(f"Sidan säger {traffar} träffar men inga annonser gick att läsa")
+    if traffar and len(sett) < traffar * 0.95:   # någon enstaka kan försvinna medan vi bläddrar
+        klient.varna(f"Läste {len(sett)} av {traffar} annonser")
     ut, dag = [], idag()
     for oid, p in sett.items():
         if not i_kommunen(p["ort"]):

@@ -261,8 +261,8 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
     await vardlank.click();
     await sida.waitForFunction(() => !document.querySelector("#vy-lagenheter").hidden);
     const visade = await sida.locator(".annons").count();
-    kontroll(visade > 0 && visade === data.annonser.filter((a) => [a.adress, a.omrade, a.ort, a.hyresvard, ...a.kallor.map((k) => k.namn)]
-      .join(" ").toLowerCase().includes(vard.toLowerCase())).length, `${namn}: länken från värden till annonserna fungerar inte`);
+    kontroll(visade > 0 && visade === data.annonser.filter((a) => vard.toLowerCase().split(/\s+/).every((ord) => [a.adress, a.omrade, a.ort, a.hyresvard, ...a.kallor.map((k) => k.namn)]
+      .join(" ").toLowerCase().includes(ord))).length, `${namn}: länken från värden till annonserna fungerar inte`);
   }
 
   kontroll(konsol.length === 0, `${namn}: fel i konsolen: ${konsol.join(" | ")}`);

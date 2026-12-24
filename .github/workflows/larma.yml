@@ -1,0 +1,28 @@
+name: Larma om en körning stannar
+
+# Anropas av de schemalagda flödena när ett helt jobb misslyckas (inte bara en källa),
+# till exempel när röktestet stoppar publiceringen. Öppnar en issue per arbetsflöde.
+on:
+  workflow_call:
+
+permissions: {}
+
+jobs:
+  issue:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          FLODE: ${{ github.workflow }}
+          LANK: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          titel="Körningen stannade: $FLODE"
+          gh label create korfel --color B60205 --description "Ett arbetsflöde misslyckades" --force
+          nr=$(gh issue list --label korfel --state open --json number,title | jq -r --arg t "$titel" '[.[] | select(.title == $t)][0].number // empty')
+          text="Hela körningen misslyckades, så sajten kan visa gamla uppgifter: $LANK"
+          if [ -n "$nr" ]; then gh issue edit "$nr" --body "$text"
+          else gh issue create --title "$titel" --label korfel --body "$text"; fi

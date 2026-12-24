@@ -13,6 +13,11 @@ ANVANDARAGENT = (
 )
 
 
+# Mellansidor som svarar 200 men inte innehåller annonserna. Vi går inte runt dem, men de får inte
+# heller tolkas som "inget ledigt": källan räknas som misslyckad och förra resultatet ligger kvar.
+SPARRSIDOR = ("One moment, please", "Just a moment...", "your request is being verified")
+
+
 class HamtFel(Exception):
     """Ett anrop misslyckades även efter omförsök. `status` är HTTP-koden, om det kom något svar."""
 
@@ -33,6 +38,7 @@ class Klient:
         self.session = requests.Session()
         self.session.headers["User-Agent"] = ANVANDARAGENT
         self._senast: dict[str, float] = {}
+        self.varningar: list[str] = []
         self.anrop = 0
         self.forsok = 0
 
@@ -53,6 +59,10 @@ class Klient:
                 return max(0.0, parsedate_to_datetime(varde).timestamp() - time.time())
             except (TypeError, ValueError):
                 return None
+
+    def varna(self, text: str) -> None:
+        """Något ser fel ut men annonserna går att använda. Hamnar i status.json och i larmet."""
+        self.varningar.append(text)
 
     def hamta(self, metod: str, url: str, **kw) -> requests.Response:
         host = urlparse(url).netloc
@@ -88,8 +98,12 @@ class Klient:
 
     def text(self, url: str, **kw) -> str:
         svar = self.hamta("GET", url, **kw)
-        svar.encoding = svar.encoding or "utf-8"
-        return svar.text
+        if "charset" not in svar.headers.get("Content-Type", "").lower():
+            svar.encoding = "utf-8"   # requests gissar annars latin-1, och åäö blir fel
+        text = svar.text
+        if len(text) < 20000 and any(s in text for s in SPARRSIDOR):
+            raise HamtFel(f"GET {url}: spärrsida i stället för innehåll")
+        return text
 
     def json(self, url: str, metod: str = "GET", **kw):
         return self.hamta(metod, url, **kw).json()

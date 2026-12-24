@@ -7,4 +7,6 @@
 #     lat: 56.94
 #     lon: 14.99
 
-annonser: {}
+annonser:
+  "rappe:1759":   # Sandgärdsgatan 12, "mitt i city"; inlägget skriver inte ut orten
+    ort: Växjö

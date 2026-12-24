@@ -9,9 +9,9 @@ from __future__ import annotations
 
 import sys
 from collections import Counter
-from datetime import date
 
 from .hamta import DATA, las_config, las_json, skriv_json
+from .modell import idag
 
 PORTALER = ("homeq", "qasa")
 
@@ -48,10 +48,10 @@ def main() -> int:
     tidigare = las_json(sokvag, None)
     antal = portalbolag()
     if tidigare is None:  # första körningen: allt som finns nu räknas som känt
-        skriv_json(sokvag, {"uppdaterad": date.today().isoformat(), "kanda": sorted(antal)})
+        skriv_json(sokvag, {"uppdaterad": idag(), "kanda": sorted(antal)})
         return 0
     text, kanda = rapport(antal, set(tidigare.get("kanda", [])), egna_kallor(las_config()))
-    skriv_json(sokvag, {"uppdaterad": date.today().isoformat(), "kanda": sorted(kanda)})
+    skriv_json(sokvag, {"uppdaterad": idag(), "kanda": sorted(kanda)})
     sys.stdout.write(text)
     return 0
 

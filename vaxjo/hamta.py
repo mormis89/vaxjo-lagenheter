@@ -115,6 +115,21 @@ def nyligen_hamtad(kalla: dict, st: dict, nu_tid: datetime | None = None) -> boo
     return ((nu_tid or datetime.now(timezone.utc)) - senast).total_seconds() < timmar * 3600 - 1800
 
 
+def tappade_falt(st: dict, annonser: list[dict]) -> list[str]:
+    """Uppgifter som källan brukar ha men som nu saknas i nästan alla annonser: sidan har nog gjorts om.
+    Det normala läget sparas i st["andel"] och ändras inte så länge varningen gäller."""
+    if len(annonser) < 3:
+        return []
+    normal, tappade = st.setdefault("andel", {}), []
+    for f in ("adress", "hyra", "yta", "rum", "sista_ansokan"):
+        andel = round(sum(a.get(f) is not None for a in annonser) / len(annonser), 2)
+        if normal.get(f, 0) >= 0.7 and andel <= 0.2:
+            tappade.append(f)
+        else:
+            normal[f] = andel
+    return tappade
+
+
 def kor_kalla(cfg: dict, kalla: dict, status: dict) -> None:
     kid = kalla["id"]
     st = status.setdefault(kid, {})
@@ -134,6 +149,10 @@ def kor_kalla(cfg: dict, kalla: dict, status: dict) -> None:
                 )
         else:
             st["tomma_i_rad"] = 0
+        if tappade := tappade_falt(st, annonser):
+            klient.varna(f"Nästan alla annonser saknar nu {', '.join(tappade)}")
+        varning = "; ".join(klient.varningar)[:500] or None
+        st.update(varning=varning, varning_i_rad=st.get("varning_i_rad", 0) + 1 if varning else 0)
         skriv_json(DATA / "kallor" / f"{kid}.json", {"hamtad": nu(), "annonser": annonser})
         skriv_json(DATA / "cache" / f"{kid}.json", cache.rensad())
         st.update(senast_lyckad=nu(), antal=len(annonser), fel=None, fel_i_rad=0)
