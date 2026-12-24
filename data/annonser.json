@@ -1,11 +1,11 @@
 {
- "uppdaterad": "2026-12-24T15:01:52+00:00",
+ "uppdaterad": "2026-12-24T17:54:05+00:00",
  "kallor": [
   {
    "id": "vidingehem",
    "namn": "Vidingehem (Boplats Växjö)",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:00:16+00:00",
+   "senast_lyckad": "2026-12-24T17:53:45+00:00",
    "antal": 300,
    "fel": false
   },
@@ -13,7 +13,7 @@
    "id": "k2a",
    "namn": "K2A",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:00:22+00:00",
+   "senast_lyckad": "2026-12-24T17:53:52+00:00",
    "antal": 23,
    "fel": false
   },
@@ -21,7 +21,7 @@
    "id": "heimstaden",
    "namn": "Heimstaden",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:00:09+00:00",
+   "senast_lyckad": "2026-12-24T17:53:39+00:00",
    "antal": 23,
    "fel": false
   },
@@ -29,7 +29,7 @@
    "id": "brinova",
    "namn": "Brinova",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:00:11+00:00",
+   "senast_lyckad": "2026-12-24T17:53:41+00:00",
    "antal": 23,
    "fel": false
   },
@@ -37,7 +37,7 @@
    "id": "cafastigheter",
    "namn": "CA Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:00:18+00:00",
+   "senast_lyckad": "2026-12-24T17:53:47+00:00",
    "antal": 9,
    "fel": false
   },
@@ -45,7 +45,7 @@
    "id": "victoriahem",
    "namn": "Victoriahem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:00:23+00:00",
+   "senast_lyckad": "2026-12-24T17:53:52+00:00",
    "antal": 13,
    "fel": false
   },
@@ -61,7 +61,7 @@
    "id": "nivika",
    "namn": "Nivika",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:01:41+00:00",
+   "senast_lyckad": "2026-12-24T17:53:54+00:00",
    "antal": 0,
    "fel": false
   },
@@ -69,7 +69,7 @@
    "id": "m2gruppen",
    "namn": "M2 Gruppen",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:01:44+00:00",
+   "senast_lyckad": "2026-12-24T17:53:57+00:00",
    "antal": 0,
    "fel": false
   },
@@ -77,7 +77,7 @@
    "id": "kfastigheter",
    "namn": "K-Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:01:52+00:00",
+   "senast_lyckad": "2026-12-24T17:54:04+00:00",
    "antal": 0,
    "fel": false
   },
@@ -85,7 +85,7 @@
    "id": "homeq",
    "namn": "HomeQ",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:00:13+00:00",
+   "senast_lyckad": "2026-12-24T17:53:42+00:00",
    "antal": 65,
    "fel": false
   },
@@ -93,15 +93,15 @@
    "id": "qasa",
    "namn": "Qasa",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:00:10+00:00",
-   "antal": 62,
+   "senast_lyckad": "2026-12-24T17:53:39+00:00",
+   "antal": 65,
    "fel": false
   },
   {
    "id": "sbs",
    "namn": "SBS Student",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:00:20+00:00",
+   "senast_lyckad": "2026-12-24T17:53:50+00:00",
    "antal": 6,
    "fel": false
   },
@@ -109,7 +109,7 @@
    "id": "famera",
    "namn": "Famera",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:00:08+00:00",
+   "senast_lyckad": "2026-12-24T17:53:37+00:00",
    "antal": 7,
    "fel": false
   },
@@ -117,7 +117,7 @@
    "id": "nordiccare",
    "namn": "Nordic Care",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:00:12+00:00",
+   "senast_lyckad": "2026-12-24T17:53:39+00:00",
    "antal": 2,
    "fel": false
   },
@@ -125,7 +125,7 @@
    "id": "batten",
    "namn": "Batten Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:00:09+00:00",
+   "senast_lyckad": "2026-12-24T17:53:39+00:00",
    "antal": 10,
    "fel": false
   },
@@ -133,7 +133,7 @@
    "id": "varendshem",
    "namn": "Värendshem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:00:08+00:00",
+   "senast_lyckad": "2026-12-24T17:53:38+00:00",
    "antal": 5,
    "fel": false
   },
@@ -141,7 +141,7 @@
    "id": "rappe",
    "namn": "Rappe Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:00:11+00:00",
+   "senast_lyckad": "2026-12-24T17:53:42+00:00",
    "antal": 5,
    "fel": false
   },
@@ -149,7 +149,7 @@
    "id": "stubor",
    "namn": "Stubor",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:00:08+00:00",
+   "senast_lyckad": "2026-12-24T17:53:37+00:00",
    "antal": 100,
    "fel": false
   },
@@ -157,7 +157,7 @@
    "id": "thulehus",
    "namn": "ThuleHus (Hjalmar Petri)",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:00:08+00:00",
+   "senast_lyckad": "2026-12-24T17:53:38+00:00",
    "antal": 2,
    "fel": false
   },
@@ -165,7 +165,7 @@
    "id": "cartagenahem",
    "namn": "CartagenaHem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:00:08+00:00",
+   "senast_lyckad": "2026-12-24T17:53:38+00:00",
    "antal": 5,
    "fel": false
   },
@@ -173,7 +173,7 @@
    "id": "sundberg",
    "namn": "Sundberg Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:00:08+00:00",
+   "senast_lyckad": "2026-12-24T17:53:37+00:00",
    "antal": 1,
    "fel": false
   },
@@ -181,7 +181,7 @@
    "id": "hyreshuset",
    "namn": "Hyreshuset",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:00:12+00:00",
+   "senast_lyckad": "2026-12-24T17:53:38+00:00",
    "antal": 4,
    "fel": false
   },
@@ -189,7 +189,7 @@
    "id": "hsb",
    "namn": "HSB",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:00:08+00:00",
+   "senast_lyckad": "2026-12-24T17:53:38+00:00",
    "antal": 0,
    "fel": false
   },
@@ -197,7 +197,7 @@
    "id": "evedalum",
    "namn": "Evedalum",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:00:08+00:00",
+   "senast_lyckad": "2026-12-24T17:53:37+00:00",
    "antal": 0,
    "fel": false
   },
@@ -205,7 +205,7 @@
    "id": "axcell",
    "namn": "Axcell",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:00:09+00:00",
+   "senast_lyckad": "2026-12-24T17:53:38+00:00",
    "antal": 0,
    "fel": false
   },
@@ -213,7 +213,7 @@
    "id": "haglinds",
    "namn": "Haglinds",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:00:08+00:00",
+   "senast_lyckad": "2026-12-24T17:53:37+00:00",
    "antal": 0,
    "fel": false
   },
@@ -221,7 +221,7 @@
    "id": "edberg",
    "namn": "Edberg Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:00:09+00:00",
+   "senast_lyckad": "2026-12-24T17:53:38+00:00",
    "antal": 0,
    "fel": false
   },
@@ -364,6 +364,70 @@
    "tatort": false
   },
   {
+   "id": "qasa:543594",
+   "kalla": "qasa",
+   "hyresvard": null,
+   "typ": "bostad",
+   "adress": "Storgatan",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 3.0,
+   "yta": 65.0,
+   "hyra": 10500,
+   "inflytt": null,
+   "sista_ansokan": null,
+   "url": "https://qasa.com/se/sv/home/543594",
+   "lat": 56.878955,
+   "lon": 14.797322,
+   "privat": true,
+   "balkong": null,
+   "uteplats": null,
+   "lage": "gata",
+   "kallor": [
+    {
+     "kalla": "qasa",
+     "namn": "Qasa",
+     "url": "https://qasa.com/se/sv/home/543594"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-24",
+   "tatort": true
+  },
+  {
+   "id": "qasa:1533667",
+   "kalla": "qasa",
+   "hyresvard": null,
+   "typ": "bostad",
+   "adress": "Västra Esplanaden",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 3.0,
+   "yta": 70.0,
+   "hyra": 10000,
+   "inflytt": "2027-04-01",
+   "sista_ansokan": null,
+   "url": "https://qasa.com/se/sv/home/1533667",
+   "lat": 56.879963,
+   "lon": 14.801572,
+   "privat": true,
+   "balkong": null,
+   "uteplats": null,
+   "lage": "gata",
+   "kallor": [
+    {
+     "kalla": "qasa",
+     "namn": "Qasa",
+     "url": "https://qasa.com/se/sv/home/1533667"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-24",
+   "tatort": true
+  },
+  {
    "id": "qasa:1528334",
    "kalla": "qasa",
    "hyresvard": null,
@@ -426,6 +490,38 @@
    "andra_id": [],
    "forst_sedd": "2026-12-24",
    "tatort": true
+  },
+  {
+   "id": "qasa:1523779",
+   "kalla": "qasa",
+   "hyresvard": null,
+   "typ": "bostad",
+   "adress": "Rydet Torpet",
+   "omrade": null,
+   "ort": "Vederslöv",
+   "lgh_nr": null,
+   "rum": 3.0,
+   "yta": 78.0,
+   "hyra": 6850,
+   "inflytt": "2027-03-01",
+   "sista_ansokan": null,
+   "url": "https://qasa.com/se/sv/home/1523779",
+   "lat": null,
+   "lon": null,
+   "privat": true,
+   "balkong": null,
+   "uteplats": null,
+   "lage": null,
+   "kallor": [
+    {
+     "kalla": "qasa",
+     "namn": "Qasa",
+     "url": "https://qasa.com/se/sv/home/1523779"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-24",
+   "tatort": false
   },
   {
    "id": "qasa:1523590",
@@ -652,6 +748,70 @@
    "tatort": true
   },
   {
+   "id": "qasa:1476914",
+   "kalla": "qasa",
+   "hyresvard": null,
+   "typ": "bostad",
+   "adress": "Liedbergsgatan",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 1.5,
+   "yta": 44.0,
+   "hyra": 7787,
+   "inflytt": "2027-01-08",
+   "sista_ansokan": null,
+   "url": "https://qasa.com/se/sv/home/1476914",
+   "lat": 56.887934,
+   "lon": 14.79994,
+   "privat": true,
+   "balkong": null,
+   "uteplats": null,
+   "lage": "gata",
+   "kallor": [
+    {
+     "kalla": "qasa",
+     "namn": "Qasa",
+     "url": "https://qasa.com/se/sv/home/1476914"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-24",
+   "tatort": true
+  },
+  {
+   "id": "qasa:1471531",
+   "kalla": "qasa",
+   "hyresvard": null,
+   "typ": "bostad",
+   "adress": "Axel Ohlssons gata",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 2.0,
+   "yta": 55.0,
+   "hyra": 8800,
+   "inflytt": null,
+   "sista_ansokan": null,
+   "url": "https://qasa.com/se/sv/home/1471531",
+   "lat": 56.83704,
+   "lon": 14.815323,
+   "privat": true,
+   "balkong": null,
+   "uteplats": true,
+   "lage": "gata",
+   "kallor": [
+    {
+     "kalla": "qasa",
+     "namn": "Qasa",
+     "url": "https://qasa.com/se/sv/home/1471531"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-24",
+   "tatort": true
+  },
+  {
    "id": "qasa:1457842",
    "kalla": "qasa",
    "hyresvard": null,
@@ -682,6 +842,38 @@
    "andra_id": [],
    "forst_sedd": "2026-12-24",
    "tatort": true
+  },
+  {
+   "id": "qasa:1443252",
+   "kalla": "qasa",
+   "hyresvard": null,
+   "typ": "bostad",
+   "adress": "Pilgatan",
+   "omrade": null,
+   "ort": "Lammhult",
+   "lgh_nr": null,
+   "rum": 2.0,
+   "yta": 57.0,
+   "hyra": 4900,
+   "inflytt": null,
+   "sista_ansokan": null,
+   "url": "https://qasa.com/se/sv/home/1443252",
+   "lat": 57.171394,
+   "lon": 14.580809,
+   "privat": true,
+   "balkong": null,
+   "uteplats": null,
+   "lage": "gata",
+   "kallor": [
+    {
+     "kalla": "qasa",
+     "namn": "Qasa",
+     "url": "https://qasa.com/se/sv/home/1443252"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-24",
+   "tatort": false
   },
   {
    "id": "qasa:1261605",
