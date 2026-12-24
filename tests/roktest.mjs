@@ -47,7 +47,28 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
   }
 
   kontroll((await sida.textContent("h1")).includes("Växjö"), `${namn}: rubriken saknas`);
-  const antal = await sida.locator(".annons").count();
+  // Listan ritas i omgångar: 40 först, fler vid skroll. Resten av testet körs med hela listan framme.
+  const visade = () => sida.locator(".annons").count();
+  if (data.annonser.length > 200) {
+    kontroll((await visade()) === 40, `${namn}: listan börjar med ${await visade()} annonser i stället för 40`);
+    kontroll((await sida.textContent("#antal b")) === String(data.annonser.length), `${namn}: antalet räknar bara de visade annonserna`);
+    const langtNer = await sida.evaluate(() => { const { id } = visadLista[120]; visaIListan(id); return id; });
+    await sida.waitForTimeout(1500);
+    kontroll(await sida.evaluate((id) => {
+      const r = document.querySelector(`.annons[data-id="${CSS.escape(id)}"]`)?.getBoundingClientRect();
+      return Boolean(r) && r.top >= 0 && r.bottom <= window.innerHeight;
+    }, langtNer), `${namn}: "Visa i listan" hittar inte en annons längre ner`);
+    kontroll((await visade()) < data.annonser.length, `${namn}: hela listan ritas utan skroll`);
+  }
+  for (let i = 0; i < 100 && (await visade()) < data.annonser.length; i++) {
+    const fore = await visade();
+    await sida.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+    await sida.waitForFunction((n) => document.querySelectorAll(".annons").length > n, fore, { timeout: 3000 }).catch(() => { i = 100; });
+  }
+  const dubbletter = await sida.evaluate(() => { const id = [...document.querySelectorAll(".annons")].map((x) => x.dataset.id); return id.length - new Set(id).size; });
+  kontroll(dubbletter === 0, `${namn}: ${dubbletter} annonser visas dubbelt`);
+  await sida.evaluate(() => window.scrollTo(0, 0));
+  const antal = await visade();
   kontroll(antal === data.annonser.length, `${namn}: visar ${antal} annonser, datafilen har ${data.annonser.length}`);
   kontroll(/\d+ av \d+/.test(await sida.textContent("#antal")), `${namn}: antalstexten saknas`);
   if (antalPrivata) {

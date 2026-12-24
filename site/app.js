@@ -117,6 +117,26 @@ let kartlager = null;
 let markorer = new Map();   // annons-id -> Leaflet-markör
 let senastFiltrerad = [];
 
+// Listan ritas i omgångar: fler annonser läggs till när man närmar sig slutet av de visade.
+const OMGANG = 40;
+let visadLista = [];
+let antalVisade = OMGANG;   // behålls när filtret ändras, så att sidan inte hoppar
+const listslut = new IntersectionObserver((poster) => {
+  if (poster.some((p) => p.isIntersecting)) visaFler(antalVisade + OMGANG);
+}, { rootMargin: "1500px 0px" });
+
+function bevakaListslut() {
+  // Observera på nytt: är slutet fortfarande nära efter en omgång kommer annars ingen ny händelse.
+  listslut.disconnect();
+  if (antalVisade < visadLista.length) listslut.observe($("#fler-annonser"));
+}
+
+function visaFler(till) {
+  $("#annonser").insertAdjacentHTML("beforeend", visadLista.slice(antalVisade, till).map(annonsHtml).join(""));
+  antalVisade = Math.max(antalVisade, till);
+  bevakaListslut();
+}
+
 function iUtsnitt(a) {
   return karta && harPos(a) && karta.getBounds().contains([a.lat, a.lon]);
 }
@@ -128,7 +148,9 @@ function visaLista() {
   $("#antal").innerHTML = utsnitt
     ? `<b>${lista.length}</b> i kartans utsnitt (av ${senastFiltrerad.length} som matchar)`
     : `<b>${lista.length}</b> av ${data.annonser.length} lediga lägenheter`;
-  $("#annonser").innerHTML = lista.map(annonsHtml).join("");
+  visadLista = lista;
+  $("#annonser").innerHTML = lista.slice(0, antalVisade).map(annonsHtml).join("");
+  bevakaListslut();
 }
 
 function visaAnnonser() {
@@ -240,6 +262,8 @@ function visaPaKartan(id) {
 }
 
 function visaIListan(id) {
+  const plats = visadLista.findIndex((a) => a.id === id);
+  if (plats >= antalVisade) visaFler(plats + OMGANG);
   const li = [...document.querySelectorAll(".annons")].find((x) => x.dataset.id === id);
   if (!li) return;
   li.scrollIntoView({ behavior: "smooth", block: "center" });
