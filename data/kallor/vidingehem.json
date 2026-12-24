@@ -1,6 +1,27 @@
 {
- "hamtad": "2026-12-24T09:03:31+00:00",
+ "hamtad": "2026-12-24T11:56:12+00:00",
  "annonser": [
+  {
+   "id": "vidingehem:gyggP8CW6tqVW9jWwtxYDvdF",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "bostad",
+   "adress": "Hjalmar Petris väg 2",
+   "omrade": "Araby",
+   "ort": "Växjö",
+   "lgh_nr": "2501",
+   "rum": 4.0,
+   "yta": 90.5,
+   "hyra": 12942,
+   "inflytt": "2027-02-01",
+   "sista_ansokan": "2026-12-29",
+   "url": "https://minasidor.vidingehem.se/market/residential/gyggP8CW6tqVW9jWwtxYDvdF",
+   "lat": null,
+   "lon": null,
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
+  },
   {
    "id": "vidingehem:DKP8KdRfJFrdgxJRXCrWpD6T",
    "kalla": "vidingehem",
