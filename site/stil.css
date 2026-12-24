@@ -72,8 +72,10 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
 
 /* Lista + karta */
 .arbetsyta { display: grid; grid-template-columns: 6fr minmax(380px, 5fr); gap: 0 28px; align-items: start; }
-.kartkolumn { order: 1; position: sticky; top: var(--filterhojd, 0px); padding-top: 12px; }
-.karta { height: calc(100vh - var(--filterhojd, 0px) - 100px); min-height: 280px; border: 1px solid var(--linje); background: var(--linje); }
+/* Hela kartan ska synas direkt: kolumnen fyller det som är kvar av fönstret under sidhuvud och filter. */
+.kartkolumn { order: 1; position: sticky; top: var(--filterhojd, 153px); padding-top: 12px; display: flex; flex-direction: column;
+  height: calc(100vh - var(--topphojd, 66px) - var(--filterhojd, 153px)); min-height: 340px; }
+.karta { flex: 1 1 0; min-height: 0; border: 1px solid var(--linje); background: var(--linje); }
 .kartrad { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 8px 0 12px; }
 .utsnitt { font-size: .95rem; font-weight: 500; display: flex; align-items: center; gap: 8px; cursor: pointer;
   background: var(--kort); border: 1px solid var(--linje); border-radius: 4px; padding: 0 12px; min-height: 40px; margin-bottom: 8px; }
@@ -81,11 +83,13 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
 .utsnitt input { flex: none; accent-color: var(--lingon); width: 17px; height: 17px; margin: 0; }
 .kartnot { font-size: .85rem; color: var(--svag); margin: 0; }
 .listkolumn { order: 2; min-width: 0; }
-.annons, #karta { scroll-margin-top: calc(var(--filterhojd, 0px) + 8px); }
+.annons, .listhuvud, #karta { scroll-margin-top: calc(var(--filterhojd, 0px) + 8px); }
 .listhuvud { display: flex; align-items: baseline; justify-content: space-between; padding: 16px 0 6px; }
 .antal, .kalla { color: var(--svag); margin: 0; font-size: .95rem; }
 .antal b { color: var(--black); font: 600 1.25rem var(--serif); }
-.kartknapp, .filterknapp { display: none; }
+.kartknapp, .filterknapp, .visatraffar { display: none; }
+.tomt { padding: 20px 0 32px; }
+.tomt p { margin: 0 0 12px; }
 .leaflet-tile-pane { filter: saturate(.55) sepia(.12) contrast(.95); }
 
 /* Annonser: rader, inte kort */
@@ -192,31 +196,56 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
 #kallor li { padding: 2px 0; }
 #kallor .fel { color: var(--varning); }
 
+/* Dator: rubrik och uppdateringstid på samma rad ger kartan mer plats */
+@media (min-width: 861px) {
+  .topp { padding-top: 16px; }
+  .varumarke { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 18px; padding-bottom: 12px; }
+  .uppdaterad { margin: 0; }
+}
+
 /* Mobil och smal skärm: kartan överst, kan fällas ihop */
 @media (max-width: 860px) {
   .topp, main { padding-left: 14px; padding-right: 14px; }
   h1 { font-size: 1.45rem; }
   h1 span { display: block; font-size: 1.05rem; }
   .filter { grid-template-columns: minmax(0, 1fr) auto; margin: 0 -14px; padding: 10px 14px; }
-  .filter.oppen { max-height: 75vh; overflow-y: auto; }
-  .filter.oppen { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .filter.oppen { max-height: 85vh; max-height: 85svh; overflow-y: auto; overscroll-behavior: contain; padding-bottom: 0;
+    grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .filter.oppen > * { grid-column: span 3; }
+  .filter.oppen > .sokfalt { grid-column: span 4; }
+  .filter.oppen > .filterknapp { grid-column: span 2; }
+  /* Sökrutans exempeltext räcker; rubriken finns kvar för skärmläsare. */
+  .sokfalt span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .filter.oppen > .visatraffar { display: block; grid-column: 1 / -1; position: sticky; bottom: 0; z-index: 11;
+    font: 600 1rem var(--sans); color: #fff; background: var(--gran); border: 0; border-radius: 4px; min-height: 48px;
+    margin: 6px 0 10px; box-shadow: 0 0 0 10px var(--papper); cursor: pointer; }
   .filter:not(.oppen) label:not(.sokfalt), .filter:not(.oppen) .ovrigt { display: none; }
   .ovrigt .val { position: static; width: auto; margin-top: 4px; box-shadow: none; }
-  .utsnitt { padding-top: 6px; padding-bottom: 6px; }
-  .sokfalt { grid-column: auto; }
-  .filter:not(.oppen) .sokfalt, .filter.oppen .sokfalt { grid-column: 1; }
+  .utsnitt { min-height: 44px; }
+  .utsnitt small { display: none; }
+  .filter:not(.oppen) .sokfalt { grid-column: 1; }
   .uppdaterad { margin-bottom: 8px; }
   .topp { padding-top: 14px; }
   .filterknapp { display: block; align-self: end; font: 600 .9rem var(--sans); color: var(--black); background: var(--kort);
     border: 1px solid var(--linje); border-radius: 4px; padding: 0 14px; min-height: 40px; cursor: pointer; }
   .filterknapp[aria-expanded="true"] { background: var(--black); color: var(--papper); }
   .arbetsyta { display: flex; flex-direction: column; }
-  .kartkolumn { position: static; order: 1; padding-top: 12px; width: 100%; }
-  .karta { height: 42vh; min-height: 240px; }
+  /* Karta, kartnot och antalet lägenheter ryms på första skärmen (56px = raden med antalet). */
+  .kartkolumn { position: static; order: 1; width: 100%; min-height: 330px; max-height: 620px;
+    height: calc(100vh - var(--topphojd, 137px) - var(--filterstangd, 61px) - 56px);
+    height: calc(100svh - var(--topphojd, 137px) - var(--filterstangd, 61px) - 56px); }
+  .kartrad { min-height: 54px; align-content: flex-start; padding-bottom: 4px; }
   .listkolumn { order: 2; width: 100%; }
   .listhuvud { padding-top: 4px; }
   .kartknapp { display: inline-block; font: 600 .85rem var(--sans); color: var(--gran); background: none;
-    border: 1px solid var(--linje); border-radius: 4px; padding: 6px 10px; min-height: 36px; cursor: pointer; }
+    border: 1px solid var(--linje); border-radius: 4px; padding: 6px 10px; min-height: 44px; cursor: pointer; }
+  /* Större tryckytor utan att texten flyttas */
+  .visapakarta { padding: 13px 0 13px 16px; margin-top: -13px; margin-bottom: -13px; }
+  .kartlista button { font-size: 14px; padding: 10px 16px 10px 0; }
+  .rensa { padding: 12px 0 12px 16px; margin-top: -12px; }
+  .vardantal { padding: 11px 0 11px 16px; }
+  .vardlista li { padding: 0; min-height: 44px; }
+  .vardlista .webb { display: inline-block; padding: 10px 0; }
   .annons { margin: 0 -14px; padding-left: 14px; padding-right: 14px; }
 }
 
@@ -225,9 +254,17 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
   color: var(--papper); background: var(--black); border: 0; border-radius: 4px; padding: 10px 14px; min-height: 44px;
   cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,.25); }
 .till-toppen:hover { background: var(--lingon); }
+@media (max-width: 860px) { body:has(.filter.oppen) .till-toppen { display: none; } }
 
 /* Låg skärm (t.ex. mobil på tvären): ett fast filter skulle skymma listan */
-@media (max-height: 560px) and (min-width: 861px) {
-  .filter, .kartkolumn { position: static; }
-  .annons, #karta { scroll-margin-top: 8px; }
+@media (max-height: 560px) {
+  .filter:not(.oppen), .kartkolumn { position: static; }
+  .annons, .listhuvud, #karta { scroll-margin-top: 8px; }
+}
+@media (max-height: 500px) and (max-width: 1000px) {
+  /* Kartan får hela höjden, kryssrutan hamnar under den. */
+  .kartkolumn { height: auto; max-height: none; min-height: 0; }
+  .karta { flex: none; order: -1; margin-bottom: 8px; min-height: 180px;
+    height: calc(100vh - var(--topphojd, 95px) - var(--filterstangd, 61px) - 24px);
+    height: calc(100svh - var(--topphojd, 95px) - var(--filterstangd, 61px) - 24px); }
 }

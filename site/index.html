@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="robots" content="noindex">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1ea">
   <title>Lediga hyreslägenheter i Växjö</title>
   <meta name="description" content="Alla lediga hyreslägenheter i Växjö kommun samlade från hyresvärdar och portaler. Uppdateras var tredje timme under dagen.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -24,7 +25,7 @@
   <main>
     <section id="vy-lagenheter" aria-labelledby="flik-lagenheter">
       <form class="filter" id="filter" role="search">
-        <label class="sokfalt">Sök <input type="search" name="sok" placeholder="Gata, område eller hyresvärd"></label>
+        <label class="sokfalt"><span>Sök</span> <input type="search" name="sok" enterkeyhint="search" placeholder="Gata, område eller hyresvärd"></label>
         <button type="button" class="filterknapp" id="fler-filter" aria-expanded="false" aria-controls="filter">Filter</button>
         <label>Område
           <select name="var">
@@ -89,6 +90,7 @@
             </div>
           </details>
         </div>
+        <button type="button" class="visatraffar" id="visa-traffar">Visa lägenheter</button>
       </form>
 
       <div class="arbetsyta">
@@ -105,6 +107,10 @@
             <button type="button" class="kartknapp" id="vaxla-karta" aria-controls="kartkolumn" aria-expanded="true">Dölj karta</button>
           </div>
           <ul class="annonser" id="annonser"></ul>
+          <div class="tomt" id="tomt" hidden>
+            <p id="tomt-text"></p>
+            <button type="button" class="tipsknapp" id="tomt-knapp"></button>
+          </div>
           <div id="fler-annonser" aria-hidden="true"></div>
         </div>
       </div>

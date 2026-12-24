@@ -41,8 +41,28 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
   sida.on("console", (m) => m.type() === "error" && konsol.push(m.text()));
   await sida.goto(url);
   await sida.waitForFunction(() => !document.querySelector("#uppdaterad").textContent.includes("Laddar"));
+  // Hela kartan ska synas direkt, utan skroll.
+  await sida.waitForFunction(() => document.querySelector("#kartnot").textContent.length > 0);
+  const [kartTopp, kartBotten, fonster] = await sida.evaluate(() => {
+    const r = document.querySelector("#karta").getBoundingClientRect();
+    return [r.top, r.bottom, window.innerHeight];
+  });
+  kontroll(kartBotten <= fonster && kartBotten - kartTopp >= 200, `${namn}: hela kartan syns inte direkt (${kartTopp}–${kartBotten} av ${fonster}px)`);
+  // Inga träffar: listan förklarar varför och kan återställas.
+  await sida.fill("#filter input[name=sok]", "finnsinteqx");
+  kontroll(await sida.isVisible("#tomt"), `${namn}: tom lista saknar förklaring`);
+  await sida.click("#tomt-knapp");
+  kontroll(await sida.isHidden("#tomt") && (await sida.inputValue("#filter input[name=sok]")) === "", `${namn}: tom lista går inte att återställa`);
   if (namn === "mobil") {
     kontroll(await sida.isHidden("#filter input[name=hyra]"), `${namn}: filtren är inte ihopfällda`);
+    await sida.click("#fler-filter");
+    kontroll((await sida.textContent("#visa-traffar")).includes(String(data.annonser.length)), `${namn}: knappen i filterpanelen visar fel antal`);
+    await sida.click("#visa-traffar");
+    kontroll(await sida.isHidden("#filter input[name=hyra]"), `${namn}: filterpanelen stängs inte`);
+    await sida.waitForTimeout(1200);
+    const huvud = await sida.evaluate(() => document.querySelector(".listhuvud").getBoundingClientRect().top);
+    kontroll(huvud >= 0 && huvud < 150, `${namn}: filterpanelens knapp går inte till listan (${huvud}px)`);
+    await sida.evaluate(() => window.scrollTo(0, 0));
     await sida.click("#fler-filter");
   }
 
@@ -160,6 +180,7 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
     kontroll(await sida.isHidden("input[name=utemiljo]"), `${namn}: Övrigt stängs inte vid klick utanför`);
   }
 
+  if (namn === "mobil") await sida.click("#fler-filter");   // panelen täcker listan tills den stängs
   if (namn === "dator") {
     const [k, l] = await sida.evaluate(() => [document.querySelector("#karta").getBoundingClientRect().left,
       document.querySelector("#annonser").getBoundingClientRect().left]);
@@ -214,6 +235,7 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
   await sida.waitForFunction(() => window.scrollY < 50, null, { timeout: 5000 }).catch(() => {});
   kontroll(await sida.evaluate(() => window.scrollY < 50), `${namn}: "Till toppen" scrollar inte upp`);
 
+  if (namn === "mobil") await sida.click("#fler-filter");
   const bredd = await sida.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
   kontroll(bredd <= 1, `${namn}: sidan scrollar i sidled (${bredd}px)`);
   const utanfor = await sida.evaluate(() => {

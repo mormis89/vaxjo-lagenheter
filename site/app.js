@@ -157,17 +157,66 @@ function visaLista() {
     : `<b>${lista.length}</b> av ${data.annonser.length} lediga lägenheter`;
   visadLista = lista;
   $("#annonser").innerHTML = lista.slice(0, antalVisade).map(annonsHtml).join("");
+  $("#tomt").hidden = lista.length > 0 || !data.annonser.length;
+  const baraUtsnitt = utsnitt && senastFiltrerad.length > 0;
+  $("#tomt-text").textContent = baraUtsnitt ? "Inga lägenheter i den del av kartan som syns." : "Inga lägenheter matchar det du valt.";
+  $("#tomt-knapp").textContent = baraUtsnitt ? "Visa alla, inte bara kartans" : "Rensa filter";
   bevakaListslut();
+}
+
+// Mobilens filterpanel. På dator syns filtret alltid och knappen är dold.
+let antalFilter = 0;
+
+function filterknapp() {
+  const oppen = $("#filter").classList.contains("oppen");
+  $("#fler-filter").textContent = oppen ? "Stäng" : antalFilter ? `Filter (${antalFilter})` : "Filter";
+  $("#fler-filter").setAttribute("aria-expanded", String(oppen));
+}
+
+function oppnaFilter(oppen) {
+  $("#filter").classList.toggle("oppen", oppen);
+  filterknapp();
+  matHojder();
+  // Liggande mobil: ryms inte panelen under sidhuvudet flyttas den upp, så att knappen längst ner syns.
+  if (oppen && $("#filter").getBoundingClientRect().bottom > window.innerHeight) $("#filter").scrollIntoView({ block: "start" });
+}
+
+// Stänger panelen och visar träffarna, som annars ligger gömda under kartan.
+function tillTraffarna() {
+  document.activeElement?.blur();   // fäller ihop mobilens tangentbord
+  if (!matchMedia("(max-width: 860px)").matches) return;
+  oppnaFilter(false);
+  $(".listhuvud").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function rensaFilter() {
+  const form = $("#filter");
+  const sortera = form.elements.sortera.value;   // sorteringen är inget filter
+  form.reset();
+  form.elements.sortera.value = sortera;
+  visaAnnonser();
+}
+
+// Höjderna styr hur stor kartan blir, så att hela syns utan skroll (se .kartkolumn i stil.css).
+function matHojder() {
+  const filter = $("#filter");
+  if (!filter.offsetHeight) return;   // dold när fliken Hyresvärdar visas
+  const satt = (namn, px) => document.documentElement.style.setProperty(namn, `${px}px`);
+  satt("--topphojd", $(".topp").offsetHeight);
+  satt("--filterhojd", filter.offsetHeight);
+  if (!filter.classList.contains("oppen")) satt("--filterstangd", filter.offsetHeight);
 }
 
 function visaAnnonser() {
   const f = Object.fromEntries(new FormData($("#filter")));
   const aktiva = ["typ", "rum_min", "rum_max", "hyra", "yta_min", "yta_max", "avstand", "utemiljo"].filter((k) => f[k]).length + (f.var !== "kommun" ? 1 : 0);
-  $("#fler-filter").textContent = aktiva ? `Filter (${aktiva})` : "Filter";
+  antalFilter = aktiva;
+  filterknapp();
   $("#rensa").hidden = !aktiva && !f.sok;
   const ovriga = document.querySelectorAll("#ovrigt input:checked").length;
   $("#ovrigt-val").textContent = ovriga ? `${ovriga} ${ovriga === 1 ? "valt" : "valda"}` : "Inget valt";
   senastFiltrerad = filtrera();
+  $("#visa-traffar").textContent = senastFiltrerad.length === 1 ? "Visa 1 lägenhet" : `Visa ${tal(senastFiltrerad.length)} lägenheter`;
   ritaKarta(senastFiltrerad);
   visaLista();
 }
@@ -262,6 +311,7 @@ function visaPaKartan(id) {
   const m = markorer.get(id);
   if (!m) return;
   if ($("#kartkolumn").hidden) vaxlaKarta();
+  if ($("#filter").classList.contains("oppen")) oppnaFilter(false);   // panelen skulle skymma kartan
   $("#karta").scrollIntoView({ behavior: "smooth", block: "nearest" });
   kartlager.zoomToShowLayer(m, () => m.openPopup());
   // Hinner kartanimationen inte klart (långsam enhet) försöker vi en gång till.
@@ -455,27 +505,24 @@ async function start() {
   tipsruta();
   kontaktruta();
   $("#filter").addEventListener("input", visaAnnonser);
-  $("#filter").addEventListener("submit", (e) => e.preventDefault());
+  $("#filter").addEventListener("submit", (e) => { e.preventDefault(); tillTraffarna(); });
+  $("#visa-traffar").addEventListener("click", tillTraffarna);
+  $("#tomt-knapp").addEventListener("click", () => {
+    if (!senastFiltrerad.length) { rensaFilter(); return; }
+    $("#utsnitt").checked = false;
+    visaLista();
+  });
   $("#vaxla-karta").addEventListener("click", vaxlaKarta);
-  $("#fler-filter").addEventListener("click", () => {
-    const oppen = $("#filter").classList.toggle("oppen");
-    $("#fler-filter").setAttribute("aria-expanded", String(oppen));
-  });
+  $("#fler-filter").addEventListener("click", () => oppnaFilter(!$("#filter").classList.contains("oppen")));
   $("#utsnitt").addEventListener("change", visaLista);
-  $("#rensa").addEventListener("click", () => {
-    const form = $("#filter");
-    const sortera = form.elements.sortera.value;   // sorteringen är inget filter
-    form.reset();
-    form.elements.sortera.value = sortera;
-    visaAnnonser();
-  });
+  $("#rensa").addEventListener("click", rensaFilter);
   // Rullgardinen "Övrigt" stängs vid klick utanför och med Esc.
   document.addEventListener("click", (e) => { if (!e.target.closest("#ovrigt")) $("#ovrigt").open = false; });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") $("#ovrigt").open = false; });
-  new ResizeObserver(() => {
-    document.documentElement.style.setProperty("--filterhojd", `${$("#filter").offsetHeight}px`);
-    if (karta) karta.invalidateSize();
-  }).observe($("#filter"));
+  const hojder = new ResizeObserver(matHojder);
+  hojder.observe($("#filter"));
+  hojder.observe($(".topp"));
+  new ResizeObserver(() => { if (karta && $("#karta").offsetHeight) karta.invalidateSize(); }).observe($("#karta"));
   const lista = $("#annonser");
   lista.addEventListener("mouseover", (e) => { const li = e.target.closest(".annons"); if (li) markera(li.dataset.id, true); });
   lista.addEventListener("mouseout", (e) => { const li = e.target.closest(".annons"); if (li) markera(li.dataset.id, false); });
