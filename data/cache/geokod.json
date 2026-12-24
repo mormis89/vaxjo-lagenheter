@@ -1945,12 +1945,12 @@
   "datum": "2026-12-24"
  },
  "axel quidings gata|växjö": {
+  "v": 3,
   "lat": 56.834638,
   "lon": 14.816553,
   "kalla": "OpenStreetMap",
   "precision": "gata",
-  "datum": "2026-12-22",
-  "v": 2
+  "datum": "2026-12-24"
  },
  "stallvägen|växjö": {
   "v": 3,
@@ -2448,11 +2448,11 @@
   "datum": "2026-12-24"
  },
  "bergövägen|växjö": {
+  "v": 3,
   "lat": 56.891074,
   "lon": 14.808094,
   "kalla": "OpenStreetMap",
   "precision": "gata",
-  "datum": "2026-12-24",
-  "v": 2
+  "datum": "2026-12-24"
  }
 }
