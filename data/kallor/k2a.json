@@ -1,6 +1,27 @@
 {
- "hamtad": "2026-12-23T20:55:21+00:00",
+ "hamtad": "2026-12-24T06:00:18+00:00",
  "annonser": [
+  {
+   "id": "k2a:Qqvt9QJhppkwVC67PC4bkhTm",
+   "kalla": "k2a",
+   "hyresvard": "K2A",
+   "typ": "bostad",
+   "adress": "Gymnastikvägen 2 B",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": "1105",
+   "rum": 2.0,
+   "yta": 45.0,
+   "hyra": 9143,
+   "inflytt": "2027-03-01",
+   "sista_ansokan": "2026-12-24",
+   "url": "https://minasidor.k2a.se/market/residential/Qqvt9QJhppkwVC67PC4bkhTm",
+   "lat": null,
+   "lon": null,
+   "privat": null,
+   "balkong": true,
+   "uteplats": null
+  },
   {
    "id": "k2a:xMFkjGCTrKT8QbdtRJByjkd4",
    "kalla": "k2a",
@@ -293,27 +314,6 @@
    "lon": null,
    "privat": null,
    "balkong": null,
-   "uteplats": null
-  },
-  {
-   "id": "k2a:Qqvt9QJhppkwVC67PC4bkhTm",
-   "kalla": "k2a",
-   "hyresvard": "K2A",
-   "typ": "bostad",
-   "adress": "Gymnastikvägen 2 B",
-   "omrade": null,
-   "ort": "Växjö",
-   "lgh_nr": "1105",
-   "rum": 2.0,
-   "yta": 45.0,
-   "hyra": 9143,
-   "inflytt": "2027-03-01",
-   "sista_ansokan": "2026-12-24",
-   "url": "https://minasidor.k2a.se/market/residential/Qqvt9QJhppkwVC67PC4bkhTm",
-   "lat": null,
-   "lon": null,
-   "privat": null,
-   "balkong": true,
    "uteplats": null
   },
   {

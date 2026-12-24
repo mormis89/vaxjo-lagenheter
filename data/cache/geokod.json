@@ -2422,5 +2422,21 @@
   "precision": "gata",
   "datum": "2026-12-23",
   "v": 2
+ },
+ "kopparvägen 1102|rottne": {
+  "lat": 57.017172,
+  "lon": 14.894042,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-24",
+  "v": 2
+ },
+ "movägen 42|braås": {
+  "lat": 57.061075,
+  "lon": 15.065018,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-24",
+  "v": 2
  }
 }

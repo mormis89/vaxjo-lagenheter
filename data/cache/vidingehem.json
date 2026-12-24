@@ -679,14 +679,6 @@
   "lgh_nr": "1201",
   "sista_ansokan": "2026-12-24"
  },
- "dVcK44XHmR9kHjvVhgKv6bTM": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Ljungfällevägen 4",
-  "ort": "Växjö",
-  "lgh_nr": "1201",
-  "sista_ansokan": "2026-12-24"
- },
  "fjrmy7WHwGJfpT7KHmDCfkVX": {
   "balkong": true,
   "uteplats": null,
@@ -703,14 +695,6 @@
   "lgh_nr": "1001",
   "sista_ansokan": "2026-12-24"
  },
- "YRvVHhmvTKVhYqywTVjgwd6c": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Billavägen 9 C",
-  "ort": "Åryd",
-  "lgh_nr": null,
-  "sista_ansokan": "2026-12-24"
- },
  "GGFFw47wg4qhtgtRpVcQVDXb": {
   "balkong": true,
   "uteplats": null,
@@ -725,14 +709,6 @@
   "adress": "Almqvists väg 15 N",
   "ort": "Värends Nöbbele",
   "lgh_nr": null,
-  "sista_ansokan": "2026-12-24"
- },
- "949ghjKRTvRKwHKmFGdHxYY8": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Hjalmar Petris väg 4 A",
-  "ort": "Växjö",
-  "lgh_nr": "1203",
   "sista_ansokan": "2026-12-24"
  },
  "jpVVKcxXRW9wHBgQdFDP4G4X": {
@@ -783,14 +759,6 @@
   "lgh_nr": "1101",
   "sista_ansokan": "2026-12-24"
  },
- "hK9t6XDbkwT94cCbqCxCcG6d": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Serafimervägen 5B",
-  "ort": "Växjö",
-  "lgh_nr": "1103",
-  "sista_ansokan": "2026-12-24"
- },
  "HgdWGfBdcBt4gVcRyFKYCKrw": {
   "balkong": true,
   "uteplats": null,
@@ -813,22 +781,6 @@
   "adress": "Södertullsvägen 27 A",
   "ort": "Braås",
   "lgh_nr": "1001",
-  "sista_ansokan": "2026-12-24"
- },
- "DMPHJ8CqKPGP9dBmMJKGypKx": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Södertullsvägen 29 A",
-  "ort": "Braås",
-  "lgh_nr": "1102",
-  "sista_ansokan": "2026-12-24"
- },
- "qC84xmpF7wyR89Jw7FrTFjPM": {
-  "balkong": null,
-  "uteplats": true,
-  "adress": "Pär Lagerkvists väg 1 G",
-  "ort": "Växjö",
-  "lgh_nr": null,
   "sista_ansokan": "2026-12-24"
  },
  "wJwfy8fGj86TQvrprfRMXgVB": {
@@ -1127,22 +1079,6 @@
   "lgh_nr": "1202",
   "sista_ansokan": "2026-12-24"
  },
- "KQcfHywfggK476MGBqDk9mhV": {
-  "balkong": null,
-  "uteplats": true,
-  "adress": "Pilgatan 4 C",
-  "ort": "Lammhult",
-  "lgh_nr": null,
-  "sista_ansokan": "2026-12-24"
- },
- "WBxcJm8bVCWYB9PdgbcHFj8w": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Ejdervägen 37 B",
-  "ort": "Lammhult",
-  "lgh_nr": null,
-  "sista_ansokan": "2026-12-24"
- },
  "QBCJbmp7tRKbPdDk7RPMFbHb": {
   "balkong": true,
   "uteplats": null,
@@ -1157,14 +1093,6 @@
   "adress": "Parkgatan 2 ",
   "ort": "Braås",
   "lgh_nr": "1003",
-  "sista_ansokan": "2026-12-24"
- },
- "HjbVJxvwCYMQhVyyH6KFFjgB": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Hjalmar Petris väg 4 A",
-  "ort": "Växjö",
-  "lgh_nr": "1101",
   "sista_ansokan": "2026-12-24"
  },
  "hB9brkCgbHd9CQwqvDtVVJJQ": {
@@ -1567,44 +1495,12 @@
   "lgh_nr": "1703",
   "sista_ansokan": "2026-12-24"
  },
- "tCHd6BgMJtfb8hpyPxKCJV8D": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Stallvägen 50 A",
-  "ort": "Växjö",
-  "lgh_nr": "1006",
-  "sista_ansokan": "2026-12-24"
- },
  "wtHj8PXVDPyfYvkCPF9vQkff": {
   "balkong": null,
   "uteplats": null,
   "adress": "Framtidsvägen 7C",
   "ort": "Växjö",
   "lgh_nr": "1709",
-  "sista_ansokan": "2026-12-24"
- },
- "rmbY7gGdqhXHgjQdwH74dcDT": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Tuvanäsvägen 6",
-  "ort": "Växjö",
-  "lgh_nr": "1005",
-  "sista_ansokan": "2026-12-24"
- },
- "k8jffyMJhm9HrHHrhXmwkyFK": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Framtidsvägen 7 A",
-  "ort": "Växjö",
-  "lgh_nr": "1413",
-  "sista_ansokan": "2026-12-24"
- },
- "R7DqpGqkYFh9VPm7KBWrBCBY": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "P G Vejdes väg 10",
-  "ort": "Växjö",
-  "lgh_nr": "1005",
   "sista_ansokan": "2026-12-24"
  },
  "G4VyCty4BpQ9MvWGCKFDgJ66": {
@@ -1663,14 +1559,6 @@
   "lgh_nr": "1106",
   "sista_ansokan": "2026-12-24"
  },
- "QybmWytk7grCRTjhMRcVrXyV": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Stallvägen 50 A",
-  "ort": "Växjö",
-  "lgh_nr": "1012",
-  "sista_ansokan": "2026-12-24"
- },
  "VghJqttbr4YFjf8vPbjdymTf": {
   "balkong": null,
   "uteplats": null,
@@ -1709,14 +1597,6 @@
   "adress": "Lyan 62",
   "ort": "Växjö",
   "lgh_nr": "1104",
-  "sista_ansokan": "2026-12-24"
- },
- "9pxJdVHfGx8Bm4HXVWtyBdkf": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Framtidsvägen 7 C",
-  "ort": "Växjö",
-  "lgh_nr": "1207",
   "sista_ansokan": "2026-12-24"
  },
  "pCqxTvyYTCWv8YDkGDkJQtWf": {
@@ -1821,22 +1701,6 @@
   "adress": "Lyan 62",
   "ort": "Växjö",
   "lgh_nr": "1005",
-  "sista_ansokan": "2026-12-24"
- },
- "rJyRq4WBY9W4TMGBtmPKMFRy": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "P G Vejdes väg 14",
-  "ort": "Växjö",
-  "lgh_nr": "1105",
-  "sista_ansokan": "2026-12-24"
- },
- "bGGfvWPTQw7YFcWvHpCJCMKF": {
-  "balkong": null,
-  "uteplats": true,
-  "adress": "P G Vejdes väg 6 A",
-  "ort": "Växjö",
-  "lgh_nr": "1003",
   "sista_ansokan": "2026-12-24"
  },
  "RkXjrQXtDmFhyKgfxJtvxQjD": {
@@ -2158,14 +2022,6 @@
   "ort": "Lammhult",
   "lgh_nr": "1103",
   "sista_ansokan": "2026-12-25"
- },
- "CRWX4mttvvXtGGG6C94fxFQJ": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Emil Lindells väg 18 A",
-  "ort": "Växjö",
-  "lgh_nr": "1102",
-  "sista_ansokan": "2026-12-24"
  },
  "QTfFCCYJqgCpp9HQWCxXKG9q": {
   "balkong": null,
@@ -2526,5 +2382,29 @@
   "ort": "Växjö",
   "lgh_nr": "1502",
   "sista_ansokan": "2026-12-28"
+ },
+ "rkJmHgqvrJWdYdFV4GqFG8Xx": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Kopparvägen 1102 ",
+  "ort": "Rottne",
+  "lgh_nr": "1102",
+  "sista_ansokan": "2026-12-29"
+ },
+ "4djCYFDKyqh9YPcpryXqYXT9": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Movägen 42 ",
+  "ort": "Braås",
+  "lgh_nr": null,
+  "sista_ansokan": "2026-12-29"
+ },
+ "gXPrgvCmTFFbGvCy7hqM6wW4": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "P G Vejdes väg 14",
+  "ort": "Växjö",
+  "lgh_nr": "1102",
+  "sista_ansokan": "2026-12-27"
  }
 }

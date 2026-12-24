@@ -407,14 +407,6 @@
   "lgh_nr": "1105",
   "sista_ansokan": "2026-12-27"
  },
- "dRj9XQm9P4KMrrtbxtBGPHbK": {
-  "balkong": null,
-  "uteplats": true,
-  "adress": "Vega Allé 107",
-  "ort": "Handen",
-  "lgh_nr": "1003",
-  "sista_ansokan": "2026-12-26"
- },
  "KT9Rvb9YRwtXYvfyTRXbJcjV": {
   "balkong": true,
   "uteplats": null,
@@ -669,14 +661,6 @@
   "adress": "Gymnastikvägen 2 B",
   "ort": "Växjö",
   "lgh_nr": "1105",
-  "sista_ansokan": "2026-12-24"
- },
- "9TqQchR9t4J7Pgyb8fBj9bRH": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Termikgatan 33",
-  "ort": "Örebro",
-  "lgh_nr": "1310",
   "sista_ansokan": "2026-12-24"
  },
  "HJy9BKcpHrgMFdbwvc6WCXxh": {
@@ -1903,14 +1887,6 @@
   "lgh_nr": "1403",
   "sista_ansokan": "2026-12-24"
  },
- "gr789bq68TRfJMjJdJYp6bKj": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Universitetsgatan 18 A",
-  "ort": "Karlstad",
-  "lgh_nr": "1305",
-  "sista_ansokan": "2026-12-24"
- },
  "jC7qY8rThxM6VMrdTpWhhmbD": {
   "balkong": true,
   "uteplats": null,
@@ -1941,22 +1917,6 @@
   "adress": "Stenhammarsvägen 27",
   "ort": "Gävle",
   "lgh_nr": "1103",
-  "sista_ansokan": "2026-12-24"
- },
- "dRjtgfK6HctJm8hpd6cQB8pH": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Rotgränd 5",
-  "ort": "Umeå",
-  "lgh_nr": "1004",
-  "sista_ansokan": "2026-12-24"
- },
- "FddtXMy8jtKcqHjRMwqyMqPd": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Rotgränd 5",
-  "ort": "Umeå",
-  "lgh_nr": "1308",
   "sista_ansokan": "2026-12-24"
  },
  "wfQrJffDjv9GMW6J7tXJjwK6": {
@@ -2358,5 +2318,13 @@
   "ort": "Örebro",
   "lgh_nr": "1002",
   "sista_ansokan": "2026-12-29"
+ },
+ "Bdgk9TGpRYdmth6xDBwbxMJC": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Linbanegatan 15",
+  "ort": "Enköping",
+  "lgh_nr": "1101",
+  "sista_ansokan": "2026-12-30"
  }
 }

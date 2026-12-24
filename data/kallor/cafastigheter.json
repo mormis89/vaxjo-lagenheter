@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-23T20:55:17+00:00",
+ "hamtad": "2026-12-24T06:00:12+00:00",
  "annonser": [
   {
    "id": "cafastigheter:43702-15211",
@@ -79,27 +79,6 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": null,
    "url": "https://minasidor.cafastigheter.se/ledigt/detalj/id/43702-15607",
-   "lat": null,
-   "lon": null,
-   "privat": null,
-   "balkong": null,
-   "uteplats": null
-  },
-  {
-   "id": "cafastigheter:43501-20218",
-   "kalla": "cafastigheter",
-   "hyresvard": "CA Fastigheter",
-   "typ": "bostad",
-   "adress": "Hovgårdsvägen 10 B",
-   "omrade": "Hov",
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 1.0,
-   "yta": 41.0,
-   "hyra": 7025,
-   "inflytt": "2027-01-01",
-   "sista_ansokan": null,
-   "url": "https://minasidor.cafastigheter.se/ledigt/detalj/id/43501-20218",
    "lat": null,
    "lon": null,
    "privat": null,
