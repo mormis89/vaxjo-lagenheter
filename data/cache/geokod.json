@@ -2438,5 +2438,13 @@
   "precision": "gata",
   "datum": "2026-12-24",
   "v": 2
+ },
+ "bergövägen|växjö": {
+  "lat": 56.891074,
+  "lon": 14.808094,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-24",
+  "v": 2
  }
 }

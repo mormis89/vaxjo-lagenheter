@@ -1,11 +1,11 @@
 {
- "uppdaterad": "2026-12-24T22:10:00+00:00",
+ "uppdaterad": "2026-12-24T22:15:57+00:00",
  "kallor": [
   {
    "id": "vidingehem",
    "namn": "Vidingehem (Boplats Växjö)",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T22:09:00+00:00",
+   "senast_lyckad": "2026-12-24T22:15:08+00:00",
    "antal": 300,
    "fel": false
   },
@@ -13,7 +13,7 @@
    "id": "k2a",
    "namn": "K2A",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T22:09:33+00:00",
+   "senast_lyckad": "2026-12-24T22:15:14+00:00",
    "antal": 23,
    "fel": false
   },
@@ -21,7 +21,7 @@
    "id": "heimstaden",
    "namn": "Heimstaden",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T20:54:28+00:00",
+   "senast_lyckad": "2026-12-24T22:15:00+00:00",
    "antal": 23,
    "fel": false
   },
@@ -29,7 +29,7 @@
    "id": "brinova",
    "namn": "Brinova",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T22:03:26+00:00",
+   "senast_lyckad": "2026-12-24T22:15:03+00:00",
    "antal": 23,
    "fel": false
   },
@@ -37,7 +37,7 @@
    "id": "cafastigheter",
    "namn": "CA Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T20:54:37+00:00",
+   "senast_lyckad": "2026-12-24T22:15:21+00:00",
    "antal": 9,
    "fel": false
   },
@@ -45,7 +45,7 @@
    "id": "victoriahem",
    "namn": "Victoriahem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T20:54:41+00:00",
+   "senast_lyckad": "2026-12-24T22:15:43+00:00",
    "antal": 13,
    "fel": false
   },
@@ -61,7 +61,7 @@
    "id": "nivika",
    "namn": "Nivika",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T20:54:44+00:00",
+   "senast_lyckad": "2026-12-24T22:15:45+00:00",
    "antal": 0,
    "fel": false
   },
@@ -69,7 +69,7 @@
    "id": "m2gruppen",
    "namn": "M2 Gruppen",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T20:54:47+00:00",
+   "senast_lyckad": "2026-12-24T22:15:48+00:00",
    "antal": 0,
    "fel": false
   },
@@ -77,7 +77,7 @@
    "id": "kfastigheter",
    "namn": "K-Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T20:54:54+00:00",
+   "senast_lyckad": "2026-12-24T22:15:56+00:00",
    "antal": 0,
    "fel": false
   },
@@ -85,7 +85,7 @@
    "id": "homeq",
    "namn": "HomeQ",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T20:54:31+00:00",
+   "senast_lyckad": "2026-12-24T22:15:04+00:00",
    "antal": 65,
    "fel": false
   },
@@ -93,7 +93,7 @@
    "id": "qasa",
    "namn": "Qasa",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T22:02:57+00:00",
+   "senast_lyckad": "2026-12-24T22:15:00+00:00",
    "antal": 65,
    "fel": false
   },
@@ -101,7 +101,7 @@
    "id": "sbs",
    "namn": "SBS Student",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T20:54:38+00:00",
+   "senast_lyckad": "2026-12-24T22:15:11+00:00",
    "antal": 6,
    "fel": false
   },
@@ -109,7 +109,7 @@
    "id": "famera",
    "namn": "Famera",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T20:54:26+00:00",
+   "senast_lyckad": "2026-12-24T22:14:59+00:00",
    "antal": 7,
    "fel": false
   },
@@ -117,7 +117,7 @@
    "id": "nordiccare",
    "namn": "Nordic Care",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T20:54:29+00:00",
+   "senast_lyckad": "2026-12-24T22:15:05+00:00",
    "antal": 2,
    "fel": false
   },
@@ -125,7 +125,7 @@
    "id": "batten",
    "namn": "Batten Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T20:54:28+00:00",
+   "senast_lyckad": "2026-12-24T22:15:00+00:00",
    "antal": 10,
    "fel": false
   },
@@ -133,7 +133,7 @@
    "id": "varendshem",
    "namn": "Värendshem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T20:54:27+00:00",
+   "senast_lyckad": "2026-12-24T22:14:59+00:00",
    "antal": 5,
    "fel": false
   },
@@ -141,7 +141,7 @@
    "id": "rappe",
    "namn": "Rappe Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T20:54:31+00:00",
+   "senast_lyckad": "2026-12-24T22:15:02+00:00",
    "antal": 5,
    "fel": false
   },
@@ -149,7 +149,7 @@
    "id": "stubor",
    "namn": "Stubor",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T20:54:27+00:00",
+   "senast_lyckad": "2026-12-24T22:14:59+00:00",
    "antal": 100,
    "fel": false
   },
@@ -157,7 +157,7 @@
    "id": "thulehus",
    "namn": "ThuleHus (Hjalmar Petri)",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T20:54:27+00:00",
+   "senast_lyckad": "2026-12-24T22:15:00+00:00",
    "antal": 2,
    "fel": false
   },
@@ -165,7 +165,7 @@
    "id": "cartagenahem",
    "namn": "CartagenaHem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T20:54:27+00:00",
+   "senast_lyckad": "2026-12-24T22:15:00+00:00",
    "antal": 5,
    "fel": false
   },
@@ -173,7 +173,7 @@
    "id": "sundberg",
    "namn": "Sundberg Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T20:54:26+00:00",
+   "senast_lyckad": "2026-12-24T22:14:59+00:00",
    "antal": 1,
    "fel": false
   },
@@ -181,7 +181,7 @@
    "id": "hyreshuset",
    "namn": "Hyreshuset",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T20:54:27+00:00",
+   "senast_lyckad": "2026-12-24T22:15:00+00:00",
    "antal": 4,
    "fel": false
   },
@@ -189,7 +189,7 @@
    "id": "hsb",
    "namn": "HSB",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T20:54:27+00:00",
+   "senast_lyckad": "2026-12-24T22:14:59+00:00",
    "antal": 0,
    "fel": false
   },
@@ -197,15 +197,23 @@
    "id": "evedalum",
    "namn": "Evedalum",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T20:54:26+00:00",
+   "senast_lyckad": "2026-12-24T22:14:59+00:00",
    "antal": 0,
+   "fel": false
+  },
+  {
+   "id": "hofspark",
+   "namn": "Hofs Park",
+   "aktiv": true,
+   "senast_lyckad": "2026-12-24T22:15:06+00:00",
+   "antal": 4,
    "fel": false
   },
   {
    "id": "axcell",
    "namn": "Axcell",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T20:54:27+00:00",
+   "senast_lyckad": "2026-12-24T22:15:00+00:00",
    "antal": 0,
    "fel": false
   },
@@ -213,7 +221,7 @@
    "id": "haglinds",
    "namn": "Haglinds",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T20:54:26+00:00",
+   "senast_lyckad": "2026-12-24T22:14:59+00:00",
    "antal": 0,
    "fel": false
   },
@@ -221,7 +229,7 @@
    "id": "edberg",
    "namn": "Edberg Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T20:54:27+00:00",
+   "senast_lyckad": "2026-12-24T22:15:00+00:00",
    "antal": 0,
    "fel": false
   },
@@ -709,6 +717,134 @@
      "kalla": "qasa",
      "namn": "Qasa",
      "url": "https://qasa.com/se/sv/home/1261605"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-24",
+   "tatort": true
+  },
+  {
+   "id": "hofspark:187",
+   "kalla": "hofspark",
+   "hyresvard": "Hofs Park (kooperativ, insats)",
+   "typ": "senior",
+   "adress": "Bergövägen",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": "F1005",
+   "rum": 2,
+   "yta": 55,
+   "hyra": 8114,
+   "inflytt": null,
+   "sista_ansokan": null,
+   "url": "https://hofspark.se/projekt-vaxjo/lediga-lagenheter",
+   "lat": 56.891074,
+   "lon": 14.808094,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null,
+   "lage": "gata",
+   "kallor": [
+    {
+     "kalla": "hofspark",
+     "namn": "Hofs Park",
+     "url": "https://hofspark.se/projekt-vaxjo/lediga-lagenheter"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-24",
+   "tatort": true
+  },
+  {
+   "id": "hofspark:182",
+   "kalla": "hofspark",
+   "hyresvard": "Hofs Park (kooperativ, insats)",
+   "typ": "senior",
+   "adress": "Bergövägen",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": "E1705",
+   "rum": 4,
+   "yta": 107,
+   "hyra": 14700,
+   "inflytt": "2027-02-01",
+   "sista_ansokan": null,
+   "url": "https://hofspark.se/projekt-vaxjo/lediga-lagenheter",
+   "lat": 56.891074,
+   "lon": 14.808094,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null,
+   "lage": "gata",
+   "kallor": [
+    {
+     "kalla": "hofspark",
+     "namn": "Hofs Park",
+     "url": "https://hofspark.se/projekt-vaxjo/lediga-lagenheter"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-24",
+   "tatort": true
+  },
+  {
+   "id": "hofspark:146",
+   "kalla": "hofspark",
+   "hyresvard": "Hofs Park (kooperativ, insats)",
+   "typ": "senior",
+   "adress": "Bergövägen",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": "E1204",
+   "rum": 2,
+   "yta": 49,
+   "hyra": 7408,
+   "inflytt": "2027-03-01",
+   "sista_ansokan": null,
+   "url": "https://hofspark.se/projekt-vaxjo/lediga-lagenheter",
+   "lat": 56.891074,
+   "lon": 14.808094,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null,
+   "lage": "gata",
+   "kallor": [
+    {
+     "kalla": "hofspark",
+     "namn": "Hofs Park",
+     "url": "https://hofspark.se/projekt-vaxjo/lediga-lagenheter"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-24",
+   "tatort": true
+  },
+  {
+   "id": "hofspark:116",
+   "kalla": "hofspark",
+   "hyresvard": "Hofs Park (kooperativ, insats)",
+   "typ": "senior",
+   "adress": "Bergövägen",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": "D1601",
+   "rum": 2,
+   "yta": 49,
+   "hyra": 7408,
+   "inflytt": null,
+   "sista_ansokan": null,
+   "url": "https://hofspark.se/projekt-vaxjo/lediga-lagenheter",
+   "lat": 56.891074,
+   "lon": 14.808094,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null,
+   "lage": "gata",
+   "kallor": [
+    {
+     "kalla": "hofspark",
+     "namn": "Hofs Park",
+     "url": "https://hofspark.se/projekt-vaxjo/lediga-lagenheter"
     }
    ],
    "andra_id": [],
