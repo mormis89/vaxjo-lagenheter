@@ -14,7 +14,15 @@ ANVANDARAGENT = (
 
 
 class HamtFel(Exception):
-    """Ett anrop misslyckades även efter omförsök."""
+    """Ett anrop misslyckades även efter omförsök. `status` är HTTP-koden, om det kom något svar."""
+
+    def __init__(self, text: str, status: int | None = None):
+        super().__init__(text)
+        self.status = status
+
+    @property
+    def borttagen(self) -> bool:
+        return self.status in (404, 410)
 
 
 class Klient:
@@ -49,7 +57,7 @@ class Klient:
     def hamta(self, metod: str, url: str, **kw) -> requests.Response:
         host = urlparse(url).netloc
         kw.setdefault("timeout", self.timeout)
-        senaste_fel = ""
+        senaste_fel, status = "", None
         for forsok in range(1, self.max_forsok + 1):
             self._vanta(host)
             self.anrop += 1
@@ -58,13 +66,14 @@ class Klient:
                 svar = self.session.request(metod, url, **kw)
             except requests.RequestException as fel:
                 senaste_fel = f"{type(fel).__name__}: {fel}"
-                svar = None
+                svar, status = None, None
             finally:
                 self._senast[host] = time.monotonic()
             if svar is not None:
                 if svar.status_code < 400:
                     return svar
-                senaste_fel = f"HTTP {svar.status_code}"
+                status = svar.status_code
+                senaste_fel = f"HTTP {status}"
                 if svar.status_code not in (429, 500, 502, 503, 504):
                     break
                 vanta = self._retry_after(svar)
@@ -75,7 +84,7 @@ class Klient:
                     continue
             if forsok < self.max_forsok:
                 time.sleep(2 ** forsok)
-        raise HamtFel(f"{metod} {url}: {senaste_fel}")
+        raise HamtFel(f"{metod} {url}: {senaste_fel}", status)
 
     def text(self, url: str, **kw) -> str:
         svar = self.hamta("GET", url, **kw)

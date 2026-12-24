@@ -7,7 +7,8 @@ import re
 
 from bs4 import BeautifulSoup
 
-from ..modell import annons, heltal, iso_datum, ort_och_omrade, rensa, rum, tal
+from ..modell import annons, detalj_inaktuell, heltal, idag, iso_datum, ort_och_omrade, rensa, rum, tal
+from ..natverk import HamtFel
 
 
 def tolka_lista(html_text: str) -> list[dict]:
@@ -77,13 +78,18 @@ def hamta(klient, kalla: dict, cache: dict, i_kommunen) -> list[dict]:
             sett[p["objekt_id"]] = p
     else:
         raise RuntimeError(f"Nådde max_sidor ({max_sidor}) utan att listan tog slut")
-    ut = []
+    ut, dag = [], idag()
     for oid, p in sett.items():
         if not i_kommunen(p["ort"]):
             continue
         url = f"{bas}/ledigt/detalj/id/{oid}"
-        if oid not in cache or "balkong" not in cache[oid]:  # äldre cache saknar uppgiften
-            cache[oid] = tolka_detalj(klient.text(url))
+        if detalj_inaktuell(cache.get(oid), dag):
+            try:
+                cache[oid] = {**tolka_detalj(klient.text(url)), "hamtad": dag}
+            except HamtFel as fel:
+                if fel.borttagen:
+                    continue  # togs bort medan vi hämtade
+                raise
         ut.append(annons(
             id=f"{kalla['id']}:{oid}", kalla=kalla["id"], hyresvard=kalla["hyresvard"],
             typ=kalla.get("typ", "bostad"), adress=p["adress"], omrade=p["omrade"], ort=p["ort"],

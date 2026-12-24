@@ -5,7 +5,8 @@ vid varje körning i stället för att lagras här.
 """
 from __future__ import annotations
 
-from ..modell import annons, heltal, iso_datum, ort_och_omrade, rum, stor_bokstav, tal
+from ..modell import annons, detalj_inaktuell, heltal, idag, iso_datum, ort_och_omrade, rum, stor_bokstav, tal
+from ..natverk import HamtFel
 
 
 def tolka_lista(objekt: dict, typkod: str) -> list[dict]:
@@ -30,7 +31,7 @@ def tolka_lista(objekt: dict, typkod: str) -> list[dict]:
 
 
 def tolka_detalj(d: dict) -> dict:
-    """Uppgifter som bara finns på detaljnivå. Ändras sällan och cachas."""
+    """Uppgifter som bara finns på detaljnivå. Cachas, se detalj_inaktuell."""
     plats = d.get("location") or {}
     adr = plats.get("address") or {}
     har = {(x.get("displayName") or "").casefold() for x in d.get("included") or []}
@@ -59,15 +60,20 @@ def hamta(klient, kalla: dict, cache: dict, i_kommunen) -> list[dict]:
             p["typ"] = typ
             poster.append(p)
 
-    ut = []
+    ut, dag = [], idag()
     for p in poster:
         oid = p["objekt_id"]
         if p["ort"] and not i_kommunen(p["ort"]):
             continue  # Listan visar redan att objektet ligger utanför kommunen.
         if oid in cache and cache[oid].get("ort") and not i_kommunen(cache[oid]["ort"]):
             continue  # Känt sedan tidigare. K2A:s lista saknar ort och omfattar hela landet.
-        if oid not in cache or "balkong" not in cache[oid]:  # äldre cache saknar uppgiften
-            cache[oid] = tolka_detalj(klient.json(f"{api}/{oid}", headers=huvud))
+        if detalj_inaktuell(cache.get(oid), dag):
+            try:
+                cache[oid] = {**tolka_detalj(klient.json(f"{api}/{oid}", headers=huvud)), "hamtad": dag}
+            except HamtFel as fel:
+                if fel.borttagen:
+                    continue  # togs bort medan vi hämtade
+                raise
         det = cache[oid]
         if not i_kommunen(det["ort"] or p["ort"]):
             continue

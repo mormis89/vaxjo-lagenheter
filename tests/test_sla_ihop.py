@@ -148,3 +148,12 @@ def test_dubblett_mot_annan_kalla():
     assert sorted(a["id"] for a in ut) == ["a:1", "b:2", "b:3"]   # en mot en, övriga visas
     data["a"][0]["hyra"] = None
     assert len(sla_ihop(cfg, data, {}, "2026-12-23")) == 4   # utan hyra: visa båda
+
+
+def test_minne_annons_som_kommer_tillbaka_ar_inte_ny():
+    from vaxjo.sla_ihop import minns_forst_sedd
+    minne = {"a:1": ["2026-12-01", "2026-12-20"], "a:9": ["2026-09-01", "2026-09-02"]}
+    ut = sla_ihop(CFG, {"a": [an("a", 1), an("a", 2)]}, {}, "2026-12-24", minne)
+    assert {a["id"]: a["forst_sedd"] for a in ut} == {"a:1": "2026-12-01", "a:2": "2026-12-24"}
+    assert minns_forst_sedd(minne, ut, "2026-12-24") == {   # a:9 är för gammal och glöms
+        "a:1": ["2026-12-01", "2026-12-24"], "a:2": ["2026-12-24", "2026-12-24"]}

@@ -12,12 +12,12 @@ from __future__ import annotations
 
 import re
 import sys
-from datetime import date
+from datetime import date, timedelta
 
 import yaml
 
 from .hamta import DATA, ROT, las_config, las_json, nu, skriv_json
-from .modell import FALT
+from .modell import FALT, idag as dagens_datum
 from .geokod import nyckel as nyckel_for_plats
 
 
@@ -59,7 +59,21 @@ def fyll_position(annonser: list[dict], geokod: dict) -> None:
             a["lage"] = None
 
 
-def sla_ihop(cfg: dict, kalldata: dict[str, list[dict]], forra: dict, idag: str) -> list[dict]:
+MINNE_DAGAR = 60
+
+
+def minns_forst_sedd(minne: dict, annonser: list[dict], idag: str) -> dict:
+    """{id: [först sedd, senast sedd]}. Gör att en annons som försvinner en stund (källan strular,
+    ansökningstiden förlängs) behåller sitt datum och inte märks "Ny" igen."""
+    grans = (date.fromisoformat(idag) - timedelta(days=MINNE_DAGAR)).isoformat()
+    nytt = {i: v for i, v in minne.items() if v[1] >= grans}
+    for a in annonser:
+        nytt[a["id"]] = [a["forst_sedd"], idag]
+    return dict(sorted(nytt.items()))
+
+
+def sla_ihop(cfg: dict, kalldata: dict[str, list[dict]], forra: dict, idag: str,
+             minne: dict | None = None) -> list[dict]:
     forra_per_id = {a["id"]: a for a in forra.get("annonser", [])}
     ordning = [k["id"] for k in cfg["kallor"]]
     namn = {k["id"]: k["namn"] for k in cfg["kallor"]}
@@ -102,7 +116,7 @@ def sla_ihop(cfg: dict, kalldata: dict[str, list[dict]], forra: dict, idag: str)
             post["kallor"] = [lank]
             post["andra_id"] = []
             tidigare = forra_per_id.get(a["id"])
-            post["forst_sedd"] = (tidigare or {}).get("forst_sedd") or idag
+            post["forst_sedd"] = (tidigare or {}).get("forst_sedd") or (minne or {}).get(a["id"], [idag])[0]
             post["tatort"] = (a.get("ort") or "").casefold() == cfg["tatort"].casefold()
             if nyckel:
                 per_nyckel[nyckel] = post
@@ -129,7 +143,10 @@ def main() -> int:
         kalldata[k["id"]] = annonser
 
     forra = las_json(DATA / "annonser.json", {})
-    annonser = sla_ihop(cfg, kalldata, forra, date.today().isoformat())
+    dag = dagens_datum()
+    minne = las_json(DATA / "cache" / "forst_sedd.json", {})
+    annonser = sla_ihop(cfg, kalldata, forra, dag, minne)
+    skriv_json(DATA / "cache" / "forst_sedd.json", minns_forst_sedd(minne, annonser, dag))
     kallor = []
     for k in cfg["kallor"]:
         st = status.get(k["id"], {})

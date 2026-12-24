@@ -35,7 +35,7 @@ def test_momentum_lista_och_detalj():
 
     det = momentum.tolka_detalj(las("mom_det.json"))
     assert det.pop("balkong") in (True, None) and det.pop("uteplats") in (True, None)
-    assert det == {"adress": "Furutåvägen 43 C", "ort": "Växjö", "lgh_nr": "1003", "sista_ansokan": "2026-12-27"}
+    assert det == {"adress": "Furutåvägen 43 C", "ort": "Växjö", "lgh_nr": "1003", "sista_ansokan": "2026-12-26"}
 
 
 def test_ledigt_lista():
@@ -308,3 +308,36 @@ def test_gbj():
     assert d == {"homeq": "264206", "rum": 1, "yta": 27.5, "hyra": 3856}
     with pytest.raises(RuntimeError):
         smasidor.tolka_gbj("<html>verifierar att du är en människa</html>")
+
+
+def test_qasa_blandad_ordning_tappar_inga_annonser():
+    from vaxjo.kallor import qasa
+
+    class Klient:
+        sidor = [["1", "2"], ["2"], ["3", "1"]]   # andra sidan upprepar en annons; på nästa varv kommer den tredje
+
+        def json(self, *a, **kw):
+            hem = [{"id": i, "landlord": {}} for i in self.sidor.pop(0)]
+            return {"data": {"homeSearch": {"filterHomesOffset": {"totalCount": 3, "nodes": hem}}}}
+
+    assert [a["id"] for a in qasa.hamta(Klient(), {"id": "qasa", "omrade": []}, {}, None)] == ["qasa:1", "qasa:2", "qasa:3"]
+
+
+def test_momentum_forlanger_ansokan_och_tal_borttagen_annons(monkeypatch):
+    from vaxjo.natverk import HamtFel
+    monkeypatch.setattr(momentum, "idag", lambda: "2026-12-24")
+
+    class Klient:
+        def json(self, url, **kw):
+            if url.endswith("app-settings.json"):
+                return {"apiBaseUrl": "https://api", "xApiKey": "x"}
+            if "?type=" in url:
+                return {"count": 2, "items": [{"id": "a"}, {"id": "b"}]}
+            if url.endswith("/b"):
+                raise HamtFel("borta", 404)
+            return {"location": {"address": {"city": "VÄXJÖ"}}, "application": {"openTo": "/Date(1798412340000)/"}}
+
+    cache = {"a": {"ort": "Växjö", "sista_ansokan": "2026-12-23", "hamtad": "2026-12-20"}}
+    kalla = {"id": "v", "hyresvard": "V", "minasidor": "https://m", "typer": {"residential": "bostad"}}
+    ut = momentum.hamta(Klient(), kalla, cache, lambda ort: ort == "Växjö")
+    assert [(a["id"], a["sista_ansokan"]) for a in ut] == [("v:a", "2026-12-27")]

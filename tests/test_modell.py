@@ -1,6 +1,6 @@
 import pytest
 
-from vaxjo.modell import annons, iso_datum, ort_och_omrade, rum, stor_bokstav, tal
+from vaxjo.modell import annons, detalj_inaktuell, iso_datum, ort_och_omrade, rum, stor_bokstav, tal
 
 
 def test_tal():
@@ -41,3 +41,16 @@ def test_annons_validerar():
         annons(id="x:1", kalla="x", typ="villa")
     with pytest.raises(ValueError):
         annons(id="x:1", kalla="x", typ="bostad", telefon="070")
+
+
+def test_datum_sista_minuten_ar_samma_dag():
+    assert iso_datum("/Date(1798412340000)/") == "2026-12-27"   # 23:59 svensk vintertid
+    assert iso_datum("/Date(1782943140000)/") == "2026-07-01"   # 23:59 svensk sommartid
+
+
+def test_detalj_hamtas_igen_nar_ansokan_forlangts():
+    post = {"sista_ansokan": "2026-12-24", "hamtad": "2026-12-20"}
+    assert not detalj_inaktuell(post, "2026-12-24")
+    assert detalj_inaktuell(post, "2026-12-25")          # värden kan ha förlängt tiden
+    assert detalj_inaktuell({"sista_ansokan": None, "hamtad": "2026-12-20"}, "2026-12-27")
+    assert detalj_inaktuell(None, "2026-12-24") and detalj_inaktuell({"sista_ansokan": None}, "2026-12-24")

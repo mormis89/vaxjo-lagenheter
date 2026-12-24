@@ -6,7 +6,8 @@ from __future__ import annotations
 
 import html
 import re
-from datetime import date, datetime, timezone
+from datetime import date, datetime
+from zoneinfo import ZoneInfo
 
 FALT = (
     "id", "kalla", "hyresvard", "typ", "adress", "omrade", "ort", "lgh_nr",
@@ -15,6 +16,25 @@ FALT = (
     "balkong", "uteplats",   # True = källan anger det i sina egenskaper; annars None (fritext tolkas inte)
 )
 TYPER = ("bostad", "student", "ungdom", "senior", "poangfritt", "trygghet")
+
+
+SVENSK_TID = ZoneInfo("Europe/Stockholm")
+DETALJ_DAGAR = 7
+
+
+def idag() -> str:
+    """Dagens datum i Sverige. GitHub Actions kör i UTC."""
+    return datetime.now(SVENSK_TID).date().isoformat()
+
+
+def detalj_inaktuell(post: dict | None, dag: str) -> bool:
+    """Ska detaljsidan hämtas (igen)? Värdar förlänger sista ansökan på annonser som ligger kvar
+    (Vidingehem var femte dag), så ett passerat datum i cachen betyder inte att annonsen är stängd."""
+    if not post or not post.get("hamtad"):
+        return True
+    if post.get("sista_ansokan") and post["sista_ansokan"] < dag:
+        return True
+    return (date.fromisoformat(dag) - date.fromisoformat(post["hamtad"])).days >= DETALJ_DAGAR
 
 
 def annons(**falt) -> dict:
@@ -69,9 +89,8 @@ def iso_datum(varde) -> str | None:
     s = rensa(str(varde))
     m = re.fullmatch(r"/Date\((-?\d+)\)/", s)
     if m:
-        # Momentum anger midnatt svensk tid; +3 h ger rätt dag oavsett sommartid.
-        ts = int(m.group(1)) / 1000 + 3 * 3600
-        return datetime.fromtimestamp(ts, tz=timezone.utc).date().isoformat()
+        # Momentum anger svensk tid: inflytt vid midnatt, sista ansökan 23:59.
+        return datetime.fromtimestamp(int(m.group(1)) / 1000, tz=SVENSK_TID).date().isoformat()
     m = re.search(r"(\d{4})-(\d{2})-(\d{2})", s)
     if m:
         return date(int(m[1]), int(m[2]), int(m[3])).isoformat()
