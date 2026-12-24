@@ -264,6 +264,15 @@ kallor:
     aktiv: true
     tom_ok: true
 
+  - id: hofspark
+    namn: Hofs Park
+    webbplats: https://hofspark.se
+    hyresvard: Hofs Park (kooperativ, insats)
+    plattform: hofspark
+    aktiv: true
+    lista: https://hofspark.se/projekt-vaxjo/lediga-lagenheter
+    tom_ok: true
+
   - id: axcell
     namn: Axcell
     webbplats: https://axcell.se

@@ -67,6 +67,51 @@
   webbplats: https://www.jesab.se
   annonskalla: sundberg
 
+# Hittade 2026-12-24: hela SCB-listan genomgången med domänprov (och sökningar på en del bolag).
+# Bolag som inte står här gav ingen egen sida med lediga lägenheter i Växjö kommun.
+"559136-7247":
+  webbplats: https://hofspark.se
+  annonskalla: hofspark
+  anteckning: Kooperativ hyresrätt för 65+
+"769640-8884":
+  webbplats: https://hofspark.se
+  annonskalla: hofspark
+  anteckning: Kooperativ hyresrätt för 65+
+"556409-6732":
+  webbplats: https://jakobsro.se
+  annonskalla: hyreshuset
+"559174-1128":
+  webbplats: https://jdfastigheter.se
+  annonskalla: null
+  anteckning: ingen annonslista, mejlutskick om lediga objekt – anmäl dig på webbplatsen
+"556146-8116":
+  webbplats: https://nevafastighets.se
+  annonskalla: null
+  anteckning: ingen lista över lediga lägenheter
+"559296-0255":
+  webbplats: https://www.vallabiten.com
+  annonskalla: null
+  anteckning: möblerade ettor för kortare tid, bokas på webbplatsen
+"556960-0561":
+  webbplats: null
+  annonskalla: null
+  anteckning: danefastighet.se har bara lediga lägenheter i Hovmantorp
+"556752-5638":
+  webbplats: https://cartagenahem.se
+  annonskalla: cartagenahem
+"559058-4172":
+  webbplats: https://cartagenahem.se
+  annonskalla: cartagenahem
+"559024-3779":
+  webbplats: https://cartagenahem.se
+  annonskalla: cartagenahem
+"556876-3188":
+  webbplats: https://cartagenahem.se
+  annonskalla: cartagenahem
+"559228-8590":
+  webbplats: https://cartagenahem.se
+  annonskalla: cartagenahem
+
 # Värdar utan bolagspost i SCB-listan (nyckel = "egen:<kort namn>", kräver `namn`).
 "egen:riksbyggen":
   namn: Riksbyggen

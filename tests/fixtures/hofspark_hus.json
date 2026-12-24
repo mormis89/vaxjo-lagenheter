@@ -1,0 +1,78 @@
+[
+ {
+  "title": "Hus E från norr",
+  "shapes": [
+   {
+    "canvasable": {
+     "id": 182,
+     "status": 40,
+     "visibility": "public",
+     "title": "E\t1705 - tillträde 2027-02-01",
+     "rooms": 4,
+     "size": 107,
+     "fee": 14700
+    }
+   },
+   {
+    "canvasable": {
+     "id": 166,
+     "status": 80,
+     "visibility": "public",
+     "title": "E\t1001",
+     "rooms": 3,
+     "size": 70,
+     "fee": 10113
+    }
+   },
+   {
+    "canvasable": {
+     "id": 139,
+     "status": 80,
+     "visibility": "public",
+     "title": "E\t1005",
+     "rooms": 2,
+     "size": 55,
+     "fee": 8114
+    }
+   }
+  ]
+ },
+ {
+  "title": "Hus E från söder",
+  "shapes": [
+   {
+    "canvasable": {
+     "id": 146,
+     "status": 40,
+     "visibility": "public",
+     "title": "E\t1204 - ledig från 2027-03-01",
+     "rooms": 2,
+     "size": 49,
+     "fee": 7408
+    }
+   },
+   {
+    "canvasable": {
+     "id": 167,
+     "status": 80,
+     "visibility": "public",
+     "title": "E\t1004",
+     "rooms": 3,
+     "size": 79,
+     "fee": 11230
+    }
+   },
+   {
+    "canvasable": {
+     "id": 138,
+     "status": 80,
+     "visibility": "public",
+     "title": "E\t1003",
+     "rooms": 2,
+     "size": 49,
+     "fee": 7408
+    }
+   }
+  ]
+ }
+]
