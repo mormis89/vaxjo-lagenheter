@@ -204,8 +204,8 @@ def test_balkong_och_uteplats():
     det = ledigt.tolka_detalj('<p>Två uteplatser</p><div data-cy="object-property-balkong"></div>')
     assert det["balkong"] is True and det["uteplats"] is None
     assert ledigt.tolka_detalj('<div data-cy="object-property-balkong-nej"></div>')["balkong"] is None
-    assert homeq.tolka_detalj({"object_ad": {"x": {"has_balcony": False, "has_patio": True}}}) == {
-        "balkong": None, "uteplats": True}
+    det = homeq.tolka_detalj({"object_ad": {"has_balcony": False, "has_patio": True}, "annat": {"has_balcony": True}})
+    assert det["balkong"] is None and det["uteplats"] is True
 
 
 def test_hogia():
@@ -341,3 +341,55 @@ def test_momentum_forlanger_ansokan_och_tal_borttagen_annons(monkeypatch):
     kalla = {"id": "v", "hyresvard": "V", "minasidor": "https://m", "typer": {"residential": "bostad"}}
     ut = momentum.hamta(Klient(), kalla, cache, lambda ort: ort == "Växjö")
     assert [(a["id"], a["sista_ansokan"]) for a in ut] == [("v:a", "2026-12-27")]
+
+
+def test_homeq_vard_och_adress_fran_detaljen():
+    svar = {"object_ad": {"landlord_company": "MJ Bostad", "street": "Vintervägen", "street_number": "2 B"}}
+    det = homeq.tolka_detalj(svar)
+    assert (det["hyresvard"], det["adress"]) == ("MJ Bostad", "Vintervägen 2 B")
+    svar["object_ad"]["landlord_company"] = "Anna Andersson"
+    assert homeq.tolka_detalj(svar)["hyresvard"] is None       # privatperson sparas inte
+    svar["object_ad"]["landlord_company"] = "SBB"
+    assert homeq.tolka_detalj(svar, {"SBB"})["hyresvard"] == "SBB"
+
+
+def test_rappe_uppgifter_i_lopande_text():
+    def post(titel, text):
+        return {"id": 1, "link": "https://r", "title": {"rendered": titel}, "content": {"rendered": text}}
+    a, b = smasidor.tolka_rappe([
+        post("Ljus 5:a mitt i city", "<p>Hyr en 5:a på attraktiva Sandgärdsgatan 12 – mitt i city. 140 m². Hyran är 15 007 kr/månad.</p>"),
+        post("Fästampen, ca 80 m2", "<p>Den består av 3 rum och kök. Hyran är 6350 kr/månad. Inflyttning 270101.</p>")], kalla())
+    assert (a["adress"], a["rum"], a["hyra"], a["yta"]) == ("Sandgärdsgatan 12", 5, 15007, 140)
+    assert (b["adress"], b["rum"], b["hyra"], b["inflytt"]) == ("Fästampen, ca 80 m2", 3, 6350, "2027-01-01")
+
+
+class Sida:
+    """Klient som alltid svarar med samma sida."""
+    def __init__(self, html_text):
+        self.html_text, self.varningar = html_text, []
+
+    def text(self, url):
+        return self.html_text
+
+    def varna(self, text):
+        self.varningar.append(text)
+
+
+def test_ombyggd_sida_tolkas_inte_som_inget_ledigt():
+    k = kalla(lista="https://x", sidtext="Lediga lägenheter", radtext="Hyra:")
+    assert smasidor.las_lista(Sida("<h1>Lediga  lägenheter</h1>"), k, lambda h, k: []) == []
+    with pytest.raises(RuntimeError):
+        smasidor.las_lista(Sida("<h1>Välkommen</h1>"), k, lambda h, k: [])
+    full = Sida("<h1>Lediga lägenheter</h1> Hyra: 1 Hyra: 2")
+    with pytest.raises(RuntimeError):
+        smasidor.las_lista(full, k, lambda h, k: [])
+    assert smasidor.las_lista(full, k, lambda h, k: ["en"]) == ["en"] and full.varningar
+
+
+def test_ledigt_jamfor_med_sidans_antal():
+    k = kalla(bas="https://x")
+    with pytest.raises(RuntimeError):
+        ledigt.hamta(Sida("<title>Lediga lägenheter</title> 23 Träffar"), k, {}, lambda ort: True)
+    tom = Sida("<title>Lediga lägenheter</title> 0 Träff")
+    assert ledigt.hamta(tom, k, {}, lambda ort: True) == [] and not tom.varningar
+    assert ledigt.tolka_detalj("<p>Sista anmälningsdag 2027-01-13</p>")["sista_ansokan"] == "2027-01-13"

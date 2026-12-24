@@ -9,6 +9,8 @@ kommun_orter:
    Bergsnäs, Uråsa, Drev, Lädja, Böksholm]
 tatort: Växjö
 
+# `sidtext` på en källa: text som alltid står på listsidan. Saknas den har sidan gjorts om eller
+# ersatts av en spärr, och källan räknas som misslyckad. `radtext`: text som står en gång per annons.
 standard:
   paus_sekunder: 1.0      # paus mellan anrop till samma värd
   tomma_svar_godtas_efter: 3  # så många tomma svar i rad innan en tidigare full källa töms
@@ -28,6 +30,7 @@ kallor:
       KPJGYD7TJGMjXRVJCmbmtb7d: ungdom
       fQHrWQhP9kGBf8m7Mb6R88KB: senior
       PchcrTj8FVXJcCkxRFwMx7Qk: trygghet
+    andra_typer: [parking]   # veckokollen larmar om en typ dyker upp som inte står här eller ovan
 
   - id: k2a
     namn: K2A
@@ -40,6 +43,7 @@ kallor:
       residential: bostad
       KBvv4jwRFvFgjb9xmJ8pHhvp: student
       7cDCV94J668CfVVvRgbcpYWX: senior
+    andra_typer: [parking, commercial]
 
   - id: heimstaden
     namn: Heimstaden
@@ -128,6 +132,11 @@ kallor:
     kanda_bolag:
       Lansa: https://www.lansa.se
       NeoBo: https://www.neobo.se
+      SBB: https://sbbnorden.se
+    # Samma värd som en egen källa, men med ett annat namn på HomeQ.
+    bolagsnamn:
+      Studentbostäder i Växjö Aktiebolag: Stubor
+      Evedalum Fastighetsservice AB: Evedalum
     omrade: {min_lat: 56.55, min_lng: 14.25, max_lat: 57.25, max_lng: 15.35}
 
   # Qasa: bara annonser som inte redan finns via HomeQ (bolagens förstahandsannonser hoppas över).
@@ -156,6 +165,8 @@ kallor:
     aktiv: true
     bas: https://famera.se
     lista: https://famera.se/lediga-lagenheter
+    sidtext: Lediga lägenheter i Växjö
+    radtext: Läs mer och anmäl intresse
     tom_ok: true
 
   - id: nordiccare
@@ -166,6 +177,8 @@ kallor:
     aktiv: true
     bas: https://www.nordiccare.se
     lista: https://www.nordiccare.se/lediga-lagenheter
+    sidtext: Lediga bostäder och lokaler
+    radtext: Bostad ·
     tom_ok: true
 
   - id: batten
@@ -175,6 +188,8 @@ kallor:
     plattform: batten
     aktiv: true
     lista: https://battenfastigheter.se/lagenheter/lediga-lagenheter/
+    sidtext: För dig som söker bostad
+    radtext: "Storlek:"
     ojaby_gator: [Toragårdsvägen, Öjabyvägen]   # Battens fastigheter Påfågeln och Viggen
     tom_ok: true
 
@@ -185,6 +200,8 @@ kallor:
     plattform: varendshem
     aktiv: true
     lista: https://www.varendshem.se/bostader/
+    sidtext: Nedan presenterar vi aktuella lediga lägenheter
+    radtext: "Lägenhets nr:"
     tom_ok: true
 
   - id: rappe
@@ -226,6 +243,8 @@ kallor:
     plattform: cartagena
     aktiv: true
     lista: https://cartagenahem.se/bli-hyresgast/lediga-hyreslagenheter-vaxjo/
+    sidtext: Här kan du se lediga lägenheter
+    radtext: Boarea
     tom_ok: true
 
   - id: sundberg
@@ -235,6 +254,8 @@ kallor:
     plattform: sundberg
     aktiv: true
     lista: https://www.jesab.se/lediga-objekt
+    sidtext: Lediga lokaler, kontor och lägenheter
+    radtext: "RoK, "
     tom_ok: true
 
   - id: hyreshuset

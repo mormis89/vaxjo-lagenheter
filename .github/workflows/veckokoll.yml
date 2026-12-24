@@ -40,3 +40,10 @@ jobs:
           grans=$(date -u -d '30 days ago' +%Y-%m-%dT%H:%M:%SZ)
           gh api --paginate "repos/${{ github.repository }}/actions/runs?per_page=100&created=<$grans" --jq '.workflow_runs[].id' |
             head -n 500 | while read -r id; do gh api -X DELETE "repos/${{ github.repository }}/actions/runs/$id" >/dev/null || true; done
+
+  larma:
+    needs: kontroll
+    if: failure()
+    uses: ./.github/workflows/larma.yml
+    permissions:
+      issues: write

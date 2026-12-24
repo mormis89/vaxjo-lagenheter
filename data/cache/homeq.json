@@ -5,6 +5,7 @@
   "677": "Pure Housing",
   "884": "GBJ Bostad",
   "912": "NeoBo",
+  "1089": "SBB",
   "1260": "P&E Fastighetspartner AB",
   "1262": "ARC Fastighetspartner AB",
   "1997": "Haglinds Fastighetsförvaltning AB",
@@ -12,264 +13,394 @@
  },
  "objekt": {
   "301421": {
-   "balkong": true,
-   "uteplats": null
+   "balkong": null,
+   "uteplats": null,
+   "hyresvard": "NeoBo",
+   "adress": "Kungsvägen 112A"
   },
   "301360": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "Lansa",
+   "adress": "Linnégatan 24"
   },
   "301358": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "Lansa",
+   "adress": "Linnégatan 24"
   },
   "301352": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "Lansa",
+   "adress": "Wennerbergsgatan 2B"
   },
   "301342": {
    "balkong": null,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "Lansa",
+   "adress": "Norrtullsgatan 14"
   },
   "301345": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "Lansa",
+   "adress": "Wennerbergsgatan 2B"
   },
   "301001": {
    "balkong": null,
-   "uteplats": true
+   "uteplats": true,
+   "hyresvard": "MJ Bostad",
+   "adress": "Viktor Rydbergsgatan 23"
   },
   "301000": {
    "balkong": null,
-   "uteplats": true
+   "uteplats": true,
+   "hyresvard": "MJ Bostad",
+   "adress": "Viktor Rydbergsgatan 23"
   },
   "300996": {
    "balkong": null,
-   "uteplats": true
+   "uteplats": true,
+   "hyresvard": "MJ Bostad",
+   "adress": "Frejagatan 3B"
   },
   "300646": {
    "balkong": null,
-   "uteplats": true
+   "uteplats": true,
+   "hyresvard": "Evedalum Fastighetsservice AB",
+   "adress": "JÄRNVÄGSGATAN 5"
   },
   "300571": {
    "balkong": null,
-   "uteplats": true
+   "uteplats": true,
+   "hyresvard": "NeoBo",
+   "adress": "Kringelvägen 10A"
   },
   "300570": {
    "balkong": null,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "NeoBo",
+   "adress": "Kungsvägen 114A"
   },
   "300272": {
    "balkong": true,
-   "uteplats": true
+   "uteplats": true,
+   "hyresvard": "GBJ Bostad",
+   "adress": "Merkuriusvägen 19 F"
   },
   "300092": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "NeoBo",
+   "adress": "Kringelvägen 10A"
   },
   "299960": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "GBJ Bostad",
+   "adress": "Vikaholmsallen 2 B"
   },
   "299959": {
    "balkong": null,
-   "uteplats": true
+   "uteplats": true,
+   "hyresvard": "GBJ Bostad",
+   "adress": "Vikaholmsallen 4A"
   },
   "299958": {
    "balkong": true,
-   "uteplats": true
+   "uteplats": true,
+   "hyresvard": "GBJ Bostad",
+   "adress": "Vikaholmsallen 2 E"
   },
   "299957": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "GBJ Bostad",
+   "adress": "Vikaholmsallen 2 B"
   },
   "299528": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "Lansa",
+   "adress": "Linnégatan 22"
   },
   "287889": {
    "balkong": null,
-   "uteplats": true
+   "uteplats": true,
+   "hyresvard": "Lansa",
+   "adress": "Norrtullsgatan 14"
   },
   "297904": {
    "balkong": null,
-   "uteplats": true
+   "uteplats": true,
+   "hyresvard": "Evedalum Fastighetsservice AB",
+   "adress": "VÄXJÖVÄGEN 12"
   },
   "297391": {
    "balkong": null,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "NeoBo",
+   "adress": "Kringelvägen 12B"
   },
   "296731": {
    "balkong": null,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "NeoBo",
+   "adress": "Kungsvägen 122A"
   },
   "286851": {
    "balkong": true,
-   "uteplats": true
+   "uteplats": true,
+   "hyresvard": "Sveaviken PM",
+   "adress": "Anna koskulls gata 2"
   },
   "294203": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "Pure Housing",
+   "adress": "Londonvägen 1D"
   },
   "294202": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "Pure Housing",
+   "adress": "Londonvägen 1F"
   },
   "294201": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "Pure Housing",
+   "adress": "Londonvägen 1F"
   },
   "294197": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "Pure Housing",
+   "adress": "Londonvägen 1F"
   },
   "293666": {
    "balkong": null,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "MJ Bostad",
+   "adress": "Riddaregatan 75"
   },
   "292858": {
    "balkong": null,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "ARC Fastighetspartner AB",
+   "adress": "Vintervägen 2B"
   },
   "292438": {
    "balkong": null,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "ARC Fastighetspartner AB",
+   "adress": "Vintervägen 2B"
   },
   "286837": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "Sveaviken PM",
+   "adress": "Sjöbågen 1"
   },
   "292030": {
    "balkong": null,
-   "uteplats": true
+   "uteplats": true,
+   "hyresvard": "JOT Fastigheter",
+   "adress": "Ljungsbergsgatan 19A"
   },
   "290342": {
    "balkong": null,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "Studentbostäder i Växjö Aktiebolag",
+   "adress": "Stallvägen 24"
   },
   "290878": {
    "balkong": null,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "ARC Fastighetspartner AB",
+   "adress": "Gamla Vägen 17"
   },
   "289756": {
    "balkong": true,
-   "uteplats": true
+   "uteplats": true,
+   "hyresvard": "Haglinds Fastighetsförvaltning AB",
+   "adress": "Sandgärdsgatan 23"
   },
   "284273": {
    "balkong": null,
-   "uteplats": true
+   "uteplats": true,
+   "hyresvard": "GBJ Bostad",
+   "adress": "Vikaholmsallen 2 E"
   },
   "288995": {
    "balkong": null,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "NeoBo",
+   "adress": "Kringelvägen 6A"
   },
   "285403": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "NeoBo",
+   "adress": "Kungsvägen 124C"
   },
   "283586": {
    "balkong": null,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "Studentbostäder i Växjö Aktiebolag",
+   "adress": "Stallvägen 28"
   },
   "283589": {
    "balkong": null,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "Studentbostäder i Växjö Aktiebolag",
+   "adress": "Stallvägen 32"
   },
   "283583": {
    "balkong": null,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "Studentbostäder i Växjö Aktiebolag",
+   "adress": "Stallvägen 20"
   },
   "283358": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "Sveaviken PM",
+   "adress": "Björksätravägen 5AB"
   },
   "277923": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "JOT Fastigheter",
+   "adress": "Läkarvägen 2C"
   },
   "280311": {
    "balkong": null,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "Sveaviken PM",
+   "adress": "Anna koskulls gata 1G"
   },
   "278504": {
    "balkong": null,
-   "uteplats": true
+   "uteplats": true,
+   "hyresvard": "Stibix AB",
+   "adress": "Pressarevägen 4"
   },
   "277338": {
    "balkong": null,
-   "uteplats": true
+   "uteplats": true,
+   "hyresvard": "Haglinds Fastighetsförvaltning AB",
+   "adress": "Båtsmanstorget 1"
   },
   "276661": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "Sveaviken PM",
+   "adress": "Anna koskulls gata 1G"
   },
   "276569": {
    "balkong": true,
-   "uteplats": true
+   "uteplats": true,
+   "hyresvard": "JOT Fastigheter",
+   "adress": "Läkarvägen 2D"
   },
   "273070": {
    "balkong": null,
-   "uteplats": true
+   "uteplats": true,
+   "hyresvard": "Klimatventilation i Växjö Aktiebolag",
+   "adress": "Gamla Norrvägen 28"
   },
   "267860": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "Lennartssons El och Fastighetsservice Aktiebolag",
+   "adress": "Centrumgatan 6B"
   },
   "267846": {
    "balkong": null,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "Lennartssons El och Fastighetsservice Aktiebolag",
+   "adress": "Köpmannagatan 25"
   },
   "144811": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "P&E Fastighetspartner AB",
+   "adress": "Mörners väg 64E"
   },
   "144807": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "P&E Fastighetspartner AB",
+   "adress": "Mörners väg 64B"
   },
   "144906": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "P&E Fastighetspartner AB",
+   "adress": "Mörners väg 64J"
   },
   "144805": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "P&E Fastighetspartner AB",
+   "adress": "Mörners väg 64J"
   },
   "144775": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "P&E Fastighetspartner AB",
+   "adress": "Mörners väg 64E"
   },
   "94130": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "SBB",
+   "adress": "Vintervägen 2 B"
   },
   "94131": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "SBB",
+   "adress": "Vintervägen 2 B"
   },
   "94132": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "SBB",
+   "adress": "Vintervägen 2 B"
   },
   "94133": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "SBB",
+   "adress": "Vintervägen 2 B"
   },
   "94134": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "SBB",
+   "adress": "Vintervägen 2 B"
   },
   "94135": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "SBB",
+   "adress": "Vintervägen 2 B"
   },
   "94136": {
    "balkong": true,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "SBB",
+   "adress": "Vintervägen 2 B"
   },
   "94123": {
    "balkong": null,
-   "uteplats": null
+   "uteplats": null,
+   "hyresvard": "SBB",
+   "adress": "Vintervägen 2 B"
   }
  }
 }

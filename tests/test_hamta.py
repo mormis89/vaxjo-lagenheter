@@ -79,3 +79,32 @@ def test_momentum_hamtar_inte_om_kanda_objekt_utanfor_kommunen():
     assert klient.detaljer == ["vaxjo"]
     assert [a["id"] for a in ut] == ["k2a:vaxjo"]
     assert "gavle" in cache.rensad()  # minns att det ligger utanför, så att det inte slås upp nästa gång
+
+
+def test_uppgift_som_forsvinner_ger_varning_tills_den_ar_tillbaka():
+    st = {}
+    med = [{"adress": "A 1", "hyra": 5000}] * 4
+    utan = [{"adress": "A 1", "hyra": None}] * 4
+    assert hamta.tappade_falt(st, med) == []
+    assert hamta.tappade_falt(st, utan) == ["hyra"] and hamta.tappade_falt(st, utan) == ["hyra"]
+    assert hamta.tappade_falt(st, med) == []
+
+
+def test_sparrsida_och_teckenkodning(monkeypatch):
+    import pytest
+    from vaxjo.natverk import HamtFel, Klient
+
+    class Svar:
+        status_code, encoding, headers = 200, "ISO-8859-1", {"Content-Type": "text/html"}
+        innehall = "Lägenheter".encode()
+
+        @property
+        def text(self):
+            return self.innehall.decode(self.encoding)
+
+    klient = Klient(paus=0)
+    monkeypatch.setattr(klient, "hamta", lambda metod, url, **kw: Svar())
+    assert klient.text("https://x") == "Lägenheter"
+    Svar.innehall = b"<title>One moment, please...</title>"
+    with pytest.raises(HamtFel):
+        klient.text("https://x")

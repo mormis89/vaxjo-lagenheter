@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-24T20:54:31+00:00",
+ "hamtad": "2026-12-24T22:17:35+00:00",
  "annonser": [
   {
    "id": "homeq:301421",
@@ -19,7 +19,7 @@
    "lat": 56.8974283,
    "lon": 14.8031001,
    "privat": null,
-   "balkong": true,
+   "balkong": null,
    "uteplats": null
   },
   {
@@ -130,7 +130,7 @@
   {
    "id": "homeq:301001",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "MJ Bostad",
    "typ": "bostad",
    "adress": "Viktor Rydbergsgatan 23",
    "omrade": null,
@@ -151,7 +151,7 @@
   {
    "id": "homeq:301000",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "MJ Bostad",
    "typ": "bostad",
    "adress": "Viktor Rydbergsgatan 23",
    "omrade": null,
@@ -172,7 +172,7 @@
   {
    "id": "homeq:300996",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "MJ Bostad",
    "typ": "bostad",
    "adress": "Frejagatan 3B",
    "omrade": null,
@@ -193,7 +193,7 @@
   {
    "id": "homeq:300646",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "Evedalum",
    "typ": "bostad",
    "adress": "JÄRNVÄGSGATAN 5",
    "omrade": null,
@@ -424,7 +424,7 @@
   {
    "id": "homeq:297904",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "Evedalum",
    "typ": "bostad",
    "adress": "VÄXJÖVÄGEN 12",
    "omrade": null,
@@ -592,7 +592,7 @@
   {
    "id": "homeq:293666",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "MJ Bostad",
    "typ": "bostad",
    "adress": "Riddaregatan 75",
    "omrade": null,
@@ -697,7 +697,7 @@
   {
    "id": "homeq:290342",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "Stubor",
    "typ": "student",
    "adress": "Stallvägen 24",
    "omrade": null,
@@ -823,7 +823,7 @@
   {
    "id": "homeq:283586",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "Stubor",
    "typ": "student",
    "adress": "Stallvägen 28",
    "omrade": null,
@@ -844,7 +844,7 @@
   {
    "id": "homeq:283589",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "Stubor",
    "typ": "ungdom",
    "adress": "Stallvägen 32",
    "omrade": null,
@@ -865,7 +865,7 @@
   {
    "id": "homeq:283583",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "Stubor",
    "typ": "ungdom",
    "adress": "Stallvägen 20",
    "omrade": null,
@@ -949,7 +949,7 @@
   {
    "id": "homeq:278504",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "Stibix AB",
    "typ": "bostad",
    "adress": "Pressarevägen 4",
    "omrade": null,
@@ -1033,7 +1033,7 @@
   {
    "id": "homeq:273070",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "Klimatventilation i Växjö Aktiebolag",
    "typ": "bostad",
    "adress": "Gamla Norrvägen 28",
    "omrade": null,
@@ -1054,7 +1054,7 @@
   {
    "id": "homeq:267860",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "Lennartssons El och Fastighetsservice Aktiebolag",
    "typ": "bostad",
    "adress": "Centrumgatan 6B",
    "omrade": null,
@@ -1075,7 +1075,7 @@
   {
    "id": "homeq:267846",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "Lennartssons El och Fastighetsservice Aktiebolag",
    "typ": "bostad",
    "adress": "Köpmannagatan 25",
    "omrade": null,
@@ -1201,9 +1201,9 @@
   {
    "id": "homeq:94130",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "SBB",
    "typ": "bostad",
-   "adress": null,
+   "adress": "Vintervägen 2 B",
    "omrade": null,
    "ort": "Växjö",
    "lgh_nr": null,
@@ -1222,9 +1222,9 @@
   {
    "id": "homeq:94131",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "SBB",
    "typ": "bostad",
-   "adress": null,
+   "adress": "Vintervägen 2 B",
    "omrade": null,
    "ort": "Växjö",
    "lgh_nr": null,
@@ -1243,9 +1243,9 @@
   {
    "id": "homeq:94132",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "SBB",
    "typ": "bostad",
-   "adress": null,
+   "adress": "Vintervägen 2 B",
    "omrade": null,
    "ort": "Växjö",
    "lgh_nr": null,
@@ -1264,9 +1264,9 @@
   {
    "id": "homeq:94133",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "SBB",
    "typ": "bostad",
-   "adress": null,
+   "adress": "Vintervägen 2 B",
    "omrade": null,
    "ort": "Växjö",
    "lgh_nr": null,
@@ -1285,9 +1285,9 @@
   {
    "id": "homeq:94134",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "SBB",
    "typ": "bostad",
-   "adress": null,
+   "adress": "Vintervägen 2 B",
    "omrade": null,
    "ort": "Växjö",
    "lgh_nr": null,
@@ -1306,9 +1306,9 @@
   {
    "id": "homeq:94135",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "SBB",
    "typ": "bostad",
-   "adress": null,
+   "adress": "Vintervägen 2 B",
    "omrade": null,
    "ort": "Växjö",
    "lgh_nr": null,
@@ -1327,9 +1327,9 @@
   {
    "id": "homeq:94136",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "SBB",
    "typ": "bostad",
-   "adress": null,
+   "adress": "Vintervägen 2 B",
    "omrade": null,
    "ort": "Växjö",
    "lgh_nr": null,
@@ -1348,9 +1348,9 @@
   {
    "id": "homeq:94123",
    "kalla": "homeq",
-   "hyresvard": null,
+   "hyresvard": "SBB",
    "typ": "bostad",
-   "adress": null,
+   "adress": "Vintervägen 2 B",
    "omrade": null,
    "ort": "Växjö",
    "lgh_nr": null,

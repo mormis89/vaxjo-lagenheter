@@ -74,7 +74,7 @@ def test_position_fran_geokodning():
 
 def test_gatulage():
     from datetime import date
-    from vaxjo.geokod import behover_uppslag, gatunamn, godkand_gata, nyckel
+    from vaxjo.geokod import CACHE_VERSION, behover_uppslag, gatunamn, godkand_gata, nyckel
     from vaxjo.sla_ihop import fyll_position
     omrade = {"min_lat": 56.5, "max_lat": 57.3, "min_lng": 14.2, "max_lng": 15.4}
     assert gatunamn("Nydalavägen 24 B") == "Nydalavägen" and gatunamn("Sven Baelters Väg 3") == "Sven Baelters Väg"
@@ -88,8 +88,8 @@ def test_gatulage():
     assert not behover_uppslag({"lat": 1, "precision": "hus", "datum": "2026-01-01"}, idag)
     assert not behover_uppslag({"lat": 1, "datum": "2026-01-01"}, idag)                     # gammal exakt post
     assert behover_uppslag({"lat": None, "datum": "2027-01-09"}, idag)                     # före gatuläget
-    assert not behover_uppslag({"lat": 1, "precision": "gata", "datum": "2027-01-01", "v": 2}, idag)
-    assert behover_uppslag({"lat": 1, "precision": "gata", "datum": "2026-12-01", "v": 2}, idag)   # försök exakt igen
+    assert not behover_uppslag({"lat": 1, "precision": "gata", "datum": "2027-01-01", "v": CACHE_VERSION}, idag)
+    assert behover_uppslag({"lat": 1, "precision": "gata", "datum": "2026-12-01", "v": CACHE_VERSION}, idag)   # försök exakt igen
     assert behover_uppslag({"lat": 1, "precision": "gata", "datum": "2027-01-09"}, idag)   # kommunen ej provad
     a = [{"adress": "Nydalavägen 24 B", "ort": "Växjö", "lat": None, "lon": None},
          {"adress": "X 1", "ort": "Växjö", "lat": 56.9, "lon": 14.8},
@@ -157,3 +157,40 @@ def test_minne_annons_som_kommer_tillbaka_ar_inte_ny():
     assert {a["id"]: a["forst_sedd"] for a in ut} == {"a:1": "2026-12-01", "a:2": "2026-12-24"}
     assert minns_forst_sedd(minne, ut, "2026-12-24") == {   # a:9 är för gammal och glöms
         "a:1": ["2026-12-01", "2026-12-24"], "a:2": ["2026-12-24", "2026-12-24"]}
+
+
+def test_kommunpunkt_gatunamn_pa_flera_orter():
+    """"Movägen | Braås" i registret: annonsens ort måste stämma, annars gissar vi inte."""
+    from vaxjo.geokod import sla_upp_kommun
+
+    class Klient:
+        def json(self, url, params):
+            assert "'Movägen | %'" in params["where"]
+            return {"features": [{"attributes": {"STREETNAME": "Movägen | Braås", "CITY": "Braås"},
+                                  "geometry": {"x": 15.05, "y": 57.06}}]}
+
+    assert sla_upp_kommun(Klient(), "Movägen 42", "Braås")["precision"] == "hus"
+    assert sla_upp_kommun(Klient(), "Movägen 42", "Växjö") is None
+
+
+def test_larm_forst_efter_tva_korningar():
+    from vaxjo.larm import larmtext
+    cfg = {"kallor": [{"id": "a", "namn": "A", "plattform": "x"}, {"id": "e", "namn": "E", "plattform": "bevakning"}]}
+    fel = {"fel": "HTTP 500", "fel_i_rad": 1}
+    assert larmtext(cfg, {"a": fel}) == ""                     # går oftast över till nästa körning
+    assert larmtext(cfg, {"e": fel}).startswith("<!-- kallor: e -->\n")
+    text = larmtext(cfg, {"a": {"fel": "HTTP 500", "fel_i_rad": 2}, "e": {"varning": "Läste 3 av 9", "varning_i_rad": 2}})
+    assert text.startswith("<!-- kallor: a e -->\n") and "Läste 3 av 9" in text
+
+
+def test_manga_utgangna_annonser_larmar():
+    from vaxjo.larm import problem
+    from vaxjo.sla_ihop import rakna_utgangna
+    lista = [an("a", i, sista_ansokan="2026-12-23" if i < 4 else "2026-12-30") for i in range(20)]
+    st = {}
+    rakna_utgangna(st, lista, "2026-12-24")
+    assert problem({}, st) == []
+    rakna_utgangna(st, lista, "2026-12-24")
+    assert st["utgangna"] == 4 and len(problem({}, st)) == 1
+    rakna_utgangna(st, lista[4:], "2026-12-24")
+    assert problem({}, st) == []

@@ -89,19 +89,22 @@ def projektannonser(projekt: dict, svar: dict) -> list[dict]:
     return ut
 
 
-def tolka_detalj(svar) -> dict:
-    """Balkong och uteplats finns bara på objektet, inte i söklistan."""
-    def finns(o, nyckel: str) -> bool:
-        if isinstance(o, dict):
-            return o.get(nyckel) is True or any(finns(v, nyckel) for v in o.values())
-        return isinstance(o, list) and any(finns(v, nyckel) for v in o)
-
-    return {"balkong": finns(svar, "has_balcony") or None, "uteplats": finns(svar, "has_patio") or None}
+def tolka_detalj(svar, kanda: set[str] | frozenset = frozenset()) -> dict:
+    """Uppgifter som bara finns på objektet, inte i söklistan. Hyresvärden kan vara en privatperson,
+    så namnet sparas bara när det tydligt är ett bolag."""
+    o = (svar or {}).get("object_ad") or {}
+    vard = rensa(o.get("landlord_company"))
+    return {
+        "balkong": o.get("has_balcony") is True or None, "uteplats": o.get("has_patio") is True or None,
+        "hyresvard": vard if ar_bolag(vard) or vard in kanda else None,
+        "adress": rensa(f"{o.get('street') or ''} {o.get('street_number') or ''}") or None,
+    }
 
 
 def hamta(klient, kalla: dict, cache: dict, i_kommunen) -> list[dict]:
+    kanda = set(kalla.get("kanda_bolag", []))
     try:
-        namn = vardnamn(klient.json(VARDAR), set(kalla.get("kanda_bolag", [])))
+        namn = vardnamn(klient.json(VARDAR), kanda)
     except Exception:  # noqa: BLE001 – namnen är bara ett tillägg; använd förra körningens
         namn = cache.get("vardnamn", {})
     resultat, sida = [], 1
@@ -112,6 +115,10 @@ def hamta(klient, kalla: dict, cache: dict, i_kommunen) -> list[dict]:
         if not svar.get("results") or len(resultat) >= svar.get("total_hits", 0) or sida >= 20:
             break
         sida += 1
+    unika = {(r.get("type"), r.get("id")): r for r in resultat}
+    if len(unika) < svar.get("total_hits", 0):
+        klient.varna(f"Fick {len(unika)} av {svar['total_hits']} annonser i området")
+    resultat = list(unika.values())
     kommun = kalla.get("kommun", "Växjö")
     for p in [r for r in resultat if r.get("type") == "project"]:
         if rensa(p.get("municipality")) == kommun and p.get("active_ads"):
@@ -121,13 +128,17 @@ def hamta(klient, kalla: dict, cache: dict, i_kommunen) -> list[dict]:
     fel_i_rad = 0
     for a in ut:
         oid = a["id"].split(":", 1)[1]
-        if oid not in detaljer and fel_i_rad < 3:
+        if "adress" not in detaljer.get(oid, {}) and fel_i_rad < 3:
             try:
-                detaljer[oid] = tolka_detalj(klient.json(OBJEKT.format(oid)))
+                detaljer[oid] = tolka_detalj(klient.json(OBJEKT.format(oid)), kanda)
                 fel_i_rad = 0
             except (HamtFel, ValueError):  # tillägg: annonsen visas ändå, utan uppgiften
                 fel_i_rad += 1
-        a.update(detaljer.get(oid, {}))
+        det = detaljer.get(oid, {})
+        a.update(balkong=det.get("balkong"), uteplats=det.get("uteplats"))
+        a["adress"] = a["adress"] or det.get("adress")
+        vard = a["hyresvard"] or det.get("hyresvard")
+        a["hyresvard"] = (kalla.get("bolagsnamn") or {}).get(vard, vard)
     sedda = {a["id"].split(":", 1)[1] for a in ut}
     cache["objekt"] = {k: v for k, v in detaljer.items() if k in sedda}
     # Spara bara namnen som faktiskt används i kommunen.

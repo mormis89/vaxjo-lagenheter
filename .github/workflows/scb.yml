@@ -57,3 +57,10 @@ jobs:
       contents: read
       pages: write
       id-token: write
+
+  larma:
+    needs: [scb, publicera]
+    if: failure()
+    uses: ./.github/workflows/larma.yml
+    permissions:
+      issues: write

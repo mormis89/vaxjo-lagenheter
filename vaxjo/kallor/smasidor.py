@@ -9,6 +9,22 @@ from bs4 import BeautifulSoup
 from ..modell import annons, heltal, iso_datum, rensa, rum, tal
 
 
+def las_lista(klient, kalla: dict, tolka) -> list[dict]:
+    """Hämtar listsidan och kontrollerar att det är rätt sida, så att en ombyggd sida inte tolkas som
+    "inget ledigt". `sidtext` ska alltid finnas på sidan; `radtext` står en gång per bostadsannons."""
+    html_text = klient.text(kalla["lista"])
+    text = rensa(BeautifulSoup(html_text, "html.parser").get_text(" "))
+    if kalla.get("sidtext") and kalla["sidtext"] not in text:
+        raise RuntimeError(f"Hittar inte texten {kalla['sidtext']!r} – sidan har nog gjorts om")
+    ut = tolka(html_text, kalla)
+    vantat = text.count(kalla["radtext"]) if kalla.get("radtext") else 0
+    if vantat and not ut:
+        raise RuntimeError(f"Sidan verkar ha {vantat} annonser men ingen gick att läsa")
+    if len(ut) < vantat:
+        klient.varna(f"Läste {len(ut)} av {vantat} annonser")
+    return ut
+
+
 # ---------- SBS Student (WordPress, ?paged=N) ----------
 def tolka_sbs(html_text: str, kalla: dict) -> list[dict]:
     ut = []
@@ -66,7 +82,7 @@ def tolka_famera(html_text: str, kalla: dict) -> list[dict]:
 
 
 def hamta_famera(klient, kalla, cache, i_kommunen):
-    return [a for a in tolka_famera(klient.text(kalla["lista"]), kalla) if i_kommunen(a["ort"])]
+    return [a for a in las_lista(klient, kalla, tolka_famera) if i_kommunen(a["ort"])]
 
 
 # ---------- Nordic Care (egen sida, alla annonser på en sida) ----------
@@ -99,7 +115,7 @@ def tolka_nordiccare(html_text: str, kalla: dict) -> list[dict]:
 
 
 def hamta_nordiccare(klient, kalla, cache, i_kommunen):
-    return [a for a in tolka_nordiccare(klient.text(kalla["lista"]), kalla) if i_kommunen(a["ort"])]
+    return [a for a in las_lista(klient, kalla, tolka_nordiccare) if i_kommunen(a["ort"])]
 
 
 # ---------- Batten (WordPress, alla lediga på en sida) ----------
@@ -143,7 +159,7 @@ def tolka_batten(html_text: str, kalla: dict) -> list[dict]:
 
 
 def hamta_batten(klient, kalla, cache, i_kommunen):
-    return [a for a in tolka_batten(klient.text(kalla["lista"]), kalla) if i_kommunen(a["ort"])]
+    return [a for a in las_lista(klient, kalla, tolka_batten) if i_kommunen(a["ort"])]
 
 
 # ---------- Värendshem (WordPress-kort; gatuadressen står bara på detaljsidan) ----------
@@ -185,7 +201,7 @@ def varendshem_adress(html_text: str) -> str | None:
 
 def hamta_varendshem(klient, kalla, cache, i_kommunen):
     ut = []
-    for a in tolka_varendshem(klient.text(kalla["lista"]), kalla):
+    for a in las_lista(klient, kalla, tolka_varendshem):
         if a["id"] not in cache:
             cache[a["id"]] = {"adress": varendshem_adress(klient.text(a["url"]))}
         a["adress"] = cache[a["id"]]["adress"]
@@ -202,14 +218,19 @@ def tolka_rappe(inlagg: list[dict], kalla: dict) -> list[dict]:
         titel = rensa(BeautifulSoup(p["title"]["rendered"], "html.parser").get_text())
         text = rensa(BeautifulSoup(p["content"]["rendered"], "html.parser").get_text(" "))
         adr = re.match(r"([A-ZÅÄÖ][\wåäöÅÄÖ ]+? \d+ ?[A-Za-z]?)\s*,", text)
-        hyra = re.search(r"Hyra:?\s*(\d[\d ]*)\s*kr", text, re.I)
+        gata = GATA.search(text)
+        adress = adr.group(1) if adr else f"{gata[1]} {gata[2]}" if gata else titel
+        hyra = re.search(r"\bHyran?(?: är)?:?\s*(\d[\d ]*)\s*kr", text, re.I)
+        m_rum = re.search(r"består av (\d(?:,5)?) rum och kök", text)
+        inflytt = re.search(r"Inflyttning (\d\d)(\d\d)(\d\d)\b", text)
         yta = re.search(r"(\d+(?:[.,]\d+)?)\s*m(?:2|²)", titel + " " + text)
         ort = re.search(r",\s*(Växjö|Braås|Rottne|Gemla|Lammhult|Ingelstad|Åby|Åryd)\b", text)
         ut.append(annons(
             id=f"{kalla['id']}:{p['id']}", kalla=kalla["id"], hyresvard=kalla["hyresvard"], typ="bostad",
-            adress=adr.group(1) if adr else titel, ort=ort.group(1) if ort else None,
-            rum=rum(titel), yta=tal(yta.group(1)) if yta else None,
-            hyra=heltal(hyra.group(1)) if hyra else None, url=p.get("link"),
+            adress=adress, ort=ort.group(1) if ort else None,
+            rum=rum(titel) or (tal(m_rum[1]) if m_rum else None), yta=tal(yta.group(1)) if yta else None,
+            hyra=heltal(hyra.group(1)) if hyra else None,
+            inflytt=iso_datum(f"20{inflytt[1]}-{inflytt[2]}-{inflytt[3]}") if inflytt else None, url=p.get("link"),
         ))
     return ut
 
@@ -247,7 +268,7 @@ def tolka_cartagena(html_text: str, kalla: dict) -> list[dict]:
 
 
 def hamta_cartagena(klient, kalla, cache, i_kommunen):
-    return [a for a in tolka_cartagena(klient.text(kalla["lista"]), kalla) if i_kommunen(a["ort"])]
+    return [a for a in las_lista(klient, kalla, tolka_cartagena) if i_kommunen(a["ort"])]
 
 
 # ---------- Sundberg Fastigheter (egen sida, en artikel per ledigt objekt; bara Växjö city) ----------
@@ -269,7 +290,7 @@ def tolka_sundberg(html_text: str, kalla: dict) -> list[dict]:
 
 
 def hamta_sundberg(klient, kalla, cache, i_kommunen):
-    return [a for a in tolka_sundberg(klient.text(kalla["lista"]), kalla) if i_kommunen(a["ort"])]
+    return [a for a in las_lista(klient, kalla, tolka_sundberg) if i_kommunen(a["ort"])]
 
 
 # ---------- Hyreshuset (startsidan: en rubrik per hus och en rad "4a på 89 kvm • …") ----------
@@ -309,7 +330,7 @@ def tolka_hyreshuset(html_text: str, kalla: dict) -> list[dict]:
 
 
 def hamta_hyreshuset(klient, kalla, cache, i_kommunen):
-    return [a for a in tolka_hyreshuset(klient.text(kalla["lista"]), kalla) if i_kommunen(a["ort"])]
+    return [a for a in las_lista(klient, kalla, tolka_hyreshuset) if i_kommunen(a["ort"])]
 
 
 # ---------- HSB (kommunens hyresrättssida; ett kort per ledig lägenhet) ----------
@@ -351,7 +372,7 @@ def tolka_hsb(html_text: str, kalla: dict) -> list[dict]:
 
 
 def hamta_hsb(klient, kalla, cache, i_kommunen):
-    return [a for a in tolka_hsb(klient.text(kalla["lista"]), kalla) if i_kommunen(a["ort"])]
+    return [a for a in las_lista(klient, kalla, tolka_hsb) if i_kommunen(a["ort"])]
 
 
 # ---------- Evedalum (öppet Sanity-API bakom evedalum.se) ----------
@@ -412,7 +433,7 @@ def tolka_axcell(html_text: str, kalla: dict) -> list[dict]:
 
 
 def hamta_axcell(klient, kalla, cache, i_kommunen):
-    return [a for a in tolka_axcell(klient.text(kalla["lista"]), kalla) if i_kommunen(a["ort"])]
+    return [a for a in las_lista(klient, kalla, tolka_axcell) if i_kommunen(a["ort"])]
 
 
 # ---------- Haglinds (egen sida; bostäderna har ett eget avsnitt, bara centrala Växjö) ----------
@@ -433,7 +454,7 @@ def tolka_haglinds(html_text: str, kalla: dict) -> list[dict]:
 
 
 def hamta_haglinds(klient, kalla, cache, i_kommunen):
-    return [a for a in tolka_haglinds(klient.text(kalla["lista"]), kalla) if i_kommunen(a["ort"])]
+    return [a for a in las_lista(klient, kalla, tolka_haglinds) if i_kommunen(a["ort"])]
 
 
 # ---------- Bevakning: sidor utan något exempel på hur en annons ser ut ----------

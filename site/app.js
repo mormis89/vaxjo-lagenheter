@@ -46,8 +46,14 @@ function passar(a, f) {
   if (Number(f.hyra) > 0 && (a.hyra === null || a.hyra > Number(f.hyra))) return false;
   if (Number(f.yta_min) > 0 && (a.yta === null || a.yta < Number(f.yta_min))) return false;
   if (Number(f.yta_max) > 0 && (a.yta === null || a.yta > Number(f.yta_max))) return false;
-  const sok = (f.sok || "").trim().toLowerCase();
-  return !sok || [a.adress, a.omrade, a.ort, a.hyresvard, ...a.kallor.map((k) => k.namn)].join(" ").toLowerCase().includes(sok);
+  return matchar(a, f.sok);
+}
+
+// Alla ord ska finnas med, i valfri ordning ("kungsvägen växjö"). "2 b" hittar även "2B".
+function matchar(a, sok) {
+  const ihop = (s) => s.toLowerCase().replace(/(\d) +(?=[a-zåäö]( |$))/g, "$1").replace(/\s+/g, " ").trim();
+  const text = ihop([a.adress, a.omrade, a.ort, a.hyresvard, a.privat ? "Privat uthyrare" : "", ...a.kallor.map((k) => k.namn)].filter(Boolean).join(" · "));
+  return ihop(sok || "").split(" ").every((ord) => text.includes(ord));
 }
 
 function filtrera() {
@@ -442,6 +448,8 @@ async function start() {
   $("#uppdaterad").textContent = data.uppdaterad
     ? `Senast uppdaterad ${new Date(data.uppdaterad).toLocaleString("sv-SE", { dateStyle: "medium", timeStyle: "short" })}`
     : "Inte uppdaterad än.";
+  // Hämtningen går var tredje timme på dagen. Ett dygn utan nytt betyder att något har stannat.
+  if (data.uppdaterad && Date.now() - new Date(data.uppdaterad) > 24 * 3600e3) $("#uppdaterad").textContent += " – uppdateringen har stannat, så annonser kan vara gamla";
   sifferrutor();
   tipsruta();
   kontaktruta();
