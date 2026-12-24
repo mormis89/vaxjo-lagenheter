@@ -6,7 +6,7 @@ from urllib.parse import quote, urljoin
 
 from bs4 import BeautifulSoup
 
-from ..modell import annons, heltal, iso_datum, rensa, rum, tal
+from ..modell import annons, delad, heltal, iso_datum, rensa, rum, tal
 
 
 def las_lista(klient, kalla: dict, tolka) -> list[dict]:
@@ -37,7 +37,7 @@ def tolka_sbs(html_text: str, kalla: dict) -> list[dict]:
         url = kort.get("href")
         ut.append(annons(
             id=f"{kalla['id']}:{url.rstrip('/').rsplit('/', 1)[-1]}", kalla=kalla["id"],
-            hyresvard=kalla["hyresvard"], typ="student",
+            hyresvard=kalla["hyresvard"], typ="student", delad=delad(" ".join(detaljer)),
             adress=adress or None, ort=rensa(stad.get_text()) if stad else None, lgh_nr=lgh or None,
             hyra=heltal(next((d for d in detaljer if "kr" in d), None)),
             yta=tal(next((d for d in detaljer if "m²" in d), None)),

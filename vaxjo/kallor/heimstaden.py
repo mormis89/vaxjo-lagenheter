@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from urllib.parse import quote
 
-from ..modell import annons, heltal, iso_datum, ort_och_omrade, rum, stor_bokstav, tal
+from ..modell import annons, delad, heltal, iso_datum, ort_och_omrade, rum, stor_bokstav, tal
 
 SOK = (
     "https://heimstaden.com/se/wp-admin/admin-ajax.php?action=hose_search&query_string="
@@ -20,6 +20,7 @@ def tolka(svar: dict, kalla: dict, typ: str = "bostad") -> list[dict]:
             adress=o.get("street_address"), omrade=omrade, ort=stor_bokstav(o.get("city")),
             lgh_nr=o.get("flat_number") or None,
             rum=rum(o.get("rooms")) or tal(o.get("rooms_value")),
+            delad=delad(o.get("rooms")),
             yta=tal(o.get("size_main")), hyra=heltal(o.get("rental_cost")),
             inflytt=iso_datum(o.get("available_from_date")),
             url=o.get("permalink"),

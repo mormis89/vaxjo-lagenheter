@@ -52,7 +52,7 @@ function passar(a, f) {
 // Alla ord ska finnas med, i valfri ordning ("kungsvägen växjö"). "2 b" hittar även "2B".
 function matchar(a, sok) {
   const ihop = (s) => s.toLowerCase().replace(/(\d) +(?=[a-zåäö]( |$))/g, "$1").replace(/\s+/g, " ").trim();
-  const text = ihop([a.adress, a.omrade, a.ort, a.hyresvard, a.privat ? "Privat uthyrare" : "", ...a.kallor.map((k) => k.namn)].filter(Boolean).join(" · "));
+  const text = ihop([a.adress, a.omrade, a.ort, a.hyresvard, a.privat ? "Privat uthyrare" : "", a.delad ? "Delad lägenhet" : "", ...a.kallor.map((k) => k.namn)].filter(Boolean).join(" · "));
   return ihop(sok || "").split(" ").every((ord) => text.includes(ord));
 }
 
@@ -84,6 +84,7 @@ function annonsHtml(a) {
   if (a.forst_sedd && a.forst_sedd > SPARNING_START && dagarSedan(a.forst_sedd) <= 2) etiketter.push('<span class="etikett ny">Ny</span>');
   if (a.forst_sedd) etiketter.push(`<span class="etikett alder" title="Dagen då annonsen först kom in på den här sidan">Tillagd ${a.forst_sedd === idag() ? "idag" : esc(datum(a.forst_sedd))}</span>`);
   etiketter.push(`<span class="etikett">${esc(TYPNAMN[a.typ] || a.typ)}</span>`);
+  if (a.delad) etiketter.push('<span class="etikett privat" title="Du hyr ett eget rum och delar kök eller badrum med andra.">Delad lägenhet</span>');
   if (a.privat) etiketter.push('<span class="etikett privat" title="Uthyraren är inte registrerad som bolag hos Qasa. Kan vara en privatperson (ofta andrahand eller tidsbegränsat) eller ett mindre bolag.">Privat uthyrare</span>');
   etiketter.push(`<span class="etikett">via ${esc(a.kallor[0].namn)}</span>`);
   if (harPos(a)) etiketter.push(`<button type="button" class="visapakarta" data-id="${esc(a.id)}">${a.lage === "gata" ? "Visa gatan på kartan" : "Visa på kartan"}</button>`);
@@ -208,7 +209,7 @@ function kartRad(a) {
   const titel = esc(a.adress || "Adress saknas");
   const fakta = [eller(a.hyra, (v) => tal(v) + " kr"), eller(a.rum, (v) => tal(v) + " rum"), eller(a.yta, (v) => tal(v) + " m²")].join(" · ");
   return `<li>${url ? `<a href="${esc(url)}" rel="noopener" target="_blank">${titel}</a>` : titel}<br>
-    <small>${fakta}<br>${esc(a.hyresvard || (a.privat ? "Privat uthyrare" : "Hyresvärd saknas"))} · ${esc(TYPNAMN[a.typ] || a.typ)}</small><br>
+    <small>${fakta}<br>${esc(a.hyresvard || (a.privat ? "Privat uthyrare" : "Hyresvärd saknas"))} · ${esc(TYPNAMN[a.typ] || a.typ)}${a.delad ? " · Delad lägenhet" : ""}</small><br>
     ${a.lage === "gata" ? '<small class="ungefar-text">Ungefärligt läge – bara gatan är känd</small><br>' : ""}
     <button type="button" data-visa="${esc(a.id)}">Visa i listan</button></li>`;
 }

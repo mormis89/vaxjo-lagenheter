@@ -72,8 +72,11 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
   kontroll(antal === data.annonser.length, `${namn}: visar ${antal} annonser, datafilen har ${data.annonser.length}`);
   kontroll(/\d+ av \d+/.test(await sida.textContent("#antal")), `${namn}: antalstexten saknas`);
   if (antalPrivata) {
-    kontroll((await sida.locator(".etikett.privat").count()) === antalPrivata, `${namn}: privata saknar etikett`);
+    kontroll((await sida.locator(".etikett.privat", { hasText: "Privat uthyrare" }).count()) === antalPrivata, `${namn}: privata saknar etikett`);
   }
+
+  kontroll((await sida.locator(".etikett", { hasText: "Delad lägenhet" }).count()) === data.annonser.filter((a) => a.delad).length,
+    `${namn}: delade lägenheter saknar etikett`);
 
   if (data.annonser.length) {
     kontroll(await sida.isHidden("#rensa"), `${namn}: "Rensa filter" syns utan filter`);

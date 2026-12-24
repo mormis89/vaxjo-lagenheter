@@ -13,6 +13,7 @@ FALT = (
     "id", "kalla", "hyresvard", "typ", "adress", "omrade", "ort", "lgh_nr",
     "rum", "yta", "hyra", "inflytt", "sista_ansokan", "url", "lat", "lon",
     "privat",   # True = uthyraren är inte registrerad som bolag i portalen (Qasa); annars None
+    "delad",   # True = källan säger att man hyr ett rum och delar kök eller badrum; annars None
     "balkong", "uteplats",   # True = källan anger det i sina egenskaper; annars None (fritext tolkas inte)
 )
 TYPER = ("bostad", "student", "ungdom", "senior", "poangfritt", "trygghet")
@@ -80,6 +81,11 @@ def rum(text) -> float | None:
         return None
     m = re.search(r"(\d+(?:[.,]5)?)\s*(?:rum|rok|rk|r\.?o\.?k|:a)", rensa(str(text)), re.I)
     return float(m.group(1).replace(",", ".")) if m else None
+
+
+def delad(rumstext) -> bool | None:
+    """Källans egen rumsbeteckning: 'Del i triplett lägenhet' (Vidingehem), 'Co-Living' (Heimstaden), 'Korridor' (SBS)."""
+    return bool(re.search(r"\bdel i\b|co-?living|korridor", rensa(str(rumstext or "")), re.I)) or None
 
 
 def iso_datum(varde) -> str | None:

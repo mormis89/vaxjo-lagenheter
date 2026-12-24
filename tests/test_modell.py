@@ -1,6 +1,6 @@
 import pytest
 
-from vaxjo.modell import annons, detalj_inaktuell, iso_datum, ort_och_omrade, rum, stor_bokstav, tal
+from vaxjo.modell import annons, delad, detalj_inaktuell, iso_datum, ort_och_omrade, rum, stor_bokstav, tal
 
 
 def test_tal():
@@ -54,3 +54,10 @@ def test_detalj_hamtas_igen_nar_ansokan_forlangts():
     assert detalj_inaktuell(post, "2026-12-25")          # värden kan ha förlängt tiden
     assert detalj_inaktuell({"sista_ansokan": None, "hamtad": "2026-12-20"}, "2026-12-27")
     assert detalj_inaktuell(None, "2026-12-24") and detalj_inaktuell({"sista_ansokan": None}, "2026-12-24")
+
+
+def test_delad_bara_nar_kallan_sager_det():
+    for text in ("Del i triplett lägenhet", "Del i dubblettlägenhet", "Co-Living", "11 m² Korridor"):
+        assert delad(text) is True
+    for text in ("1 rum och kokvrå", "2 rum och kök", None):
+        assert delad(text) is None

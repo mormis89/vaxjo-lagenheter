@@ -5,7 +5,7 @@ vid varje körning i stället för att lagras här.
 """
 from __future__ import annotations
 
-from ..modell import annons, detalj_inaktuell, heltal, idag, iso_datum, ort_och_omrade, rum, stor_bokstav, tal
+from ..modell import annons, delad, detalj_inaktuell, heltal, idag, iso_datum, ort_och_omrade, rum, stor_bokstav, tal
 from ..natverk import HamtFel
 
 
@@ -25,6 +25,7 @@ def tolka_lista(objekt: dict, typkod: str) -> list[dict]:
             "hyra": heltal((o.get("pricing") or {}).get("price")),
             "yta": tal(storlek.get("area")),
             "rum": rum(storlek.get("roomsDisplayName") or storlek.get("shortRoomsDisplayName")),
+            "delad": delad(storlek.get("roomsDisplayName")),
             "inflytt": iso_datum((o.get("availability") or {}).get("availableFrom")),
         })
     return ut
@@ -102,6 +103,7 @@ def hamta(klient, kalla: dict, cache: dict, i_kommunen) -> list[dict]:
             ort=det["ort"] or p["ort"],
             lgh_nr=det["lgh_nr"],
             rum=p["rum"],
+            delad=p["delad"],
             yta=p["yta"],
             hyra=p["hyra"],
             inflytt=p["inflytt"],
