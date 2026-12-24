@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-24T22:20:01+00:00",
+ "uppdaterad": "2026-12-24T22:21:35+00:00",
  "kallor": [
   {
    "id": "vidingehem",
@@ -199,6 +199,14 @@
    "aktiv": true,
    "senast_lyckad": "2026-12-24T20:54:26+00:00",
    "antal": 0,
+   "fel": false
+  },
+  {
+   "id": "hofspark",
+   "namn": "Hofs Park",
+   "aktiv": true,
+   "senast_lyckad": "2026-12-24T22:15:06+00:00",
+   "antal": 4,
    "fel": false
   },
   {
@@ -709,6 +717,134 @@
      "kalla": "qasa",
      "namn": "Qasa",
      "url": "https://qasa.com/se/sv/home/1261605"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-24",
+   "tatort": true
+  },
+  {
+   "id": "hofspark:187",
+   "kalla": "hofspark",
+   "hyresvard": "Hofs Park (kooperativ, insats)",
+   "typ": "senior",
+   "adress": "Bergövägen",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": "F1005",
+   "rum": 2,
+   "yta": 55,
+   "hyra": 8114,
+   "inflytt": null,
+   "sista_ansokan": null,
+   "url": "https://hofspark.se/projekt-vaxjo/lediga-lagenheter",
+   "lat": 56.891074,
+   "lon": 14.808094,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null,
+   "lage": "gata",
+   "kallor": [
+    {
+     "kalla": "hofspark",
+     "namn": "Hofs Park",
+     "url": "https://hofspark.se/projekt-vaxjo/lediga-lagenheter"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-24",
+   "tatort": true
+  },
+  {
+   "id": "hofspark:182",
+   "kalla": "hofspark",
+   "hyresvard": "Hofs Park (kooperativ, insats)",
+   "typ": "senior",
+   "adress": "Bergövägen",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": "E1705",
+   "rum": 4,
+   "yta": 107,
+   "hyra": 14700,
+   "inflytt": "2027-02-01",
+   "sista_ansokan": null,
+   "url": "https://hofspark.se/projekt-vaxjo/lediga-lagenheter",
+   "lat": 56.891074,
+   "lon": 14.808094,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null,
+   "lage": "gata",
+   "kallor": [
+    {
+     "kalla": "hofspark",
+     "namn": "Hofs Park",
+     "url": "https://hofspark.se/projekt-vaxjo/lediga-lagenheter"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-24",
+   "tatort": true
+  },
+  {
+   "id": "hofspark:146",
+   "kalla": "hofspark",
+   "hyresvard": "Hofs Park (kooperativ, insats)",
+   "typ": "senior",
+   "adress": "Bergövägen",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": "E1204",
+   "rum": 2,
+   "yta": 49,
+   "hyra": 7408,
+   "inflytt": "2027-03-01",
+   "sista_ansokan": null,
+   "url": "https://hofspark.se/projekt-vaxjo/lediga-lagenheter",
+   "lat": 56.891074,
+   "lon": 14.808094,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null,
+   "lage": "gata",
+   "kallor": [
+    {
+     "kalla": "hofspark",
+     "namn": "Hofs Park",
+     "url": "https://hofspark.se/projekt-vaxjo/lediga-lagenheter"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-24",
+   "tatort": true
+  },
+  {
+   "id": "hofspark:116",
+   "kalla": "hofspark",
+   "hyresvard": "Hofs Park (kooperativ, insats)",
+   "typ": "senior",
+   "adress": "Bergövägen",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": "D1601",
+   "rum": 2,
+   "yta": 49,
+   "hyra": 7408,
+   "inflytt": null,
+   "sista_ansokan": null,
+   "url": "https://hofspark.se/projekt-vaxjo/lediga-lagenheter",
+   "lat": 56.891074,
+   "lon": 14.808094,
+   "privat": null,
+   "balkong": null,
+   "uteplats": null,
+   "lage": "gata",
+   "kallor": [
+    {
+     "kalla": "hofspark",
+     "namn": "Hofs Park",
+     "url": "https://hofspark.se/projekt-vaxjo/lediga-lagenheter"
     }
    ],
    "andra_id": [],

@@ -343,6 +343,8 @@ def test_momentum_forlanger_ansokan_och_tal_borttagen_annons(monkeypatch):
     assert [(a["id"], a["sista_ansokan"]) for a in ut] == [("v:a", "2026-12-27")]
 
 
+
+
 def test_homeq_vard_och_adress_fran_detaljen():
     svar = {"object_ad": {"landlord_company": "MJ Bostad", "street": "Vintervägen", "street_number": "2 B"}}
     det = homeq.tolka_detalj(svar)
@@ -393,3 +395,16 @@ def test_ledigt_jamfor_med_sidans_antal():
     tom = Sida("<title>Lediga lägenheter</title> 0 Träff")
     assert ledigt.hamta(tom, k, {}, lambda ort: True) == [] and not tom.varningar
     assert ledigt.tolka_detalj("<p>Sista anmälningsdag 2027-01-13</p>")["sista_ansokan"] == "2027-01-13"
+
+
+def test_hofspark():
+    assert smasidor.hofspark_hus_med_ledigt(las("hofspark_projekt.json")) == [7, 8, 9]
+    a = smasidor.tolka_hofspark(las("hofspark_hus.json"), kalla(lista="https://hofspark.se/x"))
+    for x in a:
+        ar_annons(x)
+    assert len(a) == 2                      # uthyrda och dubbletter (två vyer) är borta
+    x = next(x for x in a if x["lgh_nr"] == "E1705")
+    assert (x["rum"], x["yta"], x["hyra"], x["inflytt"]) == (4, 107, 14700, "2027-02-01")
+    assert x["typ"] == "senior" and x["adress"] == "Bergövägen"
+
+

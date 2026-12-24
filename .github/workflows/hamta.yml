@@ -40,7 +40,7 @@ jobs:
           git add data
           git diff --cached --quiet && exit 0
           git commit -m "Data: $(date -u +%Y-%m-%d) $(python -c 'import json;print(len(json.load(open("data/annonser.json"))["annonser"]))') annonser"
-          for i in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep $((i * 10)); done
+          for i in 1 2 3 4; do git pull --rebase -X theirs && git push && exit 0; sleep $((i * 10)); done
           exit 1
       - name: Larma vid fel (GitHub-issue; ny kommentar bara när andra källor strular än förut)
         if: ${{ !cancelled() }}

@@ -44,6 +44,7 @@ PLATTFORMAR = {
     "evedalum": smasidor.hamta_evedalum,
     "axcell": smasidor.hamta_axcell,
     "haglinds": smasidor.hamta_haglinds,
+    "hofspark": smasidor.hamta_hofspark,
     "bevakning": smasidor.hamta_bevakning,
     "hyreshuset": smasidor.hamta_hyreshuset,
 }

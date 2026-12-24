@@ -37,7 +37,7 @@ jobs:
           git add data/vardar.json data/nya_vardar.md
           git diff --cached --quiet && exit 0
           git commit -m "Data: hyresvärdar från SCB $(date -u +%Y-%m-%d)"
-          for i in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep $((i * 10)); done
+          for i in 1 2 3 4; do git pull --rebase -X theirs && git push && exit 0; sleep $((i * 10)); done
           exit 1
       - name: Nya hyresvärdar att granska (GitHub-issue)
         env:

@@ -514,3 +514,44 @@ def hamta_gbj(klient, kalla, cache, i_kommunen):
             hyra=d["hyra"], url=p["url"],
         ))
     return ut
+
+
+# ---------- Hofs Park (kooperativ hyresrätt för 65+, öppet JSON bakom husbilderna) ----------
+HOFSPARK_API = "https://hofspark.se/api/hofspark"
+HOFSPARK_LEDIG = 40  # 80 = uthyrd
+
+
+def _hofspark_former(dukar: list) -> list[dict]:
+    """Varje hus ritas från två håll, så samma post finns flera gånger: en per id."""
+    return list({f["canvasable"]["id"]: f["canvasable"] for d in dukar for f in d.get("shapes", [])}.values())
+
+
+def hofspark_hus_med_ledigt(projekt: list) -> list[int]:
+    hus = _hofspark_former(projekt)
+    if not hus:
+        raise RuntimeError("Hofs Park: hittade inga hus – sidan har nog gjorts om")
+    return [h["id"] for h in hus if any(v for k, v in h.items() if k.startswith("free_"))]
+
+
+def tolka_hofspark(husdukar: list, kalla: dict) -> list[dict]:
+    ut = []
+    for lgh in _hofspark_former(husdukar):
+        if lgh.get("status") != HOFSPARK_LEDIG or lgh.get("visibility") != "public":
+            continue
+        titel = rensa(lgh.get("title"))                     # "E 1705 - tillträde 2027-02-01"
+        datum = re.search(r"\d{4}-\d{2}-\d{2}", titel)
+        nr = re.match(r"([A-Z])\s*(\d+)", titel)
+        ut.append(annons(
+            id=f"{kalla['id']}:{lgh['id']}", kalla=kalla["id"], hyresvard=kalla["hyresvard"], typ="senior",
+            # Husens gatunummer anges inte på sidan: bara gatan, så kartläget märks som ungefärligt.
+            adress="Bergövägen", ort="Växjö", lgh_nr="".join(nr.groups()) if nr else None,
+            rum=lgh.get("rooms"), yta=lgh.get("size"), hyra=lgh.get("fee"),
+            inflytt=datum.group(0) if datum else None, url=kalla["lista"],
+        ))
+    return ut
+
+
+def hamta_hofspark(klient, kalla, cache, i_kommunen):
+    hus = hofspark_hus_med_ledigt(klient.json(f"{HOFSPARK_API}/projects/1/canvas"))
+    dukar = [d for h in hus for d in klient.json(f"{HOFSPARK_API}/buildings/{h}/canvas")]
+    return [a for a in tolka_hofspark(dukar, kalla) if i_kommunen(a["ort"])]

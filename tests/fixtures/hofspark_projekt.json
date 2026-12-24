@@ -1,0 +1,56 @@
+[
+ {
+  "shapes": [
+   {
+    "canvasable": {
+     "id": 5,
+     "free_1": 0,
+     "free_2": 0,
+     "free_3": 0,
+     "free_4": 0,
+     "free_5": 0
+    }
+   },
+   {
+    "canvasable": {
+     "id": 6,
+     "free_1": 0,
+     "free_2": 0,
+     "free_3": 0,
+     "free_4": 0,
+     "free_5": 0
+    }
+   },
+   {
+    "canvasable": {
+     "id": 7,
+     "free_1": 0,
+     "free_2": 1,
+     "free_3": 0,
+     "free_4": 0,
+     "free_5": 0
+    }
+   },
+   {
+    "canvasable": {
+     "id": 8,
+     "free_1": 0,
+     "free_2": 1,
+     "free_3": 0,
+     "free_4": 1,
+     "free_5": 0
+    }
+   },
+   {
+    "canvasable": {
+     "id": 9,
+     "free_1": 0,
+     "free_2": 1,
+     "free_3": 0,
+     "free_4": 0,
+     "free_5": 0
+    }
+   }
+  ]
+ }
+]

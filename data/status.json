@@ -470,5 +470,18 @@
   "tid_s": 0.7,
   "anrop": 1,
   "forsok": 1
+ },
+ "hofspark": {
+  "senast_forsok": "2026-12-24T22:14:58+00:00",
+  "tomma_i_rad": 0,
+  "senast_lyckad": "2026-12-24T22:15:06+00:00",
+  "antal": 4,
+  "fel": null,
+  "fel_i_rad": 0,
+  "tid_s": 7.7,
+  "anrop": 4,
+  "forsok": 4,
+  "utgangna": 0,
+  "utgangna_i_rad": 0
  }
 }
