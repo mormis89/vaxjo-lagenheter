@@ -2462,5 +2462,13 @@
   "kalla": "Växjö kommun",
   "precision": "hus",
   "datum": "2026-12-25"
+ },
+ "lillestadsvägen|växjö": {
+  "v": 3,
+  "lat": 56.885571,
+  "lon": 14.828451,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-25"
  }
 }
