@@ -2470,5 +2470,13 @@
   "kalla": "OpenStreetMap",
   "precision": "gata",
   "datum": "2026-12-25"
+ },
+ "vikaholmsallén|växjö": {
+  "v": 3,
+  "lat": 56.834319,
+  "lon": 14.797751,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-25"
  }
 }
