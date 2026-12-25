@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-24T22:23:43+00:00",
+ "hamtad": "2026-12-25T06:03:44+00:00",
  "annonser": [
   {
    "id": "nordiccare:raskens-1rok-4e6145",
@@ -19,6 +19,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -40,6 +41,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   }

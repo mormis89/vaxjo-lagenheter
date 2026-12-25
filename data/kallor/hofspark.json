@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-24T22:23:48+00:00",
+ "hamtad": "2026-12-25T06:03:47+00:00",
  "annonser": [
   {
    "id": "hofspark:116",
@@ -19,6 +19,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -40,6 +41,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -61,6 +63,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -82,6 +85,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   }

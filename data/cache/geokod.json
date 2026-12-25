@@ -2454,5 +2454,13 @@
   "kalla": "OpenStreetMap",
   "precision": "gata",
   "datum": "2026-12-24"
+ },
+ "skogsnäsvägen 1 c|växjö": {
+  "v": 3,
+  "lat": 56.891797,
+  "lon": 14.790389,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-25"
  }
 }

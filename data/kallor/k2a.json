@@ -1,6 +1,50 @@
 {
- "hamtad": "2026-12-24T22:23:55+00:00",
+ "hamtad": "2026-12-25T06:05:28+00:00",
  "annonser": [
+  {
+   "id": "k2a:Q7mgW7g4cPmmf7jTtBWJWQdp",
+   "kalla": "k2a",
+   "hyresvard": "K2A",
+   "typ": "bostad",
+   "adress": "Gymnastikvägen 2 B",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": "1305",
+   "rum": 2.0,
+   "yta": 45.0,
+   "hyra": 9022,
+   "inflytt": "2026-11-13",
+   "sista_ansokan": "2026-12-30",
+   "url": "https://minasidor.k2a.se/market/residential/Q7mgW7g4cPmmf7jTtBWJWQdp",
+   "lat": null,
+   "lon": null,
+   "privat": null,
+   "delad": null,
+   "balkong": true,
+   "uteplats": null
+  },
+  {
+   "id": "k2a:TPjGCPHqkfGPYKdDtFVhfywH",
+   "kalla": "k2a",
+   "hyresvard": "K2A",
+   "typ": "bostad",
+   "adress": "Hejaregatan 11 B",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": "1301",
+   "rum": 1.0,
+   "yta": 26.0,
+   "hyra": 6130,
+   "inflytt": "2027-02-01",
+   "sista_ansokan": "2026-12-30",
+   "url": "https://minasidor.k2a.se/market/residential/TPjGCPHqkfGPYKdDtFVhfywH",
+   "lat": null,
+   "lon": null,
+   "privat": null,
+   "delad": null,
+   "balkong": null,
+   "uteplats": null
+  },
   {
    "id": "k2a:Qqvt9QJhppkwVC67PC4bkhTm",
    "kalla": "k2a",
@@ -19,6 +63,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -40,6 +85,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -61,6 +107,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -82,6 +129,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -103,6 +151,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -124,6 +173,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -145,6 +195,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -166,6 +217,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -187,6 +239,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -208,6 +261,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -229,6 +283,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -250,6 +305,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -271,48 +327,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
-   "balkong": null,
-   "uteplats": null
-  },
-  {
-   "id": "k2a:Q7mgW7g4cPmmf7jTtBWJWQdp",
-   "kalla": "k2a",
-   "hyresvard": "K2A",
-   "typ": "bostad",
-   "adress": "Gymnastikvägen 2 B",
-   "omrade": null,
-   "ort": "Växjö",
-   "lgh_nr": "1305",
-   "rum": 2.0,
-   "yta": 45.0,
-   "hyra": 9022,
-   "inflytt": "2026-11-13",
-   "sista_ansokan": "2026-12-24",
-   "url": "https://minasidor.k2a.se/market/residential/Q7mgW7g4cPmmf7jTtBWJWQdp",
-   "lat": null,
-   "lon": null,
-   "privat": null,
-   "balkong": true,
-   "uteplats": null
-  },
-  {
-   "id": "k2a:TPjGCPHqkfGPYKdDtFVhfywH",
-   "kalla": "k2a",
-   "hyresvard": "K2A",
-   "typ": "bostad",
-   "adress": "Hejaregatan 11 B",
-   "omrade": null,
-   "ort": "Växjö",
-   "lgh_nr": "1301",
-   "rum": 1.0,
-   "yta": 26.0,
-   "hyra": 6130,
-   "inflytt": "2027-02-01",
-   "sista_ansokan": "2026-12-24",
-   "url": "https://minasidor.k2a.se/market/residential/TPjGCPHqkfGPYKdDtFVhfywH",
-   "lat": null,
-   "lon": null,
-   "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -334,6 +349,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -355,6 +371,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -376,6 +393,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -397,6 +415,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -418,6 +437,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -439,6 +459,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -460,6 +481,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -481,6 +503,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   }

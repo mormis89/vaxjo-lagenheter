@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-24T22:23:46+00:00",
+ "hamtad": "2026-12-25T06:03:45+00:00",
  "annonser": [
   {
    "id": "homeq:301421",
@@ -19,6 +19,7 @@
    "lat": 56.8974283,
    "lon": 14.8031001,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -40,6 +41,7 @@
    "lat": 56.8804148,
    "lon": 14.8112749,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -61,6 +63,7 @@
    "lat": 56.8804148,
    "lon": 14.8112749,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -82,6 +85,7 @@
    "lat": 56.8757245,
    "lon": 14.7982191,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -103,6 +107,7 @@
    "lat": 56.8825307,
    "lon": 14.8133375,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -124,6 +129,7 @@
    "lat": 56.8757245,
    "lon": 14.7982191,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -145,6 +151,7 @@
    "lat": 56.8815,
    "lon": 14.7884,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": true
   },
@@ -166,6 +173,7 @@
    "lat": 56.8815,
    "lon": 14.7884,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": true
   },
@@ -187,6 +195,7 @@
    "lat": 56.8748,
    "lon": 14.7975,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": true
   },
@@ -208,6 +217,7 @@
    "lat": 57.1685,
    "lon": 14.5861,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": true
   },
@@ -229,6 +239,7 @@
    "lat": 56.9000174,
    "lon": 14.8030167,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": true
   },
@@ -250,6 +261,7 @@
    "lat": 56.8975654,
    "lon": 14.8040889,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -271,6 +283,7 @@
    "lat": 56.9153689,
    "lon": 14.8124889,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": true
   },
@@ -292,6 +305,7 @@
    "lat": 56.9000174,
    "lon": 14.8030167,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -313,6 +327,7 @@
    "lat": 56.83747,
    "lon": 14.7983358,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -334,6 +349,7 @@
    "lat": 56.8369907,
    "lon": 14.7993459,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": true
   },
@@ -355,6 +371,7 @@
    "lat": 56.83747,
    "lon": 14.7983358,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": true
   },
@@ -376,6 +393,7 @@
    "lat": 56.83747,
    "lon": 14.7983358,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -397,6 +415,7 @@
    "lat": 56.8804148,
    "lon": 14.8112749,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -418,6 +437,7 @@
    "lat": 56.8825307,
    "lon": 14.8133375,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": true
   },
@@ -439,6 +459,7 @@
    "lat": 57.167,
    "lon": 14.5878,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": true
   },
@@ -460,6 +481,7 @@
    "lat": 56.8995363,
    "lon": 14.8035055,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -481,6 +503,7 @@
    "lat": 56.8983103,
    "lon": 14.8029148,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -502,6 +525,7 @@
    "lat": 56.8605496,
    "lon": 14.8220962,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": true
   },
@@ -523,6 +547,7 @@
    "lat": 56.853003,
    "lon": 14.8032724,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -544,6 +569,7 @@
    "lat": 56.8537324,
    "lon": 14.8031418,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -565,6 +591,7 @@
    "lat": 56.8537324,
    "lon": 14.8031418,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -586,6 +613,7 @@
    "lat": 56.8531607,
    "lon": 14.802991,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -607,6 +635,7 @@
    "lat": 56.8837,
    "lon": 14.7854,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -628,6 +657,7 @@
    "lat": 56.8875681,
    "lon": 14.7951603,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -649,6 +679,7 @@
    "lat": 56.887614,
    "lon": 14.795113,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -670,6 +701,7 @@
    "lat": 56.8609894,
    "lon": 14.8219138,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -691,6 +723,7 @@
    "lat": 57.1709595,
    "lon": 14.5752063,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": true
   },
@@ -712,6 +745,7 @@
    "lat": 56.8513,
    "lon": 14.8363,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -733,6 +767,7 @@
    "lat": 56.8771321,
    "lon": 14.8236652,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -754,6 +789,7 @@
    "lat": 56.8777092,
    "lon": 14.805663,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": true
   },
@@ -775,6 +811,7 @@
    "lat": 56.8374391,
    "lon": 14.7987771,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": true
   },
@@ -796,6 +833,7 @@
    "lat": 56.9003656,
    "lon": 14.8017475,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -817,6 +855,7 @@
    "lat": 56.8986728,
    "lon": 14.8033317,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -838,6 +877,7 @@
    "lat": 56.8515,
    "lon": 14.8369,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -859,6 +899,7 @@
    "lat": 56.8531,
    "lon": 14.8355,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -880,6 +921,7 @@
    "lat": 56.8521,
    "lon": 14.8354,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -901,6 +943,7 @@
    "lat": 56.9080659,
    "lon": 14.8025913,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -922,6 +965,7 @@
    "lat": 57.0617254,
    "lon": 15.0496075,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -943,6 +987,7 @@
    "lat": 56.8597984,
    "lon": 14.8217608,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -964,6 +1009,7 @@
    "lat": 57.0914014,
    "lon": 15.0029093,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": true
   },
@@ -985,6 +1031,7 @@
    "lat": 56.8775,
    "lon": 14.8047,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": true
   },
@@ -1006,6 +1053,7 @@
    "lat": 56.8597984,
    "lon": 14.8217608,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -1027,6 +1075,7 @@
    "lat": 57.0617721,
    "lon": 15.0496921,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": true
   },
@@ -1048,6 +1097,7 @@
    "lat": 56.8869,
    "lon": 14.819,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": true
   },
@@ -1069,6 +1119,7 @@
    "lat": 57.1696,
    "lon": 14.5833,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -1090,6 +1141,7 @@
    "lat": 57.1716,
    "lon": 14.5841,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   },
@@ -1111,6 +1163,7 @@
    "lat": 56.8903522,
    "lon": 14.7955544,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -1132,6 +1185,7 @@
    "lat": 56.8899253,
    "lon": 14.7954195,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -1153,6 +1207,7 @@
    "lat": 56.8902707,
    "lon": 14.7962303,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -1174,6 +1229,7 @@
    "lat": 56.8902707,
    "lon": 14.7962303,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -1195,6 +1251,7 @@
    "lat": 56.8903522,
    "lon": 14.7955544,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -1216,6 +1273,7 @@
    "lat": 56.8878425,
    "lon": 14.7952054,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -1237,6 +1295,7 @@
    "lat": 56.8878425,
    "lon": 14.7952054,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -1258,6 +1317,7 @@
    "lat": 56.8878425,
    "lon": 14.7952054,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -1279,6 +1339,7 @@
    "lat": 56.8878425,
    "lon": 14.7952054,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -1300,6 +1361,7 @@
    "lat": 56.8878425,
    "lon": 14.7952054,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -1321,6 +1383,7 @@
    "lat": 56.8878425,
    "lon": 14.7952054,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -1342,6 +1405,7 @@
    "lat": 56.8878425,
    "lon": 14.7952054,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -1363,6 +1427,7 @@
    "lat": 56.8878425,
    "lon": 14.7952054,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null
   }

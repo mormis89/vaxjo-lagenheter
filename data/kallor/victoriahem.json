@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-24T22:23:53+00:00",
+ "hamtad": "2026-12-25T06:03:54+00:00",
  "annonser": [
   {
    "id": "victoriahem:6402-002-00961",
@@ -19,6 +19,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -40,6 +41,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": true
   },
@@ -61,6 +63,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -82,6 +85,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -103,6 +107,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -124,6 +129,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -145,6 +151,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -166,6 +173,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -187,6 +195,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -208,6 +217,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": true
   },
@@ -229,6 +239,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -250,6 +261,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null
   },
@@ -271,6 +283,7 @@
    "lat": null,
    "lon": null,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": true
   }
