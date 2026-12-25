@@ -1,11 +1,11 @@
 {
- "uppdaterad": "2026-12-25T11:51:53+00:00",
+ "uppdaterad": "2026-12-25T14:58:10+00:00",
  "kallor": [
   {
    "id": "vidingehem",
    "namn": "Vidingehem (Boplats Växjö)",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:37+00:00",
+   "senast_lyckad": "2026-12-25T14:56:11+00:00",
    "antal": 293,
    "fel": false
   },
@@ -13,7 +13,7 @@
    "id": "k2a",
    "namn": "K2A",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:42+00:00",
+   "senast_lyckad": "2026-12-25T14:56:17+00:00",
    "antal": 23,
    "fel": false
   },
@@ -21,7 +21,7 @@
    "id": "heimstaden",
    "namn": "Heimstaden",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:30+00:00",
+   "senast_lyckad": "2026-12-25T14:56:04+00:00",
    "antal": 23,
    "fel": false
   },
@@ -29,7 +29,7 @@
    "id": "brinova",
    "namn": "Brinova",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:31+00:00",
+   "senast_lyckad": "2026-12-25T14:56:05+00:00",
    "antal": 23,
    "fel": false
   },
@@ -37,7 +37,7 @@
    "id": "cafastigheter",
    "namn": "CA Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:37+00:00",
+   "senast_lyckad": "2026-12-25T14:56:12+00:00",
    "antal": 9,
    "fel": false
   },
@@ -45,7 +45,7 @@
    "id": "victoriahem",
    "namn": "Victoriahem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:40+00:00",
+   "senast_lyckad": "2026-12-25T14:56:17+00:00",
    "antal": 13,
    "fel": false
   },
@@ -53,7 +53,7 @@
    "id": "sveafastigheter",
    "namn": "Sveafastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T15:01:39+00:00",
+   "senast_lyckad": "2026-12-25T14:57:57+00:00",
    "antal": 13,
    "fel": false
   },
@@ -61,7 +61,7 @@
    "id": "nivika",
    "namn": "Nivika",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:43+00:00",
+   "senast_lyckad": "2026-12-25T14:58:00+00:00",
    "antal": 0,
    "fel": false
   },
@@ -69,7 +69,7 @@
    "id": "m2gruppen",
    "namn": "M2 Gruppen",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:46+00:00",
+   "senast_lyckad": "2026-12-25T14:58:03+00:00",
    "antal": 0,
    "fel": false
   },
@@ -77,7 +77,7 @@
    "id": "kfastigheter",
    "namn": "K-Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:52+00:00",
+   "senast_lyckad": "2026-12-25T14:58:10+00:00",
    "antal": 0,
    "fel": false
   },
@@ -85,7 +85,7 @@
    "id": "homeq",
    "namn": "HomeQ",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:33+00:00",
+   "senast_lyckad": "2026-12-25T14:56:07+00:00",
    "antal": 65,
    "fel": false
   },
@@ -93,7 +93,7 @@
    "id": "qasa",
    "namn": "Qasa",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:31+00:00",
+   "senast_lyckad": "2026-12-25T14:56:03+00:00",
    "antal": 66,
    "fel": false
   },
@@ -101,7 +101,7 @@
    "id": "sbs",
    "namn": "SBS Student",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:41+00:00",
+   "senast_lyckad": "2026-12-25T14:56:15+00:00",
    "antal": 6,
    "fel": false
   },
@@ -109,7 +109,7 @@
    "id": "famera",
    "namn": "Famera",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:28+00:00",
+   "senast_lyckad": "2026-12-25T14:56:02+00:00",
    "antal": 7,
    "fel": false
   },
@@ -117,7 +117,7 @@
    "id": "nordiccare",
    "namn": "Nordic Care",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:31+00:00",
+   "senast_lyckad": "2026-12-25T14:56:06+00:00",
    "antal": 2,
    "fel": false
   },
@@ -125,7 +125,7 @@
    "id": "batten",
    "namn": "Batten Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:30+00:00",
+   "senast_lyckad": "2026-12-25T14:56:03+00:00",
    "antal": 10,
    "fel": false
   },
@@ -133,7 +133,7 @@
    "id": "varendshem",
    "namn": "Värendshem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:28+00:00",
+   "senast_lyckad": "2026-12-25T14:56:03+00:00",
    "antal": 5,
    "fel": false
   },
@@ -141,7 +141,7 @@
    "id": "rappe",
    "namn": "Rappe Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:32+00:00",
+   "senast_lyckad": "2026-12-25T14:56:07+00:00",
    "antal": 5,
    "fel": false
   },
@@ -149,15 +149,15 @@
    "id": "stubor",
    "namn": "Stubor",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:28+00:00",
-   "antal": 100,
+   "senast_lyckad": "2026-12-25T14:56:02+00:00",
+   "antal": 99,
    "fel": false
   },
   {
    "id": "thulehus",
    "namn": "ThuleHus (Hjalmar Petri)",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:29+00:00",
+   "senast_lyckad": "2026-12-25T14:56:03+00:00",
    "antal": 2,
    "fel": false
   },
@@ -165,7 +165,7 @@
    "id": "cartagenahem",
    "namn": "CartagenaHem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:29+00:00",
+   "senast_lyckad": "2026-12-25T14:56:02+00:00",
    "antal": 5,
    "fel": false
   },
@@ -175,13 +175,13 @@
    "aktiv": true,
    "senast_lyckad": "2026-12-25T11:51:28+00:00",
    "antal": 1,
-   "fel": false
+   "fel": true
   },
   {
    "id": "hyreshuset",
    "namn": "Hyreshuset",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:31+00:00",
+   "senast_lyckad": "2026-12-25T14:56:05+00:00",
    "antal": 4,
    "fel": false
   },
@@ -189,7 +189,7 @@
    "id": "hsb",
    "namn": "HSB",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:28+00:00",
+   "senast_lyckad": "2026-12-25T14:56:02+00:00",
    "antal": 0,
    "fel": false
   },
@@ -197,7 +197,7 @@
    "id": "evedalum",
    "namn": "Evedalum",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:28+00:00",
+   "senast_lyckad": "2026-12-25T14:56:02+00:00",
    "antal": 0,
    "fel": false
   },
@@ -205,7 +205,7 @@
    "id": "hofspark",
    "namn": "Hofs Park",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:35+00:00",
+   "senast_lyckad": "2026-12-25T14:56:09+00:00",
    "antal": 4,
    "fel": false
   },
@@ -213,7 +213,7 @@
    "id": "axcell",
    "namn": "Axcell",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:29+00:00",
+   "senast_lyckad": "2026-12-25T14:56:03+00:00",
    "antal": 0,
    "fel": false
   },
@@ -221,7 +221,7 @@
    "id": "haglinds",
    "namn": "Haglinds",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:28+00:00",
+   "senast_lyckad": "2026-12-25T14:56:02+00:00",
    "antal": 0,
    "fel": false
   },
@@ -229,7 +229,7 @@
    "id": "edberg",
    "namn": "Edberg Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T11:51:29+00:00",
+   "senast_lyckad": "2026-12-25T14:56:03+00:00",
    "antal": 0,
    "fel": false
   },
@@ -3669,39 +3669,6 @@
      "kalla": "stubor",
      "namn": "Stubor",
      "url": "https://bostad.stubor.se/bostad/p/6fb7452c-70a9-4207-b04c-b06eeff0b937"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-23",
-   "tatort": true
-  },
-  {
-   "id": "stubor:6fa1e1d9-47b2-424c-92b4-fbc1fd89853d",
-   "kalla": "stubor",
-   "hyresvard": "Stubor",
-   "typ": "student",
-   "adress": "Stallvägen 22",
-   "omrade": null,
-   "ort": "Växjö",
-   "lgh_nr": "1112",
-   "rum": 1.0,
-   "yta": 22.0,
-   "hyra": 3888,
-   "inflytt": "2027-01-01",
-   "sista_ansokan": null,
-   "url": "https://bostad.stubor.se/bostad/p/6fa1e1d9-47b2-424c-92b4-fbc1fd89853d",
-   "lat": 56.851239,
-   "lon": 14.835615,
-   "privat": null,
-   "delad": null,
-   "balkong": null,
-   "uteplats": null,
-   "lage": "hus",
-   "kallor": [
-    {
-     "kalla": "stubor",
-     "namn": "Stubor",
-     "url": "https://bostad.stubor.se/bostad/p/6fa1e1d9-47b2-424c-92b4-fbc1fd89853d"
     }
    ],
    "andra_id": [],
@@ -14913,6 +14880,7 @@
    "lat": 56.891264,
    "lon": 14.802267,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null,
    "lage": "hus",
@@ -14945,6 +14913,7 @@
    "lat": 56.890392,
    "lon": 14.799862,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null,
    "lage": "hus",
@@ -14977,6 +14946,7 @@
    "lat": 56.890187,
    "lon": 14.800032,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null,
    "lage": "hus",
@@ -15009,6 +14979,7 @@
    "lat": 56.89022,
    "lon": 14.800851,
    "privat": null,
+   "delad": null,
    "balkong": true,
    "uteplats": null,
    "lage": "hus",
@@ -15041,6 +15012,7 @@
    "lat": 56.909284,
    "lon": 14.799981,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null,
    "lage": "hus",
@@ -15073,6 +15045,7 @@
    "lat": 56.909305,
    "lon": 14.79992,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null,
    "lage": "hus",
@@ -15105,6 +15078,7 @@
    "lat": 56.90926,
    "lon": 14.799643,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null,
    "lage": "hus",
@@ -15137,6 +15111,7 @@
    "lat": 56.90926,
    "lon": 14.799643,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null,
    "lage": "hus",
@@ -15169,6 +15144,7 @@
    "lat": 56.90926,
    "lon": 14.799643,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null,
    "lage": "hus",
@@ -15201,6 +15177,7 @@
    "lat": 56.90926,
    "lon": 14.799643,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null,
    "lage": "hus",
@@ -15233,6 +15210,7 @@
    "lat": 56.908837,
    "lon": 14.799316,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null,
    "lage": "hus",
@@ -15265,6 +15243,7 @@
    "lat": 56.908837,
    "lon": 14.799316,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null,
    "lage": "hus",
@@ -15297,6 +15276,7 @@
    "lat": 56.908837,
    "lon": 14.799316,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null,
    "lage": "hus",

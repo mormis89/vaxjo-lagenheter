@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-25T11:51:28+00:00",
+ "hamtad": "2026-12-25T14:56:02+00:00",
  "annonser": [
   {
    "id": "stubor:79ed06ad-4c0a-49a7-88b9-4c4df6885957",
@@ -2040,28 +2040,6 @@
    "inflytt": "2027-01-01",
    "sista_ansokan": null,
    "url": "https://bostad.stubor.se/bostad/p/c0c632e3-1bdb-4fae-983c-552f09c0f719",
-   "lat": null,
-   "lon": null,
-   "privat": null,
-   "delad": null,
-   "balkong": null,
-   "uteplats": null
-  },
-  {
-   "id": "stubor:6fa1e1d9-47b2-424c-92b4-fbc1fd89853d",
-   "kalla": "stubor",
-   "hyresvard": "Stubor",
-   "typ": "student",
-   "adress": "Stallvägen 22",
-   "omrade": null,
-   "ort": "Växjö",
-   "lgh_nr": "1112",
-   "rum": 1.0,
-   "yta": 22.0,
-   "hyra": 3888,
-   "inflytt": "2027-01-01",
-   "sista_ansokan": null,
-   "url": "https://bostad.stubor.se/bostad/p/6fa1e1d9-47b2-424c-92b4-fbc1fd89853d",
    "lat": null,
    "lon": null,
    "privat": null,
