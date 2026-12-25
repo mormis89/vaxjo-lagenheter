@@ -1,11 +1,11 @@
 {
- "uppdaterad": "2026-12-25T06:05:29+00:00",
+ "uppdaterad": "2026-12-25T08:59:57+00:00",
  "kallor": [
   {
    "id": "vidingehem",
    "namn": "Vidingehem (Boplats Växjö)",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:05:20+00:00",
+   "senast_lyckad": "2026-12-25T08:59:42+00:00",
    "antal": 293,
    "fel": false
   },
@@ -13,7 +13,7 @@
    "id": "k2a",
    "namn": "K2A",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:05:28+00:00",
+   "senast_lyckad": "2026-12-25T08:59:46+00:00",
    "antal": 23,
    "fel": false
   },
@@ -21,7 +21,7 @@
    "id": "heimstaden",
    "namn": "Heimstaden",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:03:42+00:00",
+   "senast_lyckad": "2026-12-25T08:59:36+00:00",
    "antal": 23,
    "fel": false
   },
@@ -29,7 +29,7 @@
    "id": "brinova",
    "namn": "Brinova",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:03:43+00:00",
+   "senast_lyckad": "2026-12-25T08:59:37+00:00",
    "antal": 23,
    "fel": false
   },
@@ -37,7 +37,7 @@
    "id": "cafastigheter",
    "namn": "CA Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:03:50+00:00",
+   "senast_lyckad": "2026-12-25T08:59:42+00:00",
    "antal": 9,
    "fel": false
   },
@@ -45,7 +45,7 @@
    "id": "victoriahem",
    "namn": "Victoriahem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:03:54+00:00",
+   "senast_lyckad": "2026-12-25T08:59:46+00:00",
    "antal": 13,
    "fel": false
   },
@@ -61,7 +61,7 @@
    "id": "nivika",
    "namn": "Nivika",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:03:57+00:00",
+   "senast_lyckad": "2026-12-25T08:59:48+00:00",
    "antal": 0,
    "fel": false
   },
@@ -69,7 +69,7 @@
    "id": "m2gruppen",
    "namn": "M2 Gruppen",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:04:00+00:00",
+   "senast_lyckad": "2026-12-25T08:59:51+00:00",
    "antal": 0,
    "fel": false
   },
@@ -77,7 +77,7 @@
    "id": "kfastigheter",
    "namn": "K-Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:04:07+00:00",
+   "senast_lyckad": "2026-12-25T08:59:56+00:00",
    "antal": 0,
    "fel": false
   },
@@ -85,7 +85,7 @@
    "id": "homeq",
    "namn": "HomeQ",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:03:45+00:00",
+   "senast_lyckad": "2026-12-25T08:59:39+00:00",
    "antal": 65,
    "fel": false
   },
@@ -93,7 +93,7 @@
    "id": "qasa",
    "namn": "Qasa",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:03:41+00:00",
+   "senast_lyckad": "2026-12-25T08:59:36+00:00",
    "antal": 65,
    "fel": false
   },
@@ -101,7 +101,7 @@
    "id": "sbs",
    "namn": "SBS Student",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:03:53+00:00",
+   "senast_lyckad": "2026-12-25T08:59:46+00:00",
    "antal": 6,
    "fel": false
   },
@@ -109,7 +109,7 @@
    "id": "famera",
    "namn": "Famera",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:03:40+00:00",
+   "senast_lyckad": "2026-12-25T08:59:35+00:00",
    "antal": 7,
    "fel": false
   },
@@ -117,7 +117,7 @@
    "id": "nordiccare",
    "namn": "Nordic Care",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:03:44+00:00",
+   "senast_lyckad": "2026-12-25T08:59:37+00:00",
    "antal": 2,
    "fel": false
   },
@@ -125,7 +125,7 @@
    "id": "batten",
    "namn": "Batten Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:03:42+00:00",
+   "senast_lyckad": "2026-12-25T08:59:37+00:00",
    "antal": 10,
    "fel": false
   },
@@ -133,7 +133,7 @@
    "id": "varendshem",
    "namn": "Värendshem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:03:41+00:00",
+   "senast_lyckad": "2026-12-25T08:59:35+00:00",
    "antal": 5,
    "fel": false
   },
@@ -141,7 +141,7 @@
    "id": "rappe",
    "namn": "Rappe Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:03:44+00:00",
+   "senast_lyckad": "2026-12-25T08:59:40+00:00",
    "antal": 5,
    "fel": false
   },
@@ -149,7 +149,7 @@
    "id": "stubor",
    "namn": "Stubor",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:03:40+00:00",
+   "senast_lyckad": "2026-12-25T08:59:35+00:00",
    "antal": 100,
    "fel": false
   },
@@ -157,7 +157,7 @@
    "id": "thulehus",
    "namn": "ThuleHus (Hjalmar Petri)",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:03:41+00:00",
+   "senast_lyckad": "2026-12-25T08:59:36+00:00",
    "antal": 2,
    "fel": false
   },
@@ -165,7 +165,7 @@
    "id": "cartagenahem",
    "namn": "CartagenaHem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:03:41+00:00",
+   "senast_lyckad": "2026-12-25T08:59:35+00:00",
    "antal": 5,
    "fel": false
   },
@@ -173,15 +173,15 @@
    "id": "sundberg",
    "namn": "Sundberg Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-24T22:23:41+00:00",
+   "senast_lyckad": "2026-12-25T08:59:35+00:00",
    "antal": 1,
-   "fel": true
+   "fel": false
   },
   {
    "id": "hyreshuset",
    "namn": "Hyreshuset",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:03:42+00:00",
+   "senast_lyckad": "2026-12-25T08:59:38+00:00",
    "antal": 4,
    "fel": false
   },
@@ -189,7 +189,7 @@
    "id": "hsb",
    "namn": "HSB",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:03:40+00:00",
+   "senast_lyckad": "2026-12-25T08:59:35+00:00",
    "antal": 0,
    "fel": false
   },
@@ -197,7 +197,7 @@
    "id": "evedalum",
    "namn": "Evedalum",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:03:40+00:00",
+   "senast_lyckad": "2026-12-25T08:59:35+00:00",
    "antal": 0,
    "fel": false
   },
@@ -205,7 +205,7 @@
    "id": "hofspark",
    "namn": "Hofs Park",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:03:47+00:00",
+   "senast_lyckad": "2026-12-25T08:59:41+00:00",
    "antal": 4,
    "fel": false
   },
@@ -213,7 +213,7 @@
    "id": "axcell",
    "namn": "Axcell",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:03:41+00:00",
+   "senast_lyckad": "2026-12-25T08:59:36+00:00",
    "antal": 0,
    "fel": false
   },
@@ -221,7 +221,7 @@
    "id": "haglinds",
    "namn": "Haglinds",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:03:40+00:00",
+   "senast_lyckad": "2026-12-25T08:59:35+00:00",
    "antal": 0,
    "fel": false
   },
@@ -229,7 +229,7 @@
    "id": "edberg",
    "namn": "Edberg Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-25T06:03:41+00:00",
+   "senast_lyckad": "2026-12-25T08:59:36+00:00",
    "antal": 0,
    "fel": false
   },
@@ -1812,6 +1812,7 @@
    "lat": 56.880082,
    "lon": 14.808767,
    "privat": null,
+   "delad": null,
    "balkong": null,
    "uteplats": null,
    "lage": "hus",
