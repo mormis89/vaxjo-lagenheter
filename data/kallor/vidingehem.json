@@ -1,6 +1,28 @@
 {
- "hamtad": "2026-12-26T14:48:39+00:00",
+ "hamtad": "2026-12-26T17:44:39+00:00",
  "annonser": [
+  {
+   "id": "vidingehem:CgVqPYjgmf8KmFxT7pcghXGt",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "bostad",
+   "adress": "Sandviksvägen 25 B",
+   "omrade": "Öster",
+   "ort": "Växjö",
+   "lgh_nr": "1101",
+   "rum": 3.0,
+   "yta": 75.0,
+   "hyra": 9396,
+   "inflytt": "2027-02-01",
+   "sista_ansokan": "2026-12-30",
+   "url": "https://minasidor.vidingehem.se/market/residential/CgVqPYjgmf8KmFxT7pcghXGt",
+   "lat": null,
+   "lon": null,
+   "privat": null,
+   "delad": null,
+   "balkong": true,
+   "uteplats": null
+  },
   {
    "id": "vidingehem:jTHt9WjcPb89kWcHPcfmtQGX",
    "kalla": "vidingehem",

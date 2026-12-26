@@ -2237,5 +2237,14 @@
   "ort": "Eskilstuna",
   "lgh_nr": "1002",
   "sista_ansokan": "2026-12-30"
+ },
+ "JM7kKBDmqqFVxWjVThfvmcB9": {
+  "balkong": true,
+  "uteplats": true,
+  "adress": "Hermanstorpsvägen 11",
+  "ort": "Handen",
+  "lgh_nr": "1303",
+  "sista_ansokan": "2026-12-31",
+  "hamtad": "2026-12-26"
  }
 }

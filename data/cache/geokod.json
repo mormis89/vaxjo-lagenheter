@@ -2510,5 +2510,13 @@
   "kalla": "Växjö kommun",
   "precision": "hus",
   "datum": "2026-12-26"
+ },
+ "sandviksvägen 25 b|växjö": {
+  "v": 3,
+  "lat": 56.874763,
+  "lon": 14.83351,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-26"
  }
 }
