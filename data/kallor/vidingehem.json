@@ -1,6 +1,28 @@
 {
- "hamtad": "2026-12-26T05:54:19+00:00",
+ "hamtad": "2026-12-26T08:54:56+00:00",
  "annonser": [
+  {
+   "id": "vidingehem:jTHt9WjcPb89kWcHPcfmtQGX",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "bostad",
+   "adress": "Gransholmsvägen 101 A",
+   "omrade": null,
+   "ort": "Gemla",
+   "lgh_nr": "1002",
+   "rum": 1.0,
+   "yta": 43.0,
+   "hyra": 4255,
+   "inflytt": "2027-04-01",
+   "sista_ansokan": "2026-12-30",
+   "url": "https://minasidor.vidingehem.se/market/residential/jTHt9WjcPb89kWcHPcfmtQGX",
+   "lat": null,
+   "lon": null,
+   "privat": null,
+   "delad": null,
+   "balkong": true,
+   "uteplats": null
+  },
   {
    "id": "vidingehem:8gXgjD78t6KxfHPgtYjqmXKk",
    "kalla": "vidingehem",
