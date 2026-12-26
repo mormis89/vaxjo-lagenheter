@@ -42,10 +42,10 @@ function passar(a, f) {
   // Saknas uppgiften visas annonsen inte när man filtrerar på den (null räknas annars som 0).
   if (f.rum_min && (a.rum === null || a.rum < Number(f.rum_min))) return false;
   if (f.rum_max && (a.rum === null || a.rum > Number(f.rum_max))) return false;
-  if (f.avstand && (!harPos(a) || avstand(a) > Number(f.avstand))) return false;
-  if (Number(f.hyra) > 0 && (a.hyra === null || a.hyra > Number(f.hyra))) return false;
-  if (Number(f.yta_min) > 0 && (a.yta === null || a.yta < Number(f.yta_min))) return false;
-  if (Number(f.yta_max) > 0 && (a.yta === null || a.yta > Number(f.yta_max))) return false;
+  if (f.avstand && (!harPos(a) || avstand(a) > f.avstand)) return false;
+  if (f.hyra && (a.hyra === null || a.hyra > f.hyra)) return false;
+  if (f.yta_min && (a.yta === null || a.yta < f.yta_min)) return false;
+  if (f.yta_max && (a.yta === null || a.yta > f.yta_max)) return false;
   return matchar(a, f.sok);
 }
 
@@ -57,7 +57,7 @@ function matchar(a, sok) {
 }
 
 function filtrera() {
-  const f = Object.fromEntries(new FormData($("#filter")));
+  const f = lasFilter();
   let lista = data.annonser.filter((a) => passar(a, f));
   const nyckel = {
     nyast: (a, b) => (b.forst_sedd || "").localeCompare(a.forst_sedd || ""),
@@ -208,8 +208,9 @@ function matHojder() {
 }
 
 function visaAnnonser() {
-  const f = Object.fromEntries(new FormData($("#filter")));
-  const aktiva = ["typ", "rum_min", "rum_max", "hyra", "yta_min", "yta_max", "avstand", "utemiljo"].filter((k) => f[k]).length + (f.var !== "kommun" ? 1 : 0);
+  synkaReglage();
+  const f = lasFilter();
+  const aktiva = ["typ", "rum_min", "rum_max", "hyra", "avstand", "utemiljo"].filter((k) => f[k]).length + (f.yta_min || f.yta_max ? 1 : 0) + (f.var !== "kommun" ? 1 : 0);
   antalFilter = aktiva;
   filterknapp();
   $("#rensa").hidden = !aktiva && !f.sok;
@@ -323,6 +324,7 @@ function visaIListan(id) {
   if (plats >= antalVisade) visaFler(plats + OMGANG);
   const li = [...document.querySelectorAll(".annons")].find((x) => x.dataset.id === id);
   if (!li) return;
+  if ($("#filter").classList.contains("oppen")) oppnaFilter(false);   // panelen skulle skymma annonsen
   li.scrollIntoView({ behavior: "smooth", block: "center" });
   li.classList.remove("blink"); void li.offsetWidth; li.classList.add("blink");
 }
@@ -457,35 +459,109 @@ function visaVy() {
   }
 }
 
-// Sifferrutorna: noll betyder "inget filter", och mushjulet stegar värdet i den ruta man klickat i.
-function sifferrutor() {
-  for (const ruta of document.querySelectorAll("#filter input[type=number]")) {
-    const tomNoll = () => {
-      if (ruta.value !== "0") return false;
-      ruta.value = "";
-      return true;
-    };
-    // Pilar och mushjul ger händelser utan inputType; det man skriver själv rörs inte.
-    ruta.addEventListener("input", (e) => { if (!e.inputType) tomNoll(); });
-    // Står rutan redan på 0 ändrar pilen ner ingenting och ingen input-händelse kommer.
-    for (const typ of ["click", "change"]) {
-      ruta.addEventListener(typ, () => { if (tomNoll()) ruta.dispatchEvent(new Event("input", { bubbles: true })); });
-    }
-    ruta.addEventListener("keydown", (e) => {
-      if (e.key === "ArrowDown" && tomNoll()) { e.preventDefault(); ruta.dispatchEvent(new Event("input", { bubbles: true })); }
+// Reglagen: rutans text är det som gäller, handtaget följer med. Tomt eller noll betyder "inget filter".
+// Skalan är täta steg där de flesta annonserna finns; null är ändläget utan gräns. Högre värden går att skriva.
+const steg = (fran, till, hopp) => Array.from({ length: Math.round((till - fran) / hopp) + 1 }, (_, i) => Math.round((fran + i * hopp) * 10) / 10);
+const YTSKALA = [null, ...steg(15, 120, 5), null];
+const heltal = (text) => Number(text.replace(/m²|m2/i, "").replace(/\D/g, ""));
+const REGLAGE = {
+  hyra: { skala: [...steg(2000, 15000, 250), null], tolka: heltal, visa: (v) => `${tal(v)} kr` },
+  yta_min: { skala: YTSKALA, tolka: heltal, visa: (v) => `${v} m²` },
+  yta_max: { skala: YTSKALA, tolka: heltal, visa: (v) => `${v} m²` },
+  avstand: {
+    skala: [...steg(0.2, 2, 0.1), ...steg(2.5, 5, 0.5), ...steg(6, 10, 1), 15, 20, null],
+    // "200 m", "1,2 km" eller bara siffran: från 100 och uppåt menas meter.
+    tolka: (text) => {
+      const v = parseFloat(text.replace(/\s/g, "").replace(",", ".")) || 0;
+      return /\dm/i.test(text.replace(/\s/g, "")) || (v >= 100 && !/km/i.test(text)) ? v / 1000 : v;
+    },
+    visa: (v) => (v < 1 ? `${Math.round(v * 1000)} m` : `${v.toLocaleString("sv-SE", { maximumFractionDigits: 2 })} km`),
+  },
+};
+const ruta = (namn) => $("#filter").elements[namn];
+const handtag = (namn) => $(`#filter input[data-for="${namn}"]`);
+const utanGrans = (namn) => (namn === "yta_min" ? 0 : REGLAGE[namn].skala.length - 1);
+
+function lasFilter() {
+  const f = Object.fromEntries(new FormData($("#filter")));
+  for (const namn in REGLAGE) f[namn] = REGLAGE[namn].tolka(f[namn]);
+  return f;
+}
+
+function synkaReglage() {
+  for (const [namn, { skala, tolka, visa }] of Object.entries(REGLAGE)) {
+    const v = tolka(ruta(namn).value);
+    let i = utanGrans(namn);
+    if (v) skala.forEach((s, j) => { if (s !== null && (skala[i] === null || Math.abs(s - v) < Math.abs(skala[i] - v))) i = j; });
+    handtag(namn).value = i;
+    handtag(namn).setAttribute("aria-valuetext", v ? visa(v) : "Ingen gräns");
+  }
+  for (const spar of document.querySelectorAll("#filter .spar")) {
+    const [a, b] = spar.children;
+    const andel = (h) => Number(h.value) / Number(h.max);
+    spar.style.setProperty("--fran", b ? andel(a) : 0);
+    spar.style.setProperty("--till", andel(b || a));
+    // Ligger handtagen på varandra ska det som går att dra vara överst.
+    if (b) a.style.zIndex = andel(a) > 0.5 ? 2 : 1;
+  }
+}
+
+function reglage() {
+  const andra = (namn, i) => {
+    const { skala, visa } = REGLAGE[namn];
+    // Ytans handtag kan inte passera varandra.
+    if (namn === "yta_min") i = Math.min(i, Number(handtag("yta_max").value) - 1);
+    if (namn === "yta_max") i = Math.max(i, Number(handtag("yta_min").value) + 1);
+    i = Math.max(0, Math.min(skala.length - 1, i));
+    ruta(namn).value = skala[i] === null ? "" : visa(skala[i]);
+    synkaReglage();
+  };
+  const meddela = (namn) => ruta(namn).dispatchEvent(new Event("input", { bubbles: true }));
+  for (const [namn, { skala, tolka, visa }] of Object.entries(REGLAGE)) {
+    const h = handtag(namn);
+    h.min = 0; h.max = skala.length - 1; h.step = 1;
+    h.addEventListener("input", () => andra(namn, Number(h.value)));   // bubblar vidare till filtret
+    const r = ruta(namn);
+    const stega = (hopp) => { andra(namn, Number(h.value) + hopp); meddela(namn); };
+    r.addEventListener("focus", () => r.select());
+    r.addEventListener("change", () => {
+      const [min, max] = ["yta_min", "yta_max"].map((n) => heltal(ruta(n).value));
+      if (namn.startsWith("yta") && min && max && min > max) {   // skrivna i fel ordning
+        ruta("yta_min").value = visa(max);
+        ruta("yta_max").value = visa(min);
+      } else {
+        const v = tolka(r.value);
+        r.value = v ? visa(v) : "";
+      }
+      meddela(namn);
+    });
+    r.addEventListener("keydown", (e) => {
+      if (e.key !== "ArrowUp" && e.key !== "ArrowDown") return;
+      e.preventDefault();
+      stega(e.key === "ArrowUp" ? 1 : -1);
     });
     let rullat = 0;
-    ruta.addEventListener("wheel", (e) => {
+    r.addEventListener("wheel", (e) => {
       // Bara i en vald ruta, så att man inte ändrar filtret av misstag när man skrollar sidan.
-      if (document.activeElement !== ruta || e.ctrlKey) return;
+      if (document.activeElement !== r || e.ctrlKey) return;
       e.preventDefault();
       rullat += e.deltaMode ? e.deltaY * 40 : e.deltaY;
       if (Math.abs(rullat) < 50) return;   // styrplattor skickar många små steg
-      if (rullat < 0) ruta.stepUp(); else ruta.stepDown();
+      stega(rullat < 0 ? 1 : -1);
       rullat = 0;
-      ruta.dispatchEvent(new Event("input", { bubbles: true }));
     }, { passive: false });
   }
+  // Ytans två reglage ligger på varandra och tar bara emot handtagen: ett klick på spåret flyttar det närmaste.
+  const spar = handtag("yta_min").parentElement;
+  spar.addEventListener("click", (e) => {
+    if (e.target !== spar) return;
+    const box = spar.getBoundingClientRect();
+    const i = Math.round(((e.clientX - box.left - 11) / (box.width - 22)) * (YTSKALA.length - 1));
+    const [a, b] = ["yta_min", "yta_max"].map((n) => Math.abs(Number(handtag(n).value) - i));
+    const namn = a < b ? "yta_min" : "yta_max";
+    andra(namn, i);
+    meddela(namn);
+  });
 }
 
 async function start() {
@@ -501,10 +577,15 @@ async function start() {
     : "Inte uppdaterad än.";
   // Hämtningen går var tredje timme på dagen. Ett dygn utan nytt betyder att något har stannat.
   if (data.uppdaterad && Date.now() - new Date(data.uppdaterad) > 24 * 3600e3) $("#uppdaterad").textContent += " – uppdateringen har stannat, så annonser kan vara gamla";
-  sifferrutor();
+  reglage();
   tipsruta();
   kontaktruta();
-  $("#filter").addEventListener("input", visaAnnonser);
+  // Medan man drar i ett reglage ritas karta och lista om högst var 80:e ms, så att handtaget inte hackar på mobil.
+  let vantar = 0;
+  $("#filter").addEventListener("input", (e) => {
+    if (e.target.type !== "range") { visaAnnonser(); return; }
+    vantar ||= setTimeout(() => { vantar = 0; visaAnnonser(); }, 80);
+  });
   $("#filter").addEventListener("submit", (e) => { e.preventDefault(); tillTraffarna(); });
   $("#visa-traffar").addEventListener("click", tillTraffarna);
   $("#tomt-knapp").addEventListener("click", () => {

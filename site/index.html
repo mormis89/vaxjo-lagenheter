@@ -59,19 +59,21 @@
             <option>3</option><option value="3.5">3,5</option><option>4</option><option>5</option><option>6</option>
           </select>
         </label>
-        <label>Maxhyra <input type="number" name="hyra" min="0" step="500" inputmode="numeric" placeholder="kr/mån"></label>
-        <label>Yta från <input type="number" name="yta_min" min="0" step="5" inputmode="numeric" placeholder="m²"></label>
-        <label>Yta till <input type="number" name="yta_max" min="0" step="5" inputmode="numeric" placeholder="m²"></label>
-        <label>Avstånd till centrum
-          <select name="avstand">
-            <option value="">Alla</option>
-            <option value="1">Inom 1 km</option>
-            <option value="2">Inom 2 km</option>
-            <option value="3">Inom 3 km</option>
-            <option value="5">Inom 5 km</option>
-            <option value="10">Inom 10 km</option>
-          </select>
-        </label>
+        <div class="reglage" data-reglage="hyra">
+          <label for="hyra">Maxhyra</label>
+          <span class="varden"><input type="text" name="hyra" id="hyra" inputmode="numeric" autocomplete="off" placeholder="Alla"></span>
+          <div class="spar"><input type="range" data-for="hyra" aria-label="Maxhyra"></div>
+        </div>
+        <div class="reglage" data-reglage="yta">
+          <label for="yta_min">Yta</label>
+          <span class="varden"><input type="text" name="yta_min" id="yta_min" inputmode="numeric" autocomplete="off" placeholder="Från" aria-label="Yta från"> – <input type="text" name="yta_max" inputmode="numeric" autocomplete="off" placeholder="Till" aria-label="Yta till"></span>
+          <div class="spar"><input type="range" data-for="yta_min" aria-label="Yta från"><input type="range" data-for="yta_max" aria-label="Yta till"></div>
+        </div>
+        <div class="reglage" data-reglage="avstand">
+          <label for="avstand">Avstånd till centrum</label>
+          <span class="varden"><input type="text" name="avstand" id="avstand" inputmode="decimal" autocomplete="off" placeholder="Alla"></span>
+          <div class="spar"><input type="range" data-for="avstand" aria-label="Avstånd till centrum"></div>
+        </div>
         <label>Sortera efter
           <select name="sortera">
             <option value="nyast">Senast inlagda</option>

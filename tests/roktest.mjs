@@ -88,6 +88,7 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
   const dubbletter = await sida.evaluate(() => { const id = [...document.querySelectorAll(".annons")].map((x) => x.dataset.id); return id.length - new Set(id).size; });
   kontroll(dubbletter === 0, `${namn}: ${dubbletter} annonser visas dubbelt`);
   await sida.evaluate(() => window.scrollTo(0, 0));
+  if (namn === "mobil" && (await sida.isHidden("#filter input[name=hyra]"))) await sida.click("#fler-filter");   // "Visa i listan" stänger panelen
   const antal = await visade();
   kontroll(antal === data.annonser.length, `${namn}: visar ${antal} annonser, datafilen har ${data.annonser.length}`);
   kontroll(/\d+ av \d+/.test(await sida.textContent("#antal")), `${namn}: antalstexten saknas`);
@@ -118,36 +119,51 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
     await sida.fill("#filter input[name=hyra]", "1");
     kontroll((await sida.locator(".annons").count()) === data.annonser.filter((a) => a.hyra !== null && a.hyra <= 1).length,
       `${namn}: hyresfiltret räknar fel`);
-    await sida.fill("#filter input[name=hyra]", "500");
-    await sida.press("#filter input[name=hyra]", "ArrowDown");
-    kontroll((await sida.inputValue("#filter input[name=hyra]")) === "", `${namn}: pil ner till noll tömmer inte hyran`);
-    kontroll((await sida.locator(".annons").count()) === data.annonser.length, `${namn}: noll filtrerar fortfarande`);
-    await sida.press("#filter input[name=hyra]", "ArrowDown");
-    kontroll((await sida.inputValue("#filter input[name=hyra]")) === "", `${namn}: pil ner i tom ruta ger ett värde`);
-    // Rutan står redan på 0 (skrivet för hand): 0 filtrerar inget, och pil ner tömmer den.
-    for (const ruta of ["hyra", "yta_min", "yta_max"]) {
-      const s = `#filter input[name=${ruta}]`;
-      await sida.fill(s, "0");
-      kontroll((await sida.locator(".annons").count()) === data.annonser.length, `${namn}: 0 i ${ruta} filtrerar`);
-      await sida.press(s, "ArrowDown");
-      kontroll((await sida.inputValue(s)) === "", `${namn}: pil ner på 0 tömmer inte ${ruta}`);
-      if (namn === "dator") {
-        await sida.fill(s, "0");
-        const box = await sida.locator(s).boundingBox();
-        await sida.mouse.move(box.x + 30, box.y + 20);
-        await sida.mouse.click(box.x + box.width - 14, box.y + box.height * 0.67);
-        kontroll((await sida.inputValue(s)) === "", `${namn}: rutans nedpil på 0 tömmer inte ${ruta}`);
-      }
+    // Reglagen: 0 och ändläget filtrerar inget, tangentbord och handtag ändrar rutans värde, och rutans värde flyttar handtaget.
+    const varde = async (ruta) => (await sida.inputValue(`#filter input[name=${ruta}]`)).replace(/\s/g, " ");
+    const visas = (villkor, text) => sida.waitForFunction((n) => document.querySelector("#antal b").textContent === String(n),
+      data.annonser.filter(villkor).length, { timeout: 3000 }).catch(() => fel.push(`${namn}: ${text}`));
+    for (const ruta of ["hyra", "yta_min", "yta_max", "avstand"]) {
+      await sida.fill(`#filter input[name=${ruta}]`, "0");
+      await visas(() => true, `0 i ${ruta} filtrerar`);
+      await sida.fill(`#filter input[name=${ruta}]`, "");
     }
+    await sida.press("#filter input[data-for=hyra]", "ArrowLeft");
+    kontroll((await varde("hyra")) === "15 000 kr", `${namn}: maxhyrans reglage ger ${await varde("hyra")}`);
+    await visas((a) => a.hyra !== null && a.hyra <= 15000, "maxhyrans reglage räknar fel");
+    await sida.press("#filter input[data-for=hyra]", "ArrowRight");
+    kontroll((await varde("hyra")) === "", `${namn}: ändläget tar inte bort hyresfiltret`);
+    await visas(() => true, "ändläget filtrerar fortfarande på hyra");
+    await sida.fill("#filter input[name=hyra]", "20000");
+    await visas((a) => a.hyra !== null && a.hyra <= 20000, "en hyra över skalan räknas fel");
+    await sida.fill("#filter input[name=hyra]", "");
+    // Dra i handtagen, även ytans två som ligger på varandra.
+    const dra = async (ruta, till) => {
+      const h = sida.locator(`#filter input[data-for=${ruta}]`);
+      await h.scrollIntoViewIfNeeded();
+      const box = await h.boundingBox();
+      const x = (andel) => box.x + 11 + andel * (box.width - 22);
+      await sida.mouse.move(x(await h.evaluate((e) => e.value / e.max)), box.y + box.height / 2);
+      await sida.mouse.down();
+      await sida.mouse.move(x(till), box.y + box.height / 2, { steps: 5 });
+      await sida.mouse.up();
+    };
+    const kvm = async (ruta) => parseInt(await varde(ruta), 10);
+    await dra("yta_min", 0.3);
+    await dra("yta_max", 0.6);
+    const [ytaMin, ytaMax] = [await kvm("yta_min"), await kvm("yta_max")];
+    kontroll(ytaMin > 15 && ytaMin < ytaMax && ytaMax < 120, `${namn}: ytans handtag ger ${ytaMin}–${ytaMax}`);
+    await visas((a) => a.yta !== null && a.yta >= ytaMin && a.yta <= ytaMax, "ytans reglage räknar fel");
+    await dra("yta_min", 0.9);
+    kontroll((await kvm("yta_min")) === ytaMax - 5, `${namn}: ytans handtag kan passera varandra`);
+    await sida.click("#rensa");
+    kontroll(await sida.evaluate(() => ["hyra", "yta_max", "avstand"].every((n) => handtag(n).value === handtag(n).max) && handtag("yta_min").value === "0"),
+      `${namn}: "Rensa filter" flyttar inte tillbaka handtagen`);
     if (namn === "dator") {
       await sida.click("#filter input[name=hyra]");
-      await sida.hover("#filter input[name=hyra]");
-      await sida.mouse.wheel(0, -100);
-      await sida.waitForFunction(() => document.querySelector("#filter input[name=hyra]").value === "500", null, { timeout: 3000 })
-        .catch(() => fel.push(`${namn}: mushjulet ändrar inte hyran`));
       await sida.mouse.wheel(0, 100);
-      await sida.waitForFunction(() => document.querySelector("#filter input[name=hyra]").value === "", null, { timeout: 3000 })
-        .catch(() => fel.push(`${namn}: mushjulet tar inte bort hyresfiltret`));
+      await sida.waitForFunction(() => handtag("hyra").value < handtag("hyra").max, null, { timeout: 3000 })
+        .catch(() => fel.push(`${namn}: mushjulet ändrar inte hyran`));
     }
     await sida.fill("#filter input[name=hyra]", "");
     await sida.fill("input[name=yta_min]", "60");
@@ -162,10 +178,18 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
       `${namn}: rumsfiltret räknar fel`);
     await sida.selectOption("#filter select[name=rum_min]", "");
     await sida.selectOption("select[name=rum_max]", "");
-    await sida.selectOption("select[name=avstand]", "2");
-    const nara = await sida.locator(".annons").count();
-    kontroll(nara > 0 && nara < data.annonser.length, `${namn}: avståndsfiltret ger ${nara} annonser`);
-    await sida.selectOption("select[name=avstand]", "");
+    const naraAntal = {};
+    for (const text of ["200", "200 m", "0,2 km", "1.2", "1200", "1,2 km", "2"]) {
+      await sida.fill("#filter input[name=avstand]", text);
+      naraAntal[text] = Number((await sida.textContent("#antal b")).replace(/\s/g, ""));
+    }
+    kontroll(naraAntal["200"] === naraAntal["200 m"] && naraAntal["200"] === naraAntal["0,2 km"]
+      && naraAntal["1.2"] === naraAntal["1200"] && naraAntal["1.2"] === naraAntal["1,2 km"]
+      && naraAntal["200"] < naraAntal["1.2"] && naraAntal["1.2"] < naraAntal["2"] && naraAntal["2"] < data.annonser.length,
+      `${namn}: avståndsfiltret räknar fel (${JSON.stringify(naraAntal)})`);
+    await sida.press("#filter input[name=avstand]", "Tab");
+    kontroll((await varde("avstand")) === "2 km", `${namn}: avståndet skrivs som ${await varde("avstand")}`);
+    await sida.fill("#filter input[name=avstand]", "");
     await sida.selectOption("#filter select[name=sortera]", "avstand");
     const forsta = await sida.locator(".annons .avstand").first().textContent();
     kontroll(/^(ca )?\d+ m /.test(forsta), `${namn}: närmast centrum hamnar inte först (${forsta})`);

@@ -41,17 +41,45 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
 /* Filter */
 .filter {
   display: grid; gap: 8px 12px; padding: 12px 0 10px;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(12, minmax(0, 1fr));
   border-bottom: 1px solid var(--linje);
   position: sticky; top: 0; z-index: 1050; background: var(--papper); margin: 0 -20px; padding-left: 20px; padding-right: 20px;
 }
-.sokfalt { grid-column: span 2; }
+.filter > * { grid-column: span 2; }
+.filter > .sokfalt { grid-column: span 4; }
+.filter > .reglage:not([data-reglage="hyra"]) { grid-column: span 3; }
 .filter label, .ovrigt { min-width: 0; display: flex; flex-direction: column; gap: 4px;
   font-size: .72rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--svag); }
 .filter input, .filter select {
   font: 400 1rem var(--sans); letter-spacing: 0; text-transform: none; color: var(--black); background: var(--kort);
   border: 1px solid var(--linje); border-radius: 4px; padding: 7px 9px; min-height: 40px; width: 100%;
 }
+/* Reglage: rubrik och värde (går att skriva i) på en rad, spåret under. Handtaget är 22px brett. */
+.reglage { min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0 6px; }
+.filter .reglage label { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.varden { display: flex; justify-content: flex-end; align-items: center; gap: 4px; min-width: 0; color: var(--svag); }
+.filter .varden input { width: 5.4em; min-width: 0; min-height: 0; padding: 0 4px; text-align: right; font: 600 .95rem/1.4 var(--sans);
+  font-variant-numeric: tabular-nums; background: none; border: 0; border-bottom: 1px dashed var(--avskiljare); border-radius: 0; }
+.filter .varden input::placeholder { color: var(--svag); font-weight: 400; opacity: 1; }
+.filter [data-reglage="yta"] .varden input { width: 4.2em; }
+.spar { grid-column: 1 / -1; position: relative; height: 38px; --fran: 0; --till: 1; }
+.spar::before, .spar::after { content: ""; position: absolute; left: 0; right: 0; top: 17px; height: 4px; border-radius: 2px;
+  background: var(--avskiljare); pointer-events: none; }
+.spar::after { background: var(--gran); left: calc((100% - 22px) * var(--fran)); right: calc((100% - 22px) * (1 - var(--till))); }
+.filter .spar input { position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0; margin: 0; padding: 0; border: 0; outline: 0;
+  background: none; appearance: none; -webkit-appearance: none; cursor: pointer; touch-action: pan-y; z-index: 1; }
+.spar input::-webkit-slider-runnable-track { background: none; }
+.spar input::-moz-range-track { background: none; }
+.spar input::-webkit-slider-thumb { -webkit-appearance: none; width: 22px; height: 22px; border-radius: 50%; cursor: grab;
+  background: var(--kort); border: 2px solid var(--gran); box-shadow: 0 1px 3px rgba(0,0,0,.25); }
+.spar input::-moz-range-thumb { box-sizing: border-box; width: 22px; height: 22px; border-radius: 50%; cursor: grab;
+  background: var(--kort); border: 2px solid var(--gran); box-shadow: 0 1px 3px rgba(0,0,0,.25); }
+.spar input:focus-visible::-webkit-slider-thumb { outline: 2px solid var(--lingon); outline-offset: 2px; }
+.spar input:focus-visible::-moz-range-thumb { outline: 2px solid var(--lingon); outline-offset: 2px; }
+[data-reglage="yta"] .spar { cursor: pointer; }
+.filter [data-reglage="yta"] .spar input { pointer-events: none; }
+[data-reglage="yta"] .spar input::-webkit-slider-thumb { pointer-events: auto; }
+[data-reglage="yta"] .spar input::-moz-range-thumb { pointer-events: auto; }
 .ovrigt { position: relative; }
 /* Ligger på rubrikraden, så att filterfältets rutnät inte ändras. */
 .rensa { position: absolute; top: 0; right: 0; font: 600 .75rem/1.45 var(--sans); color: var(--lingon); background: none;
@@ -203,6 +231,19 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
   .uppdaterad { margin: 0; }
 }
 
+/* Smalt datorfönster: rubrik och värde ska rymmas på samma rad */
+@media (min-width: 861px) and (max-width: 1100px) {
+  .filter { grid-template-columns: repeat(24, minmax(0, 1fr)); }
+  .filter > * { grid-column: span 4; }
+  .filter > .sokfalt { grid-column: span 8; }
+  .filter > .reglage.reglage { grid-column: span 5; }
+  .filter > .reglage[data-reglage="avstand"] { grid-column: span 6; }
+  .filter .reglage label { letter-spacing: 0; }
+  .filter .varden input { width: 4.7em; padding: 0 2px; }
+  .filter [data-reglage="yta"] .varden input { width: 3.7em; }
+  .filter [data-reglage="avstand"] .varden input { width: 4em; }
+}
+
 /* Mobil och smal skärm: kartan överst, kan fällas ihop */
 @media (max-width: 860px) {
   .topp, main { padding-left: 14px; padding-right: 14px; }
@@ -212,6 +253,8 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
   .filter.oppen { max-height: 85vh; max-height: 85svh; overflow-y: auto; overscroll-behavior: contain; padding-bottom: 0;
     grid-template-columns: repeat(6, minmax(0, 1fr)); }
   .filter.oppen > * { grid-column: span 3; }
+  .filter.oppen > .reglage.reglage { grid-column: 1 / -1; }
+  .filter .varden input { font-size: 1rem; padding: 4px; }   /* under 16px zoomar iPhone in */
   .filter.oppen > .sokfalt { grid-column: span 4; }
   .filter.oppen > .filterknapp { grid-column: span 2; }
   /* Sökrutans exempeltext räcker; rubriken finns kvar för skärmläsare. */
@@ -219,11 +262,12 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
   .filter.oppen > .visatraffar { display: block; grid-column: 1 / -1; position: sticky; bottom: 0; z-index: 11;
     font: 600 1rem var(--sans); color: #fff; background: var(--gran); border: 0; border-radius: 4px; min-height: 48px;
     margin: 6px 0 10px; box-shadow: 0 0 0 10px var(--papper); cursor: pointer; }
-  .filter:not(.oppen) label:not(.sokfalt), .filter:not(.oppen) .ovrigt { display: none; }
+  .filter:not(.oppen) label:not(.sokfalt), .filter:not(.oppen) .ovrigt, .filter:not(.oppen) .reglage { display: none; }
   .ovrigt .val { position: static; width: auto; margin-top: 4px; box-shadow: none; }
   .utsnitt { min-height: 44px; }
   .utsnitt small { display: none; }
-  .filter:not(.oppen) .sokfalt { grid-column: 1; }
+  .filter:not(.oppen) > * { grid-column: auto; }
+  .filter:not(.oppen) > .sokfalt { grid-column: 1; }
   .uppdaterad { margin-bottom: 8px; }
   .topp { padding-top: 14px; }
   .filterknapp { display: block; align-self: end; font: 600 .9rem var(--sans); color: var(--black); background: var(--kort);
