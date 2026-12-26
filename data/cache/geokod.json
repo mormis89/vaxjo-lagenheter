@@ -2478,5 +2478,37 @@
   "kalla": "OpenStreetMap",
   "precision": "gata",
   "datum": "2026-12-25"
+ },
+ "gullebovägen 2 c|rottne": {
+  "v": 3,
+  "lat": 57.021316,
+  "lon": 14.892105,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-26"
+ },
+ "skogsnäsvägen 3 c|växjö": {
+  "v": 3,
+  "lat": 56.891249,
+  "lon": 14.790355,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-26"
+ },
+ "ejdervägen 51 a|lammhult": {
+  "v": 3,
+  "lat": 57.172034,
+  "lon": 14.594608,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-26"
+ },
+ "georg lückligs väg 16|växjö": {
+  "v": 3,
+  "lat": 56.852294,
+  "lon": 14.830175,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-26"
  }
 }
