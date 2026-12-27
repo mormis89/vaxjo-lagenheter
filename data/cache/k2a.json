@@ -182,8 +182,8 @@
   "adress": "Hejaregatan 11 B",
   "ort": "Växjö",
   "lgh_nr": "1208",
-  "sista_ansokan": "2026-12-26",
-  "hamtad": "2026-12-24"
+  "sista_ansokan": "2027-01-01",
+  "hamtad": "2026-12-27"
  },
  "GdhgfdwMmTckXFPBMGXFBJdm": {
   "balkong": true,
@@ -191,49 +191,8 @@
   "adress": "Hejaregatan 11 B",
   "ort": "Växjö",
   "lgh_nr": "1108",
-  "sista_ansokan": "2026-12-26",
-  "hamtad": "2026-12-24"
- },
- "ctvBPjjCKfHRfKmDBfPQhrg4": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Tibeliusgatan 1 A",
-  "ort": "Norrtälje",
-  "lgh_nr": "1001",
-  "sista_ansokan": "2026-12-27"
- },
- "4FpPKbyPWQFvTKdGKCyCdxDK": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Karamellgatan 6",
-  "ort": "Gävle",
-  "lgh_nr": "1113",
-  "sista_ansokan": "2026-12-27"
- },
- "Vk4kWqhGfVfvm87kBjcQGHR6": {
-  "balkong": null,
-  "uteplats": true,
-  "adress": "Linbanegatan 13",
-  "ort": "Enköping",
-  "lgh_nr": "905",
-  "sista_ansokan": "2026-12-27"
- },
- "YkCPW9xftV7HcMfJdPDqQg6t": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Karlsdalsallén 29",
-  "ort": "Örebro",
-  "lgh_nr": "1310",
-  "sista_ansokan": "2026-12-27"
- },
- "fGw7Gr6BVgQ47hGjKgCGgtPB": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Gymnastikvägen 2 B",
-  "ort": "Växjö",
-  "lgh_nr": "1308",
-  "sista_ansokan": "2026-12-26",
-  "hamtad": "2026-12-24"
+  "sista_ansokan": "2027-01-01",
+  "hamtad": "2026-12-27"
  },
  "BH4kD6kvG6Yw9qckMmDCVbYk": {
   "balkong": null,
@@ -243,36 +202,12 @@
   "lgh_nr": "1004",
   "sista_ansokan": "2026-12-27"
  },
- "q4GXCtwTyX4Qmff4y7T9DCPx": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Karlsdalsallén 29",
-  "ort": "Örebro",
-  "lgh_nr": "1315",
-  "sista_ansokan": "2026-12-27"
- },
- "7Qy7y4V7JgXpHXD9GppC6Fpr": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Linbanegatan 15",
-  "ort": "Enköping",
-  "lgh_nr": "1411",
-  "sista_ansokan": "2026-12-27"
- },
  "q8xK6Qvkfk4wX9XJBk9wfDy6": {
   "balkong": true,
   "uteplats": null,
   "adress": "Linbanegatan 15",
   "ort": "Enköping",
   "lgh_nr": "1406",
-  "sista_ansokan": "2026-12-27"
- },
- "WHXjm9DXpCTbQJ9Hyb6PQGYP": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Linbanegatan 13",
-  "ort": "Enköping",
-  "lgh_nr": "1303",
   "sista_ansokan": "2026-12-27"
  },
  "WRwyybWYrdwmtKgpwQDQJf8k": {
@@ -291,38 +226,14 @@
   "lgh_nr": "1102",
   "sista_ansokan": "2026-12-27"
  },
- "TpfXP8JgcGtdk6grK8cPkcQm": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Forntidsgatan 5",
-  "ort": "Västerås",
-  "lgh_nr": "1112",
-  "sista_ansokan": "2026-12-27"
- },
- "FH8qgBJ4yhDMKqtb9WdwFHBG": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Östra Ringgatan 17",
-  "ort": "Enköping",
-  "lgh_nr": "1402",
-  "sista_ansokan": "2026-12-27"
- },
- "RcHcMdwKFhffmdrhDwD6XP4m": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Stenkumlagatan 16",
-  "ort": "Västerås",
-  "lgh_nr": "1406",
-  "sista_ansokan": "2026-12-27"
- },
  "bmxkbWmYFgP9yBvY7pfrdMxk": {
   "balkong": null,
   "uteplats": null,
   "adress": "Hejaregatan 11 A",
   "ort": "Växjö",
   "lgh_nr": "1108",
-  "sista_ansokan": "2026-12-26",
-  "hamtad": "2026-12-24"
+  "sista_ansokan": "2027-01-01",
+  "hamtad": "2026-12-27"
  },
  "kJdPpgfBQyFvYRGHJCtbkkyH": {
   "balkong": null,
@@ -362,8 +273,8 @@
   "adress": "Hejaregatan 11 B",
   "ort": "Växjö",
   "lgh_nr": "1407",
-  "sista_ansokan": "2026-12-26",
-  "hamtad": "2026-12-24"
+  "sista_ansokan": "2027-01-01",
+  "hamtad": "2026-12-27"
  },
  "PQHg4WhcJbYbQ4YQwykRbQqY": {
   "balkong": true,
@@ -372,32 +283,6 @@
   "ort": "Västerås",
   "lgh_nr": "1212",
   "sista_ansokan": "2026-12-27"
- },
- "QfJpRFMhX8Y8Yt6pdTRgvCTp": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Hermanstorpsvägen 32",
-  "ort": "Handen",
-  "lgh_nr": "1210",
-  "sista_ansokan": "2026-12-27"
- },
- "kq7Hf7KHcM97trFHYMxdW7Qt": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Hejaregatan 11 B",
-  "ort": "Växjö",
-  "lgh_nr": "1006",
-  "sista_ansokan": "2026-12-26",
-  "hamtad": "2026-12-24"
- },
- "GMqmcYyTmwmDtFjMB8VYtjBJ": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Hejaregatan 11 A",
-  "ort": "Växjö",
-  "lgh_nr": "1201",
-  "sista_ansokan": "2026-12-26",
-  "hamtad": "2026-12-24"
  },
  "WftvwMbKwWBx7CQyrhJbPBYQ": {
   "balkong": null,
@@ -932,16 +817,8 @@
   "adress": "Dragonvägen 7",
   "ort": null,
   "lgh_nr": "1102",
-  "sista_ansokan": "2026-12-26",
-  "hamtad": "2026-12-24"
- },
- "YWqdckmfTwrQkbH9DgcbbkHp": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Jan Brauners väg 1 A",
-  "ort": "Uppsala",
-  "lgh_nr": "1403",
-  "sista_ansokan": "2026-12-27"
+  "sista_ansokan": "2027-01-01",
+  "hamtad": "2026-12-27"
  },
  "dxhKxCP6TgBgbHxrm69QQ8yP": {
   "balkong": true,
@@ -959,22 +836,14 @@
   "lgh_nr": "1301",
   "sista_ansokan": "2026-12-27"
  },
- "GDVYfMMqmQK6KtDKTDKhJYVV": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Universitetsgatan 18 C",
-  "ort": "Karlstad",
-  "lgh_nr": "1206",
-  "sista_ansokan": "2026-12-27"
- },
  "9DxRDtyx6XGGhp86PG7QRVF7": {
   "balkong": null,
   "uteplats": null,
   "adress": "Gymnastikvägen 2 C",
   "ort": "Växjö",
   "lgh_nr": "1301",
-  "sista_ansokan": "2026-12-26",
-  "hamtad": "2026-12-24"
+  "sista_ansokan": "2027-01-01",
+  "hamtad": "2026-12-27"
  },
  "MdGKQVwKD9HQYdKwkdPXmBdD": {
   "balkong": null,
@@ -982,8 +851,8 @@
   "adress": "Gymnastikvägen 2 A",
   "ort": "Växjö",
   "lgh_nr": "1004",
-  "sista_ansokan": "2026-12-26",
-  "hamtad": "2026-12-24"
+  "sista_ansokan": "2027-01-01",
+  "hamtad": "2026-12-27"
  },
  "CTfmKBWHVTmBGxdwRFptrcK7": {
   "balkong": null,
@@ -991,24 +860,8 @@
   "adress": "Gymnastikvägen 2 A",
   "ort": "Växjö",
   "lgh_nr": "1209",
-  "sista_ansokan": "2026-12-26",
-  "hamtad": "2026-12-24"
- },
- "v9GKWg9CGVFfJkQrR68DdMQV": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Tybblegatan 110 F",
-  "ort": "Örebro",
-  "lgh_nr": "1205",
-  "sista_ansokan": "2026-12-27"
- },
- "vTWDgmbrwVFVcqRpxPcVrP86": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Dragonvägen 15",
-  "ort": "Örebro",
-  "lgh_nr": "1103",
-  "sista_ansokan": "2026-12-27"
+  "sista_ansokan": "2027-01-01",
+  "hamtad": "2026-12-27"
  },
  "bRJR77yDHKKMvrKggbqwY8mm": {
   "balkong": null,
@@ -1016,40 +869,8 @@
   "adress": "Hejaregatan 11 B",
   "ort": "Växjö",
   "lgh_nr": "1102",
-  "sista_ansokan": "2026-12-26",
-  "hamtad": "2026-12-24"
- },
- "QpWbbCBGttMq8PhrJYkfKWWm": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Jan Brauners väg 1 A",
-  "ort": "Uppsala",
-  "lgh_nr": "1107",
-  "sista_ansokan": "2026-12-27"
- },
- "9gmytkJDfVPWXcxBPtXRV6qj": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Kungsbäcksvägen 46 a",
-  "ort": "Gävle",
-  "lgh_nr": "1107",
-  "sista_ansokan": "2026-12-27"
- },
- "KRByKDJvWWQ7ppGvpYYvvVTd": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Norra Järnvägsgatan 56",
-  "ort": "Sundsvall",
-  "lgh_nr": "1109",
-  "sista_ansokan": "2026-12-27"
- },
- "p4khmtQkybDbY8bKRXcpkRJ9": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Ångermannagatan 1 B",
-  "ort": "Vällingby",
-  "lgh_nr": "1007",
-  "sista_ansokan": "2026-12-27"
+  "sista_ansokan": "2027-01-01",
+  "hamtad": "2026-12-27"
  },
  "dbqXH6Cgw7HWgGvVTkJKtfWw": {
   "balkong": null,
@@ -1099,14 +920,6 @@
   "lgh_nr": "1109",
   "sista_ansokan": "2026-12-27"
  },
- "fbTQPJ9yJcPcWQk6766rwVmB": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Geogränd 5",
-  "ort": "Luleå",
-  "lgh_nr": "1305",
-  "sista_ansokan": "2026-12-27"
- },
  "PXXppTW6dcWBDxvkv7pwQDXj": {
   "balkong": true,
   "uteplats": null,
@@ -1121,14 +934,6 @@
   "adress": "Åkermanskulle 8",
   "ort": "Gävle",
   "lgh_nr": "1119",
-  "sista_ansokan": "2026-12-27"
- },
- "FDghpHkY7bW6VwkWF67cr8pM": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Åkermanskulle 10",
-  "ort": "Gävle",
-  "lgh_nr": "1220",
   "sista_ansokan": "2026-12-27"
  },
  "87jKJhVvYBBCH9TjBGTCWCxM": {
@@ -1219,52 +1024,12 @@
   "lgh_nr": "1204",
   "sista_ansokan": "2026-12-27"
  },
- "Q4gwxJCHbwqqYf7hhPk9fMrF": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Kungsbäcksvägen 46 a",
-  "ort": "Gävle",
-  "lgh_nr": "1010",
-  "sista_ansokan": "2026-12-27"
- },
- "BvFCHRjC4GMwfk9YBQx9kj8h": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Kungsbäcksvägen 55 A",
-  "ort": "Gävle",
-  "lgh_nr": "1001",
-  "sista_ansokan": "2026-12-27"
- },
  "cjFHjFHkVRMhPRCcJTBccKJp": {
   "balkong": null,
   "uteplats": null,
   "adress": "Stenhammarsvägen 27",
   "ort": "Gävle",
   "lgh_nr": "1003",
-  "sista_ansokan": "2026-12-27"
- },
- "PpKyqKW4mjbWjyKPvPP9qkRG": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Dragonvägen 5",
-  "ort": "Örebro",
-  "lgh_nr": "1111",
-  "sista_ansokan": "2026-12-27"
- },
- "M8rBbXjcRrjgpvfjWX8xFGCR": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Dragonvägen 7",
-  "ort": "Örebro",
-  "lgh_nr": "1008",
-  "sista_ansokan": "2026-12-27"
- },
- "QMX7tQgDwcKDh6kMqVt4ymhW": {
-  "balkong": null,
-  "uteplats": true,
-  "adress": "Herculesgatan 13 01",
-  "ort": "Järfälla",
-  "lgh_nr": "1108",
   "sista_ansokan": "2026-12-27"
  },
  "hMmJ9Fp64R4BbQJV7krQrxwq": {
@@ -1281,14 +1046,6 @@
   "adress": "Ångermannagatan 1 A",
   "ort": "Vällingby",
   "lgh_nr": "903",
-  "sista_ansokan": "2026-12-27"
- },
- "vJ6RMRkVB9XgJHTHkh7mx7V8": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Jan Brauners väg 1 A",
-  "ort": "Uppsala",
-  "lgh_nr": "1004",
   "sista_ansokan": "2026-12-27"
  },
  "ch8MWBVGvHW7mqjTQjg77Hbg": {

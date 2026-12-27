@@ -2518,5 +2518,29 @@
   "kalla": "Växjö kommun",
   "precision": "hus",
   "datum": "2026-12-26"
+ },
+ "hjalmar petris väg 14 b|växjö": {
+  "v": 3,
+  "lat": 56.89674,
+  "lon": 14.787531,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-27"
+ },
+ "billavägen 4 b|värends nöbbele": {
+  "v": 3,
+  "lat": 56.693566,
+  "lon": 15.021545,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-27"
+ },
+ "nydalavägen 2 b|växjö": {
+  "v": 3,
+  "lat": 56.897376,
+  "lon": 14.787317,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-27"
  }
 }
