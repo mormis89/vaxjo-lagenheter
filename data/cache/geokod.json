@@ -2558,5 +2558,13 @@
   "kalla": "Växjö kommun",
   "precision": "hus",
   "datum": "2026-12-27"
+ },
+ "trummenvägen|växjö": {
+  "v": 3,
+  "lat": 56.857917,
+  "lon": 14.826991,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-27"
  }
 }
