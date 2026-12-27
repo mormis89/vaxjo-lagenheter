@@ -2550,5 +2550,13 @@
   "kalla": "OpenStreetMap",
   "precision": "gata",
   "datum": "2026-12-27"
+ },
+ "kungsvägen 59|växjö": {
+  "v": 3,
+  "lat": 56.888039,
+  "lon": 14.804674,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-27"
  }
 }

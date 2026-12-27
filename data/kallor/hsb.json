@@ -1,4 +1,27 @@
 {
- "hamtad": "2026-12-27T14:48:08+00:00",
- "annonser": []
+ "hamtad": "2026-12-27T17:44:06+00:00",
+ "annonser": [
+  {
+   "id": "hsb:hackan-26-8031",
+   "kalla": "hsb",
+   "hyresvard": "HSB",
+   "typ": "bostad",
+   "adress": "Kungsvägen 59",
+   "omrade": "Hov",
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 1.5,
+   "yta": 39.9,
+   "hyra": 7132,
+   "inflytt": "2027-03-01",
+   "sista_ansokan": "2026-12-31",
+   "url": "https://www.hsb.se/sok-bostad/sok-hyresratter/kronoberg/vaxjo/fastigheter/hackan-26/8031/",
+   "lat": null,
+   "lon": null,
+   "privat": null,
+   "delad": null,
+   "balkong": null,
+   "uteplats": null
+  }
+ ]
 }
