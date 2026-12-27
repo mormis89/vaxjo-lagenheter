@@ -1,6 +1,28 @@
 {
- "hamtad": "2026-12-27T05:56:40+00:00",
+ "hamtad": "2026-12-27T08:56:10+00:00",
  "annonser": [
+  {
+   "id": "vidingehem:xywCMVjhcGB4wr8GPKTrHjR7",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "bostad",
+   "adress": "Frövägen 12",
+   "omrade": "Öster",
+   "ort": "Växjö",
+   "lgh_nr": "1403",
+   "rum": 3.0,
+   "yta": 74.0,
+   "hyra": 9458,
+   "inflytt": "2027-02-01",
+   "sista_ansokan": "2026-12-31",
+   "url": "https://minasidor.vidingehem.se/market/residential/xywCMVjhcGB4wr8GPKTrHjR7",
+   "lat": null,
+   "lon": null,
+   "privat": null,
+   "delad": null,
+   "balkong": true,
+   "uteplats": null
+  },
   {
    "id": "vidingehem:Rpjw4HDG7gqyMM48fy8BgHpQ",
    "kalla": "vidingehem",
