@@ -17,6 +17,7 @@ const tal = (n) => n.toLocaleString("sv-SE");
 const datum = (iso) => new Date(iso + (iso.length === 10 ? "T12:00:00" : "")).toLocaleDateString("sv-SE", { day: "numeric", month: "short", year: "numeric" });
 const eller = (v, f) => (v === null || v === undefined || v === "" ? SAKNAS : f(v));
 const idag = () => new Date().toLocaleDateString("sv-SE");   // ÅÅÅÅ-MM-DD i besökarens tid
+const klockslag = (iso) => new Date(iso).toLocaleTimeString("sv-SE", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Stockholm" });
 const dagarSedan = (iso) => Math.floor((Date.now() - new Date(iso + "T00:00:00")) / 86400000);
 
 function safeUrl(u) {
@@ -60,7 +61,7 @@ function filtrera() {
   const f = lasFilter();
   let lista = data.annonser.filter((a) => passar(a, f));
   const nyckel = {
-    nyast: (a, b) => (b.forst_sedd || "").localeCompare(a.forst_sedd || ""),
+    nyast: (a, b) => (b.forst_sedd || "").localeCompare(a.forst_sedd || "") || (b.forst_sedd_tid || "").localeCompare(a.forst_sedd_tid || ""),
     hyra: (a, b) => (a.hyra ?? Infinity) - (b.hyra ?? Infinity),
     avstand: (a, b) => (avstand(a) ?? Infinity) - (avstand(b) ?? Infinity),
     yta: (a, b) => (b.yta ?? -1) - (a.yta ?? -1),
@@ -82,7 +83,7 @@ function annonsHtml(a) {
   const vard = a.hyresvard ? esc(a.hyresvard) : a.privat ? "Privat uthyrare" : "Hyresvärd saknas";
   const etiketter = [];
   if (a.forst_sedd && a.forst_sedd > SPARNING_START && dagarSedan(a.forst_sedd) <= 2) etiketter.push('<span class="etikett ny">Ny</span>');
-  if (a.forst_sedd) etiketter.push(`<span class="etikett alder" title="Dagen då annonsen först kom in på den här sidan">Tillagd ${a.forst_sedd === idag() ? "idag" : esc(datum(a.forst_sedd))}</span>`);
+  if (a.forst_sedd) etiketter.push(`<span class="etikett alder" title="När annonsen först kom in på den här sidan">Tillagd ${a.forst_sedd === idag() ? `idag${a.forst_sedd_tid ? " " + klockslag(a.forst_sedd_tid) : ""}` : esc(datum(a.forst_sedd))}</span>`);
   etiketter.push(`<span class="etikett">${esc(TYPNAMN[a.typ] || a.typ)}</span>`);
   if (a.delad) etiketter.push('<span class="etikett privat" title="Du hyr ett eget rum och delar kök eller badrum med andra.">Delad lägenhet</span>');
   if (a.privat) etiketter.push('<span class="etikett privat" title="Uthyraren är inte registrerad som bolag hos Qasa. Kan vara en privatperson (ofta andrahand eller tidsbegränsat) eller ett mindre bolag.">Privat uthyrare</span>');

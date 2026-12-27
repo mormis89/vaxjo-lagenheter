@@ -112,6 +112,8 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
     const idag = new Date().toLocaleDateString("sv-SE");
     kontroll((await sida.locator(".annons .alder", { hasText: "Tillagd idag" }).count())
       === data.annonser.filter((a) => a.forst_sedd === idag).length, `${namn}: "Tillagd idag" räknar fel`);
+    const medTid = data.annonser.filter((a) => a.forst_sedd === idag && a.forst_sedd_tid).length;
+    kontroll((await sida.locator(".annons .alder", { hasText: /Tillagd idag \d\d:\d\d$/ }).count()) === medTid, `${namn}: klockslag på dagens annonser räknar fel`);
     await sida.selectOption("select[name=var]", "tatort");
     const tatort = await sida.locator(".annons").count();
     kontroll(tatort === data.annonser.filter((a) => a.tatort).length, `${namn}: tätortsfiltret räknar fel`);

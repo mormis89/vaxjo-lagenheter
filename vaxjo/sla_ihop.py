@@ -70,17 +70,18 @@ MINNE_DAGAR = 60
 
 
 def minns_forst_sedd(minne: dict, annonser: list[dict], idag: str) -> dict:
-    """{id: [först sedd, senast sedd]}. Gör att en annons som försvinner en stund (källan strular,
+    """{id: [först sedd, senast sedd, klockslag om det är känt]}. Gör att en annons som försvinner en stund (källan strular,
     ansökningstiden förlängs) behåller sitt datum och inte märks "Ny" igen."""
     grans = (date.fromisoformat(idag) - timedelta(days=MINNE_DAGAR)).isoformat()
     nytt = {i: v for i, v in minne.items() if v[1] >= grans}
     for a in annonser:
-        nytt[a["id"]] = [a["forst_sedd"], idag]
+        nytt[a["id"]] = [a["forst_sedd"], idag] + ([a["forst_sedd_tid"]] if a.get("forst_sedd_tid") else [])
     return dict(sorted(nytt.items()))
 
 
 def sla_ihop(cfg: dict, kalldata: dict[str, list[dict]], forra: dict, idag: str,
-             minne: dict | None = None) -> list[dict]:
+             minne: dict | None = None, tid: str | None = None) -> list[dict]:
+    """tid = körningens tidpunkt (ISO, UTC). Sparas som `forst_sedd_tid` på annonser som är nya i den här körningen."""
     forra_per_id = {a["id"]: a for a in forra.get("annonser", [])}
     ordning = [k["id"] for k in cfg["kallor"]]
     namn = {k["id"]: k["namn"] for k in cfg["kallor"]}
@@ -123,12 +124,16 @@ def sla_ihop(cfg: dict, kalldata: dict[str, list[dict]], forra: dict, idag: str,
             post["kallor"] = [lank]
             post["andra_id"] = []
             tidigare = forra_per_id.get(a["id"])
-            post["forst_sedd"] = (tidigare or {}).get("forst_sedd") or (minne or {}).get(a["id"], [idag])[0]
+            if tidigare and tidigare.get("forst_sedd"):
+                post["forst_sedd"], post["forst_sedd_tid"] = tidigare["forst_sedd"], tidigare.get("forst_sedd_tid")
+            else:
+                minns = (minne or {}).get(a["id"]) or [idag, idag, tid]
+                post["forst_sedd"], post["forst_sedd_tid"] = minns[0], minns[2] if len(minns) > 2 else None
             post["tatort"] = (a.get("ort") or "").casefold() == cfg["tatort"].casefold()
             if nyckel:
                 per_nyckel[nyckel] = post
             ut.append(post)
-    ut.sort(key=lambda a: (a["forst_sedd"], a["id"]), reverse=True)
+    ut.sort(key=lambda a: (a["forst_sedd"], a["forst_sedd_tid"] or "", a["id"]), reverse=True)
     return ut
 
 
@@ -150,12 +155,12 @@ def main() -> int:
         kalldata[k["id"]] = annonser
 
     forra = las_json(DATA / "annonser.json", {})
-    dag = dagens_datum()
+    dag, tid = dagens_datum(), nu()
     for kid, lista in kalldata.items():
         rakna_utgangna(status.setdefault(kid, {}), lista, dag)
     skriv_json(DATA / "status.json", status)
     minne = las_json(DATA / "cache" / "forst_sedd.json", {})
-    annonser = sla_ihop(cfg, kalldata, forra, dag, minne)
+    annonser = sla_ihop(cfg, kalldata, forra, dag, minne, tid)
     skriv_json(DATA / "cache" / "forst_sedd.json", minns_forst_sedd(minne, annonser, dag))
     kallor = []
     for k in cfg["kallor"]:
@@ -165,7 +170,7 @@ def main() -> int:
             "senast_lyckad": st.get("senast_lyckad"), "antal": st.get("antal"),
             "fel": bool(st.get("fel")),
         })
-    skriv_json(DATA / "annonser.json", {"uppdaterad": nu(), "kallor": kallor, "annonser": annonser})
+    skriv_json(DATA / "annonser.json", {"uppdaterad": tid, "kallor": kallor, "annonser": annonser})
     med_pos = sum(a.get("lat") is not None for a in annonser)
     print(f"{len(annonser)} annonser efter ihopslagning, {med_pos} med kartposition")
     return 0

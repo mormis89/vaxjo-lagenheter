@@ -159,6 +159,20 @@ def test_minne_annons_som_kommer_tillbaka_ar_inte_ny():
         "a:1": ["2026-12-01", "2026-12-24"], "a:2": ["2026-12-24", "2026-12-24"]}
 
 
+def test_klockslag_sparas_for_nya_och_bevaras():
+    from vaxjo.sla_ihop import minns_forst_sedd
+    kl10, kl13 = "2026-12-27T09:00:00+00:00", "2026-12-27T12:00:00+00:00"
+    data = {"a": [an("a", 1), an("a", 2), an("a", 3)]}
+    forra = {"annonser": [{"id": "a:1", "forst_sedd": "2026-12-27", "forst_sedd_tid": kl10},
+                          {"id": "a:3", "forst_sedd": "2026-12-22"}]}   # från tiden före klockslagen
+    ut = sla_ihop(CFG, data, forra, "2026-12-27", {}, kl13)
+    assert [(a["id"], a["forst_sedd_tid"]) for a in ut] == [("a:2", kl13), ("a:1", kl10), ("a:3", None)]
+    minne = minns_forst_sedd({}, ut, "2026-12-27")
+    assert minne["a:2"] == ["2026-12-27", "2026-12-27", kl13] and len(minne["a:3"]) == 2
+    igen = sla_ihop(CFG, data, {}, "2026-12-27", minne, "2026-12-27T15:00:00+00:00")   # borta en körning
+    assert {a["id"]: a["forst_sedd_tid"] for a in igen} == {"a:1": kl10, "a:2": kl13, "a:3": None}
+
+
 def test_kommunpunkt_gatunamn_pa_flera_orter():
     """"Movägen | Braås" i registret: annonsens ort måste stämma, annars gissar vi inte."""
     from vaxjo.geokod import sla_upp_kommun
