@@ -2542,5 +2542,13 @@
   "kalla": "Växjö kommun",
   "precision": "hus",
   "datum": "2026-12-27"
+ },
+ "hultängsvägen|växjö": {
+  "v": 3,
+  "lat": 56.929263,
+  "lon": 14.811879,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-27"
  }
 }

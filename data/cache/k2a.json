@@ -2003,5 +2003,23 @@
   "lgh_nr": "1303",
   "sista_ansokan": "2026-12-31",
   "hamtad": "2026-12-26"
+ },
+ "BvFCHRjC4GMwfk9YBQx9kj8h": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Kungsbäcksvägen 55 A",
+  "ort": "Gävle",
+  "lgh_nr": "1001",
+  "sista_ansokan": "2027-01-01",
+  "hamtad": "2026-12-27"
+ },
+ "QMX7tQgDwcKDh6kMqVt4ymhW": {
+  "balkong": null,
+  "uteplats": true,
+  "adress": "Herculesgatan 13 01",
+  "ort": "Järfälla",
+  "lgh_nr": "1108",
+  "sista_ansokan": "2027-01-01",
+  "hamtad": "2026-12-27"
  }
 }
