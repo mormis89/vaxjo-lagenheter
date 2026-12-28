@@ -820,12 +820,12 @@
   "datum": "2026-12-24"
  },
  "pilgatan 4 c|lammhult": {
-  "lat": 57.171394,
-  "lon": 14.580809,
-  "kalla": "OpenStreetMap",
-  "precision": "gata",
-  "datum": "2026-12-22",
-  "v": 2
+  "v": 3,
+  "lat": 57.170591,
+  "lon": 14.581179,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-28"
  },
  "ejdervägen 37 b|lammhult": {
   "lat": 57.173401,

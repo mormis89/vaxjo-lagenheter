@@ -2705,5 +2705,14 @@
   "lgh_nr": "1112",
   "sista_ansokan": "2026-12-30",
   "hamtad": "2026-12-28"
+ },
+ "KQcfHywfggK476MGBqDk9mhV": {
+  "balkong": null,
+  "uteplats": true,
+  "adress": "Pilgatan 4 C",
+  "ort": "Lammhult",
+  "lgh_nr": null,
+  "sista_ansokan": "2026-12-31",
+  "hamtad": "2026-12-28"
  }
 }

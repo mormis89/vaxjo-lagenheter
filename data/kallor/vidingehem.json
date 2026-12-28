@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-28T17:56:26+00:00",
+ "hamtad": "2026-12-28T20:54:29+00:00",
  "annonser": [
   {
    "id": "vidingehem:VHvFRWkMgMwhbkRpbq74gpfh",
@@ -2772,6 +2772,28 @@
    "delad": null,
    "balkong": null,
    "uteplats": null
+  },
+  {
+   "id": "vidingehem:KQcfHywfggK476MGBqDk9mhV",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "poangfritt",
+   "adress": "Pilgatan 4 C",
+   "omrade": null,
+   "ort": "Lammhult",
+   "lgh_nr": null,
+   "rum": 3.0,
+   "yta": 73.4,
+   "hyra": 10718,
+   "inflytt": "2027-04-01",
+   "sista_ansokan": "2026-12-31",
+   "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/KQcfHywfggK476MGBqDk9mhV",
+   "lat": null,
+   "lon": null,
+   "privat": null,
+   "delad": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:Vd7RCVF6t6dBvk7fXjgHq79m",
