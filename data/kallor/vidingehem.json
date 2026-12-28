@@ -1,6 +1,28 @@
 {
- "hamtad": "2026-12-28T15:02:21+00:00",
+ "hamtad": "2026-12-28T17:56:26+00:00",
  "annonser": [
+  {
+   "id": "vidingehem:VHvFRWkMgMwhbkRpbq74gpfh",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "bostad",
+   "adress": "Billavägen 1 A",
+   "omrade": null,
+   "ort": "Åryd",
+   "lgh_nr": "1001",
+   "rum": 2.0,
+   "yta": 55.0,
+   "hyra": 6586,
+   "inflytt": "2027-03-01",
+   "sista_ansokan": "2027-01-01",
+   "url": "https://minasidor.vidingehem.se/market/residential/VHvFRWkMgMwhbkRpbq74gpfh",
+   "lat": null,
+   "lon": null,
+   "privat": null,
+   "delad": null,
+   "balkong": true,
+   "uteplats": null
+  },
   {
    "id": "vidingehem:MmtJk4WvRGwP6FQqbKWmKDv8",
    "kalla": "vidingehem",
@@ -3629,6 +3651,28 @@
    "privat": null,
    "delad": null,
    "balkong": true,
+   "uteplats": null
+  },
+  {
+   "id": "vidingehem:XgMQw64VyHpfTdJGYf4FrqWC",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "student",
+   "adress": "P G Vejdes väg 16",
+   "omrade": "Campus",
+   "ort": "Växjö",
+   "lgh_nr": "1112",
+   "rum": 1.0,
+   "yta": 20.0,
+   "hyra": 4194,
+   "inflytt": "2027-02-01",
+   "sista_ansokan": "2026-12-30",
+   "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/XgMQw64VyHpfTdJGYf4FrqWC",
+   "lat": null,
+   "lon": null,
+   "privat": null,
+   "delad": null,
+   "balkong": null,
    "uteplats": null
   },
   {

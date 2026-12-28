@@ -2687,5 +2687,23 @@
   "lgh_nr": "1405",
   "sista_ansokan": "2026-12-30",
   "hamtad": "2026-12-28"
+ },
+ "VHvFRWkMgMwhbkRpbq74gpfh": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Billavägen 1 A",
+  "ort": "Åryd",
+  "lgh_nr": "1001",
+  "sista_ansokan": "2027-01-01",
+  "hamtad": "2026-12-28"
+ },
+ "XgMQw64VyHpfTdJGYf4FrqWC": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "P G Vejdes väg 16",
+  "ort": "Växjö",
+  "lgh_nr": "1112",
+  "sista_ansokan": "2026-12-30",
+  "hamtad": "2026-12-28"
  }
 }

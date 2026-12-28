@@ -457,14 +457,6 @@
   "lgh_nr": "1305",
   "sista_ansokan": "2026-12-24"
  },
- "yrg8cWHdVr9tDP7fVTmwtMgd": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Hermanstorpsvägen 20",
-  "ort": "Handen",
-  "lgh_nr": "1006",
-  "sista_ansokan": "2026-12-24"
- },
  "BmKyxf6TbWq7MJr9k6mJV4gG": {
   "balkong": null,
   "uteplats": null,
@@ -1048,14 +1040,6 @@
   "lgh_nr": "1110",
   "sista_ansokan": "2026-12-26"
  },
- "8w4wd77GPwF7cGrxktYv96rT": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Dragonvägen 13",
-  "ort": "Örebro",
-  "lgh_nr": "1302",
-  "sista_ansokan": "2026-12-26"
- },
  "gh7C4pDKrX84QKCDppYDqfQt": {
   "balkong": null,
   "uteplats": null,
@@ -1206,14 +1190,6 @@
   "adress": "Gripengatan 13 01",
   "ort": "Järfälla",
   "lgh_nr": "1405",
-  "sista_ansokan": "2026-12-25"
- },
- "xm4xYwXvDfvFmYQhdbW6xtFM": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Sommargatan 116",
-  "ort": "Karlstad",
-  "lgh_nr": "1005",
   "sista_ansokan": "2026-12-25"
  },
  "tmQ4pKpPQKVHjtdPJVggmCbR": {
@@ -2089,15 +2065,6 @@
   "sista_ansokan": "2027-01-02",
   "hamtad": "2026-12-28"
  },
- "tmjPKhFmt7fcxPkgRtQGHPyM": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Paradisgatan 7",
-  "ort": "Linköping",
-  "lgh_nr": "1502",
-  "sista_ansokan": "2027-01-02",
-  "hamtad": "2026-12-28"
- },
  "J6PxqDkd8wXVCGKWdtBQKbxR": {
   "balkong": null,
   "uteplats": null,
@@ -2329,6 +2296,15 @@
   "adress": "Universitetsgatan 18 C",
   "ort": "Karlstad",
   "lgh_nr": "1206",
+  "sista_ansokan": "2027-01-02",
+  "hamtad": "2026-12-28"
+ },
+ "wfQrJffDjv9GMW6J7tXJjwK6": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Tybblegatan 110 F",
+  "ort": "Örebro",
+  "lgh_nr": "1203",
   "sista_ansokan": "2027-01-02",
   "hamtad": "2026-12-28"
  }
