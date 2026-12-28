@@ -1,6 +1,28 @@
 {
- "hamtad": "2026-12-28T09:18:16+00:00",
+ "hamtad": "2026-12-28T11:58:23+00:00",
  "annonser": [
+  {
+   "id": "vidingehem:tMdgJTFrcvPVbdRk4tQt6KPk",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "bostad",
+   "adress": "Seminarievägen 39B",
+   "omrade": "Centrum",
+   "ort": "Växjö",
+   "lgh_nr": "1302",
+   "rum": 3.0,
+   "yta": 85.9,
+   "hyra": 8143,
+   "inflytt": "2027-03-01",
+   "sista_ansokan": "2027-01-01",
+   "url": "https://minasidor.vidingehem.se/market/residential/tMdgJTFrcvPVbdRk4tQt6KPk",
+   "lat": null,
+   "lon": null,
+   "privat": null,
+   "delad": null,
+   "balkong": true,
+   "uteplats": null
+  },
   {
    "id": "vidingehem:BJpmRXGtY6TFMjgDvpXfrp4H",
    "kalla": "vidingehem",

@@ -2598,5 +2598,13 @@
   "kalla": "Växjö kommun",
   "precision": "hus",
   "datum": "2026-12-28"
+ },
+ "seminarievägen 39b|växjö": {
+  "v": 3,
+  "lat": 56.888798,
+  "lon": 14.80043,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-28"
  }
 }
