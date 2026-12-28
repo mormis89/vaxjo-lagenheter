@@ -166,16 +166,15 @@
   </dialog>
 
   <dialog class="tips" id="bevaka" aria-labelledby="bevaka-rubrik">
-    <form id="bevakaform" method="dialog" novalidate>
+    <form method="dialog">
       <h2 id="bevaka-rubrik">Mejl om nya lägenheter</h2>
-      <p>Du får ett mejl när det kommer in nya som matchar: <b id="bevaka-filter"></b></p>
-      <label>Din mejladress <input type="email" name="email" required maxlength="100" autocomplete="email"></label>
-      <input type="text" name="webbplats" class="fallgrop" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p>Spara de här filtren för mejlen: <b id="bevaka-filter"></b></p>
+      <label>Kopiera texten <textarea id="bevaka-kod" rows="3" readonly></textarea></label>
       <p class="tips-finns" id="bevaka-status" role="status"></p>
-      <p class="tips-not">Adressen och dina filter sparas hos den som driver sajten, hos Google, och används bara till de här mejlen. Varje mejl har en länk för att avsluta. Vill du ändra filtren anmäler du samma adress igen.</p>
+      <p class="tips-not">Klistra sedan in den som secret <b>BEVAKNING_FILTER</b> i <a href="https://github.com/mormis89/vaxjo-lagenheter/settings/secrets/actions" rel="noopener" target="_blank">repots inställningar</a>.</p>
       <div class="tips-knappar">
-        <button type="submit" value="skicka" class="primar">Börja bevaka</button>
-        <button type="submit" value="stang">Stäng</button>
+        <button type="button" class="primar" id="bevaka-kopiera">Kopiera</button>
+        <button type="submit">Stäng</button>
       </div>
     </form>
   </dialog>

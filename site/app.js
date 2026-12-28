@@ -24,7 +24,6 @@ function safeUrl(u) {
   try { const x = new URL(u); return x.protocol === "https:" || x.protocol === "http:" ? x.href : null; } catch { return null; }
 }
 
-// --- filterlogik (samma text i prenumeration/Kod.gs, kontrolleras av tests/test_prenumeration.py) ---
 // Fågelvägen till Speakers Corner, Storgatan 22 (ägarens val av mittpunkt). Saknar annonsen position finns inget avstånd.
 const CENTRUM = [56.87895, 14.8046];
 function avstand(a) {
@@ -57,8 +56,6 @@ function matchar(a, sok) {
   const text = ihop([a.adress, a.omrade, a.ort, a.hyresvard, a.privat ? "Privat uthyrare" : "", a.delad ? "Delad lägenhet" : "", ...a.kallor.map((k) => k.namn)].filter(Boolean).join(" · "));
   return ihop(sok || "").split(" ").every((ord) => text.includes(ord));
 }
-const harPos = (a) => a.lat !== null && a.lat !== undefined;
-// --- slut filterlogik ---
 
 function filtrera() {
   const f = lasFilter();
@@ -73,6 +70,8 @@ function filtrera() {
   lista = lista.slice().sort(nyckel);
   return lista;
 }
+
+const harPos = (a) => a.lat !== null && a.lat !== undefined;
 
 // Första dagen med daglig spårning: annonser från den dagen märks aldrig "Ny".
 const SPARNING_START = "2026-12-22";
@@ -447,10 +446,8 @@ function tipsruta() {
   });
 }
 
-// Mejlbevakning: skickar e-post och valda filter till ägarens Google Apps Script (prenumeration/Kod.gs).
-// Tom adress = inte uppsatt än, och då syns ingen knapp.
-const PRENUMERATION_URL = "";
-
+// Mejlbevakning (vaxjo/bevakning.py): ägaren kopierar sina filter till ett GitHub-secret.
+// Knappen syns bara i en webbläsare som en gång öppnat sajten med ?bevaka.
 function filtertext(f) {
   const val = (n) => $("#filter").elements[n].selectedOptions[0].textContent;
   const delar = [];
@@ -468,35 +465,29 @@ function filtertext(f) {
 }
 
 function bevakningsruta() {
-  if (!PRENUMERATION_URL) return;
-  const ruta = $("#bevaka");
-  const form = $("#bevakaform");
+  try {
+    if (new URLSearchParams(location.search).has("bevaka")) localStorage.setItem("bevaka", "1");
+    if (!localStorage.getItem("bevaka")) return;
+  } catch { return; }
+  const kod = $("#bevaka-kod");
   const status = $("#bevaka-status");
-  let filter = {};
   $("#bevaka-knapp").hidden = false;
   $("#bevaka-knapp").addEventListener("click", () => {
-    const { sortera, ...valda } = lasFilter();
-    filter = valda;
-    $("#bevaka-filter").textContent = filtertext(valda) || "alla nya lägenheter (inget filter valt)";
+    const { sortera, ...f } = lasFilter();
+    // Tomma val utelämnas.
+    kod.value = JSON.stringify(Object.fromEntries(Object.entries(f).filter(([n, v]) => v && !(n === "var" && v === "kommun"))));
+    $("#bevaka-filter").textContent = filtertext(f) || "alla nya lägenheter (inget filter valt)";
     status.textContent = "";
-    ruta.showModal();
+    $("#bevaka").showModal();
   });
-  form.addEventListener("submit", async (e) => {
-    if (e.submitter?.value === "stang") return;
-    e.preventDefault();
-    if (!form.elements.email.checkValidity() || !form.elements.email.value.trim()) { status.textContent = "Skriv din mejladress."; return; }
-    const knapp = form.querySelector(".primar");
-    knapp.disabled = true;
-    status.textContent = "Skickar …";
+  $("#bevaka-kopiera").addEventListener("click", async () => {
     try {
-      const svar = await (await fetch(PRENUMERATION_URL, { method: "POST", body: new URLSearchParams({
-        email: form.elements.email.value.trim(), webbplats: form.elements.webbplats.value, filter: JSON.stringify(filter) }) })).json();
-      if (!svar.ok) throw new Error(svar.fel);
-      form.reset();
-      status.textContent = "Kolla din mejl och tryck på länken där för att bekräfta.";
+      await navigator.clipboard.writeText(kod.value);
+      status.textContent = "Kopierat.";
     } catch {
-      status.textContent = "Det gick inte just nu. Försök igen senare.";
-    } finally { knapp.disabled = false; }
+      kod.select();
+      status.textContent = "Markera texten och kopiera den.";
+    }
   });
 }
 

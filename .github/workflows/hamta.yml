@@ -33,6 +33,12 @@ jobs:
         run: python -m vaxjo.sla_ihop
       - name: Täckningskoll (nya hyresvärdar på HomeQ/Qasa, inga nätanrop)
         run: python -m vaxjo.tackning > tackning.md
+      - name: Mejla nya lägenheter (Resend; utan inställningar händer inget, fel stoppar inte körningen)
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          MAIL_TILL: ${{ secrets.MAIL_TILL }}
+          BEVAKNING_FILTER: ${{ secrets.BEVAKNING_FILTER }}
+        run: python -m vaxjo.bevakning > bevakning.md || true
       - name: Spara data i repot
         run: |
           git config user.name "github-actions[bot]"
@@ -57,6 +63,18 @@ jobs:
             else gh issue create --title "Fel vid hämtning av annonser" --label hamtfel --body-file larm.md; fi
           elif [ -n "$nr" ]; then
             gh issue close "$nr" --comment "Alla källor fungerar igen."
+          fi
+      - name: Larma om mejlet inte gick iväg (GitHub-issue)
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create bevakning --color 5319E7 --description "Fel i mejlbevakningen" --force
+          nr=$(gh issue list --label bevakning --state open --json number --jq '.[0].number')
+          if [ -s bevakning.md ]; then
+            [ -n "$nr" ] || gh issue create --title "Mejlbevakningen fungerar inte" --label bevakning --body-file bevakning.md
+          elif [ -n "$nr" ]; then
+            gh issue close "$nr" --comment "Mejlen fungerar igen."
           fi
       - name: Meddela nya hyresvärdar (GitHub-issue)
         if: always()

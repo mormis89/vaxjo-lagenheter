@@ -36,16 +36,6 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
   const sida = await ctx.newPage();
   // Kartbilder hämtas inte i testet (snällt mot OpenStreetMap och oberoende av nätet).
   await sida.route("https://tile.openstreetmap.org/**", (r) => r.fulfill({ status: 204, body: "" }));
-  // Mejlbevakningen testas med en låtsad adress, oavsett om den riktiga är satt.
-  const anmalningar = [];
-  await sida.route("**/app.js", async (r) => {
-    const kod = await readFile(join(ROT, "app.js"), "utf8");
-    await r.fulfill({ contentType: "text/javascript", body: kod.replace(/const PRENUMERATION_URL = "[^"]*";/, 'const PRENUMERATION_URL = "https://bevakning.example/exec";') });
-  });
-  await sida.route("https://bevakning.example/**", (r) => {
-    anmalningar.push(new URLSearchParams(r.request().postData()));
-    return r.fulfill({ contentType: "application/json", headers: { "access-control-allow-origin": "*" }, body: '{"ok":true}' });
-  });
   const konsol = [];
   sida.on("pageerror", (e) => konsol.push(e.message));
   sida.on("console", (m) => m.type() === "error" && konsol.push(m.text()));
@@ -58,16 +48,16 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
     return [r.top, r.bottom, window.innerHeight];
   });
   kontroll(kartBotten <= fonster && kartBotten - kartTopp >= 200, `${namn}: hela kartan syns inte direkt (${kartTopp}–${kartBotten} av ${fonster}px)`);
-  // Bevaka: rutan visar valda filter och skickar dem.
+  // Mejlbevakningen: dold tills sajten öppnats med ?bevaka, sedan går filtren att kopiera.
+  kontroll(await sida.isHidden("#bevaka-knapp"), `${namn}: bevakningsknappen syns för alla`);
+  await sida.goto(url + "?bevaka");
+  await sida.waitForSelector("#bevaka-knapp:not([hidden])");
   await sida.fill("#filter input[name=sok]", "teleborg");
   await sida.click("#bevaka-knapp");
-  kontroll((await sida.textContent("#bevaka-filter")).includes("teleborg"), `${namn}: bevakningsrutan visar inte filtret`);
-  await sida.fill("#bevaka input[name=email]", "test@example.com");
-  await sida.click("#bevaka .primar");
-  await sida.waitForFunction(() => document.querySelector("#bevaka-status").textContent.includes("Kolla din mejl"));
-  kontroll(anmalningar.length === 1 && JSON.parse(anmalningar[0].get("filter")).sok === "teleborg", `${namn}: anmälan skickade fel filter`);
-  await sida.click('#bevaka button[value="stang"]');
+  kontroll(JSON.parse(await sida.inputValue("#bevaka-kod")).sok === "teleborg", `${namn}: fel filter att kopiera`);
+  await sida.click("#bevaka button[type=submit]");
   await sida.fill("#filter input[name=sok]", "");
+  await sida.waitForFunction(() => document.querySelector("#kartnot").textContent.length > 0);
   // Inga träffar: listan förklarar varför och kan återställas.
   await sida.fill("#filter input[name=sok]", "finnsinteqx");
   kontroll(await sida.isVisible("#tomt"), `${namn}: tom lista saknar förklaring`);

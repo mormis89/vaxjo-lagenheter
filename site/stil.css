@@ -179,7 +179,6 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
 .tips label { font-size: .9rem; margin-top: 12px; }
 .tips .tips-finns { color: var(--gran); font-weight: 600; font-size: .9rem; margin: 6px 0 0; }
 .tips .tips-not { color: var(--svag); font-size: .86rem; margin: 14px 0; }
-.fallgrop { position: absolute; left: -9999px; }
 .bevakaknapp { margin-left: auto; margin-right: 12px; white-space: nowrap; }
 .bevakaknapp[hidden] { display: none; }
 .tips-knappar { display: flex; flex-wrap: wrap; gap: 8px; }
