@@ -884,12 +884,12 @@
   "datum": "2026-12-24"
  },
  "billavägen 15 d|åryd": {
-  "lat": 56.826588,
-  "lon": 14.977845,
-  "kalla": "OpenStreetMap",
-  "precision": "gata",
-  "datum": "2026-12-22",
-  "v": 2
+  "v": 3,
+  "lat": 56.825634,
+  "lon": 14.9772,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-28"
  },
  "p g vejdes väg 7|växjö": {
   "lat": 56.855029,
