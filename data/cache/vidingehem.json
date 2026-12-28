@@ -2651,5 +2651,41 @@
   "lgh_nr": "1302",
   "sista_ansokan": "2027-01-01",
   "hamtad": "2026-12-28"
+ },
+ "MmtJk4WvRGwP6FQqbKWmKDv8": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Sigfridsvägen 29",
+  "ort": "Växjö",
+  "lgh_nr": "1102",
+  "sista_ansokan": "2027-01-01",
+  "hamtad": "2026-12-28"
+ },
+ "JGDcvPRVtQ8VCww6jrXxjrDB": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Furutåvägen 48A",
+  "ort": "Växjö",
+  "lgh_nr": "1201",
+  "sista_ansokan": "2027-01-01",
+  "hamtad": "2026-12-28"
+ },
+ "Vd7RCVF6t6dBvk7fXjgHq79m": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Nydalavägen 68",
+  "ort": "Växjö",
+  "lgh_nr": "1402",
+  "sista_ansokan": "2026-12-31",
+  "hamtad": "2026-12-28"
+ },
+ "VBVfCB7hgh6XF7BrKHtBYCQR": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "P G Vejdes väg 24 B",
+  "ort": "Växjö",
+  "lgh_nr": "1405",
+  "sista_ansokan": "2026-12-30",
+  "hamtad": "2026-12-28"
  }
 }

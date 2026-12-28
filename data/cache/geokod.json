@@ -2606,5 +2606,29 @@
   "kalla": "Växjö kommun",
   "precision": "hus",
   "datum": "2026-12-28"
+ },
+ "sigfridsvägen 29|växjö": {
+  "v": 3,
+  "lat": 56.870442,
+  "lon": 14.819524,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-28"
+ },
+ "furutåvägen 48a|växjö": {
+  "v": 3,
+  "lat": 56.85482,
+  "lon": 14.813406,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-28"
+ },
+ "p g vejdes väg 24 b|växjö": {
+  "v": 3,
+  "lat": 56.852821,
+  "lon": 14.823597,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-28"
  }
 }
