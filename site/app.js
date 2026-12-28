@@ -446,6 +446,51 @@ function tipsruta() {
   });
 }
 
+// Mejlbevakning (vaxjo/bevakning.py): ägaren kopierar sina filter till ett GitHub-secret.
+// Knappen syns bara i en webbläsare som en gång öppnat sajten med ?bevaka.
+function filtertext(f) {
+  const val = (n) => $("#filter").elements[n].selectedOptions[0].textContent;
+  const delar = [];
+  if (f.sok) delar.push(`sökordet "${f.sok}"`);
+  if (f.var !== "kommun") delar.push(val("var"));
+  if (f.typ) delar.push(val("typ"));
+  if (f.rum_min) delar.push(`minst ${val("rum_min")} rum`);
+  if (f.rum_max) delar.push(`högst ${val("rum_max")} rum`);
+  if (f.hyra) delar.push(`högst ${REGLAGE.hyra.visa(f.hyra)}`);
+  if (f.yta_min) delar.push(`minst ${f.yta_min} m²`);
+  if (f.yta_max) delar.push(`högst ${f.yta_max} m²`);
+  if (f.avstand) delar.push(`högst ${REGLAGE.avstand.visa(f.avstand)} från centrum`);
+  if (f.utemiljo) delar.push("balkong eller uteplats");
+  return delar.join(", ");
+}
+
+function bevakningsruta() {
+  try {
+    if (new URLSearchParams(location.search).has("bevaka")) localStorage.setItem("bevaka", "1");
+    if (!localStorage.getItem("bevaka")) return;
+  } catch { return; }
+  const kod = $("#bevaka-kod");
+  const status = $("#bevaka-status");
+  $("#bevaka-knapp").hidden = false;
+  $("#bevaka-knapp").addEventListener("click", () => {
+    const { sortera, ...f } = lasFilter();
+    // Tomma val utelämnas.
+    kod.value = JSON.stringify(Object.fromEntries(Object.entries(f).filter(([n, v]) => v && !(n === "var" && v === "kommun"))));
+    $("#bevaka-filter").textContent = filtertext(f) || "alla nya lägenheter (inget filter valt)";
+    status.textContent = "";
+    $("#bevaka").showModal();
+  });
+  $("#bevaka-kopiera").addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(kod.value);
+      status.textContent = "Kopierat.";
+    } catch {
+      kod.select();
+      status.textContent = "Markera texten och kopiera den.";
+    }
+  });
+}
+
 function visaVy() {
   const vardarVy = location.hash === "#vardar";
   $("#vy-lagenheter").hidden = vardarVy;
@@ -581,6 +626,7 @@ async function start() {
   reglage();
   tipsruta();
   kontaktruta();
+  bevakningsruta();
   // Medan man drar i ett reglage ritas karta och lista om högst var 80:e ms, så att handtaget inte hackar på mobil.
   let vantar = 0;
   $("#filter").addEventListener("input", (e) => {

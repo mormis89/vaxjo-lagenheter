@@ -106,6 +106,7 @@
         <div class="listkolumn">
           <div class="listhuvud">
             <p class="antal" id="antal" aria-live="polite"></p>
+            <button type="button" class="tipsknapp bevakaknapp" id="bevaka-knapp" hidden>✉ Mejla mig</button>
             <button type="button" class="kartknapp" id="vaxla-karta" aria-controls="kartkolumn" aria-expanded="true">Dölj karta</button>
           </div>
           <ul class="annonser" id="annonser"></ul>
@@ -160,6 +161,20 @@
       <div class="tips-knappar">
         <button type="submit" value="skicka" class="primar">Skicka</button>
         <button type="submit" value="stang" formnovalidate>Stäng</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="tips" id="bevaka" aria-labelledby="bevaka-rubrik">
+    <form method="dialog">
+      <h2 id="bevaka-rubrik">Mejl om nya lägenheter</h2>
+      <p>Spara de här filtren för mejlen: <b id="bevaka-filter"></b></p>
+      <label>Kopiera texten <textarea id="bevaka-kod" rows="3" readonly></textarea></label>
+      <p class="tips-finns" id="bevaka-status" role="status"></p>
+      <p class="tips-not">Klistra sedan in den som secret <b>BEVAKNING_FILTER</b> i <a href="https://github.com/mormis89/vaxjo-lagenheter/settings/secrets/actions" rel="noopener" target="_blank">repots inställningar</a>.</p>
+      <div class="tips-knappar">
+        <button type="button" class="primar" id="bevaka-kopiera">Kopiera</button>
+        <button type="submit">Stäng</button>
       </div>
     </form>
   </dialog>

@@ -48,6 +48,16 @@ for (const [namn, kontext] of [["dator", { viewport: { width: 1280, height: 900 
     return [r.top, r.bottom, window.innerHeight];
   });
   kontroll(kartBotten <= fonster && kartBotten - kartTopp >= 200, `${namn}: hela kartan syns inte direkt (${kartTopp}–${kartBotten} av ${fonster}px)`);
+  // Mejlbevakningen: dold tills sajten öppnats med ?bevaka, sedan går filtren att kopiera.
+  kontroll(await sida.isHidden("#bevaka-knapp"), `${namn}: bevakningsknappen syns för alla`);
+  await sida.goto(url + "?bevaka");
+  await sida.waitForSelector("#bevaka-knapp:not([hidden])");
+  await sida.fill("#filter input[name=sok]", "teleborg");
+  await sida.click("#bevaka-knapp");
+  kontroll(JSON.parse(await sida.inputValue("#bevaka-kod")).sok === "teleborg", `${namn}: fel filter att kopiera`);
+  await sida.click("#bevaka button[type=submit]");
+  await sida.fill("#filter input[name=sok]", "");
+  await sida.waitForFunction(() => document.querySelector("#kartnot").textContent.length > 0);
   // Inga träffar: listan förklarar varför och kan återställas.
   await sida.fill("#filter input[name=sok]", "finnsinteqx");
   kontroll(await sida.isVisible("#tomt"), `${namn}: tom lista saknar förklaring`);
