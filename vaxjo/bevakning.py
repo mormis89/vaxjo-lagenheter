@@ -83,30 +83,78 @@ def nya_traffar(data: dict, filtret: dict, senast: str | None) -> list[dict]:
             and passar(a, filtret)]
 
 
-def rader(a: dict) -> tuple[str, str, str]:
-    def eller(v, enhet: str) -> str:
-        return "saknas" if v is None else f"{v:g}".replace(".", ",") + enhet
+MANADER = "jan. feb. mars apr. maj juni juli aug. sep. okt. nov. dec.".split()
+TYPNAMN = {"student": "Student", "ungdom": "Ungdom", "senior": "Senior", "poangfritt": "Poängfritt", "trygghet": "Trygghetsboende"}
+SERIF = "Georgia,'Times New Roman',serif"
 
-    adress = ", ".join(d for d in (a.get("adress") or "Adress saknas", a.get("omrade")) if d)
-    vard = "Privat uthyrare" if a.get("privat") else a.get("hyresvard") or "hyresvärd saknas"
-    info = " · ".join([eller(a.get("rum"), " rum"), eller(a.get("yta"), " m²"), "hyra " + eller(a.get("hyra"), " kr"), vard]
-                      + (["Delad lägenhet"] if a.get("delad") else []))
+
+def uppgifter(a: dict) -> dict:
+    """Det mejlet visar om en annons. Saknade uppgifter står som "saknas", som på sajten."""
+    def tal(v, enhet: str) -> str:
+        return "saknas" if v is None else f"{v:,g}".replace(",", " ").replace(".", ",") + enhet
+
+    def dag(iso: str | None) -> str:
+        if not iso:
+            return "saknas"
+        d = datetime.fromisoformat(iso)
+        return f"{d.day} {MANADER[d.month - 1]} {d.year}"
+
+    fakta = [tal(a.get("rum"), " rum"), tal(a.get("yta"), " m²")]
+    if a.get("lat") is not None:
+        d = avstand(a)
+        langd = f"{max(1, round(d * 10)) * 100} m" if d < 1 else f"{d:.1f} km".replace(".", ",")
+        fakta.append(("ca " if a.get("lage") == "gata" else "") + langd + " till centrum")
+    fakta += [namn for falt, namn in (("balkong", "Balkong"), ("uteplats", "Uteplats")) if a.get(falt)]
     url = a.get("url") or a["kallor"][0].get("url") or SAJT
-    return adress, info, url if url.startswith(("https://", "http://")) else SAJT
+    return {
+        "adress": a.get("adress") or "Adress saknas",
+        "plats": " · ".join(d for d in (", ".join(d for d in (a.get("omrade"), a.get("ort")) if d),
+                                         "Privat uthyrare" if a.get("privat") else a.get("hyresvard") or "hyresvärd saknas") if d),
+        "hyra": tal(a.get("hyra"), " kr"),
+        "fakta": " · ".join(fakta),
+        "datum": f"Inflytt {dag(a.get('inflytt'))} · Sista ansökan {dag(a.get('sista_ansokan'))}",
+        "marken": [m for m in (TYPNAMN.get(a.get("typ")), "Delad lägenhet" if a.get("delad") else None) if m],
+        "url": url if url.startswith(("https://", "http://")) else SAJT,
+    }
+
+
+def kort(u: dict) -> str:
+    """Ett annonskort. Tabeller och stil på varje element, annars tappar Gmail och Outlook utseendet."""
+    e = {k: escape(v) for k, v in u.items() if isinstance(v, str)}
+    marken = "".join(f'<span style="display:inline-block;margin:8px 6px 0 0;padding:2px 8px;background:#f3dcd6;color:#86241b;'
+                     f'font-size:12px;font-weight:bold">{escape(m)}</span>' for m in u["marken"])
+    return (
+        '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fffdf8;border:1px solid #e0dacd;'
+        'border-radius:8px;margin:0 0 12px"><tr><td style="padding:16px">'
+        '<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>'
+        f'<td style="font:bold 18px {SERIF};color:#1d1c19">{e["adress"]}</td>'
+        f'<td align="right" style="font:bold 18px {SERIF};color:#1d1c19;white-space:nowrap;padding-left:8px;vertical-align:top">{e["hyra"]}</td>'
+        "</tr></table>"
+        f'<div style="color:#6a655b;font-size:14px;padding-top:2px">{e["plats"]}</div>'
+        f'<div style="padding-top:10px">{e["fakta"]}</div>'
+        f'<div style="padding-top:4px;color:#6a655b;font-size:14px">{e["datum"]}</div>'
+        f"{marken}"
+        f'<div style="padding-top:14px"><a href="{e["url"]}" style="display:inline-block;background:#2e5a4c;color:#ffffff;'
+        'text-decoration:none;font-weight:bold;font-size:14px;padding:9px 16px;border-radius:6px">Visa annonsen</a></div>'
+        "</td></tr></table>")
 
 
 def brev(nya: list[dict]) -> dict:
-    visade = [rader(a) for a in nya[:MAX_I_MEJL]]
-    fler = f"… och {len(nya) - MAX_I_MEJL} till." if len(nya) > MAX_I_MEJL else ""
-    text = "\n\n".join("\n".join(r) for r in visade)
-    html = "".join(
-        f'<p style="margin:0 0 18px"><a href="{escape(url)}" style="color:#2e5a4c;font-weight:bold">{escape(adress)}</a>'
-        f"<br>{escape(info)}</p>" for adress, info, url in visade)
+    visade = [uppgifter(a) for a in nya[:MAX_I_MEJL]]
+    fler = f"… och {len(nya) - MAX_I_MEJL} till på sajten." if len(nya) > MAX_I_MEJL else ""
+    rubrik = "1 ny lägenhet i Växjö" if len(nya) == 1 else f"{len(nya)} nya lägenheter i Växjö"
+    text = "\n\n".join("\n".join([f"{u['adress']} – {u['hyra']}", u["plats"], u["fakta"], u["datum"], *u["marken"], u["url"]])
+                       for u in visade)
     return {
-        "subject": "1 ny lägenhet i Växjö" if len(nya) == 1 else f"{len(nya)} nya lägenheter i Växjö",
+        "subject": rubrik,
         "text": f"{text}\n\n{fler}\nAlla annonser: {SAJT}\n",
-        "html": f'<div style="font-family:Arial,sans-serif;font-size:15px;color:#1d1c19">{html}<p>{fler}</p>'
-                f'<p><a href="{SAJT}">Alla annonser</a></p></div>',
+        "html": '<div style="background:#f4f1ea;padding:16px 10px;font-family:Arial,sans-serif;font-size:15px;color:#1d1c19">'
+                '<div style="max-width:560px;margin:0 auto">'
+                f'<div style="font:bold 22px {SERIF};padding:0 0 14px">{rubrik}</div>'
+                + "".join(map(kort, visade))
+                + (f"<p>{fler}</p>" if fler else "")
+                + f'<p style="text-align:center;font-size:14px"><a href="{SAJT}" style="color:#2e5a4c;font-weight:bold">Alla annonser på sajten</a></p>'
+                "</div></div>",
     }
 
 
