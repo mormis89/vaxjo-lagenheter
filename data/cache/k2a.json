@@ -1821,5 +1821,140 @@
   "lgh_nr": "1210",
   "sista_ansokan": "2027-01-02",
   "hamtad": "2026-12-28"
+ },
+ "8GMf7vKyCYWKWTGDGPHBMXDH": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Forntidsgatan 13",
+  "ort": "Västerås",
+  "lgh_nr": "1106",
+  "sista_ansokan": "2027-01-02",
+  "hamtad": "2026-12-28"
+ },
+ "JDXdPfhkt4xGxhC8pgVdwqw6": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Herculesgatan 13 01",
+  "ort": "Järfälla",
+  "lgh_nr": "1411",
+  "sista_ansokan": "2027-01-02",
+  "hamtad": "2026-12-28"
+ },
+ "QpWbbCBGttMq8PhrJYkfKWWm": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Jan Brauners väg 1 A",
+  "ort": "Uppsala",
+  "lgh_nr": "1107",
+  "sista_ansokan": "2027-01-02",
+  "hamtad": "2026-12-28"
+ },
+ "47MJJxgMVdWfTR4v4RVmrbDb": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Dragonvägen 3",
+  "ort": "Örebro",
+  "lgh_nr": "1014",
+  "sista_ansokan": "2027-01-02",
+  "hamtad": "2026-12-28"
+ },
+ "KRByKDJvWWQ7ppGvpYYvvVTd": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Norra Järnvägsgatan 56",
+  "ort": "Sundsvall",
+  "lgh_nr": "1109",
+  "sista_ansokan": "2027-01-02",
+  "hamtad": "2026-12-28"
+ },
+ "YWqdckmfTwrQkbH9DgcbbkHp": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Jan Brauners väg 1 A",
+  "ort": "Uppsala",
+  "lgh_nr": "1403",
+  "sista_ansokan": "2027-01-02",
+  "hamtad": "2026-12-28"
+ },
+ "p4khmtQkybDbY8bKRXcpkRJ9": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Ångermannagatan 1 B",
+  "ort": "Vällingby",
+  "lgh_nr": "1007",
+  "sista_ansokan": "2027-01-02",
+  "hamtad": "2026-12-28"
+ },
+ "v9GKWg9CGVFfJkQrR68DdMQV": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Tybblegatan 110 F",
+  "ort": "Örebro",
+  "lgh_nr": "1205",
+  "sista_ansokan": "2027-01-02",
+  "hamtad": "2026-12-28"
+ },
+ "BPb6YqgRDTmmxmDWRgGJMFt8": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Hampus von Posts väg 2 B",
+  "ort": "Uppsala",
+  "lgh_nr": "1104",
+  "sista_ansokan": "2027-01-02",
+  "hamtad": "2026-12-28"
+ },
+ "M8rBbXjcRrjgpvfjWX8xFGCR": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Dragonvägen 7",
+  "ort": "Örebro",
+  "lgh_nr": "1008",
+  "sista_ansokan": "2027-01-02",
+  "hamtad": "2026-12-28"
+ },
+ "PpKyqKW4mjbWjyKPvPP9qkRG": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Dragonvägen 5",
+  "ort": "Örebro",
+  "lgh_nr": "1111",
+  "sista_ansokan": "2027-01-02",
+  "hamtad": "2026-12-28"
+ },
+ "FwbQWV7xBh6KmwbFkG8yJXyr": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Tybblegatan 106 B",
+  "ort": "Örebro",
+  "lgh_nr": "1003",
+  "sista_ansokan": "2027-01-02",
+  "hamtad": "2026-12-28"
+ },
+ "vJ6RMRkVB9XgJHTHkh7mx7V8": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Jan Brauners väg 1 A",
+  "ort": "Uppsala",
+  "lgh_nr": "1004",
+  "sista_ansokan": "2027-01-02",
+  "hamtad": "2026-12-28"
+ },
+ "dRjtgfK6HctJm8hpd6cQB8pH": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Rotgränd 5",
+  "ort": "Umeå",
+  "lgh_nr": "1004",
+  "sista_ansokan": "2027-01-02",
+  "hamtad": "2026-12-28"
+ },
+ "FddtXMy8jtKcqHjRMwqyMqPd": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Rotgränd 5",
+  "ort": "Umeå",
+  "lgh_nr": "1308",
+  "sista_ansokan": "2027-01-02",
+  "hamtad": "2026-12-28"
  }
 }

@@ -2570,5 +2570,77 @@
   "lgh_nr": null,
   "sista_ansokan": "2026-12-31",
   "hamtad": "2026-12-28"
+ },
+ "BJpmRXGtY6TFMjgDvpXfrp4H": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Furutåvägen 43 A",
+  "ort": "Växjö",
+  "lgh_nr": "1001",
+  "sista_ansokan": "2027-01-01",
+  "hamtad": "2026-12-28"
+ },
+ "8byDbjDY46hYMx8GBPCcMC46": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Nydalavägen 66",
+  "ort": "Växjö",
+  "lgh_nr": "1304",
+  "sista_ansokan": "2027-01-01",
+  "hamtad": "2026-12-28"
+ },
+ "HpbyYDD9y8yb8JBbqDFKdkjj": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Studentstigen 2",
+  "ort": "Växjö",
+  "lgh_nr": "1203",
+  "sista_ansokan": "2026-12-30",
+  "hamtad": "2026-12-28"
+ },
+ "dYTPGTp8W8hwxqbdxBDk8qyQ": {
+  "balkong": null,
+  "uteplats": true,
+  "adress": "Framtidsvägen 7 C",
+  "ort": "Växjö",
+  "lgh_nr": "1102",
+  "sista_ansokan": "2026-12-30",
+  "hamtad": "2026-12-28"
+ },
+ "kgMTMyHfPtvT6fJvW8GTRqKR": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "P G Vejdes väg 10",
+  "ort": "Växjö",
+  "lgh_nr": "1104",
+  "sista_ansokan": "2026-12-30",
+  "hamtad": "2026-12-28"
+ },
+ "fJhH7PMDpb7WDWMwmTDJqfrF": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Tuvanäsvägen 6",
+  "ort": "Växjö",
+  "lgh_nr": "1006",
+  "sista_ansokan": "2026-12-30",
+  "hamtad": "2026-12-28"
+ },
+ "FWqK4F6PtPmw9cTjddxVbMBY": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Stallvägen 48",
+  "ort": "Växjö",
+  "lgh_nr": "1202",
+  "sista_ansokan": "2026-12-30",
+  "hamtad": "2026-12-28"
+ },
+ "6X7mFYC9h6dFTbfBXM9Xdjkj": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "P G Vejdes väg 9",
+  "ort": "Växjö",
+  "lgh_nr": "1209",
+  "sista_ansokan": "2026-12-30",
+  "hamtad": "2026-12-28"
  }
 }

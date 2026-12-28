@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-28T06:13:12+00:00",
+ "hamtad": "2026-12-28T09:18:04+00:00",
  "annonser": [
   {
    "id": "homeq:301421",
@@ -330,28 +330,6 @@
    "delad": null,
    "balkong": true,
    "uteplats": null
-  },
-  {
-   "id": "homeq:299959",
-   "kalla": "homeq",
-   "hyresvard": "GBJ Bostad",
-   "typ": "bostad",
-   "adress": "Vikaholmsallen 4A",
-   "omrade": null,
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 3.0,
-   "yta": 70.0,
-   "hyra": 9279,
-   "inflytt": "2027-02-01",
-   "sista_ansokan": null,
-   "url": "https://www.homeq.se/lagenhet/299959-3rum-växjö-kronobergs-län-vikaholmsallen-4a",
-   "lat": 56.8369907,
-   "lon": 14.7993459,
-   "privat": null,
-   "delad": null,
-   "balkong": null,
-   "uteplats": true
   },
   {
    "id": "homeq:299958",
