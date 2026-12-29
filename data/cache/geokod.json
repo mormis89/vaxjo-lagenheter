@@ -2662,5 +2662,13 @@
   "kalla": "Växjö kommun",
   "precision": "hus",
   "datum": "2026-12-29"
+ },
+ "anna koskulls gata 5|växjö": {
+  "v": 3,
+  "lat": 56.858623,
+  "lon": 14.823369,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-29"
  }
 }
