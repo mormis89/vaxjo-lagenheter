@@ -2225,5 +2225,32 @@
   "lgh_nr": "1203",
   "sista_ansokan": "2027-01-02",
   "hamtad": "2026-12-28"
+ },
+ "rBjX8jVvGd84wVVHgxbHKcgV": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Termikgatan 33",
+  "ort": "Örebro",
+  "lgh_nr": "1108",
+  "sista_ansokan": "2027-01-03",
+  "hamtad": "2026-12-29"
+ },
+ "MKGyYJB6rVRJwtqxcfPJYP9c": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Karlsdalsallén 29",
+  "ort": "Örebro",
+  "lgh_nr": "1320",
+  "sista_ansokan": "2027-01-03",
+  "hamtad": "2026-12-29"
+ },
+ "VqHmXDBkPJFJPbmRgM6RMtRK": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Tybblegatan 90 A",
+  "ort": "Örebro",
+  "lgh_nr": "1005",
+  "sista_ansokan": "2027-01-03",
+  "hamtad": "2026-12-29"
  }
 }

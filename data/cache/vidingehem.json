@@ -2652,5 +2652,77 @@
   "lgh_nr": "1001",
   "sista_ansokan": "2026-12-31",
   "hamtad": "2026-12-29"
+ },
+ "PHc6BxCwrYPjXJrhHP8fpwR6": {
+  "balkong": null,
+  "uteplats": true,
+  "adress": "Serafimervägen 5A",
+  "ort": "Växjö",
+  "lgh_nr": "1001",
+  "sista_ansokan": "2027-01-02",
+  "hamtad": "2026-12-29"
+ },
+ "FGHhQXkhXcK6rQ8PJkjQj8pJ": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "P G Vejdes väg 14",
+  "ort": "Växjö",
+  "lgh_nr": "1011",
+  "sista_ansokan": "2026-12-31",
+  "hamtad": "2026-12-29"
+ },
+ "d7JTwBwDhfDDCCCGqJg8K9Rj": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "P G Vejdes väg 18 B",
+  "ort": "Växjö",
+  "lgh_nr": "1302",
+  "sista_ansokan": "2026-12-31",
+  "hamtad": "2026-12-29"
+ },
+ "8DpMtRfYcBkwxdy9PVr4tBhF": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Georg Lückligs väg 24",
+  "ort": "Växjö",
+  "lgh_nr": "0905",
+  "sista_ansokan": "2026-12-31",
+  "hamtad": "2026-12-29"
+ },
+ "vk6gjCGRyt78brwXfBk8DFXB": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Tuvanäsvägen 4",
+  "ort": "Växjö",
+  "lgh_nr": "1204",
+  "sista_ansokan": "2026-12-31",
+  "hamtad": "2026-12-29"
+ },
+ "Yqmr797MkWCcg8Wf9TQqvq7V": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Stallvägen 46",
+  "ort": "Växjö",
+  "lgh_nr": "1102",
+  "sista_ansokan": "2026-12-31",
+  "hamtad": "2026-12-29"
+ },
+ "6Mgtw7H8CYrbPMvmVRhwyvrY": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Köpmannagatan 9 ",
+  "ort": "Lammhult",
+  "lgh_nr": "1006",
+  "sista_ansokan": "2027-01-02",
+  "hamtad": "2026-12-29"
+ },
+ "RPwyXPjvYTg9FyxXWhprfB8t": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Köpmannagatan 9 ",
+  "ort": "Lammhult",
+  "lgh_nr": "1305",
+  "sista_ansokan": "2027-01-02",
+  "hamtad": "2026-12-29"
  }
 }

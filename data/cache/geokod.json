@@ -2630,5 +2630,37 @@
   "kalla": "Växjö kommun",
   "precision": "hus",
   "datum": "2026-12-28"
+ },
+ "serafimervägen 5a|växjö": {
+  "v": 3,
+  "lat": 56.865629,
+  "lon": 14.819835,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-29"
+ },
+ "georg lückligs väg 24|växjö": {
+  "v": 3,
+  "lat": 56.851651,
+  "lon": 14.831733,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-29"
+ },
+ "tuvanäsvägen 4|växjö": {
+  "v": 3,
+  "lat": 56.851884,
+  "lon": 14.829399,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-29"
+ },
+ "stallvägen 46|växjö": {
+  "v": 3,
+  "lat": 56.854324,
+  "lon": 14.834778,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-29"
  }
 }
