@@ -1,6 +1,28 @@
 {
- "hamtad": "2026-12-29T15:00:26+00:00",
+ "hamtad": "2026-12-29T17:56:26+00:00",
  "annonser": [
+  {
+   "id": "cafastigheter:43701-13535",
+   "kalla": "cafastigheter",
+   "hyresvard": "CA Fastigheter",
+   "typ": "bostad",
+   "adress": "Nydalavägen 60 D",
+   "omrade": "Araby",
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 1.0,
+   "yta": 34.0,
+   "hyra": 4739,
+   "inflytt": "2027-04-01",
+   "sista_ansokan": null,
+   "url": "https://minasidor.cafastigheter.se/ledigt/detalj/id/43701-13535",
+   "lat": null,
+   "lon": null,
+   "privat": null,
+   "delad": null,
+   "balkong": null,
+   "uteplats": null
+  },
   {
    "id": "cafastigheter:43702-15211",
    "kalla": "cafastigheter",

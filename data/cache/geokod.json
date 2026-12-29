@@ -2670,5 +2670,21 @@
   "kalla": "Växjö kommun",
   "precision": "hus",
   "datum": "2026-12-29"
+ },
+ "nydalavägen 60 d|växjö": {
+  "v": 3,
+  "lat": 56.896856,
+  "lon": 14.794125,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-29"
+ },
+ "ekesåsvägen|växjö": {
+  "v": 3,
+  "lat": 56.949642,
+  "lon": 14.872692,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2026-12-29"
  }
 }

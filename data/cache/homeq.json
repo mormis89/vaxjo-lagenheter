@@ -162,12 +162,6 @@
    "hyresvard": "Pure Housing",
    "adress": "Londonvägen 1F"
   },
-  "294201": {
-   "balkong": true,
-   "uteplats": null,
-   "hyresvard": "Pure Housing",
-   "adress": "Londonvägen 1F"
-  },
   "294197": {
    "balkong": true,
    "uteplats": null,
@@ -395,6 +389,12 @@
    "uteplats": null,
    "hyresvard": "SBB",
    "adress": "Vintervägen 2 B"
+  },
+  "302030": {
+   "balkong": null,
+   "uteplats": true,
+   "hyresvard": "Pure Housing",
+   "adress": "Londonvägen 1C"
   }
  }
 }

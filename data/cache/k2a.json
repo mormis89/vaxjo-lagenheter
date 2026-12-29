@@ -1311,14 +1311,6 @@
   "lgh_nr": "1507",
   "sista_ansokan": "2026-12-23"
  },
- "8yt9CXwyhw4Ycp4QqrCPCgWG": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Tybblegatan 106 A",
-  "ort": "Örebro",
-  "lgh_nr": "1003",
-  "sista_ansokan": "2026-12-23"
- },
  "y6rK9PDxbt6xMFfkYtYgg79H": {
   "balkong": null,
   "uteplats": null,
@@ -1560,14 +1552,6 @@
   "lgh_nr": "1418",
   "sista_ansokan": "2026-12-29"
  },
- "GGB8Yp8G7xgctPxxhjRR6kdM": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Segelgatan 1",
-  "ort": "Örebro",
-  "lgh_nr": "1214",
-  "sista_ansokan": "2026-12-29"
- },
  "7VbtBBFF4DdMkVyDDVp4VHJy": {
   "balkong": null,
   "uteplats": null,
@@ -1591,14 +1575,6 @@
   "ort": "Örebro",
   "lgh_nr": "1002",
   "sista_ansokan": "2026-12-29"
- },
- "Bdgk9TGpRYdmth6xDBwbxMJC": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Linbanegatan 15",
-  "ort": "Enköping",
-  "lgh_nr": "1101",
-  "sista_ansokan": "2026-12-30"
  },
  "MjVpr8tM4XvtmKXQMQ846WGH": {
   "balkong": null,
@@ -2001,15 +1977,6 @@
   "adress": "Åkermanskulle 10",
   "ort": "Gävle",
   "lgh_nr": "1114",
-  "sista_ansokan": "2027-01-02",
-  "hamtad": "2026-12-28"
- },
- "9gmytkJDfVPWXcxBPtXRV6qj": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Kungsbäcksvägen 46 a",
-  "ort": "Gävle",
-  "lgh_nr": "1107",
   "sista_ansokan": "2027-01-02",
   "hamtad": "2026-12-28"
  },
@@ -2613,6 +2580,24 @@
   "adress": "Värdshusgränd 8",
   "ort": "Norrtälje",
   "lgh_nr": "1001",
+  "sista_ansokan": "2027-01-03",
+  "hamtad": "2026-12-29"
+ },
+ "qwy4hjq6KGJMt9RHtfQxG66r": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Stenhammarsvägen 19",
+  "ort": "Gävle",
+  "lgh_nr": "1016",
+  "sista_ansokan": "2027-01-03",
+  "hamtad": "2026-12-29"
+ },
+ "fH4D7CVr9ydTJYDQRWkYVMXP": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Sommargatan 118",
+  "ort": "Karlstad",
+  "lgh_nr": "1014",
   "sista_ansokan": "2027-01-03",
   "hamtad": "2026-12-29"
  }
