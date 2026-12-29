@@ -2751,5 +2751,14 @@
   "lgh_nr": "1002",
   "sista_ansokan": "2027-01-01",
   "hamtad": "2026-12-29"
+ },
+ "tyKvdjgFcHxF9tjJxwRBPCVF": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Lancastervägen 34",
+  "ort": "Växjö",
+  "lgh_nr": "1003",
+  "sista_ansokan": "2027-01-02",
+  "hamtad": "2026-12-29"
  }
 }
