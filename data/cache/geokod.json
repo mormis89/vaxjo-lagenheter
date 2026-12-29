@@ -524,12 +524,12 @@
   "v": 2
  },
  "billavägen 9 c|åryd": {
-  "lat": 56.826588,
-  "lon": 14.977845,
-  "kalla": "OpenStreetMap",
-  "precision": "gata",
-  "datum": "2026-12-22",
-  "v": 2
+  "v": 3,
+  "lat": 56.825931,
+  "lon": 14.977259,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-29"
  },
  "almqvists väg 15 n|värends nöbbele": {
   "lat": 56.694894,
