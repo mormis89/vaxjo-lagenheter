@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-29T11:57:38+00:00",
+ "hamtad": "2026-12-29T15:00:37+00:00",
  "annonser": [
   {
    "id": "k2a:RvHfqrCKbFGkJM96bcfKjR7R",
@@ -544,28 +544,6 @@
    "inflytt": "2027-02-01",
    "sista_ansokan": "2027-01-01",
    "url": "https://minasidor.k2a.se/market/KBvv4jwRFvFgjb9xmJ8pHhvp/9DxRDtyx6XGGhp86PG7QRVF7",
-   "lat": null,
-   "lon": null,
-   "privat": null,
-   "delad": null,
-   "balkong": null,
-   "uteplats": null
-  },
-  {
-   "id": "k2a:CtCbXhQQktjmdcYGFMfxXbP9",
-   "kalla": "k2a",
-   "hyresvard": "K2A",
-   "typ": "student",
-   "adress": "Hejaregatan 11 A",
-   "omrade": null,
-   "ort": "Växjö",
-   "lgh_nr": "1406",
-   "rum": 1.0,
-   "yta": 26.0,
-   "hyra": 6903,
-   "inflytt": "2027-01-01",
-   "sista_ansokan": "2026-12-31",
-   "url": "https://minasidor.k2a.se/market/KBvv4jwRFvFgjb9xmJ8pHhvp/CtCbXhQQktjmdcYGFMfxXbP9",
    "lat": null,
    "lon": null,
    "privat": null,

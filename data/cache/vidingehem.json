@@ -2724,5 +2724,32 @@
   "lgh_nr": "1305",
   "sista_ansokan": "2027-01-02",
   "hamtad": "2026-12-29"
+ },
+ "wJwfy8fGj86TQvrprfRMXgVB": {
+  "balkong": null,
+  "uteplats": true,
+  "adress": "Bolsvägen 9",
+  "ort": "Värends Nöbbele",
+  "lgh_nr": "",
+  "sista_ansokan": "2027-01-02",
+  "hamtad": "2026-12-29"
+ },
+ "HGCWkJr6RDThd4crcRqtMPDG": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Nydalavägen 10 D",
+  "ort": "Växjö",
+  "lgh_nr": "1201",
+  "sista_ansokan": "2027-01-02",
+  "hamtad": "2026-12-29"
+ },
+ "XBDwyVMQ7G6yHGybff6qhybM": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Herrgårdsgatan 11 A",
+  "ort": "Lammhult",
+  "lgh_nr": "1002",
+  "sista_ansokan": "2027-01-01",
+  "hamtad": "2026-12-29"
  }
 }

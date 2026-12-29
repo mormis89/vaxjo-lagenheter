@@ -147,14 +147,6 @@
   "lgh_nr": "1002",
   "sista_ansokan": "2026-12-27"
  },
- "4CfKj4tcPYqmFV9HrKwkQMX9": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Havsfrugatan 5",
-  "ort": "Västerås",
-  "lgh_nr": "1101",
-  "sista_ansokan": "2026-12-27"
- },
  "WdF6wcqvvvvwrKdy7bcYYTHG": {
   "balkong": true,
   "uteplats": null,
@@ -578,14 +570,6 @@
   "lgh_nr": "1101",
   "sista_ansokan": "2026-12-28"
  },
- "dxhKxCP6TgBgbHxrm69QQ8yP": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Norra Järnvägsgatan 56",
-  "ort": "Sundsvall",
-  "lgh_nr": "1210",
-  "sista_ansokan": "2026-12-27"
- },
  "xjHPcX7DDB6J87D9J7m4bfg4": {
   "balkong": null,
   "uteplats": null,
@@ -862,15 +846,6 @@
   "ort": "Järfälla",
   "lgh_nr": "1411",
   "sista_ansokan": "2026-12-26"
- },
- "CtCbXhQQktjmdcYGFMfxXbP9": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Hejaregatan 11 A",
-  "ort": "Växjö",
-  "lgh_nr": "1406",
-  "sista_ansokan": "2026-12-31",
-  "hamtad": "2026-12-26"
  },
  "Xk6J6MH8gCbHXtP6Pk6qyCcx": {
   "balkong": true,
@@ -2200,15 +2175,6 @@
   "sista_ansokan": "2027-01-02",
   "hamtad": "2026-12-28"
  },
- "wfQrJffDjv9GMW6J7tXJjwK6": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Tybblegatan 110 F",
-  "ort": "Örebro",
-  "lgh_nr": "1203",
-  "sista_ansokan": "2027-01-02",
-  "hamtad": "2026-12-28"
- },
  "rBjX8jVvGd84wVVHgxbHKcgV": {
   "balkong": true,
   "uteplats": null,
@@ -2638,6 +2604,15 @@
   "adress": "Stenhammarsvägen 19",
   "ort": "Gävle",
   "lgh_nr": "1003",
+  "sista_ansokan": "2027-01-03",
+  "hamtad": "2026-12-29"
+ },
+ "mJDRRcyy8p7BjcqJktMkk7qc": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Värdshusgränd 8",
+  "ort": "Norrtälje",
+  "lgh_nr": "1001",
   "sista_ansokan": "2027-01-03",
   "hamtad": "2026-12-29"
  }

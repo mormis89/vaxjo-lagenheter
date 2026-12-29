@@ -1,27 +1,27 @@
 {
- "uppdaterad": "2026-12-29T11:57:40+00:00",
+ "uppdaterad": "2026-12-29T15:02:07+00:00",
  "kallor": [
   {
    "id": "vidingehem",
    "namn": "Vidingehem (Boplats Växjö)",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:56:40+00:00",
-   "antal": 301,
+   "senast_lyckad": "2026-12-29T15:00:30+00:00",
+   "antal": 304,
    "fel": false
   },
   {
    "id": "k2a",
    "namn": "K2A",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:57:38+00:00",
-   "antal": 27,
+   "senast_lyckad": "2026-12-29T15:00:37+00:00",
+   "antal": 26,
    "fel": false
   },
   {
    "id": "heimstaden",
    "namn": "Heimstaden",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:56:34+00:00",
+   "senast_lyckad": "2026-12-29T15:00:18+00:00",
    "antal": 22,
    "fel": false
   },
@@ -29,7 +29,7 @@
    "id": "brinova",
    "namn": "Brinova",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:56:35+00:00",
+   "senast_lyckad": "2026-12-29T15:00:20+00:00",
    "antal": 23,
    "fel": false
   },
@@ -37,7 +37,7 @@
    "id": "cafastigheter",
    "namn": "CA Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:56:40+00:00",
+   "senast_lyckad": "2026-12-29T15:00:26+00:00",
    "antal": 9,
    "fel": false
   },
@@ -45,15 +45,15 @@
    "id": "victoriahem",
    "namn": "Victoriahem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T06:38:10+00:00",
-   "antal": 13,
-   "fel": true
+   "senast_lyckad": "2026-12-29T15:00:30+00:00",
+   "antal": 12,
+   "fel": false
   },
   {
    "id": "sveafastigheter",
    "namn": "Sveafastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-28T15:03:40+00:00",
+   "senast_lyckad": "2026-12-29T15:01:54+00:00",
    "antal": 13,
    "fel": false
   },
@@ -61,7 +61,7 @@
    "id": "nivika",
    "namn": "Nivika",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:57:15+00:00",
+   "senast_lyckad": "2026-12-29T15:01:57+00:00",
    "antal": 0,
    "fel": false
   },
@@ -69,7 +69,7 @@
    "id": "m2gruppen",
    "namn": "M2 Gruppen",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:57:18+00:00",
+   "senast_lyckad": "2026-12-29T15:02:00+00:00",
    "antal": 0,
    "fel": false
   },
@@ -77,7 +77,7 @@
    "id": "kfastigheter",
    "namn": "K-Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:57:24+00:00",
+   "senast_lyckad": "2026-12-29T15:02:07+00:00",
    "antal": 0,
    "fel": false
   },
@@ -85,7 +85,7 @@
    "id": "homeq",
    "namn": "HomeQ",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:56:37+00:00",
+   "senast_lyckad": "2026-12-29T15:00:21+00:00",
    "antal": 64,
    "fel": false
   },
@@ -93,15 +93,15 @@
    "id": "qasa",
    "namn": "Qasa",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:56:33+00:00",
-   "antal": 69,
+   "senast_lyckad": "2026-12-29T15:00:18+00:00",
+   "antal": 70,
    "fel": false
   },
   {
    "id": "sbs",
    "namn": "SBS Student",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:56:45+00:00",
+   "senast_lyckad": "2026-12-29T15:00:30+00:00",
    "antal": 6,
    "fel": false
   },
@@ -109,7 +109,7 @@
    "id": "famera",
    "namn": "Famera",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:56:33+00:00",
+   "senast_lyckad": "2026-12-29T15:00:17+00:00",
    "antal": 7,
    "fel": false
   },
@@ -117,7 +117,7 @@
    "id": "nordiccare",
    "namn": "Nordic Care",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:56:35+00:00",
+   "senast_lyckad": "2026-12-29T15:00:19+00:00",
    "antal": 2,
    "fel": false
   },
@@ -125,7 +125,7 @@
    "id": "batten",
    "namn": "Batten Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:56:34+00:00",
+   "senast_lyckad": "2026-12-29T15:00:18+00:00",
    "antal": 10,
    "fel": false
   },
@@ -133,7 +133,7 @@
    "id": "varendshem",
    "namn": "Värendshem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:56:33+00:00",
+   "senast_lyckad": "2026-12-29T15:00:17+00:00",
    "antal": 5,
    "fel": false
   },
@@ -141,7 +141,7 @@
    "id": "rappe",
    "namn": "Rappe Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:56:36+00:00",
+   "senast_lyckad": "2026-12-29T15:00:20+00:00",
    "antal": 5,
    "fel": false
   },
@@ -149,7 +149,7 @@
    "id": "stubor",
    "namn": "Stubor",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:56:32+00:00",
+   "senast_lyckad": "2026-12-29T15:00:17+00:00",
    "antal": 99,
    "fel": false
   },
@@ -157,7 +157,7 @@
    "id": "thulehus",
    "namn": "ThuleHus (Hjalmar Petri)",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:56:33+00:00",
+   "senast_lyckad": "2026-12-29T15:00:18+00:00",
    "antal": 2,
    "fel": false
   },
@@ -165,7 +165,7 @@
    "id": "cartagenahem",
    "namn": "CartagenaHem",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:56:33+00:00",
+   "senast_lyckad": "2026-12-29T15:00:17+00:00",
    "antal": 5,
    "fel": false
   },
@@ -173,7 +173,7 @@
    "id": "sundberg",
    "namn": "Sundberg Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:56:32+00:00",
+   "senast_lyckad": "2026-12-29T15:00:17+00:00",
    "antal": 1,
    "fel": false
   },
@@ -181,7 +181,7 @@
    "id": "hyreshuset",
    "namn": "Hyreshuset",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:56:34+00:00",
+   "senast_lyckad": "2026-12-29T15:00:18+00:00",
    "antal": 4,
    "fel": false
   },
@@ -189,7 +189,7 @@
    "id": "hsb",
    "namn": "HSB",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:56:33+00:00",
+   "senast_lyckad": "2026-12-29T15:00:18+00:00",
    "antal": 1,
    "fel": false
   },
@@ -197,7 +197,7 @@
    "id": "evedalum",
    "namn": "Evedalum",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:56:32+00:00",
+   "senast_lyckad": "2026-12-29T15:00:17+00:00",
    "antal": 0,
    "fel": false
   },
@@ -205,7 +205,7 @@
    "id": "hofspark",
    "namn": "Hofs Park",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:56:39+00:00",
+   "senast_lyckad": "2026-12-29T15:00:24+00:00",
    "antal": 4,
    "fel": false
   },
@@ -213,7 +213,7 @@
    "id": "axcell",
    "namn": "Axcell",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:56:33+00:00",
+   "senast_lyckad": "2026-12-29T15:00:18+00:00",
    "antal": 0,
    "fel": false
   },
@@ -221,7 +221,7 @@
    "id": "haglinds",
    "namn": "Haglinds",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:56:32+00:00",
+   "senast_lyckad": "2026-12-29T15:00:17+00:00",
    "antal": 0,
    "fel": false
   },
@@ -229,7 +229,7 @@
    "id": "edberg",
    "namn": "Edberg Fastigheter",
    "aktiv": true,
-   "senast_lyckad": "2026-12-29T11:56:33+00:00",
+   "senast_lyckad": "2026-12-29T15:00:18+00:00",
    "antal": 0,
    "fel": false
   },
@@ -243,6 +243,40 @@
   }
  ],
  "annonser": [
+  {
+   "id": "qasa:1535957",
+   "kalla": "qasa",
+   "hyresvard": null,
+   "typ": "bostad",
+   "adress": "Lidhemsgatan",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 1.0,
+   "yta": 35.0,
+   "hyra": 5900,
+   "inflytt": null,
+   "sista_ansokan": null,
+   "url": "https://qasa.com/se/sv/home/1535957",
+   "lat": 56.877934,
+   "lon": 14.788054,
+   "privat": true,
+   "delad": null,
+   "balkong": null,
+   "uteplats": null,
+   "lage": "gata",
+   "kallor": [
+    {
+     "kalla": "qasa",
+     "namn": "Qasa",
+     "url": "https://qasa.com/se/sv/home/1535957"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-29",
+   "forst_sedd_tid": "2026-12-29T15:02:07+00:00",
+   "tatort": true
+  },
   {
    "id": "k2a:mKFqGYQpQmHCRcfyWK6mgqYH",
    "kalla": "k2a",
@@ -7486,6 +7520,40 @@
    "tatort": false
   },
   {
+   "id": "vidingehem:wJwfy8fGj86TQvrprfRMXgVB",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "bostad",
+   "adress": "Bolsvägen 9",
+   "omrade": null,
+   "ort": "Värends Nöbbele",
+   "lgh_nr": null,
+   "rum": 1.0,
+   "yta": 48.3,
+   "hyra": 4866,
+   "inflytt": "2027-01-01",
+   "sista_ansokan": "2027-01-02",
+   "url": "https://minasidor.vidingehem.se/market/residential/wJwfy8fGj86TQvrprfRMXgVB",
+   "lat": 56.696767,
+   "lon": 15.020744,
+   "privat": null,
+   "delad": null,
+   "balkong": null,
+   "uteplats": true,
+   "lage": "hus",
+   "kallor": [
+    {
+     "kalla": "vidingehem",
+     "namn": "Vidingehem (Boplats Växjö)",
+     "url": "https://minasidor.vidingehem.se/market/residential/wJwfy8fGj86TQvrprfRMXgVB"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-22",
+   "forst_sedd_tid": null,
+   "tatort": false
+  },
+  {
    "id": "vidingehem:wB4y9kbCRyY87pDkM6XmJT8G",
    "kalla": "vidingehem",
    "hyresvard": "Vidingehem",
@@ -11464,6 +11532,40 @@
    "tatort": true
   },
   {
+   "id": "vidingehem:XBDwyVMQ7G6yHGybff6qhybM",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "poangfritt",
+   "adress": "Herrgårdsgatan 11 A",
+   "omrade": null,
+   "ort": "Lammhult",
+   "lgh_nr": "1002",
+   "rum": 2.0,
+   "yta": 62.0,
+   "hyra": 6130,
+   "inflytt": "2027-02-01",
+   "sista_ansokan": "2027-01-01",
+   "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/XBDwyVMQ7G6yHGybff6qhybM",
+   "lat": 57.171228,
+   "lon": 14.587377,
+   "privat": null,
+   "delad": null,
+   "balkong": true,
+   "uteplats": null,
+   "lage": "hus",
+   "kallor": [
+    {
+     "kalla": "vidingehem",
+     "namn": "Vidingehem (Boplats Växjö)",
+     "url": "https://minasidor.vidingehem.se/market/fdRCFvqgMwjfyQP4Y8hRwF4W/XBDwyVMQ7G6yHGybff6qhybM"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-22",
+   "forst_sedd_tid": null,
+   "tatort": false
+  },
+  {
    "id": "vidingehem:Wtk7g8fVgkrt6XmWBqwqT8f8",
    "kalla": "vidingehem",
    "hyresvard": "Vidingehem",
@@ -13368,6 +13470,40 @@
    "tatort": true
   },
   {
+   "id": "vidingehem:HGCWkJr6RDThd4crcRqtMPDG",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "bostad",
+   "adress": "Nydalavägen 10 D",
+   "omrade": "Araby",
+   "ort": "Växjö",
+   "lgh_nr": "1201",
+   "rum": 3.0,
+   "yta": 79.2,
+   "hyra": 9172,
+   "inflytt": "2026-11-01",
+   "sista_ansokan": "2027-01-02",
+   "url": "https://minasidor.vidingehem.se/market/residential/HGCWkJr6RDThd4crcRqtMPDG",
+   "lat": 56.898,
+   "lon": 14.788925,
+   "privat": null,
+   "delad": null,
+   "balkong": true,
+   "uteplats": null,
+   "lage": "hus",
+   "kallor": [
+    {
+     "kalla": "vidingehem",
+     "namn": "Vidingehem (Boplats Växjö)",
+     "url": "https://minasidor.vidingehem.se/market/residential/HGCWkJr6RDThd4crcRqtMPDG"
+    }
+   ],
+   "andra_id": [],
+   "forst_sedd": "2026-12-22",
+   "forst_sedd_tid": null,
+   "tatort": true
+  },
+  {
    "id": "vidingehem:HFBXVXcyMJ9W4xMHDtXPh848",
    "kalla": "vidingehem",
    "hyresvard": "Vidingehem",
@@ -14399,7 +14535,7 @@
    "rum": 3.0,
    "yta": 71.7,
    "hyra": 12736,
-   "inflytt": "2027-03-01",
+   "inflytt": "2027-04-01",
    "sista_ansokan": "2026-12-30",
    "url": "https://minasidor.vidingehem.se/market/residential/8gXgjD78t6KxfHPgtYjqmXKk",
    "lat": 56.874076,
@@ -15638,40 +15774,6 @@
      "kalla": "victoriahem",
      "namn": "Victoriahem",
      "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-014-00803"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-22",
-   "forst_sedd_tid": null,
-   "tatort": true
-  },
-  {
-   "id": "victoriahem:6401-014-00778",
-   "kalla": "victoriahem",
-   "hyresvard": "Victoriahem",
-   "typ": "bostad",
-   "adress": "Sommarvägen 9 C",
-   "omrade": "Dalbo",
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 3.0,
-   "yta": 82.0,
-   "hyra": 9514,
-   "inflytt": "2027-03-01",
-   "sista_ansokan": "2027-01-08",
-   "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-014-00778",
-   "lat": 56.89303,
-   "lon": 14.798462,
-   "privat": null,
-   "delad": null,
-   "balkong": true,
-   "uteplats": null,
-   "lage": "hus",
-   "kallor": [
-    {
-     "kalla": "victoriahem",
-     "namn": "Victoriahem",
-     "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-014-00778"
     }
    ],
    "andra_id": [],
@@ -18978,40 +19080,6 @@
    "tatort": true
   },
   {
-   "id": "k2a:CtCbXhQQktjmdcYGFMfxXbP9",
-   "kalla": "k2a",
-   "hyresvard": "K2A",
-   "typ": "student",
-   "adress": "Hejaregatan 11 A",
-   "omrade": null,
-   "ort": "Växjö",
-   "lgh_nr": "1406",
-   "rum": 1.0,
-   "yta": 26.0,
-   "hyra": 6903,
-   "inflytt": "2027-01-01",
-   "sista_ansokan": "2026-12-31",
-   "url": "https://minasidor.k2a.se/market/KBvv4jwRFvFgjb9xmJ8pHhvp/CtCbXhQQktjmdcYGFMfxXbP9",
-   "lat": 56.882656,
-   "lon": 14.769252,
-   "privat": null,
-   "delad": null,
-   "balkong": null,
-   "uteplats": null,
-   "lage": "hus",
-   "kallor": [
-    {
-     "kalla": "k2a",
-     "namn": "K2A",
-     "url": "https://minasidor.k2a.se/market/KBvv4jwRFvFgjb9xmJ8pHhvp/CtCbXhQQktjmdcYGFMfxXbP9"
-    }
-   ],
-   "andra_id": [],
-   "forst_sedd": "2026-12-22",
-   "forst_sedd_tid": null,
-   "tatort": true
-  },
-  {
    "id": "k2a:CTfmKBWHVTmBGxdwRFptrcK7",
    "kalla": "k2a",
    "hyresvard": "K2A",
@@ -21491,7 +21559,7 @@
    "lgh_nr": "1109",
    "rum": 1.0,
    "yta": 26.0,
-   "hyra": 6972,
+   "hyra": 5915,
    "inflytt": "2027-03-01",
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-26m²-1042220-1109/",
@@ -21660,11 +21728,11 @@
    "ort": "Växjö",
    "lgh_nr": "1001",
    "rum": 2.0,
-   "yta": 42.0,
+   "yta": 41.0,
    "hyra": 8556,
    "inflytt": "2027-02-01",
    "sista_ansokan": null,
-   "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-42m²-1042200-1001/",
+   "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-41m²-1042200-1001/",
    "lat": 56.851402,
    "lon": 14.827398,
    "privat": null,
@@ -21676,7 +21744,7 @@
     {
      "kalla": "heimstaden",
      "namn": "Heimstaden",
-     "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-42m²-1042200-1001/"
+     "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-41m²-1042200-1001/"
     }
    ],
    "andra_id": [],
@@ -21694,11 +21762,11 @@
    "ort": "Växjö",
    "lgh_nr": "1212",
    "rum": 1.0,
-   "yta": 23.0,
-   "hyra": 6578,
+   "yta": 22.0,
+   "hyra": 5521,
    "inflytt": "2027-03-01",
    "sista_ansokan": null,
-   "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-23m²-1042190-1212/",
+   "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-22m²-1042190-1212/",
    "lat": 56.8512961,
    "lon": 14.8265627,
    "privat": null,
@@ -21710,7 +21778,7 @@
     {
      "kalla": "heimstaden",
      "namn": "Heimstaden",
-     "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-23m²-1042190-1212/"
+     "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-22m²-1042190-1212/"
     }
    ],
    "andra_id": [],

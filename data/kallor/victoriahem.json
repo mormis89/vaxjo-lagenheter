@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-29T06:38:10+00:00",
+ "hamtad": "2026-12-29T15:00:30+00:00",
  "annonser": [
   {
    "id": "victoriahem:6402-002-00961",
@@ -126,28 +126,6 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2027-01-08",
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-011-10438",
-   "lat": null,
-   "lon": null,
-   "privat": null,
-   "delad": null,
-   "balkong": true,
-   "uteplats": null
-  },
-  {
-   "id": "victoriahem:6401-014-00778",
-   "kalla": "victoriahem",
-   "hyresvard": "Victoriahem",
-   "typ": "bostad",
-   "adress": "Sommarvägen 9 C",
-   "omrade": "Dalbo",
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 3.0,
-   "yta": 82.0,
-   "hyra": 9514,
-   "inflytt": "2027-03-01",
-   "sista_ansokan": "2027-01-08",
-   "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-014-00778",
    "lat": null,
    "lon": null,
    "privat": null,
