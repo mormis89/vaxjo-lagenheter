@@ -589,15 +589,6 @@
   "sista_ansokan": "2027-01-01",
   "hamtad": "2026-12-27"
  },
- "bRJR77yDHKKMvrKggbqwY8mm": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Hejaregatan 11 B",
-  "ort": "Växjö",
-  "lgh_nr": "1102",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-27"
- },
  "yxwmHkxxK7pJHjp8Y8pqfjQt": {
   "balkong": true,
   "uteplats": null,
@@ -2560,5 +2551,23 @@
   "lgh_nr": "1014",
   "sista_ansokan": "2027-01-03",
   "hamtad": "2026-12-29"
+ },
+ "HJy9BKcpHrgMFdbwvc6WCXxh": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Havsfrugatan 7",
+  "ort": "Västerås",
+  "lgh_nr": "1103",
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2026-12-30"
+ },
+ "DHy4kxyTjVQ8ck8wg4pdwXc8": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Åkermanskulle 4",
+  "ort": "Gävle",
+  "lgh_nr": "1122",
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2026-12-30"
  }
 }

@@ -1,6 +1,28 @@
 {
- "hamtad": "2026-12-30T09:02:21+00:00",
+ "hamtad": "2026-12-30T11:54:16+00:00",
  "annonser": [
+  {
+   "id": "victoriahem:6402-002-01083",
+   "kalla": "victoriahem",
+   "hyresvard": "Victoriahem",
+   "typ": "bostad",
+   "adress": "Håkan Sjögrens väg 3 D",
+   "omrade": "Norr",
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 1.0,
+   "yta": 35.0,
+   "hyra": 5417,
+   "inflytt": "2027-04-01",
+   "sista_ansokan": "2027-01-05",
+   "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6402-002-01083",
+   "lat": null,
+   "lon": null,
+   "privat": null,
+   "delad": null,
+   "balkong": true,
+   "uteplats": null
+  },
   {
    "id": "victoriahem:6402-002-00961",
    "kalla": "victoriahem",

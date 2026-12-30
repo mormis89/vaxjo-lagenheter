@@ -1443,11 +1443,12 @@
   "v": 2
  },
  "håkan sjögrens väg 3 d|växjö": {
-  "lat": 56.884828,
-  "lon": 14.819333,
-  "kalla": "OpenStreetMap",
-  "precision": "gata",
-  "datum": "2026-12-22"
+  "v": 3,
+  "lat": 56.885516,
+  "lon": 14.819073,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-30"
  },
  "håkan sjögrens väg 5 b|växjö": {
   "lat": 56.88581,
@@ -2723,6 +2724,54 @@
   "v": 3,
   "lat": 56.85377,
   "lon": 14.835752,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-30"
+ },
+ "skidsvängen 14 d|växjö": {
+  "v": 3,
+  "lat": 56.906886,
+  "lon": 14.864175,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-30"
+ },
+ "skogsnäsvägen 3 b|växjö": {
+  "v": 3,
+  "lat": 56.891221,
+  "lon": 14.790192,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-30"
+ },
+ "ringsbergsvägen 1 c|växjö": {
+  "v": 3,
+  "lat": 56.886272,
+  "lon": 14.805731,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-30"
+ },
+ "movägen 54|braås": {
+  "v": 3,
+  "lat": 57.06199,
+  "lon": 15.066665,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-30"
+ },
+ "serafimervägen 3a|växjö": {
+  "v": 3,
+  "lat": 56.865631,
+  "lon": 14.82099,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-30"
+ },
+ "furutåvägen 43 d|växjö": {
+  "v": 3,
+  "lat": 56.85342,
+  "lon": 14.810535,
   "kalla": "Växjö kommun",
   "precision": "hus",
   "datum": "2026-12-30"

@@ -2733,5 +2733,95 @@
   "lgh_nr": "1101",
   "sista_ansokan": "2027-01-01",
   "hamtad": "2026-12-30"
+ },
+ "JJwtfxJbTdJwWtvR6yFmM9GM": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Skidsvängen 14 D",
+  "ort": "Växjö",
+  "lgh_nr": null,
+  "sista_ansokan": "2027-01-03",
+  "hamtad": "2026-12-30"
+ },
+ "FXH4KW6wmhXpqdCK4h9Ctgwp": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Nydalavägen 10 D",
+  "ort": "Växjö",
+  "lgh_nr": "1201",
+  "sista_ansokan": "2027-01-03",
+  "hamtad": "2026-12-30"
+ },
+ "QRxHjVvQYqrjpRTrg4wBBDpF": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Herrgårdsgatan 7 B",
+  "ort": "Lammhult",
+  "lgh_nr": "1101",
+  "sista_ansokan": "2027-01-03",
+  "hamtad": "2026-12-30"
+ },
+ "QKcRV6yJxhGbptHMdmTrj8Hy": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Skogsnäsvägen 3 B",
+  "ort": "Växjö",
+  "lgh_nr": "1002",
+  "sista_ansokan": "2027-01-03",
+  "hamtad": "2026-12-30"
+ },
+ "R6B8cvwRXm4KRTM4WGtqGMJy": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Ringsbergsvägen 1 C",
+  "ort": "Växjö",
+  "lgh_nr": "1002",
+  "sista_ansokan": "2027-01-03",
+  "hamtad": "2026-12-30"
+ },
+ "96W8M4kBdtMGwWkYxHBqK6h6": {
+  "balkong": null,
+  "uteplats": true,
+  "adress": "Movägen 54 ",
+  "ort": "Braås",
+  "lgh_nr": null,
+  "sista_ansokan": "2027-01-03",
+  "hamtad": "2026-12-30"
+ },
+ "h4BCdDbrqPT47KdTr77DvYcF": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Sigfridsvägen 37",
+  "ort": "Växjö",
+  "lgh_nr": "1204",
+  "sista_ansokan": "2027-01-03",
+  "hamtad": "2026-12-30"
+ },
+ "kwHyKfYbpywmWDr9yggmGHBJ": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Serafimervägen 3A",
+  "ort": "Växjö",
+  "lgh_nr": "1201",
+  "sista_ansokan": "2027-01-03",
+  "hamtad": "2026-12-30"
+ },
+ "kh6m4KbBRD7fv9jb7YJgDFTx": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Vintervägen 6 C",
+  "ort": "Växjö",
+  "lgh_nr": "1503",
+  "sista_ansokan": "2027-01-03",
+  "hamtad": "2026-12-30"
+ },
+ "G6mtwRDrMkcFDVvVyKfrX4C7": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Furutåvägen 43 D",
+  "ort": "Växjö",
+  "lgh_nr": "1003",
+  "sista_ansokan": "2027-01-03",
+  "hamtad": "2026-12-30"
  }
 }
