@@ -982,14 +982,6 @@
   "lgh_nr": "1006",
   "sista_ansokan": "2026-12-26"
  },
- "mbqJVfmmX8Fk4bcthyKv7WHb": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Herculesgatan 13 01",
-  "ort": "Järfälla",
-  "lgh_nr": "1112",
-  "sista_ansokan": "2026-12-26"
- },
  "VXwv8mH6YwgCj8fTrYy8bf8D": {
   "balkong": true,
   "uteplats": null,
@@ -2066,15 +2058,6 @@
   "sista_ansokan": "2027-01-02",
   "hamtad": "2026-12-28"
  },
- "GCFjv6MCm9vFBdgDfDHxJbjb": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Karamellgatan 6",
-  "ort": "Gävle",
-  "lgh_nr": "1208",
-  "sista_ansokan": "2027-01-02",
-  "hamtad": "2026-12-28"
- },
  "MYdQxQqpWDdJC4pCtVwHVYtq": {
   "balkong": true,
   "uteplats": null,
@@ -2408,24 +2391,6 @@
   "sista_ansokan": "2027-01-03",
   "hamtad": "2026-12-29"
  },
- "yGfhRtFKqMTPrDrYjmFryxBX": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Geogränd 5",
-  "ort": "Luleå",
-  "lgh_nr": "1107",
-  "sista_ansokan": "2027-01-03",
-  "hamtad": "2026-12-29"
- },
- "bKHkwctbghtDg4wkRPYDDCtw": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Geogränd 7",
-  "ort": "Luleå",
-  "lgh_nr": "1101",
-  "sista_ansokan": "2027-01-03",
-  "hamtad": "2026-12-29"
- },
  "mKFqGYQpQmHCRcfyWK6mgqYH": {
   "balkong": true,
   "uteplats": null,
@@ -2468,15 +2433,6 @@
   "adress": "Norra Järnvägsgatan 56",
   "ort": "Sundsvall",
   "lgh_nr": "1319",
-  "sista_ansokan": "2027-01-03",
-  "hamtad": "2026-12-29"
- },
- "Q9VKd9BTRXCcq77Rm4QcKwxC": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Brunnshögsgatan 18 C",
-  "ort": "Lund",
-  "lgh_nr": "1124",
   "sista_ansokan": "2027-01-03",
   "hamtad": "2026-12-29"
  },
@@ -2567,6 +2523,42 @@
   "adress": "Åkermanskulle 4",
   "ort": "Gävle",
   "lgh_nr": "1122",
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2026-12-30"
+ },
+ "Dk4WTHfJDPxgr7htPk8PCWJG": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Sjöjungfrugatan 8",
+  "ort": "Västerås",
+  "lgh_nr": "1403",
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2026-12-30"
+ },
+ "DXfQ9dCP6k8C8pjgTt7fvMGM": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Knut Hellbergsgatan 15 B",
+  "ort": "Eskilstuna",
+  "lgh_nr": "1006",
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2026-12-30"
+ },
+ "D6J8tC8G7PRgPxp9xGf7jH7d": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Herculesgatan 13 01",
+  "ort": "Järfälla",
+  "lgh_nr": "1504",
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2026-12-30"
+ },
+ "gW8jPDHfWPbBVMDpFrc8XVxJ": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Stenhammarsvägen 27",
+  "ort": "Gävle",
+  "lgh_nr": "1004",
   "sista_ansokan": "2027-01-04",
   "hamtad": "2026-12-30"
  }

@@ -1,12 +1,12 @@
 {
  "vidingehem": {
-  "senast_forsok": "2026-12-30T11:54:01+00:00",
+  "senast_forsok": "2026-12-30T15:02:11+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:22+00:00",
-  "antal": 312,
+  "senast_lyckad": "2026-12-30T15:02:30+00:00",
+  "antal": 322,
   "fel": null,
   "fel_i_rad": 0,
-  "tid_s": 21.6,
+  "tid_s": 19.4,
   "anrop": 17,
   "forsok": 17,
   "utgangna": 0,
@@ -22,15 +22,15 @@
   "varning_i_rad": 0
  },
  "k2a": {
-  "senast_forsok": "2026-12-30T11:54:22+00:00",
+  "senast_forsok": "2026-12-30T15:02:30+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:30+00:00",
+  "senast_lyckad": "2026-12-30T15:02:40+00:00",
   "antal": 25,
   "fel": null,
   "fel_i_rad": 0,
-  "tid_s": 8.1,
-  "anrop": 6,
-  "forsok": 6,
+  "tid_s": 9.6,
+  "anrop": 8,
+  "forsok": 8,
   "utgangna": 0,
   "utgangna_i_rad": 0,
   "andel": {
@@ -44,13 +44,13 @@
   "varning_i_rad": 0
  },
  "heimstaden": {
-  "senast_forsok": "2026-12-30T11:54:01+00:00",
+  "senast_forsok": "2026-12-30T15:02:11+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:03+00:00",
+  "senast_lyckad": "2026-12-30T15:02:12+00:00",
   "antal": 22,
   "fel": null,
   "fel_i_rad": 0,
-  "tid_s": 2.1,
+  "tid_s": 1.9,
   "anrop": 2,
   "forsok": 2,
   "utgangna": 0,
@@ -66,13 +66,13 @@
   "varning_i_rad": 0
  },
  "brinova": {
-  "senast_forsok": "2026-12-30T11:54:01+00:00",
+  "senast_forsok": "2026-12-30T15:02:11+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:04+00:00",
+  "senast_lyckad": "2026-12-30T15:02:14+00:00",
   "antal": 22,
   "fel": null,
   "fel_i_rad": 0,
-  "tid_s": 3.8,
+  "tid_s": 3.0,
   "anrop": 2,
   "forsok": 2,
   "andel": {
@@ -88,13 +88,13 @@
   "utgangna_i_rad": 0
  },
  "cafastigheter": {
-  "senast_forsok": "2026-12-30T11:54:04+00:00",
+  "senast_forsok": "2026-12-30T15:02:14+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:11+00:00",
+  "senast_lyckad": "2026-12-30T15:02:19+00:00",
   "antal": 10,
   "fel": null,
   "fel_i_rad": 0,
-  "tid_s": 6.2,
+  "tid_s": 5.2,
   "anrop": 4,
   "forsok": 4,
   "andel": {
@@ -110,13 +110,13 @@
   "utgangna_i_rad": 0
  },
  "victoriahem": {
-  "senast_forsok": "2026-12-30T11:54:11+00:00",
+  "senast_forsok": "2026-12-30T15:02:19+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:16+00:00",
-  "antal": 12,
+  "senast_lyckad": "2026-12-30T15:02:23+00:00",
+  "antal": 13,
   "fel": null,
   "fel_i_rad": 0,
-  "tid_s": 5.2,
+  "tid_s": 3.9,
   "anrop": 3,
   "forsok": 3,
   "andel": {
@@ -132,13 +132,13 @@
   "utgangna_i_rad": 0
  },
  "sveafastigheter": {
-  "senast_forsok": "2026-12-29T15:00:30+00:00",
+  "senast_forsok": "2026-12-30T15:02:23+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-29T15:01:54+00:00",
+  "senast_lyckad": "2026-12-30T15:03:36+00:00",
   "antal": 13,
   "fel": null,
   "fel_i_rad": 0,
-  "tid_s": 83.5,
+  "tid_s": 73.5,
   "anrop": 50,
   "forsok": 50,
   "utgangna": 0,
@@ -154,13 +154,13 @@
   "varning_i_rad": 0
  },
  "nivika": {
-  "senast_forsok": "2026-12-30T11:54:16+00:00",
+  "senast_forsok": "2026-12-30T15:03:36+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:19+00:00",
+  "senast_lyckad": "2026-12-30T15:03:38+00:00",
   "antal": 0,
   "fel": null,
   "fel_i_rad": 0,
-  "tid_s": 3.1,
+  "tid_s": 2.3,
   "anrop": 2,
   "forsok": 2,
   "varning": null,
@@ -169,13 +169,13 @@
   "utgangna_i_rad": 0
  },
  "m2gruppen": {
-  "senast_forsok": "2026-12-30T11:54:19+00:00",
+  "senast_forsok": "2026-12-30T15:03:38+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:22+00:00",
+  "senast_lyckad": "2026-12-30T15:03:41+00:00",
   "antal": 0,
   "fel": null,
   "fel_i_rad": 0,
-  "tid_s": 2.8,
+  "tid_s": 2.4,
   "anrop": 2,
   "forsok": 2,
   "varning": null,
@@ -184,13 +184,13 @@
   "utgangna_i_rad": 0
  },
  "homeq": {
-  "senast_forsok": "2026-12-30T11:54:01+00:00",
+  "senast_forsok": "2026-12-30T15:02:11+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:06+00:00",
+  "senast_lyckad": "2026-12-30T15:02:16+00:00",
   "antal": 64,
   "fel": null,
   "fel_i_rad": 0,
-  "tid_s": 5.2,
+  "tid_s": 5.1,
   "anrop": 5,
   "forsok": 5,
   "andel": {
@@ -206,13 +206,13 @@
   "utgangna_i_rad": 0
  },
  "sbs": {
-  "senast_forsok": "2026-12-30T11:54:01+00:00",
+  "senast_forsok": "2026-12-30T15:02:11+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:15+00:00",
+  "senast_lyckad": "2026-12-30T15:02:23+00:00",
   "antal": 6,
   "fel": null,
   "fel_i_rad": 0,
-  "tid_s": 13.9,
+  "tid_s": 12.0,
   "anrop": 8,
   "forsok": 8,
   "utgangna": 0,
@@ -228,19 +228,19 @@
   "varning_i_rad": 0
  },
  "famera": {
-  "senast_forsok": "2026-12-30T11:54:01+00:00",
+  "senast_forsok": "2026-12-30T15:02:11+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:01+00:00",
-  "antal": 7,
+  "senast_lyckad": "2026-12-30T15:02:11+00:00",
+  "antal": 6,
   "fel": null,
   "fel_i_rad": 0,
-  "tid_s": 0.4,
+  "tid_s": 0.5,
   "anrop": 1,
   "forsok": 1,
   "andel": {
    "adress": 1.0,
    "hyra": 1.0,
-   "yta": 0.86,
+   "yta": 0.83,
    "rum": 1.0,
    "sista_ansokan": 0.0
   },
@@ -250,13 +250,13 @@
   "utgangna_i_rad": 0
  },
  "rappe": {
-  "senast_forsok": "2026-12-30T11:54:01+00:00",
+  "senast_forsok": "2026-12-30T15:02:11+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:05+00:00",
+  "senast_lyckad": "2026-12-30T15:02:14+00:00",
   "antal": 5,
   "fel": null,
   "fel_i_rad": 0,
-  "tid_s": 4.3,
+  "tid_s": 3.8,
   "anrop": 3,
   "forsok": 3,
   "andel": {
@@ -272,13 +272,13 @@
   "utgangna_i_rad": 0
  },
  "kfastigheter": {
-  "senast_forsok": "2026-12-30T11:54:22+00:00",
+  "senast_forsok": "2026-12-30T15:03:41+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:29+00:00",
+  "senast_lyckad": "2026-12-30T15:03:47+00:00",
   "antal": 0,
   "fel": null,
   "fel_i_rad": 0,
-  "tid_s": 7.9,
+  "tid_s": 6.2,
   "anrop": 5,
   "forsok": 5,
   "varning": null,
@@ -287,13 +287,13 @@
   "utgangna_i_rad": 0
  },
  "nordiccare": {
-  "senast_forsok": "2026-12-30T11:54:01+00:00",
+  "senast_forsok": "2026-12-30T15:02:11+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:05+00:00",
+  "senast_lyckad": "2026-12-30T15:02:13+00:00",
   "antal": 2,
   "fel": null,
   "fel_i_rad": 0,
-  "tid_s": 3.8,
+  "tid_s": 2.6,
   "anrop": 1,
   "forsok": 1,
   "varning": null,
@@ -302,13 +302,13 @@
   "utgangna_i_rad": 0
  },
  "batten": {
-  "senast_forsok": "2026-12-30T11:54:01+00:00",
+  "senast_forsok": "2026-12-30T15:02:11+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:03+00:00",
+  "senast_lyckad": "2026-12-30T15:02:13+00:00",
   "antal": 10,
   "fel": null,
   "fel_i_rad": 0,
-  "tid_s": 1.9,
+  "tid_s": 2.2,
   "anrop": 1,
   "forsok": 1,
   "andel": {
@@ -324,13 +324,13 @@
   "utgangna_i_rad": 0
  },
  "varendshem": {
-  "senast_forsok": "2026-12-30T11:54:01+00:00",
+  "senast_forsok": "2026-12-30T15:02:11+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:02+00:00",
+  "senast_lyckad": "2026-12-30T15:02:11+00:00",
   "antal": 5,
   "fel": null,
   "fel_i_rad": 0,
-  "tid_s": 1.1,
+  "tid_s": 0.8,
   "anrop": 1,
   "forsok": 1,
   "andel": {
@@ -346,13 +346,13 @@
   "utgangna_i_rad": 0
  },
  "qasa": {
-  "senast_forsok": "2026-12-30T11:54:01+00:00",
+  "senast_forsok": "2026-12-30T15:02:11+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:03+00:00",
-  "antal": 69,
+  "senast_lyckad": "2026-12-30T15:02:21+00:00",
+  "antal": 68,
   "fel": null,
   "fel_i_rad": 0,
-  "tid_s": 2.1,
+  "tid_s": 10.3,
   "anrop": 1,
   "forsok": 1,
   "utgangna": 0,
@@ -368,13 +368,13 @@
   "varning_i_rad": 0
  },
  "sundberg": {
-  "senast_forsok": "2026-12-30T11:54:01+00:00",
+  "senast_forsok": "2026-12-30T15:02:11+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T09:02:09+00:00",
+  "senast_lyckad": "2026-12-30T15:02:11+00:00",
   "antal": 1,
-  "fel": "HamtFel: GET https://www.jesab.se/lediga-objekt: spärrsida i stället för innehåll",
-  "fel_i_rad": 1,
-  "tid_s": 0.8,
+  "fel": null,
+  "fel_i_rad": 0,
+  "tid_s": 0.6,
   "anrop": 1,
   "forsok": 1,
   "utgangna": 0,
@@ -383,13 +383,13 @@
   "varning_i_rad": 0
  },
  "cartagenahem": {
-  "senast_forsok": "2026-12-30T11:54:01+00:00",
+  "senast_forsok": "2026-12-30T15:02:11+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:02+00:00",
+  "senast_lyckad": "2026-12-30T15:02:11+00:00",
   "antal": 5,
   "fel": null,
   "fel_i_rad": 0,
-  "tid_s": 1.0,
+  "tid_s": 0.9,
   "anrop": 1,
   "forsok": 1,
   "andel": {
@@ -405,13 +405,13 @@
   "utgangna_i_rad": 0
  },
  "stubor": {
-  "senast_forsok": "2026-12-30T11:54:01+00:00",
+  "senast_forsok": "2026-12-30T15:02:11+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:01+00:00",
+  "senast_lyckad": "2026-12-30T15:02:11+00:00",
   "antal": 99,
   "fel": null,
   "fel_i_rad": 0,
-  "tid_s": 0.8,
+  "tid_s": 0.7,
   "anrop": 1,
   "forsok": 1,
   "andel": {
@@ -427,13 +427,13 @@
   "utgangna_i_rad": 0
  },
  "thulehus": {
-  "senast_forsok": "2026-12-30T11:54:01+00:00",
+  "senast_forsok": "2026-12-30T15:02:11+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:02+00:00",
+  "senast_lyckad": "2026-12-30T15:02:12+00:00",
   "antal": 2,
   "fel": null,
   "fel_i_rad": 0,
-  "tid_s": 0.8,
+  "tid_s": 0.5,
   "anrop": 1,
   "forsok": 1,
   "varning": null,
@@ -442,13 +442,13 @@
   "utgangna_i_rad": 0
  },
  "hyreshuset": {
-  "senast_forsok": "2026-12-30T11:54:01+00:00",
+  "senast_forsok": "2026-12-30T15:02:11+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:04+00:00",
+  "senast_lyckad": "2026-12-30T15:02:14+00:00",
   "antal": 0,
   "fel": null,
   "fel_i_rad": 0,
-  "tid_s": 3.5,
+  "tid_s": 3.6,
   "anrop": 1,
   "forsok": 1,
   "utgangna": 0,
@@ -464,9 +464,9 @@
   "varning_i_rad": 0
  },
  "evedalum": {
-  "senast_forsok": "2026-12-30T11:54:01+00:00",
+  "senast_forsok": "2026-12-30T15:02:11+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:01+00:00",
+  "senast_lyckad": "2026-12-30T15:02:11+00:00",
   "antal": 0,
   "fel": null,
   "fel_i_rad": 0,
@@ -479,13 +479,13 @@
   "varning_i_rad": 0
  },
  "hsb": {
-  "senast_forsok": "2026-12-30T11:54:01+00:00",
+  "senast_forsok": "2026-12-30T15:02:11+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:02+00:00",
+  "senast_lyckad": "2026-12-30T15:02:11+00:00",
   "antal": 1,
   "fel": null,
   "fel_i_rad": 0,
-  "tid_s": 1.6,
+  "tid_s": 0.7,
   "anrop": 1,
   "forsok": 1,
   "utgangna": 0,
@@ -494,13 +494,13 @@
   "varning_i_rad": 0
  },
  "haglinds": {
-  "senast_forsok": "2026-12-30T11:54:01+00:00",
+  "senast_forsok": "2026-12-30T15:02:11+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:01+00:00",
+  "senast_lyckad": "2026-12-30T15:02:11+00:00",
   "antal": 0,
   "fel": null,
   "fel_i_rad": 0,
-  "tid_s": 0.8,
+  "tid_s": 0.5,
   "anrop": 1,
   "forsok": 1,
   "utgangna": 0,
@@ -509,9 +509,9 @@
   "varning_i_rad": 0
  },
  "edberg": {
-  "senast_forsok": "2026-12-30T11:54:01+00:00",
+  "senast_forsok": "2026-12-30T15:02:11+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:02+00:00",
+  "senast_lyckad": "2026-12-30T15:02:12+00:00",
   "antal": 0,
   "fel": null,
   "fel_i_rad": 0,
@@ -524,13 +524,13 @@
   "varning_i_rad": 0
  },
  "axcell": {
-  "senast_forsok": "2026-12-30T11:54:01+00:00",
+  "senast_forsok": "2026-12-30T15:02:11+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:02+00:00",
+  "senast_lyckad": "2026-12-30T15:02:11+00:00",
   "antal": 0,
   "fel": null,
   "fel_i_rad": 0,
-  "tid_s": 1.2,
+  "tid_s": 0.9,
   "anrop": 1,
   "forsok": 1,
   "utgangna": 0,
@@ -547,13 +547,13 @@
   "forsok": 1
  },
  "hofspark": {
-  "senast_forsok": "2026-12-30T11:54:01+00:00",
+  "senast_forsok": "2026-12-30T15:02:11+00:00",
   "tomma_i_rad": 0,
-  "senast_lyckad": "2026-12-30T11:54:09+00:00",
+  "senast_lyckad": "2026-12-30T15:02:17+00:00",
   "antal": 4,
   "fel": null,
   "fel_i_rad": 0,
-  "tid_s": 8.1,
+  "tid_s": 6.4,
   "anrop": 4,
   "forsok": 4,
   "utgangna": 0,

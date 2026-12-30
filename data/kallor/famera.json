@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-30T11:54:01+00:00",
+ "hamtad": "2026-12-30T15:02:11+00:00",
  "annonser": [
   {
    "id": "famera:2-rok-kungsvagen-65-a",
@@ -60,28 +60,6 @@
    "inflytt": null,
    "sista_ansokan": null,
    "url": "https://famera.se/ledig-hyresratt/2-rok-smedsvangen-28-b",
-   "lat": null,
-   "lon": null,
-   "privat": null,
-   "delad": null,
-   "balkong": null,
-   "uteplats": null
-  },
-  {
-   "id": "famera:1-rok-smedsvangen-44-b",
-   "kalla": "famera",
-   "hyresvard": "Famera",
-   "typ": "bostad",
-   "adress": "Smedsvängen 44 B",
-   "omrade": "Teleborg",
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 1.0,
-   "yta": 37.8,
-   "hyra": 4313,
-   "inflytt": null,
-   "sista_ansokan": null,
-   "url": "https://famera.se/ledig-hyresratt/1-rok-smedsvangen-44-b",
    "lat": null,
    "lon": null,
    "privat": null,

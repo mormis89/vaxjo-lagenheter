@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-30T11:54:16+00:00",
+ "hamtad": "2026-12-30T15:02:23+00:00",
  "annonser": [
   {
    "id": "victoriahem:6402-002-01083",
@@ -16,6 +16,28 @@
    "inflytt": "2027-04-01",
    "sista_ansokan": "2027-01-05",
    "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6402-002-01083",
+   "lat": null,
+   "lon": null,
+   "privat": null,
+   "delad": null,
+   "balkong": true,
+   "uteplats": null
+  },
+  {
+   "id": "victoriahem:6401-016-90737",
+   "kalla": "victoriahem",
+   "hyresvard": "Victoriahem",
+   "typ": "bostad",
+   "adress": "Sommarvägen 11 M",
+   "omrade": "Dalbo",
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 3.0,
+   "yta": 80.0,
+   "hyra": 9590,
+   "inflytt": null,
+   "sista_ansokan": "2027-01-22",
+   "url": "https://minasidor.victoriahem.se/ledigt/detalj/id/6401-016-90737",
    "lat": null,
    "lon": null,
    "privat": null,

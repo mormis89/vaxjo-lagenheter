@@ -2775,5 +2775,53 @@
   "kalla": "Växjö kommun",
   "precision": "hus",
   "datum": "2026-12-30"
+ },
+ "sigfridsvägen 21|växjö": {
+  "v": 3,
+  "lat": 56.870111,
+  "lon": 14.82005,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-30"
+ },
+ "emil lindells väg 26|växjö": {
+  "v": 3,
+  "lat": 56.868584,
+  "lon": 14.819716,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-30"
+ },
+ "islandsvägen 3 c|växjö": {
+  "v": 3,
+  "lat": 56.892571,
+  "lon": 14.789482,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-30"
+ },
+ "georg lückligs väg 10 b|växjö": {
+  "v": 3,
+  "lat": 56.852817,
+  "lon": 14.831555,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-30"
+ },
+ "georg lückligs väg 22|växjö": {
+  "v": 3,
+  "lat": 56.851893,
+  "lon": 14.831677,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-30"
+ },
+ "sommarvägen 11 m|växjö": {
+  "v": 3,
+  "lat": 56.894266,
+  "lon": 14.796935,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-30"
  }
 }

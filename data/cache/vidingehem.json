@@ -2823,5 +2823,95 @@
   "lgh_nr": "1003",
   "sista_ansokan": "2027-01-03",
   "hamtad": "2026-12-30"
+ },
+ "76TXkDvWPJCdwpMYVycmgdjd": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Sigfridsvägen 21",
+  "ort": "Växjö",
+  "lgh_nr": "1016",
+  "sista_ansokan": "2027-01-03",
+  "hamtad": "2026-12-30"
+ },
+ "KKbpH4g476DXkPhqdGqjHpyb": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Nydalavägen 2 A",
+  "ort": "Växjö",
+  "lgh_nr": "1001",
+  "sista_ansokan": "2027-01-03",
+  "hamtad": "2026-12-30"
+ },
+ "PKFwJV4DkdDHMwjtGb8D6fbd": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Emil Lindells väg 26",
+  "ort": "Växjö",
+  "lgh_nr": "1101",
+  "sista_ansokan": "2027-01-03",
+  "hamtad": "2026-12-30"
+ },
+ "qFkCcqRkHGkVgFYMMrh66GVQ": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Islandsvägen 3 C",
+  "ort": "Växjö",
+  "lgh_nr": "1202",
+  "sista_ansokan": "2027-01-03",
+  "hamtad": "2026-12-30"
+ },
+ "FDbPvwCpBpBFyrjJp9HjhyQp": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Framtidsvägen 7 A",
+  "ort": "Växjö",
+  "lgh_nr": "1509",
+  "sista_ansokan": "2027-01-01",
+  "hamtad": "2026-12-30"
+ },
+ "C8HqxbxCfG7jkPf6gg9vym8h": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "P G Vejdes väg 12",
+  "ort": "Växjö",
+  "lgh_nr": "1010",
+  "sista_ansokan": "2027-01-01",
+  "hamtad": "2026-12-30"
+ },
+ "Wqft9kGkGtQFBtH7T4FK8fwY": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Framtidsvägen 7 B",
+  "ort": "Växjö",
+  "lgh_nr": "1204",
+  "sista_ansokan": "2027-01-01",
+  "hamtad": "2026-12-30"
+ },
+ "TT7p7fB7KMKRXfhxgCXVhjgb": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Georg Lückligs väg 10 B",
+  "ort": "Växjö",
+  "lgh_nr": "1008",
+  "sista_ansokan": "2027-01-01",
+  "hamtad": "2026-12-30"
+ },
+ "rGQFcFmQ7xHddbvvTtyY7RPj": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Georg Lückligs väg 22",
+  "ort": "Växjö",
+  "lgh_nr": "1004",
+  "sista_ansokan": "2027-01-01",
+  "hamtad": "2026-12-30"
+ },
+ "cXFrtw96JqvJ9HPgGJq6Jtvt": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "P G Vejdes väg 9",
+  "ort": "Växjö",
+  "lgh_nr": "1016",
+  "sista_ansokan": "2027-01-01",
+  "hamtad": "2026-12-30"
  }
 }
