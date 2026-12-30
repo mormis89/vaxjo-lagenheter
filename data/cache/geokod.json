@@ -2686,5 +2686,45 @@
   "kalla": "OpenStreetMap",
   "precision": "gata",
   "datum": "2026-12-29"
+ },
+ "sjövallavägen 16|växjö": {
+  "v": 3,
+  "lat": 56.861488,
+  "lon": 14.806731,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-30"
+ },
+ "gamla växjövägen 39 a|ingelstad": {
+  "v": 3,
+  "lat": 56.745477,
+  "lon": 14.92016,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-30"
+ },
+ "kyrksjövägen 32 a|ingelstad": {
+  "v": 3,
+  "lat": 56.741647,
+  "lon": 14.924712,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-30"
+ },
+ "stjärnviksvägen 8|tävelsås": {
+  "v": 3,
+  "lat": 56.773732,
+  "lon": 14.825673,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-30"
+ },
+ "stallvägen 44b|växjö": {
+  "v": 3,
+  "lat": 56.85377,
+  "lon": 14.835752,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2026-12-30"
  }
 }
