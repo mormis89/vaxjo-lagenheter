@@ -414,16 +414,8 @@
   "adress": "Gymnastikvägen 2 B",
   "ort": "Växjö",
   "lgh_nr": "1105",
-  "sista_ansokan": "2026-12-29",
-  "hamtad": "2026-12-24"
- },
- "HJy9BKcpHrgMFdbwvc6WCXxh": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Havsfrugatan 7",
-  "ort": "Västerås",
-  "lgh_nr": "1103",
-  "sista_ansokan": "2026-12-24"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2026-12-30"
  },
  "ckymTDWJcVtXtY7xJ9hMM7cR": {
   "balkong": null,
@@ -447,14 +439,6 @@
   "adress": "Hermanstorpsvägen 13",
   "ort": "Haninge",
   "lgh_nr": "1402",
-  "sista_ansokan": "2026-12-24"
- },
- "hj4VrgmpRCTky4qgTywQBBxF": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Vråtorpsgatan 18",
-  "ort": "Knivsta",
-  "lgh_nr": "1205",
   "sista_ansokan": "2026-12-24"
  },
  "P6K8mGh4pfvtd8q9G8W69YfK": {
@@ -1183,14 +1167,6 @@
   "lgh_nr": "1015",
   "sista_ansokan": "2026-12-24"
  },
- "DHy4kxyTjVQ8ck8wg4pdwXc8": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Åkermanskulle 4",
-  "ort": "Gävle",
-  "lgh_nr": "1122",
-  "sista_ansokan": "2026-12-24"
- },
  "RpDd8JRQYhrtC6qKykF6TXCr": {
   "balkong": true,
   "uteplats": null,
@@ -1567,14 +1543,6 @@
   "ort": "Örebro",
   "lgh_nr": "1002",
   "sista_ansokan": "2026-12-29"
- },
- "MjVpr8tM4XvtmKXQMQ846WGH": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Knut Hellbergsgatan 15",
-  "ort": "Eskilstuna",
-  "lgh_nr": "1002",
-  "sista_ansokan": "2026-12-30"
  },
  "JM7kKBDmqqFVxWjVThfvmcB9": {
   "balkong": true,
