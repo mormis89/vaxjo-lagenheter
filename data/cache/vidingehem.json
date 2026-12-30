@@ -2913,5 +2913,23 @@
   "lgh_nr": "1016",
   "sista_ansokan": "2027-01-01",
   "hamtad": "2026-12-30"
+ },
+ "XkcmMQJVTXVvf6mCpG64RCGB": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Nydalavägen 8 A",
+  "ort": "Växjö",
+  "lgh_nr": "1101",
+  "sista_ansokan": "2027-01-03",
+  "hamtad": "2026-12-30"
+ },
+ "vVFxpCdPvgkRbv9xRgvf7wyb": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Villavägen 13 B",
+  "ort": "Rottne",
+  "lgh_nr": "1101",
+  "sista_ansokan": "2027-01-03",
+  "hamtad": "2026-12-30"
  }
 }
