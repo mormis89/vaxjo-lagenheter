@@ -340,8 +340,8 @@
   "adress": "Gymnastikvägen 2 B",
   "ort": "Växjö",
   "lgh_nr": "1305",
-  "sista_ansokan": "2026-12-30",
-  "hamtad": "2026-12-25"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2026-12-31"
  },
  "vgmMMbGJMp6dx6dMmdQMHqJD": {
   "balkong": null,
@@ -349,14 +349,6 @@
   "adress": "Hermanstorpsvägen 32",
   "ort": "Handen",
   "lgh_nr": "1003",
-  "sista_ansokan": "2026-12-25"
- },
- "6WXx6pmkMYBmt78P9MGFfdfj": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Linbanegatan 13",
-  "ort": "Enköping",
-  "lgh_nr": "1304",
   "sista_ansokan": "2026-12-25"
  },
  "bc6mQMwbjbFTbFXqHQTHrjt8": {
@@ -373,8 +365,8 @@
   "adress": "Hejaregatan 11 B",
   "ort": "Växjö",
   "lgh_nr": "1301",
-  "sista_ansokan": "2026-12-30",
-  "hamtad": "2026-12-25"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2026-12-31"
  },
  "6QKWryQbT86r8DVyf6MtQvTH": {
   "balkong": true,
@@ -382,14 +374,6 @@
   "adress": "Vitriskagatan 8",
   "ort": "Enköping",
   "lgh_nr": "1102",
-  "sista_ansokan": "2026-12-25"
- },
- "HJyKc8JDQjfrwcWHBFMPpC8V": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Sandbrogatan 1 A",
-  "ort": "Enköping",
-  "lgh_nr": "1101",
   "sista_ansokan": "2026-12-25"
  },
  "vpqbrh7XJ6J8V6kkkB7xdHhH": {
@@ -1046,14 +1030,6 @@
   "lgh_nr": "1010",
   "sista_ansokan": "2026-12-25"
  },
- "WFYpPVR7tvBrxrcrcjKjkcBt": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Kungsbäcksvägen 46 c",
-  "ort": "Gävle",
-  "lgh_nr": "1107",
-  "sista_ansokan": "2026-12-25"
- },
  "tTQfyrX6FCvkbdppghHpGJcC": {
   "balkong": null,
   "uteplats": null,
@@ -1573,15 +1549,6 @@
   "sista_ansokan": "2027-01-02",
   "hamtad": "2026-12-28"
  },
- "QpWbbCBGttMq8PhrJYkfKWWm": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Jan Brauners väg 1 A",
-  "ort": "Uppsala",
-  "lgh_nr": "1107",
-  "sista_ansokan": "2027-01-02",
-  "hamtad": "2026-12-28"
- },
  "47MJJxgMVdWfTR4v4RVmrbDb": {
   "balkong": null,
   "uteplats": null,
@@ -1813,15 +1780,6 @@
   "adress": "Paradisgatan 7",
   "ort": "Linköping",
   "lgh_nr": "1408",
-  "sista_ansokan": "2027-01-02",
-  "hamtad": "2026-12-28"
- },
- "gr789bq68TRfJMjJdJYp6bKj": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Universitetsgatan 18 A",
-  "ort": "Karlstad",
-  "lgh_nr": "1305",
   "sista_ansokan": "2027-01-02",
   "hamtad": "2026-12-28"
  },
