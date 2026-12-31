@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-31T15:02:41+00:00",
+ "hamtad": "2026-12-31T17:55:35+00:00",
  "annonser": [
   {
    "id": "k2a:Qqvt9QJhppkwVC67PC4bkhTm",
@@ -219,28 +219,6 @@
    "privat": null,
    "delad": null,
    "balkong": true,
-   "uteplats": null
-  },
-  {
-   "id": "k2a:GMqmcYyTmwmDtFjMB8VYtjBJ",
-   "kalla": "k2a",
-   "hyresvard": "K2A",
-   "typ": "bostad",
-   "adress": "Hejaregatan 11 A",
-   "omrade": null,
-   "ort": "Växjö",
-   "lgh_nr": "1201",
-   "rum": 1.0,
-   "yta": 26.0,
-   "hyra": 6509,
-   "inflytt": "2027-02-01",
-   "sista_ansokan": "2027-01-02",
-   "url": "https://minasidor.k2a.se/market/residential/GMqmcYyTmwmDtFjMB8VYtjBJ",
-   "lat": null,
-   "lon": null,
-   "privat": null,
-   "delad": null,
-   "balkong": null,
    "uteplats": null
   },
   {
