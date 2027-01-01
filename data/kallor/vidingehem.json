@@ -1,5 +1,5 @@
 {
- "hamtad": "2027-01-01T14:59:47+00:00",
+ "hamtad": "2027-01-01T16:59:27+00:00",
  "annonser": [
   {
    "id": "vidingehem:Rpjw4HDG7gqyMM48fy8BgHpQ",
@@ -2004,6 +2004,28 @@
    "uteplats": null
   },
   {
+   "id": "vidingehem:tFywmV7YHqdbBpfPck4wGpdW",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "bostad",
+   "adress": "Marknadsvägen 19",
+   "omrade": null,
+   "ort": "Braås",
+   "lgh_nr": null,
+   "rum": 1.0,
+   "yta": 52.0,
+   "hyra": 5808,
+   "inflytt": "2027-02-01",
+   "sista_ansokan": "2027-01-02",
+   "url": "https://minasidor.vidingehem.se/market/residential/tFywmV7YHqdbBpfPck4wGpdW",
+   "lat": null,
+   "lon": null,
+   "privat": null,
+   "delad": null,
+   "balkong": null,
+   "uteplats": null
+  },
+  {
    "id": "vidingehem:pQpxX9V4DKjrjFQPxmg849KM",
    "kalla": "vidingehem",
    "hyresvard": "Vidingehem",
@@ -2796,6 +2818,28 @@
    "uteplats": true
   },
   {
+   "id": "vidingehem:7DkGdCR4pFPhVdpyMHhkyMJM",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "bostad",
+   "adress": "Borgavägen 31",
+   "omrade": null,
+   "ort": "Tjureda",
+   "lgh_nr": null,
+   "rum": 2.0,
+   "yta": 64.0,
+   "hyra": 6241,
+   "inflytt": "2027-01-01",
+   "sista_ansokan": "2027-01-01",
+   "url": "https://minasidor.vidingehem.se/market/residential/7DkGdCR4pFPhVdpyMHhkyMJM",
+   "lat": null,
+   "lon": null,
+   "privat": null,
+   "delad": null,
+   "balkong": null,
+   "uteplats": null
+  },
+  {
    "id": "vidingehem:qW9V7WqCBfHyTfwQtQJ7BfJ6",
    "kalla": "vidingehem",
    "hyresvard": "Vidingehem",
@@ -2860,6 +2904,28 @@
    "delad": null,
    "balkong": true,
    "uteplats": null
+  },
+  {
+   "id": "vidingehem:rR66pgdkyWkpMJQpfXhqg7HM",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "bostad",
+   "adress": "Klövervägen 8 A",
+   "omrade": null,
+   "ort": "Tjureda",
+   "lgh_nr": null,
+   "rum": 2.0,
+   "yta": 56.0,
+   "hyra": 5691,
+   "inflytt": "2027-01-01",
+   "sista_ansokan": "2027-01-01",
+   "url": "https://minasidor.vidingehem.se/market/residential/rR66pgdkyWkpMJQpfXhqg7HM",
+   "lat": null,
+   "lon": null,
+   "privat": null,
+   "delad": null,
+   "balkong": null,
+   "uteplats": true
   },
   {
    "id": "vidingehem:KKwmhJjxkFpX4kvXHgjbRdtr",

@@ -1,4 +1,49 @@
 {
- "hamtad": "2027-01-01T15:01:21+00:00",
- "annonser": []
+ "hamtad": "2027-01-01T16:59:30+00:00",
+ "annonser": [
+  {
+   "id": "nivika:30801-01-01-2309",
+   "kalla": "nivika",
+   "hyresvard": "Nivika",
+   "typ": "bostad",
+   "adress": "Hejaregatan 5F",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": "2309",
+   "rum": 1.0,
+   "yta": 29.0,
+   "hyra": 5445,
+   "inflytt": "2027-04-01",
+   "sista_ansokan": "2027-01-07",
+   "url": "https://minasidor.nivika.se/ledigt/detalj/id/30801-01-01-2309",
+   "lat": 56.882496,
+   "lon": 14.775507,
+   "privat": null,
+   "delad": null,
+   "balkong": null,
+   "uteplats": null
+  },
+  {
+   "id": "nivika:30301-01-01-1104",
+   "kalla": "nivika",
+   "hyresvard": "Nivika",
+   "typ": "bostad",
+   "adress": "Örsledsvägen 10",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": "1104",
+   "rum": 2.0,
+   "yta": 44.0,
+   "hyra": 7426,
+   "inflytt": "2027-02-01",
+   "sista_ansokan": null,
+   "url": "https://minasidor.nivika.se/ledigt/detalj/id/30301-01-01-1104",
+   "lat": 56.87686,
+   "lon": 14.741641,
+   "privat": null,
+   "delad": null,
+   "balkong": null,
+   "uteplats": null
+  }
+ ]
 }

@@ -2831,5 +2831,29 @@
   "kalla": "OpenStreetMap",
   "precision": "gata",
   "datum": "2027-01-01"
+ },
+ "marknadsvägen 19|braås": {
+  "v": 3,
+  "lat": 57.00947,
+  "lon": 15.100894,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2027-01-01"
+ },
+ "borgavägen 31|tjureda": {
+  "v": 3,
+  "lat": 57.024224,
+  "lon": 14.776208,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2027-01-01"
+ },
+ "klövervägen 8 a|tjureda": {
+  "v": 3,
+  "lat": 57.026362,
+  "lon": 14.775161,
+  "kalla": "Växjö kommun",
+  "precision": "hus",
+  "datum": "2027-01-01"
  }
 }

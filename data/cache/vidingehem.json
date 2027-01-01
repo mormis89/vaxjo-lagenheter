@@ -1976,7 +1976,8 @@
   "adress": "Klövervägen 8 A",
   "ort": "Tjureda",
   "lgh_nr": null,
-  "sista_ansokan": "2026-12-28"
+  "sista_ansokan": "2027-01-01",
+  "hamtad": "2027-01-01"
  },
  "cVHd4rDwkH7f4Dw9byQjVcQd": {
   "balkong": true,
@@ -2751,5 +2752,14 @@
   "lgh_nr": "1004",
   "sista_ansokan": "2027-01-04",
   "hamtad": "2026-12-31"
+ },
+ "tFywmV7YHqdbBpfPck4wGpdW": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Marknadsvägen 19 ",
+  "ort": "Braås",
+  "lgh_nr": null,
+  "sista_ansokan": "2027-01-02",
+  "hamtad": "2027-01-01"
  }
 }

@@ -779,6 +779,16 @@
   "2026-12-22",
   "2027-01-01"
  ],
+ "nivika:30301-01-01-1104": [
+  "2027-01-01",
+  "2027-01-01",
+  "2027-01-01T16:59:40+00:00"
+ ],
+ "nivika:30801-01-01-2309": [
+  "2027-01-01",
+  "2027-01-01",
+  "2027-01-01T16:59:40+00:00"
+ ],
  "nordiccare:raskens-1rok-4e6145": [
   "2026-12-22",
   "2027-01-01"
@@ -1793,6 +1803,11 @@
  "vidingehem:79RXGvmXvgcyfDVddHmDkj6j": [
   "2026-12-22",
   "2027-01-01"
+ ],
+ "vidingehem:7DkGdCR4pFPhVdpyMHhkyMJM": [
+  "2027-01-01",
+  "2027-01-01",
+  "2027-01-01T16:59:40+00:00"
  ],
  "vidingehem:7GkMdHXBXx7MDdVJJb6RygpT": [
   "2026-12-22",
@@ -3090,6 +3105,11 @@
   "2026-12-22",
   "2027-01-01"
  ],
+ "vidingehem:rR66pgdkyWkpMJQpfXhqg7HM": [
+  "2027-01-01",
+  "2027-01-01",
+  "2027-01-01T16:59:40+00:00"
+ ],
  "vidingehem:rRBcqKTgJ6PVPGqwPqtFdg8G": [
   "2026-12-22",
   "2027-01-01"
@@ -3130,6 +3150,11 @@
  "vidingehem:tCHd6BgMJtfb8hpyPxKCJV8D": [
   "2026-12-22",
   "2026-12-23"
+ ],
+ "vidingehem:tFywmV7YHqdbBpfPck4wGpdW": [
+  "2027-01-01",
+  "2027-01-01",
+  "2027-01-01T16:59:40+00:00"
  ],
  "vidingehem:tMdgJTFrcvPVbdRk4tQt6KPk": [
   "2026-12-28",
