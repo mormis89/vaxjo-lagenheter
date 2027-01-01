@@ -136,12 +136,14 @@ def main(sidor: int = 4) -> int:
     klient = Klient(paus=2.0)
     kvalster: dict[str, dict] = {}
     for sida in range(sidor):
-        nya = tolka(klient.text(LISTA + (f"?p={sida}" if sida else "")))
+        html_text = klient.text(LISTA + (f"?p={sida}" if sida else ""))
+        nya = tolka(html_text)
         if not any(k["url"] not in kvalster for k in nya):
             break
         kvalster.update((k["url"], k) for k in nya)
     if not kvalster:
-        raise RuntimeError("Inga annonser gick att läsa hos Kvalster: sidan har gjorts om eller spärrar oss")
+        text = rensa(BeautifulSoup(html_text, "html.parser").get_text(" "))
+        raise RuntimeError(f"Inga annonser gick att läsa hos Kvalster: sidan har gjorts om eller spärrar oss. Sidan säger: {text[:300]!r}")
     vara = las_json(DATA / "annonser.json", {}).get("annonser", [])
     sys.stdout.write(rapport(para_ihop(list(kvalster.values()), vara), las_config(), las_json(DATA / "status.json", {})))
     return 0
