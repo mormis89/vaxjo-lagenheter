@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-31T20:52:56+00:00",
+ "hamtad": "2027-01-01T06:08:19+00:00",
  "annonser": [
   {
    "id": "homeq:302030",
@@ -22,6 +22,28 @@
    "delad": null,
    "balkong": null,
    "uteplats": true
+  },
+  {
+   "id": "homeq:276661",
+   "kalla": "homeq",
+   "hyresvard": "Sveaviken PM",
+   "typ": "bostad",
+   "adress": "Anna koskulls gata 1G",
+   "omrade": null,
+   "ort": "Växjö",
+   "lgh_nr": null,
+   "rum": 4.0,
+   "yta": 84.0,
+   "hyra": 11586,
+   "inflytt": null,
+   "sista_ansokan": null,
+   "url": "https://www.homeq.se/lagenhet/276661-4rum-växjö-kronobergs-län-anna-koskulls-gata-1g",
+   "lat": 56.8597984,
+   "lon": 14.8217608,
+   "privat": null,
+   "delad": null,
+   "balkong": true,
+   "uteplats": null
   },
   {
    "id": "homeq:301421",
@@ -1012,28 +1034,6 @@
    "delad": null,
    "balkong": null,
    "uteplats": true
-  },
-  {
-   "id": "homeq:276661",
-   "kalla": "homeq",
-   "hyresvard": "Sveaviken PM",
-   "typ": "bostad",
-   "adress": "Anna koskulls gata 1G",
-   "omrade": null,
-   "ort": "Växjö",
-   "lgh_nr": null,
-   "rum": 4.0,
-   "yta": 84.0,
-   "hyra": 11586,
-   "inflytt": null,
-   "sista_ansokan": null,
-   "url": "https://www.homeq.se/lagenhet/276661-4rum-växjö-kronobergs-län-anna-koskulls-gata-1g",
-   "lat": 56.8597984,
-   "lon": 14.8217608,
-   "privat": null,
-   "delad": null,
-   "balkong": true,
-   "uteplats": null
   },
   {
    "id": "homeq:276569",

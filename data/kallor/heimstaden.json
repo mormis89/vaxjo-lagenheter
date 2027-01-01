@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-31T20:52:52+00:00",
+ "hamtad": "2027-01-01T06:08:16+00:00",
  "annonser": [
   {
    "id": "heimstaden:1036100-1004",
@@ -210,7 +210,7 @@
    "lgh_nr": "1103",
    "rum": null,
    "yta": 34.0,
-   "hyra": 4273,
+   "hyra": 4383,
    "inflytt": "2025-04-01",
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-34m²-1042230-1103/",
@@ -232,7 +232,7 @@
    "lgh_nr": "1101",
    "rum": null,
    "yta": 34.0,
-   "hyra": 4273,
+   "hyra": 4383,
    "inflytt": "2025-11-01",
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-34m²-1042240-1101/",
@@ -254,7 +254,7 @@
    "lgh_nr": "1106",
    "rum": null,
    "yta": 33.0,
-   "hyra": 4125,
+   "hyra": 4230,
    "inflytt": "2026-03-01",
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-33m²-1042240-1106/",
@@ -276,7 +276,7 @@
    "lgh_nr": "1001",
    "rum": 2.0,
    "yta": 42.0,
-   "hyra": 9121,
+   "hyra": 9371,
    "inflytt": "2026-12-01",
    "sista_ansokan": null,
    "url": "https://heimstaden.com/se/sok-lagenhet/Vaxjo-42m²-1042210-1001/",

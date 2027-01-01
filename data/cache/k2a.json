@@ -188,14 +188,6 @@
   "lgh_nr": "1105",
   "sista_ansokan": "2026-12-27"
  },
- "KT9Rvb9YRwtXYvfyTRXbJcjV": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Hermanstorpsvägen 17",
-  "ort": "Handen",
-  "lgh_nr": "1211",
-  "sista_ansokan": "2026-12-26"
- },
  "GD78yhQVM89mWCr6C7v4V4Tb": {
   "balkong": true,
   "uteplats": null,
@@ -218,8 +210,8 @@
   "adress": "Gymnastikvägen 2 B",
   "ort": "Växjö",
   "lgh_nr": "1303",
-  "sista_ansokan": "2026-12-31",
-  "hamtad": "2026-12-26"
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-01"
  },
  "tgqqQfjHm4PddPRDcTMYJ8hq": {
   "balkong": true,
@@ -227,8 +219,8 @@
   "adress": "Hejaregatan 11 A",
   "ort": "Växjö",
   "lgh_nr": "1305",
-  "sista_ansokan": "2026-12-31",
-  "hamtad": "2026-12-26"
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-01"
  },
  "Ht7khBBdBjvtG9JBdGmbpb7B": {
   "balkong": true,
@@ -244,14 +236,6 @@
   "adress": "Hermanstorpsvägen 15",
   "ort": "Handen",
   "lgh_nr": "1202",
-  "sista_ansokan": "2026-12-26"
- },
- "QgFvMTkJrfmPv6mG678gXMpw": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Paradisgatan 3",
-  "ort": "Linköping",
-  "lgh_nr": "1104",
   "sista_ansokan": "2026-12-26"
  },
  "PXykWDQhDCHRbvYMdC6KbqdD": {
@@ -755,16 +739,8 @@
   "adress": "Stallvägen 18 B",
   "ort": "Växjö",
   "lgh_nr": "1006",
-  "sista_ansokan": "2026-12-31",
-  "hamtad": "2026-12-26"
- },
- "wyTKKHFmVmFf9wYgbqKhxxYQ": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Dragonvägen 3",
-  "ort": "Örebro",
-  "lgh_nr": "1020",
-  "sista_ansokan": "2026-12-26"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-01"
  },
  "w9wqKRW6wyRXhxmwXVMTGwM9": {
   "balkong": null,
@@ -878,14 +854,6 @@
   "lgh_nr": "1110",
   "sista_ansokan": "2026-12-26"
  },
- "bqrRC8WMWkJgMxvvCQr4WJfQ": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Universitetsgatan 18 B",
-  "ort": "Karlstad",
-  "lgh_nr": "1110",
-  "sista_ansokan": "2026-12-26"
- },
  "wfKQ9mkb7BTtcc9J9HdRy7Bq": {
   "balkong": null,
   "uteplats": null,
@@ -924,14 +892,6 @@
   "adress": "Dragonvägen 7",
   "ort": "Örebro",
   "lgh_nr": "1111",
-  "sista_ansokan": "2026-12-26"
- },
- "b4t6FFkx8gBBhQrmmvdy7kmw": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Dragonvägen 7",
-  "ort": "Örebro",
-  "lgh_nr": "1209",
   "sista_ansokan": "2026-12-26"
  },
  "QyRJcXdGcVk7ycf4K6fcMdk6": {
