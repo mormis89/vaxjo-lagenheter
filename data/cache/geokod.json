@@ -2855,5 +2855,13 @@
   "kalla": "Växjö kommun",
   "precision": "hus",
   "datum": "2027-01-01"
+ },
+ "skogstorpsvägen|växjö": {
+  "v": 3,
+  "lat": 56.901247,
+  "lon": 14.811228,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2027-01-01"
  }
 }

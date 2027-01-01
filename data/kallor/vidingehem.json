@@ -1,5 +1,5 @@
 {
- "hamtad": "2027-01-01T17:46:51+00:00",
+ "hamtad": "2027-01-01T20:52:58+00:00",
  "annonser": [
   {
    "id": "vidingehem:Rpjw4HDG7gqyMM48fy8BgHpQ",
@@ -3849,6 +3849,28 @@
    "privat": null,
    "delad": null,
    "balkong": true,
+   "uteplats": null
+  },
+  {
+   "id": "vidingehem:BGKyY7y4GJWc9hCvcBpPHkjy",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "student",
+   "adress": "Framtidsvägen 7 B",
+   "omrade": "Campus",
+   "ort": "Växjö",
+   "lgh_nr": "1606",
+   "rum": 1.0,
+   "yta": 27.4,
+   "hyra": 5962,
+   "inflytt": "2027-04-01",
+   "sista_ansokan": "2027-01-03",
+   "url": "https://minasidor.vidingehem.se/market/RwxTWw86hrYkBhPv4KhtBBrk/BGKyY7y4GJWc9hCvcBpPHkjy",
+   "lat": null,
+   "lon": null,
+   "privat": null,
+   "delad": null,
+   "balkong": null,
    "uteplats": null
   },
   {
