@@ -2823,5 +2823,13 @@
   "kalla": "Växjö kommun",
   "precision": "hus",
   "datum": "2026-12-30"
+ },
+ "grönadalsgatan|växjö": {
+  "v": 3,
+  "lat": 56.884663,
+  "lon": 14.794745,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2027-01-01"
  }
 }
