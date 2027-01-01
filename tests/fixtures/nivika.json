@@ -1,0 +1,92 @@
+{
+ "status": "success",
+ "data": [
+  {
+   "Id": "30801-01-01-2309",
+   "Adress1": "Hejaregatan 5F",
+   "Adress2": "352 46",
+   "Adress3": "Växjö",
+   "AvailableDate": "2027-04-01T00:00:00",
+   "Cost": 5445,
+   "ShowCost": true,
+   "FlatNumber": "2309",
+   "NoOfRooms": 1,
+   "AreaName": "Växjö",
+   "Size": 29,
+   "ObjectProperties": [
+    {
+     "Id": "OBJECTPROPERTY_1331",
+     "TextWeb": "Hushållsel debiteras efter faktisk förbrukning ",
+     "WebId": null,
+     "Show": true,
+     "Guid": "db3e8a61-c9af-4219-913f-baa1266ce83c"
+    },
+    {
+     "Id": "OBJECTPROPERTY_1128",
+     "TextWeb": "Kallvatten mäts och debiteras enligt faktisk förbrukning",
+     "WebId": null,
+     "Show": true,
+     "Guid": "224f2588-ecc6-4585-8759-1c2bd65d3baf"
+    },
+    {
+     "Id": "OBJECTPROPERTY_2381",
+     "TextWeb": "Vanlig hyreslägenhet",
+     "WebId": null,
+     "Show": true,
+     "Guid": "0e15ca01-149d-435e-b0df-c7ba23f1584b"
+    },
+    {
+     "Id": "OBJECTPROPERTY_1230",
+     "TextWeb": "Varmvatten debiteras enligt faktisk förbrukning",
+     "WebId": null,
+     "Show": true,
+     "Guid": "de3618f2-6c05-4968-a1cc-76956649095a"
+    }
+   ],
+   "DetailsUrl": "/ledigt/detalj/id/30801-01-01-2309",
+   "ShowDateEnd": "2027-01-07T00:00:00",
+   "Latitude": 56.882496,
+   "Longitude": 14.775507
+  },
+  {
+   "Id": "31201-02-01-1205",
+   "Adress1": "Hemvägen 2 B",
+   "Adress2": "393 61",
+   "Adress3": "Kalmar",
+   "AvailableDate": "2027-04-01T00:00:00",
+   "Cost": 10182,
+   "ShowCost": true,
+   "FlatNumber": "1205",
+   "NoOfRooms": 2,
+   "AreaName": "Kalmar",
+   "Size": 65,
+   "ObjectProperties": [
+    {
+     "Id": "OBJECTPROPERTY_1133",
+     "TextWeb": "Kallvatten ingår ",
+     "WebId": null,
+     "Show": true,
+     "Guid": "e997a0e6-1f5c-4fd9-9665-e9b1bcf225cc"
+    },
+    {
+     "Id": "OBJECTPROPERTY_2381",
+     "TextWeb": "Vanlig hyreslägenhet",
+     "WebId": null,
+     "Show": true,
+     "Guid": "0e15ca01-149d-435e-b0df-c7ba23f1584b"
+    },
+    {
+     "Id": "OBJECTPROPERTY_1234",
+     "TextWeb": "Varmvatten ingår",
+     "WebId": null,
+     "Show": true,
+     "Guid": "9a5b2832-8c96-427b-b623-b72b976c3afc"
+    }
+   ],
+   "DetailsUrl": "/ledigt/detalj/id/31201-02-01-1205",
+   "ShowDateEnd": "2027-01-07T00:00:00",
+   "Latitude": 56.70771,
+   "Longitude": 16.32097
+  }
+ ]
+}

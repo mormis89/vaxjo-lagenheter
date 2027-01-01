@@ -1,8 +1,10 @@
 """Gemensam uthyrningsplattform med listan på /ledigt/lagenhet
 (CA Fastigheter, Brinova, Victoriahem, Sveafastigheter m.fl.). HTML med sidbläddring.
+Nivika har en annan version av plattformen: listan hämtas som JSON (`json_lista`).
 """
 from __future__ import annotations
 
+import json
 import re
 
 from bs4 import BeautifulSoup
@@ -52,7 +54,7 @@ def tolka_detalj(html_text: str) -> dict:
 
 
 def antal_traffar(html_text: str) -> int | None:
-    """Sidans egen räknare ("23 Träffar"). Saknas helt hos värdar som inte har något ute (Nivika)."""
+    """Sidans egen räknare ("23 Träffar"). Står där även när inget är ledigt ("0 Träff")."""
     m = re.search(r"\b(\d+)\s+Träff(?:ar)?\b", BeautifulSoup(html_text, "html.parser").get_text(" "))
     return int(m[1]) if m else None
 
@@ -67,8 +69,36 @@ def hitta_ortfilter(html_text: str, ort: str) -> str | None:
     return None
 
 
+def tolka_json(svar: dict, kalla: dict, i_kommunen) -> list[dict]:
+    """Nivikas lista. `data` är JSON i en sträng och har allt, även sista ansökan och position."""
+    if svar.get("status") != "success":
+        raise RuntimeError(f"Listan svarade {str(svar.get('status'))[:50]!r} i stället för success")
+    data = svar["data"]
+    ut = []
+    for o in json.loads(data) if isinstance(data, str) else data:
+        ort = rensa(o.get("Adress3")) or None
+        if not i_kommunen(ort):
+            continue
+        omrade = rensa(o.get("AreaName"))
+        har = {rensa(p.get("TextWeb")).casefold() for p in o.get("ObjectProperties") or []}
+        ut.append(annons(
+            id=f"{kalla['id']}:{o['Id']}", kalla=kalla["id"], hyresvard=kalla["hyresvard"],
+            typ=kalla.get("typ", "bostad"), adress=o.get("Adress1"), ort=ort,
+            omrade=omrade if omrade != ort else None, lgh_nr=o.get("FlatNumber"),
+            rum=tal(o.get("NoOfRooms") or None), yta=tal(o.get("Size") or None),
+            hyra=heltal(o.get("Cost") or None) if o.get("ShowCost") else None,
+            inflytt=iso_datum(o.get("AvailableDate")), sista_ansokan=iso_datum(o.get("ShowDateEnd")),
+            url=kalla["bas"].rstrip("/") + o["DetailsUrl"],
+            lat=o.get("Latitude") or None, lon=o.get("Longitude") or None,
+            balkong=bool(har & {"balkong", "inglasad balkong"}) or None, uteplats="uteplats" in har or None,
+        ))
+    return ut
+
+
 def hamta(klient, kalla: dict, cache: dict, i_kommunen) -> list[dict]:
     bas = kalla["bas"].rstrip("/")
+    if kalla.get("json_lista"):
+        return tolka_json(klient.json(bas + kalla["json_lista"]), kalla, i_kommunen)
     sokvag = kalla.get("sokvag", "/ledigt/lagenhet")
     # Använd plattformens ortfilter om det finns; annars bläddra igenom hela listan.
     filt = hitta_ortfilter(klient.text(f"{bas}{sokvag}?filter=1"), kalla.get("ortfilter", "Växjö"))
@@ -81,7 +111,9 @@ def hamta(klient, kalla: dict, cache: dict, i_kommunen) -> list[dict]:
         poster = tolka_lista(html_text)
         if sida == 1:
             traffar = antal_traffar(html_text)
-            if traffar is None and (poster or "Lediga l" not in html_text):
+            if traffar is None and not poster:   # så såg Nivikas JavaScript-lista ut: tom, men inte på riktigt
+                raise RuntimeError("Listsidan visar varken annonser eller antal träffar")
+            if traffar is None:
                 klient.varna("Hittar inte antalet träffar på listsidan")
         nya = [p for p in poster if p["objekt_id"] not in sett]
         if not nya:

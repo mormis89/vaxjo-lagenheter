@@ -394,7 +394,23 @@ def test_ledigt_jamfor_med_sidans_antal():
         ledigt.hamta(Sida("<title>Lediga lägenheter</title> 23 Träffar"), k, {}, lambda ort: True)
     tom = Sida("<title>Lediga lägenheter</title> 0 Träff")
     assert ledigt.hamta(tom, k, {}, lambda ort: True) == [] and not tom.varningar
+    with pytest.raises(RuntimeError):   # ingen räknare och inga annonser: listan ritas av JavaScript
+        ledigt.hamta(Sida("<title>Lediga lägenheter</title>"), k, {}, lambda ort: True)
     assert ledigt.tolka_detalj("<p>Sista anmälningsdag 2027-01-13</p>")["sista_ansokan"] == "2027-01-13"
+
+
+def test_ledigt_json_lista():
+    k = kalla(bas="https://minasidor.example.se")
+    i_kommunen = lambda ort: ort == "Växjö"
+    svar = las("nivika.json")
+    [a] = ledigt.tolka_json({**svar, "data": json.dumps(svar["data"])}, k, i_kommunen)   # källan skickar en sträng
+    ar_annons(a)
+    assert (a["id"], a["adress"], a["ort"], a["lgh_nr"]) == ("test:30801-01-01-2309", "Hejaregatan 5F", "Växjö", "2309")
+    assert (a["rum"], a["yta"], a["hyra"]) == (1, 29, 5445)
+    assert (a["inflytt"], a["sista_ansokan"]) == ("2027-04-01", "2027-01-07")
+    assert a["url"] == "https://minasidor.example.se/ledigt/detalj/id/30801-01-01-2309" and a["lat"] and a["lon"]
+    with pytest.raises(RuntimeError):
+        ledigt.tolka_json({"status": "error", "data": "[]"}, k, i_kommunen)
 
 
 def test_hofspark():

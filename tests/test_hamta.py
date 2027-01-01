@@ -108,3 +108,10 @@ def test_sparrsida_och_teckenkodning(monkeypatch):
     Svar.innehall = b"<title>One moment, please...</title>"
     with pytest.raises(HamtFel):
         klient.text("https://x")
+
+
+def test_orten_gommer_inget_hos_vard_med_bara_bostader_i_kommunen():
+    cfg = {"kommun_orter": ["Växjö"]}
+    vanlig, bara = hamta.kommunfilter(cfg, {}), hamta.kommunfilter(cfg, {"endast_kommun": True})
+    assert vanlig("växjö ") and not vanlig("Tjureda") and not vanlig(None)
+    assert bara("Tjureda") and bara(None)

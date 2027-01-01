@@ -99,8 +99,10 @@ def kommunfilter(cfg: dict, kalla: dict):
     orter = {o.casefold() for o in cfg["kommun_orter"]}
 
     def i_kommunen(ort: str | None) -> bool:
+        if kalla.get("endast_kommun"):
+            return True
         if not ort:
-            return bool(kalla.get("endast_kommun"))
+            return False
         return ort.strip().casefold() in orter
 
     return i_kommunen

@@ -2,11 +2,12 @@
 # Ordningen avgör vilken källa som visas först när samma lägenhet finns på flera ställen.
 
 kommun: Växjö
-# Orter i Växjö kommun. Annonser med andra orter sorteras bort.
+# Orter i Växjö kommun. Annonser med andra orter sorteras bort. Alla postorter i kommunens
+# adressregister är med (jämfört 2027-01-01), utom grannkommunernas som bara har några få adresser här.
 kommun_orter:
   [Växjö, Braås, Rottne, Lammhult, Ingelstad, Gemla, Åby, Åryd, Ör, Värends Nöbbele,
    Nöbbele, Tävelsås, Vederslöv, Furuby, Kalvsvik, Dänningelanda, Jät, Tolg, Sandsbro, Öjaby,
-   Bergsnäs, Uråsa, Drev, Lädja, Böksholm]
+   Bergsnäs, Uråsa, Tjureda, Dädesjö, Drev, Lädja, Böksholm]
 tatort: Växjö
 
 # `sidtext` på en källa: text som alltid står på listsidan. Saknas den har sidan gjorts om eller
@@ -22,6 +23,7 @@ kallor:
     hyresvard: Vidingehem
     plattform: momentum
     aktiv: true
+    endast_kommun: true   # kommunens bolag: en okänd ort får aldrig gömma en annons
     minasidor: https://minasidor.vidingehem.se
     typer:
       residential: bostad
@@ -90,7 +92,7 @@ kallor:
     max_sidor: 100
     min_timmar: 24   # ingen ortväljare: ~50 sidor med hela Sverige per hämtning, så bara en gång per dygn
 
-  # Bevakas: listorna var tomma vid kartläggningen 2026-12-22.
+  # Nivikas sida ritar listan med JavaScript: HTML-sidan är alltid tom, annonserna finns i `json_lista`.
   - id: nivika
     namn: Nivika
     webbplats: https://nivika.se
@@ -98,7 +100,7 @@ kallor:
     plattform: ledigt
     aktiv: true
     bas: https://minasidor.nivika.se
-    max_sidor: 40
+    json_lista: /rentalobject/Listapartment/published?sortOrder=NEWEST
     tom_ok: true
 
   - id: m2gruppen
@@ -212,7 +214,7 @@ kallor:
     aktiv: true
     bas: https://rappefastigheter.com
     kategorier: [lagenheter, hus-pa-landet]
-    endast_kommun: true   # värden har bara bostäder i kommunen; ort kan saknas i texten
+    endast_kommun: true   # värden har bara bostäder i kommunen; orten sorterar aldrig bort något
     tom_ok: true
 
   # Hogia Bostadsportal: samma öppna API för flera värdar.

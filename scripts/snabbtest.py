@@ -15,6 +15,7 @@ REGLER = [
     ("vaxjo/kallor/", ["tests/test_tolkare.py"]),
     ("tests/fixtures/", ["tests/test_tolkare.py"]),
     ("vaxjo/sla_ihop.py", ["tests/test_sla_ihop.py"]),
+    ("vaxjo/jamfor.py", ["tests/test_jamfor.py"]),
     ("vaxjo/scb.py", ["tests/test_scb.py"]),
     ("vaxjo/bevakning.py", ["tests/test_bevakning.py"]),
     ("site/app.js", ["tests/test_bevakning.py"]),

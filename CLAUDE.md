@@ -7,6 +7,7 @@ Svenska i gränssnitt, kod och svar. Privat bruk.
 - Jämfört 2026-12-22 med Kvalsters 100 senaste annonser: alla bolagskällor där fanns redan hos oss; enda luckan var Qasas privatkonton (nu med). HomeQ-nyproduktion (typ `project`) hämtas per projekt. GBJ Bostads egen lista: källan `gbj` är byggd men avstängd (2026-12-23: en hämtning från molnmiljön går igenom, men GitHub Actions får en spärrsida). Kringgås inte, länkas från värdfliken. Deras annonser länkar till HomeQ och får då samma objekt-ID.
 - Hämtning var tredje timme dagtid (06:17–21:17 vintertid, ägarens beslut 2026-12-22) och publicering på GitHub Pages via Actions. Tunga källor kan ha `min_timmar` i `kallor.yaml` (Sveafastigheter: 24 h, ~50 sidor per hämtning) så att de inte belastas oftare. ~55 anrop per körning utöver det. Plattformarna hämtas samtidigt, men källor på samma plattform en i taget: de delar server (Vidingehem och K2A hos Momentum, de med `ledigt` hos Vitec). Dela aldrig upp hämtningen på flera GitHub-jobb.
 - Jämfört 2026-12-23 med lagenhet.se, hyrabostad.se och lagenheter24.se (ägarens begäran): saknades Stubor (~100 studentbostäder), CartagenaHem, Sundberg och ThuleHus/Hjalmar Petri (nu egna källor; Stubor och ThuleHus via Hogia Bostadsportal). Edberg har en `bevakning`-källa som larmar när sidan inte längre säger att inget är ledigt. Riksbyggens portal visar inga bostäder alls (bara lokaler och parkering, 2026-12-23). Värdar utan hämtbar lista (Stenlyckebo, TJ Gruppen, Riksbyggen) står som `egen:`-poster i `config/vardar.yaml`. Delade rum på Qasa tas fortfarande inte med. Värdarnas egna studentrum i delade lägenheter (Vidingehem dubblett/triplett, Heimstaden Co-Living, SBS korridor) visas, märkta "Delad lägenhet" (`delad`, ägarens beslut 2026-12-24).
+- Jämfört 2027-01-01 med Kvalster (ägarens begäran), tre tysta fel rättade: Nivikas lista ritas med JavaScript (HTML-sidan alltid tom, nu `json_lista`), orten Tjureda saknades i `kommun_orter` och Vidingehems område "Dädesjö" sorterades bort. Därför: en `ledigt`-sida utan både annonser och träffräknare är ett fel, och `endast_kommun: true` gör att orten aldrig gömmer något (Vidingehem, Rappe). Samtrygg hämtas inte: ingen Växjösida, och robots.txt spärrar sökningen. Upprepa vid behov med arbetsflödet `jamfor` (verktyg, aldrig en källa; kontrollera alltid hos värden).
 - Täckningskoll i varje hämtning (`vaxjo/tackning.py`, inga nätanrop): bolag som syns för första gången på HomeQ/Qasa ger en GitHub-issue (etikett `tackning`). Kända bolag i `data/tackning.json`. Månadsvis hyresvärdslista från SCB (provkörd: 170 bolag, näringsgren 68201).
 - Sista ansökan förlängs av värden (Vidingehem och K2A: var femte dag) och finns bara på detaljsidan. Cachade detaljer hämtas därför igen när datumet passerat eller efter 7 dagar (`detalj_inaktuell` i `modell.py`). Hittat 2026-12-24: 64 öppna annonser doldes. `data/cache/forst_sedd.json` minns när en annons först sågs (60 dagar), så att en som kommer tillbaka inte märks "Ny". Qasa saknar fast ordning mellan sidor: allt hämtas på en sida och antalet kontrolleras.
 - Skydd mot tysta fel (storgranskning 2026-12-24): en källa får inte bli tom utan att vi vet varför. `sidtext`/`radtext` i `kallor.yaml` kontrollerar att listsidan är rätt sida och att alla annonser lästs, Vitec-sidornas eget antal träffar jämförs, spärrsidor med status 200 räknas som fel (`SPARRSIDOR`), och en uppgift som försvinner ur nästan alla annonser ger en varning. Ny HTML-källa ska ha `sidtext` och helst `radtext`. Larm (etikett `hamtfel`) kommer efter två körningar i rad, bevakade sidor direkt. Stannar ett helt arbetsflöde skapar `larma.yml` en issue (`korfel`), och sajten säger själv till när data är äldre än ett dygn.
@@ -33,11 +34,12 @@ Svenska i gränssnitt, kod och svar. Privat bruk.
 - `vaxjo/modell.py` – annonsformatet (`FALT`, inkl. `privat`) och tolkhjälp. `vaxjo/natverk.py` – snäll HTTP-klient.
 - `vaxjo/scb.py` – hyresvärdar ur SCB:s företagsregister → `data/vardar.json`, `data/nya_vardar.md`
 - `vaxjo/bevakning.py` – mejlbevakningen; läget i `data/cache/bevakning.json`
+- `vaxjo/jamfor.py` – jämför `data/annonser.json` med Kvalster vid behov, rapport till stdout, sparar inget
 - `vaxjo/larm.py`, `vaxjo/lankkoll.py` – larmtexter till GitHub-issues (lankkoll letar även efter nya annonstyper hos Momentum-värdarna)
 - `config/kallor.yaml` (källregler, stäng av med `aktiv: false`), `config/rattelser.yaml` (handrättningar per annons), `config/vardar.yaml` (handrättningar per hyresvärd), `config/scb.yaml`
 - `site/` – statisk HTML/CSS/JS som läser `data/annonser.json` och `data/vardar.json`. Karta med Leaflet + markercluster i `site/lib/` (låsta versioner, se `VERSIONER.md`), kartbilder från OpenStreetMap.
 - `tests/` – pytest-tester mot `tests/fixtures/` (små sparade svar), `tests/roktest.mjs` (Playwright, dator + mobil)
-- `.github/workflows/` – `larma` (issue när ett helt flöde stannar), `hamta` (var tredje timme dagtid), `publicera` (vid sajtändring + efter hämtning), `tester`, `veckokoll`, `scb` (månadsvis)
+- `.github/workflows/` – `larma` (issue när ett helt flöde stannar), `hamta` (var tredje timme dagtid), `jamfor` (bara för hand), `publicera` (vid sajtändring + efter hämtning), `tester`, `veckokoll`, `scb` (månadsvis)
 
 ## Kommandon
 ```
@@ -46,6 +48,7 @@ python scripts/snabbtest.py            # tester valda efter ändrade filer (mot 
 python -m pytest                       # alla offline-tester
 python -m vaxjo.hamta [källa ...]      # hämta (riktiga anrop)
 python -m vaxjo.sla_ihop && python -m vaxjo.bygg
+python -m vaxjo.jamfor [sidor]         # jämför med Kvalster (20 = hela listan)
 npm ci && node tests/roktest.mjs       # röktest av _site/
 ```
 
