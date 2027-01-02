@@ -1,6 +1,28 @@
 {
- "hamtad": "2027-01-02T11:45:07+00:00",
+ "hamtad": "2027-01-02T14:49:29+00:00",
  "annonser": [
+  {
+   "id": "vidingehem:DWgKTVjM7H9RY6DDMtXYmfcb",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "bostad",
+   "adress": "Ljungsåkravägen 6 D",
+   "omrade": null,
+   "ort": "Vederslöv",
+   "lgh_nr": null,
+   "rum": 2.0,
+   "yta": 66.4,
+   "hyra": 6672,
+   "inflytt": "2027-02-01",
+   "sista_ansokan": "2027-01-06",
+   "url": "https://minasidor.vidingehem.se/market/residential/DWgKTVjM7H9RY6DDMtXYmfcb",
+   "lat": null,
+   "lon": null,
+   "privat": null,
+   "delad": null,
+   "balkong": null,
+   "uteplats": null
+  },
   {
    "id": "vidingehem:DCXJTmBQ4G9rQWmmykxKBfQW",
    "kalla": "vidingehem",
