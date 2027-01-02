@@ -2863,5 +2863,13 @@
   "kalla": "OpenStreetMap",
   "precision": "gata",
   "datum": "2027-01-01"
+ },
+ "alpgatan|växjö": {
+  "v": 3,
+  "lat": 56.875242,
+  "lon": 14.828066,
+  "kalla": "OpenStreetMap",
+  "precision": "gata",
+  "datum": "2027-01-02"
  }
 }
