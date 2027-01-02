@@ -1,5 +1,5 @@
 {
- "hamtad": "2027-01-02T14:49:19+00:00",
+ "hamtad": "2027-01-02T17:44:33+00:00",
  "annonser": [
   {
    "id": "stubor:79ed06ad-4c0a-49a7-88b9-4c4df6885957",
@@ -544,28 +544,6 @@
    "inflytt": "2027-02-06",
    "sista_ansokan": null,
    "url": "https://bostad.stubor.se/bostad/p/13418f30-a196-4744-ac43-2aee612effb5",
-   "lat": null,
-   "lon": null,
-   "privat": null,
-   "delad": null,
-   "balkong": null,
-   "uteplats": null
-  },
-  {
-   "id": "stubor:ddcbf4f5-dd24-45f4-99c2-269d70771d73",
-   "kalla": "stubor",
-   "hyresvard": "Stubor",
-   "typ": "student",
-   "adress": "Stallvägen 24",
-   "omrade": null,
-   "ort": "Växjö",
-   "lgh_nr": "1309",
-   "rum": 1.0,
-   "yta": 22.0,
-   "hyra": 3888,
-   "inflytt": "2027-01-01",
-   "sista_ansokan": null,
-   "url": "https://bostad.stubor.se/bostad/p/ddcbf4f5-dd24-45f4-99c2-269d70771d73",
    "lat": null,
    "lon": null,
    "privat": null,
