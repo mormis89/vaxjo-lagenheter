@@ -575,32 +575,14 @@
   "sista_ansokan": "2027-01-02",
   "hamtad": "2026-12-29"
  },
- "TmjvCdfkbxbVjjHKW9MKPjpW": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Hjalmar Petris väg 2",
-  "ort": "Växjö",
-  "lgh_nr": "1302",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
- },
- "WmggBkvPCvmDM8KjHk4WfQxc": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Hjalmar Petris väg 2",
-  "ort": "Växjö",
-  "lgh_nr": "1602",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
- },
  "k4tKyQWkGwdKpMxXJj9cQvG9": {
   "balkong": null,
   "uteplats": true,
   "adress": "Movägen 82 ",
   "ort": "Braås",
   "lgh_nr": null,
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-02"
  },
  "mJwxFYyXBqdKHXpt4d76jThT": {
   "balkong": null,
@@ -608,8 +590,8 @@
   "adress": "Högövägen 24",
   "ort": "Växjö",
   "lgh_nr": "1002",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-02"
  },
  "bPmMvfqJthh9cvPKc6gXJhfg": {
   "balkong": true,
@@ -617,8 +599,8 @@
   "adress": "Herrgårdsgatan 13 A",
   "ort": "Lammhult",
   "lgh_nr": "1103",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-02"
  },
  "HdktjXd8Bb46qWFTXkQQDrd4": {
   "balkong": true,
@@ -626,8 +608,8 @@
   "adress": "Hjalmar Petris väg 2",
   "ort": "Växjö",
   "lgh_nr": "1603",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-02"
  },
  "w7Q8Khm4crfx6KHdjRvrqyq7": {
   "balkong": true,
@@ -635,8 +617,8 @@
   "adress": "Herrgårdsgatan 5 A",
   "ort": "Lammhult",
   "lgh_nr": "1102",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-02"
  },
  "YFyBFYvvjG8VFWPHHbYHDQ8R": {
   "balkong": true,
@@ -644,8 +626,8 @@
   "adress": "Hjalmar Petris väg 12 B",
   "ort": "Växjö",
   "lgh_nr": "1101",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-02"
  },
  "jQJpPvRVk7xGCwmfWRyk7y7m": {
   "balkong": null,
@@ -653,8 +635,8 @@
   "adress": "Movägen 80 ",
   "ort": "Braås",
   "lgh_nr": null,
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-02"
  },
  "qrBGVFTQgXB4ymC9VDfmwgPH": {
   "balkong": true,
@@ -662,8 +644,8 @@
   "adress": "Hjalmar Petris väg 2",
   "ort": "Växjö",
   "lgh_nr": "2502",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-02"
  },
  "qXm4Fcqkyg8Grq9pRmYDJTCf": {
   "balkong": true,
@@ -779,8 +761,8 @@
   "adress": "Adelas väg 9",
   "ort": "Växjö",
   "lgh_nr": "1103",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-29"
+  "sista_ansokan": "2027-01-05",
+  "hamtad": "2027-01-02"
  },
  "t88WmC9Gw6Rt98FyBjfkDypr": {
   "balkong": null,
@@ -788,8 +770,8 @@
   "adress": "Skansvägen 218 D",
   "ort": "Rottne",
   "lgh_nr": null,
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-29"
+  "sista_ansokan": "2027-01-05",
+  "hamtad": "2027-01-02"
  },
  "JbRPhfxJmBtmJrHJB7j6cHGf": {
   "balkong": true,
@@ -797,8 +779,8 @@
   "adress": "Södertullsvägen 29 B",
   "ort": "Braås",
   "lgh_nr": "1103",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-29"
+  "sista_ansokan": "2027-01-05",
+  "hamtad": "2027-01-02"
  },
  "mbj6Pdw9c77kcPDQdwHp8xR6": {
   "balkong": true,
@@ -806,8 +788,8 @@
   "adress": "Ejdervägen 29 B",
   "ort": "Lammhult",
   "lgh_nr": null,
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-29"
+  "sista_ansokan": "2027-01-05",
+  "hamtad": "2027-01-02"
  },
  "ywdk9vxfDPHHtTkxgbPGVKMY": {
   "balkong": true,
@@ -815,8 +797,8 @@
   "adress": "Ejdervägen 19 B",
   "ort": "Lammhult",
   "lgh_nr": null,
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-29"
+  "sista_ansokan": "2027-01-05",
+  "hamtad": "2027-01-02"
  },
  "vKthrCKpCDjwvdtX6G4cGQgg": {
   "balkong": null,
@@ -824,8 +806,8 @@
   "adress": "Ejdervägen 27 A",
   "ort": "Lammhult",
   "lgh_nr": null,
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-29"
+  "sista_ansokan": "2027-01-05",
+  "hamtad": "2027-01-02"
  },
  "XW6McfFYxJxfhyjhgx7xRT4D": {
   "balkong": null,
@@ -833,8 +815,8 @@
   "adress": "Hjalmar Petris väg 2",
   "ort": "Växjö",
   "lgh_nr": "1301",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-29"
+  "sista_ansokan": "2027-01-05",
+  "hamtad": "2027-01-02"
  },
  "87gGFqgKWJcgF7MpH9MtHrxb": {
   "balkong": true,
@@ -842,8 +824,8 @@
   "adress": "Herrgårdsgatan 15 C",
   "ort": "Lammhult",
   "lgh_nr": "1101",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-29"
+  "sista_ansokan": "2027-01-05",
+  "hamtad": "2027-01-02"
  },
  "rydrHcqFbqCwtwDfjJpPp6Jg": {
   "balkong": true,
@@ -1247,8 +1229,8 @@
   "adress": "Stallvägen 50 B",
   "ort": "Växjö",
   "lgh_nr": "1015",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "wB4y9kbCRyY87pDkM6XmJT8G": {
   "balkong": null,
@@ -1256,8 +1238,8 @@
   "adress": "P G Vejdes väg 12",
   "ort": "Växjö",
   "lgh_nr": "1003",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "ghBQXW9TtRBGvc7FRMbjPt9J": {
   "balkong": null,
@@ -1265,8 +1247,8 @@
   "adress": "Lyan 62",
   "ort": "Växjö",
   "lgh_nr": "1110",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "qkTPPhR6HXCwhXVHTWthtPcw": {
   "balkong": null,
@@ -1274,8 +1256,8 @@
   "adress": "P G Vejdes väg 10",
   "ort": "Växjö",
   "lgh_nr": "1009",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "9CwdmPQQTbhb6ymKCrYvDtJR": {
   "balkong": null,
@@ -1283,8 +1265,8 @@
   "adress": "P G Vejdes väg 8 ",
   "ort": "Växjö",
   "lgh_nr": "1206",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "Xq4JK7xxTgKGymThYG7gYcKV": {
   "balkong": null,
@@ -1292,8 +1274,8 @@
   "adress": "P G Vejdes väg 16",
   "ort": "Växjö",
   "lgh_nr": "1004",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "6jgrMBfv7Qwp9kDdhc6GdgVW": {
   "balkong": null,
@@ -1301,8 +1283,8 @@
   "adress": "P G Vejdes väg 14",
   "ort": "Växjö",
   "lgh_nr": "1106",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "VghJqttbr4YFjf8vPbjdymTf": {
   "balkong": null,
@@ -1310,8 +1292,8 @@
   "adress": "Lyan 61",
   "ort": "Växjö",
   "lgh_nr": "1103",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "btxFXyHRtxF9rqr46pGqFbqm": {
   "balkong": null,
@@ -1319,8 +1301,8 @@
   "adress": "Lyan 62",
   "ort": "Växjö",
   "lgh_nr": "1112",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "J8gp7prWtchBVT7BHYCQ8QcQ": {
   "balkong": null,
@@ -1328,8 +1310,8 @@
   "adress": "Lyan 62",
   "ort": "Växjö",
   "lgh_nr": "1107",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "4GvbXxkbKq4dtfvXybCfRtY7": {
   "balkong": null,
@@ -1337,8 +1319,8 @@
   "adress": "Lyan 61",
   "ort": "Växjö",
   "lgh_nr": "1003",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "fQqfdcbMbp6687VjF9y4KkDB": {
   "balkong": null,
@@ -1346,8 +1328,8 @@
   "adress": "Lyan 62",
   "ort": "Växjö",
   "lgh_nr": "1104",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "pCqxTvyYTCWv8YDkGDkJQtWf": {
   "balkong": null,
@@ -1355,8 +1337,8 @@
   "adress": "P G Vejdes väg 16",
   "ort": "Växjö",
   "lgh_nr": "1202",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "4Tx499vVP9GdMggP4JQDRfgg": {
   "balkong": null,
@@ -1364,8 +1346,8 @@
   "adress": "P G Vejdes väg 16",
   "ort": "Växjö",
   "lgh_nr": "1206",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "mGfMGkjXHGkMFhM6GGgHdpj9": {
   "balkong": null,
@@ -1373,17 +1355,8 @@
   "adress": "P G Vejdes väg 17",
   "ort": "Växjö",
   "lgh_nr": "1005",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
- },
- "KbtpmBpmdr4dBFtwYdvG9HK7": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Lyan 62",
-  "ort": "Växjö",
-  "lgh_nr": "1204",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "CR6FjwMqDMvkXyKQ9qRH8MfR": {
   "balkong": null,
@@ -1391,8 +1364,8 @@
   "adress": "Lyan 62",
   "ort": "Växjö",
   "lgh_nr": "1212",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "mxd4Q4CQgBhMwtfyb4rYYcwD": {
   "balkong": null,
@@ -1400,8 +1373,8 @@
   "adress": "P G Vejdes väg 16",
   "ort": "Växjö",
   "lgh_nr": "1104",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "KmJcyP8V7rFYHJfxvPFhcBPm": {
   "balkong": null,
@@ -1409,8 +1382,8 @@
   "adress": "P G Vejdes väg 14",
   "ort": "Växjö",
   "lgh_nr": "1109",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "qV6c6QBXhHV9BfFQTBDcthfk": {
   "balkong": null,
@@ -1418,8 +1391,8 @@
   "adress": "P G Vejdes väg 14",
   "ort": "Växjö",
   "lgh_nr": "1210",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "87MDHMMBtBbTf9vmMQCFVxtt": {
   "balkong": null,
@@ -1427,8 +1400,8 @@
   "adress": "P G Vejdes väg 14",
   "ort": "Växjö",
   "lgh_nr": "1005",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "yHxDVfxkPtmc8rHFjX4FQbgk": {
   "balkong": null,
@@ -1436,8 +1409,8 @@
   "adress": "Lyan 62",
   "ort": "Växjö",
   "lgh_nr": "1012",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "wqD4HHCmCcJJKwCwMkfGQjqv": {
   "balkong": null,
@@ -1445,8 +1418,8 @@
   "adress": "P G Vejdes väg 15",
   "ort": "Växjö",
   "lgh_nr": "1010",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "DTq7t8VMBddWDmQP8XPBY6tf": {
   "balkong": null,
@@ -1454,8 +1427,8 @@
   "adress": "P G Vejdes väg 10",
   "ort": "Växjö",
   "lgh_nr": "1012",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "Ht6bk7DMfXkrD8XDjTbCgDFD": {
   "balkong": null,
@@ -1463,8 +1436,8 @@
   "adress": "Lyan 62",
   "ort": "Växjö",
   "lgh_nr": "1005",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "RkXjrQXtDmFhyKgfxJtvxQjD": {
   "balkong": null,
@@ -1472,8 +1445,8 @@
   "adress": "Vejdes plats 2",
   "ort": "Växjö",
   "lgh_nr": "1106",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "g4QdxVfcqgg98H4xd8XBfyPR": {
   "balkong": true,
@@ -1814,8 +1787,8 @@
   "adress": "Skolgatan 17 ",
   "ort": "Braås",
   "lgh_nr": "1202",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-02"
  },
  "v9xBtTX9t98QkKMwptvB8y4j": {
   "balkong": null,
@@ -1823,17 +1796,8 @@
   "adress": "Löpanäsvägen 10 ",
   "ort": "Rottne",
   "lgh_nr": "0902",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
- },
- "GDpMXvmR8HDRyPGW4Pm8qbfF": {
-  "balkong": null,
-  "uteplats": true,
-  "adress": "Löpanäsvägen 10 ",
-  "ort": "Rottne",
-  "lgh_nr": "0903",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-02"
  },
  "kTdmr7Wdq6rcrPKjjbDHrQkb": {
   "balkong": true,
@@ -1895,8 +1859,8 @@
   "adress": "Löpanäsvägen 10 ",
   "ort": "Rottne",
   "lgh_nr": "1001",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-02"
  },
  "dwvd4xfvVxjT9k78BV4R8vfq": {
   "balkong": true,
@@ -1967,8 +1931,8 @@
   "adress": "Hjalmar Petris väg 2",
   "ort": "Växjö",
   "lgh_nr": "1601",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-02"
  },
  "rR66pgdkyWkpMJQpfXhqg7HM": {
   "balkong": null,
@@ -1976,8 +1940,8 @@
   "adress": "Klövervägen 8 A",
   "ort": "Tjureda",
   "lgh_nr": null,
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2027-01-01"
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-02"
  },
  "cVHd4rDwkH7f4Dw9byQjVcQd": {
   "balkong": true,
@@ -1985,8 +1949,8 @@
   "adress": "Torstens väg 8 ",
   "ort": "Rottne",
   "lgh_nr": "1003",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-02"
  },
  "Bc8FY9pyPF6qpyyJRjgmRwgh": {
   "balkong": null,
@@ -1994,8 +1958,8 @@
   "adress": "Ejdervägen 23 A",
   "ort": "Lammhult",
   "lgh_nr": null,
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-02"
  },
  "QVVjMK6ktxVjKH4GBrDymGrW": {
   "balkong": true,
@@ -2021,17 +1985,8 @@
   "adress": "Klintesvägen 4 K",
   "ort": "Ingelstad",
   "lgh_nr": null,
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
- },
- "FHtydfJRCRvX99tGtJ8rqyK7": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Kårevägen 7 B",
-  "ort": "Furuby",
-  "lgh_nr": null,
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-02"
  },
  "qW9V7WqCBfHyTfwQtQJ7BfJ6": {
   "balkong": true,
@@ -2039,8 +1994,8 @@
   "adress": "Herrgårdsgatan 15 B",
   "ort": "Lammhult",
   "lgh_nr": "1101",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-02"
  },
  "FxW4FvjHyyjR4mWvrHKjKM4j": {
   "balkong": true,
@@ -2048,8 +2003,8 @@
   "adress": "Smedsvängen 11 ",
   "ort": "Växjö",
   "lgh_nr": "1502",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-02"
  },
  "4djCYFDKyqh9YPcpryXqYXT9": {
   "balkong": null,
@@ -2066,8 +2021,8 @@
   "adress": "P G Vejdes väg 14",
   "ort": "Växjö",
   "lgh_nr": "1102",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "gyggP8CW6tqVW9jWwtxYDvdF": {
   "balkong": true,
@@ -2156,17 +2111,8 @@
   "adress": "Framtidsvägen 7 A",
   "ort": "Växjö",
   "lgh_nr": "1101",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
- },
- "VYtFk4DxPvkGCgVYRwbHJKVY": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Serafimervägen 3B",
-  "ort": "Växjö",
-  "lgh_nr": "1202",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "YhtpcjhFYp9k6q8cT8BMKw9w": {
   "balkong": true,
@@ -2174,8 +2120,8 @@
   "adress": "Sigfridsvägen 37",
   "ort": "Växjö",
   "lgh_nr": "1703",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-02"
  },
  "KYtrvrgpJYqCbjYprWjwxP9j": {
   "balkong": true,
@@ -2183,8 +2129,8 @@
   "adress": "Nydalavägen 68",
   "ort": "Växjö",
   "lgh_nr": "1301",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-02"
  },
  "7DkGdCR4pFPhVdpyMHhkyMJM": {
   "balkong": null,
@@ -2192,8 +2138,8 @@
   "adress": "Borgavägen 31 ",
   "ort": "Tjureda",
   "lgh_nr": null,
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-02"
  },
  "KKwmhJjxkFpX4kvXHgjbRdtr": {
   "balkong": null,
@@ -2201,8 +2147,8 @@
   "adress": "Fägrevägen 3 G",
   "ort": "Furuby",
   "lgh_nr": null,
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-02"
  },
  "96mVCFcGMXtr6VxRdYtXkhFq": {
   "balkong": true,
@@ -2222,24 +2168,6 @@
   "sista_ansokan": "2027-01-04",
   "hamtad": "2027-01-01"
  },
- "BJpmRXGtY6TFMjgDvpXfrp4H": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Furutåvägen 43 A",
-  "ort": "Växjö",
-  "lgh_nr": "1001",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
- },
- "8byDbjDY46hYMx8GBPCcMC46": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Nydalavägen 66",
-  "ort": "Växjö",
-  "lgh_nr": "1304",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
- },
  "kgMTMyHfPtvT6fJvW8GTRqKR": {
   "balkong": null,
   "uteplats": null,
@@ -2248,33 +2176,6 @@
   "lgh_nr": "1104",
   "sista_ansokan": "2027-01-02",
   "hamtad": "2026-12-31"
- },
- "tMdgJTFrcvPVbdRk4tQt6KPk": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Seminarievägen 39B",
-  "ort": "Växjö",
-  "lgh_nr": "1302",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
- },
- "MmtJk4WvRGwP6FQqbKWmKDv8": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Sigfridsvägen 29",
-  "ort": "Växjö",
-  "lgh_nr": "1102",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
- },
- "JGDcvPRVtQ8VCww6jrXxjrDB": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Furutåvägen 48A",
-  "ort": "Växjö",
-  "lgh_nr": "1201",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
  },
  "Vd7RCVF6t6dBvk7fXjgHq79m": {
   "balkong": true,
@@ -2291,8 +2192,8 @@
   "adress": "Billavägen 1 A",
   "ort": "Åryd",
   "lgh_nr": "1001",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-28"
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-02"
  },
  "XgMQw64VyHpfTdJGYf4FrqWC": {
   "balkong": null,
@@ -2408,8 +2309,8 @@
   "adress": "Herrgårdsgatan 11 A",
   "ort": "Lammhult",
   "lgh_nr": "1002",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-29"
+  "sista_ansokan": "2027-01-05",
+  "hamtad": "2027-01-02"
  },
  "tyKvdjgFcHxF9tjJxwRBPCVF": {
   "balkong": true,
@@ -2489,8 +2390,8 @@
   "adress": "Stallvägen 42 B",
   "ort": "Växjö",
   "lgh_nr": "1309",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "rJyRq4WBY9W4TMGBtmPKMFRy": {
   "balkong": null,
@@ -2498,8 +2399,8 @@
   "adress": "P G Vejdes väg 14",
   "ort": "Växjö",
   "lgh_nr": "1105",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "R7DqpGqkYFh9VPm7KBWrBCBY": {
   "balkong": null,
@@ -2507,8 +2408,8 @@
   "adress": "P G Vejdes väg 10",
   "ort": "Växjö",
   "lgh_nr": "1005",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "6YXXFY6pkgBfTypW4yFw4FF6": {
   "balkong": null,
@@ -2516,17 +2417,8 @@
   "adress": "Stallvägen 44B",
   "ort": "Växjö",
   "lgh_nr": "1007",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
- },
- "GTFdcm6fHMCkqDfH66q6TDfG": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Studentstigen 2",
-  "ort": "Växjö",
-  "lgh_nr": "1101",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "JJwtfxJbTdJwWtvR6yFmM9GM": {
   "balkong": null,
@@ -2660,8 +2552,8 @@
   "adress": "Framtidsvägen 7 A",
   "ort": "Växjö",
   "lgh_nr": "1509",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "C8HqxbxCfG7jkPf6gg9vym8h": {
   "balkong": null,
@@ -2669,8 +2561,8 @@
   "adress": "P G Vejdes väg 12",
   "ort": "Växjö",
   "lgh_nr": "1010",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "Wqft9kGkGtQFBtH7T4FK8fwY": {
   "balkong": null,
@@ -2678,35 +2570,8 @@
   "adress": "Framtidsvägen 7 B",
   "ort": "Växjö",
   "lgh_nr": "1204",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
- },
- "TT7p7fB7KMKRXfhxgCXVhjgb": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Georg Lückligs väg 10 B",
-  "ort": "Växjö",
-  "lgh_nr": "1008",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
- },
- "rGQFcFmQ7xHddbvvTtyY7RPj": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Georg Lückligs väg 22",
-  "ort": "Växjö",
-  "lgh_nr": "1004",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
- },
- "cXFrtw96JqvJ9HPgGJq6Jtvt": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "P G Vejdes väg 9",
-  "ort": "Växjö",
-  "lgh_nr": "1016",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-30"
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  },
  "XkcmMQJVTXVvf6mCpG64RCGB": {
   "balkong": true,
@@ -2770,5 +2635,59 @@
   "lgh_nr": "1606",
   "sista_ansokan": "2027-01-03",
   "hamtad": "2027-01-01"
+ },
+ "TMvFwbM7xQRrVfQ4qYDjjGW8": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Nydalavägen 2 A",
+  "ort": "Växjö",
+  "lgh_nr": "1202",
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-02"
+ },
+ "p9DxGjVbtwFqdk4Pfh8Qbcy9": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Furutåvägen 43 E",
+  "ort": "Växjö",
+  "lgh_nr": "1202",
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-02"
+ },
+ "qBXXKcMcwpFhcd8B7GHdyr8T": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Framtidsvägen 7 C",
+  "ort": "Växjö",
+  "lgh_nr": "1202",
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
+ },
+ "XHhrwPWTKM787YvGyWqv6Tyf": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Georg Lückligs väg 10 A",
+  "ort": "Växjö",
+  "lgh_nr": "1104",
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
+ },
+ "QybmWytk7grCRTjhMRcVrXyV": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Stallvägen 50 A",
+  "ort": "Växjö",
+  "lgh_nr": "1012",
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
+ },
+ "k8jffyMJhm9HrHHrhXmwkyFK": {
+  "balkong": null,
+  "uteplats": null,
+  "adress": "Framtidsvägen 7 A",
+  "ort": "Växjö",
+  "lgh_nr": "1413",
+  "sista_ansokan": "2027-01-04",
+  "hamtad": "2027-01-02"
  }
 }

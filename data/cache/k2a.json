@@ -64,14 +64,6 @@
   "lgh_nr": "1001",
   "sista_ansokan": "2026-12-28"
  },
- "fB8HRfm7j7pbJMQPTqPgrjmx": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Stenkumlagatan 14",
-  "ort": "Västerås",
-  "lgh_nr": "1501",
-  "sista_ansokan": "2026-12-27"
- },
  "9KKKxYrvjgQwPBWDWK66ktyB": {
   "balkong": true,
   "uteplats": null,
@@ -86,8 +78,8 @@
   "adress": "Hejaregatan 11 B",
   "ort": "Växjö",
   "lgh_nr": "1208",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-27"
+  "sista_ansokan": "2027-01-07",
+  "hamtad": "2027-01-02"
  },
  "GdhgfdwMmTckXFPBMGXFBJdm": {
   "balkong": true,
@@ -95,8 +87,8 @@
   "adress": "Hejaregatan 11 B",
   "ort": "Växjö",
   "lgh_nr": "1108",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-27"
+  "sista_ansokan": "2027-01-07",
+  "hamtad": "2027-01-02"
  },
  "BH4kD6kvG6Yw9qckMmDCVbYk": {
   "balkong": null,
@@ -122,23 +114,6 @@
   "lgh_nr": "1103",
   "sista_ansokan": "2026-12-27"
  },
- "MtMTR4FHkftpfcvdfmpPmRGD": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Havsfrugatan 5",
-  "ort": "Västerås",
-  "lgh_nr": "1102",
-  "sista_ansokan": "2026-12-27"
- },
- "bmxkbWmYFgP9yBvY7pfrdMxk": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Hejaregatan 11 A",
-  "ort": "Växjö",
-  "lgh_nr": "1108",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-27"
- },
  "kJdPpgfBQyFvYRGHJCtbkkyH": {
   "balkong": null,
   "uteplats": null,
@@ -155,22 +130,14 @@
   "lgh_nr": "1302",
   "sista_ansokan": "2026-12-27"
  },
- "HrKbwxmC9V8c7TYDDQ7DTRb6": {
-  "balkong": true,
-  "uteplats": null,
-  "adress": "Vega allé 148",
-  "ort": "Handen",
-  "lgh_nr": "1101",
-  "sista_ansokan": "2026-12-27"
- },
  "mTKM9GjpKJxhFQrrYvjXw8JC": {
   "balkong": true,
   "uteplats": null,
   "adress": "Hejaregatan 11 B",
   "ort": "Växjö",
   "lgh_nr": "1407",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-27"
+  "sista_ansokan": "2027-01-07",
+  "hamtad": "2027-01-02"
  },
  "PQHg4WhcJbYbQ4YQwykRbQqY": {
   "balkong": true,
@@ -178,14 +145,6 @@
   "adress": "Forntidsgatan 9",
   "ort": "Västerås",
   "lgh_nr": "1212",
-  "sista_ansokan": "2026-12-27"
- },
- "WftvwMbKwWBx7CQyrhJbPBYQ": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Vråtorpsgatan 18",
-  "ort": "Knivsta",
-  "lgh_nr": "1105",
   "sista_ansokan": "2026-12-27"
  },
  "GD78yhQVM89mWCr6C7v4V4Tb": {
@@ -536,26 +495,8 @@
   "adress": "Gymnastikvägen 2 C",
   "ort": "Växjö",
   "lgh_nr": "1301",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-27"
- },
- "MdGKQVwKD9HQYdKwkdPXmBdD": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Gymnastikvägen 2 A",
-  "ort": "Växjö",
-  "lgh_nr": "1004",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-27"
- },
- "CTfmKBWHVTmBGxdwRFptrcK7": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Gymnastikvägen 2 A",
-  "ort": "Växjö",
-  "lgh_nr": "1209",
-  "sista_ansokan": "2027-01-01",
-  "hamtad": "2026-12-27"
+  "sista_ansokan": "2027-01-07",
+  "hamtad": "2027-01-02"
  },
  "yxwmHkxxK7pJHjp8Y8pqfjQt": {
   "balkong": true,
@@ -715,14 +656,6 @@
   "adress": "Stenhammarsvägen 25",
   "ort": "Gävle",
   "lgh_nr": "1010",
-  "sista_ansokan": "2026-12-27"
- },
- "DRJWmG48Qy4JcyrmMGWg4Ykx": {
-  "balkong": null,
-  "uteplats": null,
-  "adress": "Ångermannagatan 1 A",
-  "ort": "Vällingby",
-  "lgh_nr": "903",
   "sista_ansokan": "2026-12-27"
  },
  "ch8MWBVGvHW7mqjTQjg77Hbg": {
