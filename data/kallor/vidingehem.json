@@ -1,6 +1,28 @@
 {
- "hamtad": "2027-01-02T05:55:36+00:00",
+ "hamtad": "2027-01-02T08:55:52+00:00",
  "annonser": [
+  {
+   "id": "vidingehem:DCXJTmBQ4G9rQWmmykxKBfQW",
+   "kalla": "vidingehem",
+   "hyresvard": "Vidingehem",
+   "typ": "bostad",
+   "adress": "Sigfridsvägen 21",
+   "omrade": "Öster",
+   "ort": "Växjö",
+   "lgh_nr": "1112",
+   "rum": 1.0,
+   "yta": 42.0,
+   "hyra": 6979,
+   "inflytt": "2027-03-01",
+   "sista_ansokan": "2027-01-06",
+   "url": "https://minasidor.vidingehem.se/market/residential/DCXJTmBQ4G9rQWmmykxKBfQW",
+   "lat": null,
+   "lon": null,
+   "privat": null,
+   "delad": null,
+   "balkong": true,
+   "uteplats": null
+  },
   {
    "id": "vidingehem:KKwmhJjxkFpX4kvXHgjbRdtr",
    "kalla": "vidingehem",

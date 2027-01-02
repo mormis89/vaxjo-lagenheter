@@ -2689,5 +2689,14 @@
   "lgh_nr": "1413",
   "sista_ansokan": "2027-01-04",
   "hamtad": "2027-01-02"
+ },
+ "DCXJTmBQ4G9rQWmmykxKBfQW": {
+  "balkong": true,
+  "uteplats": null,
+  "adress": "Sigfridsvägen 21",
+  "ort": "Växjö",
+  "lgh_nr": "1112",
+  "sista_ansokan": "2027-01-06",
+  "hamtad": "2027-01-02"
  }
 }
